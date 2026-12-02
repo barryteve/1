@@ -101,26 +101,7 @@ acestream://d479e645152f198332e70a4c8146d9cd15bcb825
 #EXTINF:-1 tvg-id="DAZN_F1_1080p_" tvg-name="DAZN F1 1080p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 1080p **
 acestream://f8cc362318bc6b667dd6ba90969e3b34675c9a85
 
-#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_720p_" tvg-name="LaLiga TV Hypermotion 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",LaLiga TV Hypermotion 720p *
-acestream://fcddd76b455039d30ce65c2e1e41e3b2acc369fc
 
-#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_1080p_" tvg-name="LaLiga TV Hypermotion 1080p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",LaLiga TV Hypermotion 1080p *
-acestream://6e483159320b03c18be51ebcb724e7e7e3b90e27
-
-#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_1080p_" tvg-name="LaLiga TV Hypermotion 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",LaLiga TV Hypermotion 1080p **
-acestream://5d86d1a3d761212cbaf45bc92f478058cb50de35
-
-#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_2_720p_" tvg-name="LaLiga TV Hypermotion 2 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",LaLiga TV Hypermotion 2 720p *
-acestream://4930f5fc0f4cc2a5b5320c0d2c0e7be36009f69a
-
-#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_2_1080p_" tvg-name="LaLiga TV Hypermotion 2 1080p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",LaLiga TV Hypermotion 2 1080p *
-acestream://03270ab6f26ddbb081197bf4f63e96a833145c9f
-
-#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_2_1080p_" tvg-name="LaLiga TV Hypermotion 2 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",LaLiga TV Hypermotion 2 1080p **
-acestream://32df9e52b5ca3a1c8be00f1ed3b22169c52ac0ea
-
-#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_3_1080p_" tvg-name="LaLiga TV Hypermotion 3 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",LaLiga TV Hypermotion 3 1080p **
-acestream://78f301dbeaaeb51a8650e80ace3eef6dc5d32f25
 
 #EXTINF:-1 tvg-id="DAZN_LaLiga_720p_" tvg-name="DAZN LaLiga 720p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 720p *
 acestream://e1660a2cda28e47e48e876f47560a12f41c3beed
@@ -152,15 +133,6 @@ acestream://bef4ed0208f8b6da99ca37ed30285a5dfda459c8
 #EXTINF:-1 tvg-id="DAZN_LaLiga_3_1080p_" tvg-name="DAZN LaLiga 3 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 3 1080p *
 acestream://a9fa209700bbd1e4572fdf68272480ad101b7a3e
 
-#EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p *
-acestream://7edf0f41f687da726d45d5b08f1bf670f18f5063
-
-#EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p *
-acestream://c1445e7e0ca9f1e59e7b57a9ce4b21ee5769cf60
-
-#EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p **
-acestream://e8f4f54350dcb173f01140295230bc24472718ea
-
 #EXTINF:-1 tvg-id="M_LaLiga_1080p_" tvg-name="M+ LaLiga 1080p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 1080p *
 acestream://ecafc760a1818e11a39fe4a537d5d19c4feeb843
 
@@ -173,6 +145,17 @@ acestream://f896237afb70f83ac1f0ca64b538aa1c0c1f9718
 #EXTINF:-1 tvg-id="M_LaLiga_1080p_" tvg-name="M+ LaLiga 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 1080p **
 acestream://a4fe8090a393f0c441d252bdabbddffeb5d0d326
 
+#EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p *
+acestream://7edf0f41f687da726d45d5b08f1bf670f18f5063
+
+#EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p *
+acestream://c1445e7e0ca9f1e59e7b57a9ce4b21ee5769cf60
+
+#EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p **
+acestream://e8f4f54350dcb173f01140295230bc24472718ea
+
+
+
 #EXTINF:-1 tvg-id="M_LaLiga_3_720p_" tvg-name="M+ LaLiga 3 720p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 3 720p **
 acestream://ad80637409ad11653937ba56cd3cc1bccae7a72f
 
@@ -184,6 +167,27 @@ acestream://3169bf7fbe9460e8d133447496d37c4c5458c849
 
 #EXTINF:-1 tvg-id="M_LaLiga_3_" tvg-name="M+ LaLiga 3 *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 3 *
 acestream://a06281e4e9d4a5be9f1a0b26b6e30f8eb2cebdda
+#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_720p_" tvg-name="LaLiga TV Hypermotion 720p *" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcYpPSUa3rw8VY6SGEf_a-xXBYICnF2mtUDbRshNpmdBpPGDcf8ttQCSuZxyDTB1KnQm6dAR2uyTg-zOCjGZGpisvgIAR7_ZgQqiq4iA5_Yv8gqyMVUzL6BzRBgXhtWRKKo4aWx_sKLPMo_NsvujWq4dnjtd8kGUvt-5j2bNDBfyMwF6aJP6Wqt6ogVus/s1600/LaLiga%20Hypermotion%20V128x.png" group-title="LA_LIGA",LaLiga TV Hypermotion 720p *
+acestream://fcddd76b455039d30ce65c2e1e41e3b2acc369fc
+
+#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_1080p_" tvg-name="LaLiga TV Hypermotion 1080p *" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcYpPSUa3rw8VY6SGEf_a-xXBYICnF2mtUDbRshNpmdBpPGDcf8ttQCSuZxyDTB1KnQm6dAR2uyTg-zOCjGZGpisvgIAR7_ZgQqiq4iA5_Yv8gqyMVUzL6BzRBgXhtWRKKo4aWx_sKLPMo_NsvujWq4dnjtd8kGUvt-5j2bNDBfyMwF6aJP6Wqt6ogVus/s1600/LaLiga%20Hypermotion%20V128x.png" group-title="LA_LIGA",LaLiga TV Hypermotion 1080p *
+acestream://6e483159320b03c18be51ebcb724e7e7e3b90e27
+
+#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_1080p_" tvg-name="LaLiga TV Hypermotion 1080p **" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcYpPSUa3rw8VY6SGEf_a-xXBYICnF2mtUDbRshNpmdBpPGDcf8ttQCSuZxyDTB1KnQm6dAR2uyTg-zOCjGZGpisvgIAR7_ZgQqiq4iA5_Yv8gqyMVUzL6BzRBgXhtWRKKo4aWx_sKLPMo_NsvujWq4dnjtd8kGUvt-5j2bNDBfyMwF6aJP6Wqt6ogVus/s1600/LaLiga%20Hypermotion%20V128x.png" group-title="LA_LIGA",LaLiga TV Hypermotion 1080p **
+acestream://5d86d1a3d761212cbaf45bc92f478058cb50de35
+
+#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_2_720p_" tvg-name="LaLiga TV Hypermotion 2 720p *" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcYpPSUa3rw8VY6SGEf_a-xXBYICnF2mtUDbRshNpmdBpPGDcf8ttQCSuZxyDTB1KnQm6dAR2uyTg-zOCjGZGpisvgIAR7_ZgQqiq4iA5_Yv8gqyMVUzL6BzRBgXhtWRKKo4aWx_sKLPMo_NsvujWq4dnjtd8kGUvt-5j2bNDBfyMwF6aJP6Wqt6ogVus/s1600/LaLiga%20Hypermotion%20V128x.png" group-title="LA_LIGA",LaLiga TV Hypermotion 2 720p *
+acestream://4930f5fc0f4cc2a5b5320c0d2c0e7be36009f69a
+
+#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_2_1080p_" tvg-name="LaLiga TV Hypermotion 2 1080p *" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcYpPSUa3rw8VY6SGEf_a-xXBYICnF2mtUDbRshNpmdBpPGDcf8ttQCSuZxyDTB1KnQm6dAR2uyTg-zOCjGZGpisvgIAR7_ZgQqiq4iA5_Yv8gqyMVUzL6BzRBgXhtWRKKo4aWx_sKLPMo_NsvujWq4dnjtd8kGUvt-5j2bNDBfyMwF6aJP6Wqt6ogVus/s1600/LaLiga%20Hypermotion%20V128x.png" group-title="LA_LIGA",LaLiga TV Hypermotion 2 1080p *
+acestream://03270ab6f26ddbb081197bf4f63e96a833145c9f
+
+#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_2_1080p_" tvg-name="LaLiga TV Hypermotion 2 1080p **" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcYpPSUa3rw8VY6SGEf_a-xXBYICnF2mtUDbRshNpmdBpPGDcf8ttQCSuZxyDTB1KnQm6dAR2uyTg-zOCjGZGpisvgIAR7_ZgQqiq4iA5_Yv8gqyMVUzL6BzRBgXhtWRKKo4aWx_sKLPMo_NsvujWq4dnjtd8kGUvt-5j2bNDBfyMwF6aJP6Wqt6ogVus/s1600/LaLiga%20Hypermotion%20V128x.png" group-title="LA_LIGA",LaLiga TV Hypermotion 2 1080p **
+acestream://32df9e52b5ca3a1c8be00f1ed3b22169c52ac0ea
+
+#EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_3_1080p_" tvg-name="LaLiga TV Hypermotion 3 1080p **" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcYpPSUa3rw8VY6SGEf_a-xXBYICnF2mtUDbRshNpmdBpPGDcf8ttQCSuZxyDTB1KnQm6dAR2uyTg-zOCjGZGpisvgIAR7_ZgQqiq4iA5_Yv8gqyMVUzL6BzRBgXhtWRKKo4aWx_sKLPMo_NsvujWq4dnjtd8kGUvt-5j2bNDBfyMwF6aJP6Wqt6ogVus/s1600/LaLiga%20Hypermotion%20V128x.png" group-title="LA_LIGA",LaLiga TV Hypermotion 3 1080p **
+acestream://78f301dbeaaeb51a8650e80ace3eef6dc5d32f25
+
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_720p_" tvg-name="M+ Liga de Campeones 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 720p *
 acestream://ff0e1806dc0529bc6fdf5246508813fffb3f2fd1
