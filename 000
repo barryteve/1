@@ -17,10 +17,17 @@
       "groups":
       [
 {
-          "name": "Futbol actual auto",
+          "name": "AUTOMATICO 01",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           
           "url": "https://raw.githubusercontent.com/barryteve/1/main/112",
+          "import": true
+        },
+{
+          "name": "AUTOMATICO 02,
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/113",
           "import": true
         },
 {
