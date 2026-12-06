@@ -1,217 +1,195 @@
-
-  {
+{
   "name": "Mi TV 📺🏴‍☠️",
-  "author": "Actualizada 06/12/26",    
+  "author": "Actualizada 05/12/26",
   "url": "https://raw.githubusercontent.com/barryteve/1/main/000",
-  
-
-   "info": "This list does not host its own content, it just collects existing links. No video files are stored in this repository. The repository simply contains user-submitted links to publicly available video stream URLs, which to the best of our knowledge have been intentionally made publicly by the copyright holders. If any links in these playlists infringe on your rights as a copyright holder, they may be removed by sending a pull request or opening an issue. However, note that we have no control over the destination of the link, and just removing the link from the playlist will not remove its contents from the web. Note that linking does not directly infringe copyright because no copy is made on the site providing the link.To remove this content from the web, you should contact the web host that's actually hosting the content (not the maintainers of this repository).",
+  "info": "This list does not host its own content, it just collects existing links. No video files are stored in this repository. The repository simply contains user-submitted links to publicly available video stream URLs, which to the best of our knowledge have been intentionally made publicly by the copyright holders. If any links in these playlists infringe on your rights as a copyright holder, they may be removed by sending a pull request or opening an issue. However, note that we have no control over the destination of the link, and just removing the link from the playlist will not remove its contents from the web. Note that linking does not directly infringe copyright because no copy is made on the site providing the link.To remove this content from the web, you should contact the web host that's actually hosting the content (not the maintainers of this repository).",
   "image": "https://c.tenor.com/q80_DoRce1MAAAAd/tv-no-signal.gif",
-  
-  "groups": 
-  [
-
+  "groups": [
     {
       "name": "🏴‍☠️ AceSport",
       "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
-      "groups":
-      [
-		{
+      "groups": [
+        {
           "name": "AUTOMATICO 01",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/112",
           "import": true
         },
-		{
+        {
           "name": "AUTOMATICO 02",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/113",
           "import": true
         },
-		{
+        {
           "name": "AUTOMATICO 03",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/114",
           "import": true
         },
-		{
+        {
           "name": "AUTOMATICO 04",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/115",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ FUTBOL",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/111",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ FUTBOL 2",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/110",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ LISTA 26/27 1",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/109",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ LISTA 26/27 2",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://tokyo.elcano-ipfs.workers.dev/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.m3u",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ LISTA 26/27 3",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://tokyo.elcano-ipfs.workers.dev/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes_acestream.m3u",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ LISTA 26/27 4",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-		  "url": "https://raw.githubusercontent.com/barryteve/1/main/106",          
-		  "import": true
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/106",
+          "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ LISTA 26/27 5",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-		  "url": "https://raw.githubusercontent.com/barryteve/1/main/105",          
-		  "import": true
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/105",
+          "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ LISTA 26/27 6",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/108",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ Reserva 1",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/101",
           "import": true
         },
-		 {
-		  "name": "🏴‍☠️ Reserva 2",
+        {
+          "name": "🏴‍☠️ Reserva 2",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/102",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ Reserva 5",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://ipfs.io/ipns/k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr/hashes_acestream.m3u",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ Reserva 6",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/TINTXI/Tinworld/main/Af1.Aceserve.w3u",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ Reserva 7",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/103",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ Reserva 8",
-          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",      
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes_acestream.m3u",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ Reserva 9",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/104",
           "import": true
         },
-		{
+        {
           "name": "🏴‍☠️ Reserva 10",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/107",
           "import": true
         }
-
-	]
-},
-    
- 
-
-
- {
-       "name": "🏴‍☠️ Lista Af1cionados",
-       "image": "https://i.postimg.cc/rwRvTnHY/Rinnegan.png",
-       "url": "https://raw.githubusercontent.com/yIsus-mEx/AF1CIONADOS/main/af1cionados.w3u",
-       "import":true
+      ]
     },
-
-{
-       "name": "🏴‍☠️ TDT",
-       "image": "https://t3.ftcdn.net/jpg/07/14/25/68/360_F_714256825_TrkwFJPhnoW0e0Lhk1fcGtso154dnDbj.jpg",
-       "url": "https://www.tdtchannels.com/lists/tv.m3u",
-       "import":true
+    {
+      "name": "🏴‍☠️ Lista Af1cionados",
+      "image": "https://i.postimg.cc/rwRvTnHY/Rinnegan.png",
+      "url": "https://raw.githubusercontent.com/yIsus-mEx/AF1CIONADOS/main/af1cionados.w3u",
+      "import": true
     },
-
-
-
-
+    {
+      "name": "🏴‍☠️ TDT",
+      "image": "https://t3.ftcdn.net/jpg/07/14/25/68/360_F_714256825_TrkwFJPhnoW0e0Lhk1fcGtso154dnDbj.jpg",
+      "url": "https://www.tdtchannels.com/lists/tv.m3u",
+      "import": true
+    },
     {
       "name": "📽️🎬 Pelis",
       "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
-      "groups":
-      [
+      "groups": [
         {
-          "name": "Cine Acestream ",
-      "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+          "name": "Cine Acestream",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
           "url": "https://af1c1onados.vercel.app/06.0.0.Menu.MovIEs.w3u",
-		  "import":false
+          "import": false
         },
-{
-          "name": "Cine Acestream 2 ",
-      "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+        {
+          "name": "Cine Acestream 2",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
           "url": "https://raw.githubusercontent.com/jmvilarinho/ace/main/zeronet_pages/13aNmBWAkWzaXT1Hva4B9kpJW1nWFjFF4X/peliculas.m3u",
-		  "import":true
+          "import": true
         },
         {
           "name": "Chucky Cine MP4",
-      "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
           "url": "https://raw.githubusercontent.com/Chukymlapla/Cinexin/refs/heads/main/Cinexin",
-	  "import":true
+          "import": true
         },
- {
+        {
           "name": "Chucky Cine 2",
-      "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
           "url": "https://raw.githubusercontent.com/tirimosqui2/cinetiriList/main/cinevalores.w3u",
-	  "import":true
+          "import": true
         },
-       
-		{
+        {
           "name": "Español MP4",
-      "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/308",
-	  "import":true
-        },		
+          "import": true
+        },
         {
           "name": "Inglés Subtituladas MP4",
-      "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/304",
-	  "import":true
+          "import": true
         },
-
         {
           "name": "Cine Aces Resp ext act",
-      "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
+          "image": "https://seeklogo.com/images/Y/youtube-tv-shows-logo-16EB8B9C93-seeklogo.com.png",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/301",
-	  "import":true
+          "import": true
         }
       ]
     }
-
-      
   ]
 }
