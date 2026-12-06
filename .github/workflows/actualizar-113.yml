@@ -23,11 +23,13 @@ jobs:
       - name: Generar listas desde 113
         run: python generar_113.py
 
-      - name: Subir listas a GitHub
+      - name: Subir listas generadas a GitHub
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- "11[3-9]" "1[2-9][0-9]" 2>/dev/null || true
+          git check-ignore -v 113 114 115 || true
+          git add -f -- 113 114 115 "11[6-9]" "1[2-9][0-9]" 2>/dev/null || true
+          git status --short
           if git diff --staged --quiet; then
             echo "Sin cambios en las listas."
             exit 0
