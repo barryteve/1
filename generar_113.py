@@ -22,7 +22,7 @@ ORIGENES = [
     ],
 ]
 
-CLAVE_BANNER = "Vacaciones en el Mar"
+CLAVE_BANNER = "Acepto y entiendo los términos."
 BASE_DIR = Path(__file__).resolve().parent
 INICIO_NUMERO = 113
 GRUPO_POR_DEFECTO = "LA_LIGA"
