@@ -16,7 +16,13 @@
       "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
       "groups":
       [
-
+{
+          "name": "Futbol actual auto",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/112",
+          "import": true
+        },
 {
           "name": "🏴‍☠️ FUTBOL",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
