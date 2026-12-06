@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -36,6 +38,7 @@ jobs:
             echo "Sin cambios en las listas."
           else
             git commit -m "Actualizar listas desde 113"
-            git pull --rebase origin main
-            git push || (git pull --rebase origin main && git push)
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
