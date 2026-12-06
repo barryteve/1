@@ -27,13 +27,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git check-ignore -v 113 114 115 || true
-          git add -f -- 113 114 115 "11[6-9]" "1[2-9][0-9]" 2>/dev/null || true
-          git status --short
-          if git diff --staged --quiet; then
+          git add -f 113 114 115 2>/dev/null || true
+          git diff --cached --stat
+          if git diff --cached --quiet; then
             echo "Sin cambios en las listas."
             exit 0
           fi
-          git commit -m "Actualizar listas desde 113"
+          git commit -m "Actualizar listas 113, 114 y 115"
           git pull --rebase origin main
           git push
