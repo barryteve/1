@@ -4,18 +4,25 @@ import ssl
 import json
 import re
 
-PROXIES = [
-    "https://ipfs.bytokyo.dpdns.org/",
-    "https://ipfs2.bytokyo.dpdns.org/",
-    "https://ipfs2.elcano-ipfs.workers.dev/",
+# Cada entrada representa una lista/origen distinto.
+# Si un origen tiene hashes.json y/o HTML con `const links`, se intenta en orden.
+ORIGENES = [
+    [
+        "https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
+        "https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/",
+    ],
+    [
+        "https://ipfs2.bytokyo.dpdns.org/k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr/hashes.json",
+        "https://ipfs2.bytokyo.dpdns.org/k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr/",
+    ],
+    [
+        "https://ipfs2.elcano-ipfs.workers.dev/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
+        "https://ipfs2.elcano-ipfs.workers.dev/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/",
+    ],
 ]
 
-CIDS = [
-    "k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs",
-    "k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr",
-]
-
-SALIDA_113 = Path(__file__).resolve().parent / "113"
+BASE_DIR = Path(__file__).resolve().parent
+INICIO_NUMERO = 113
 GRUPO_POR_DEFECTO = "LA_LIGA"
 
 CABECERAS = {
@@ -27,16 +34,6 @@ CABECERAS = {
     "Accept": "application/json,text/html,text/plain,*/*",
     "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
 }
-
-
-def construir_urls() -> list[str]:
-    urls: list[str] = []
-    for proxy in PROXIES:
-        base = proxy.rstrip("/")
-        for cid in CIDS:
-            urls.append(f"{base}/{cid}/hashes.json")
-            urls.append(f"{base}/{cid}/")
-    return urls
 
 
 def descargar_texto(url: str) -> str:
@@ -93,9 +90,8 @@ def extraer_canales(contenido: str) -> list[dict]:
     raise ValueError("Formato no reconocido en el origen descargado.")
 
 
-def obtener_canales() -> list[dict]:
-    ultimo_error = None
-    for url in construir_urls():
+def obtener_canales_de_origen(urls: list[str]) -> list[dict] | None:
+    for url in urls:
         try:
             texto = descargar_texto(url)
             canales = extraer_canales(texto)
@@ -103,9 +99,8 @@ def obtener_canales() -> list[dict]:
                 print(f"OK ({len(canales)} canales) desde: {url}")
                 return canales
         except Exception as exc:
-            print(f"Fallo en {url}: {exc}")
-            ultimo_error = exc
-    raise RuntimeError(f"Sin resultados en ningún origen. Último error: {ultimo_error}")
+            print(f"No disponible en {url}: {exc}")
+    return None
 
 
 def construir_m3u(canales: list[dict]) -> list[str]:
@@ -134,14 +129,27 @@ def construir_m3u(canales: list[dict]) -> list[str]:
 
 
 def main() -> None:
-    try:
-        canales = obtener_canales()
+    numero_actual = INICIO_NUMERO
+    archivos_creados = 0
+
+    for urls_origen in ORIGENES:
+        canales = obtener_canales_de_origen(urls_origen)
+        if not canales:
+            continue
+
         lineas = construir_m3u(canales)
-        SALIDA_113.write_text("\n".join(lineas) + "\n", encoding="utf-8")
-        print(f"Archivo generado: {SALIDA_113}")
-        print(f"Total canales en 113: {(len(lineas) - 1) // 2}")
-    except Exception as exc:
-        print(f"ERROR: {exc}")
+        if len(lineas) <= 1:
+            continue
+
+        archivo_salida = BASE_DIR / str(numero_actual)
+        archivo_salida.write_text("\n".join(lineas) + "\n", encoding="utf-8")
+        print(f"Guardada lista en '{archivo_salida.name}' ({(len(lineas) - 1) // 2} canales).")
+
+        numero_actual += 1
+        archivos_creados += 1
+
+    if archivos_creados == 0:
+        print("ERROR: Ningún origen devolvió canales válidos.")
         raise SystemExit(1)
 
 
