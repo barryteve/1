@@ -33,5 +33,5 @@ jobs:
           else
             git commit -m "Actualizar listas desde 113"
             git pull --rebase --autostash origin main
-            git push
+            git push || (git pull --rebase --autostash origin main && git push)
           fi
