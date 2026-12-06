@@ -1,26 +1,47 @@
 from pathlib import Path
 import urllib.request
+import urllib.error
 import ssl
 import json
 
-URL = "https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json"
-OUTPUT_FILE = Path(__file__).parent / "lista_laliga.txt"
+URLS = [
+    "https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
+    "https://dweb.link/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
+    "https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
+]
+OUTPUT_FILE = Path(__file__).resolve().parent / "lista_laliga.txt"
 DEFAULT_GROUP = "LA_LIGA"
 
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json,text/plain,*/*",
+    "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
+    "Connection": "keep-alive",
+}
 
-def fetch_json(url: str):
+
+def fetch_json(urls: list[str]):
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
     ctx.verify_mode = ssl.CERT_NONE
 
-    req = urllib.request.Request(
-        url,
-        headers={"User-Agent": "Mozilla/5.0"},
-    )
-    with urllib.request.urlopen(req, context=ctx, timeout=30) as response:
-        raw = response.read().decode("utf-8", errors="replace")
-        print(f"Descargados {len(raw)} bytes.")
-        return json.loads(raw)
+    last_error = None
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, context=ctx, timeout=30) as response:
+                raw = response.read().decode("utf-8", errors="replace")
+                print(f"Descargados {len(raw)} bytes desde {url}")
+                return json.loads(raw)
+        except Exception as e:
+            print(f"Fallo en {url}: {e}")
+            last_error = e
+
+    raise RuntimeError(f"No se pudo descargar el JSON en ninguna URL. Último error: {last_error}")
 
 
 def extract_items(data) -> list[dict]:
@@ -86,7 +107,7 @@ def build_m3u_lines(items: list[dict]) -> list[str]:
 
 def main() -> None:
     try:
-        data = fetch_json(URL)
+        data = fetch_json(URLS)
         items = extract_items(data)
         print(f"Elementos encontrados en el JSON: {len(items)}")
 
@@ -96,6 +117,7 @@ def main() -> None:
         print(f"Total canales exportados: {(len(lines) - 1) // 2}")
     except Exception as e:
         print(f"ERROR: {e}")
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
