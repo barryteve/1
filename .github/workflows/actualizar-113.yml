@@ -27,7 +27,7 @@ jobs:
       - name: Generar listas desde 113
         run: python generar_113.py
 
-      - name: Subir 113 a GitHub
+      - name: Subir listas generadas a GitHub
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,5 +37,5 @@ jobs:
           else
             git commit -m "Actualizar listas desde 113"
             git pull --rebase origin main
-            git push
+            git push || (git pull --rebase origin main && git push)
           fi
