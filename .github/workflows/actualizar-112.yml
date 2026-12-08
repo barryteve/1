@@ -1,9 +1,9 @@
-name: actualizar-112
+name: Actualizar lista Acestream
 
 on:
   schedule:
-    - cron: "0 */24 * * *" # Cada 24hora (ajusta según necesites)
-  workflow_dispatch: # Permite ejecutarlo a mano desde la pestaña Actions
+    - cron: "0 */1 * * *"
+  workflow_dispatch:
 
 concurrency:
   group: actualizar-lista-112-${{ github.ref }}
@@ -27,15 +27,105 @@ jobs:
       - name: Generar lista
         run: python generar_lista.py
 
-      - name: Archivar anterior y guardar en ruta destino (112)
+      - name: Archivar anterior y actualizar 112
         run: |
+          if [ -f "112" ] && cmp -s "lista_laliga.txt" "112"; then
+            echo "La lista 112 no ha cambiado. No se archiva ni se actualiza."
+            rm -f lista_laliga.txt
+            exit 0
+          fi
+
           mkdir -p antiguas
           if [ -f "112" ]; then
             marca_tiempo=$(date +"%Y%m%d_%H%M%S")
             mv "112" "antiguas/112_${marca_tiempo}"
             echo "Lista anterior movida a antiguas/112_${marca_tiempo}"
           fi
+
           mv lista_laliga.txt "112"
+
+      - name: Generar log de cambios de 112
+        run: |
+          python3 - <<'EOF'
+          from datetime import datetime
+          from pathlib import Path
+          import glob
+
+          archivo_actual = Path("112")
+          backups = sorted(glob.glob("antiguas/112_*"))
+
+          if not archivo_actual.exists() or not backups:
+              print("No hay versión anterior para comparar.")
+              raise SystemExit(0)
+
+          archivo_anterior = Path(backups[-1])
+
+          def parsear_canales(path: Path) -> dict[str, tuple[str, str]]:
+              canales: dict[str, tuple[str, str]] = {}
+              lineas = [
+                  l.strip()
+                  for l in path.read_text(encoding="utf-8", errors="replace").splitlines()
+                  if l.strip()
+              ]
+              for i, linea in enumerate(lineas):
+                  if linea.startswith("#EXTINF:") and i + 1 < len(lineas):
+                      url = lineas[i + 1]
+                      if url.startswith("acestream://"):
+                          h = url.replace("acestream://", "", 1).strip()
+                          titulo = linea.split(",", 1)[1].strip() if "," in linea else h
+                          canales[h] = (titulo, linea)
+              return canales
+
+          antes = parsear_canales(archivo_anterior)
+          ahora = parsear_canales(archivo_actual)
+
+          anadidos = [h for h in ahora if h not in antes]
+          eliminados = [h for h in antes if h not in ahora]
+          modificados = [
+              h for h in ahora
+              if h in antes and ahora[h][1] != antes[h][1]
+          ]
+
+          if not anadidos and not eliminados and not modificados:
+              print("Sin diferencias por canal.")
+              raise SystemExit(0)
+
+          fecha_legible = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+          entrada = [
+              f"## {fecha_legible} — Backup: `{archivo_anterior.name}`",
+              f"- Total anterior: **{len(antes)}** | Total actual: **{len(ahora)}**",
+              f"- Añadidos: **{len(anadidos)}** | Eliminados: **{len(eliminados)}** | Modificados: **{len(modificados)}**",
+          ]
+
+          if anadidos:
+              entrada.append("### Añadidos")
+              for h in anadidos:
+                  entrada.append(f"- {ahora[h][0]} (`{h}`)")
+
+          if eliminados:
+              entrada.append("### Eliminados")
+              for h in eliminados:
+                  entrada.append(f"- {antes[h][0]} (`{h}`)")
+
+          if modificados:
+              entrada.append("### Modificados")
+              for h in modificados:
+                  entrada.append(f"- {ahora[h][0]} (`{h}`)")
+
+          entrada.append("")
+          bloque_nuevo = "\n".join(entrada) + "\n"
+
+          changelog = Path("CHANGELOG.md")
+          cabecera = "# Log de cambios de la lista 112\n\n"
+          contenido_previo = changelog.read_text(encoding="utf-8") if changelog.exists() else cabecera
+          if contenido_previo.startswith(cabecera):
+              resto = contenido_previo[len(cabecera):]
+              changelog.write_text(cabecera + bloque_nuevo + resto, encoding="utf-8")
+          else:
+              changelog.write_text(bloque_nuevo + contenido_previo, encoding="utf-8")
+
+          print("CHANGELOG.md actualizado.")
+          EOF
 
       - name: Subir cambios a GitHub
         run: |
@@ -43,16 +133,16 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git pull --rebase --autostash origin main || {
-            git checkout --theirs -- 112 antiguas 2>/dev/null || true
-            git add -f 112 antiguas 2>/dev/null || true
+            git checkout --theirs -- 112 antiguas CHANGELOG.md 2>/dev/null || true
+            git add -f 112 antiguas CHANGELOG.md 2>/dev/null || true
             git rebase --continue
           }
 
-          git add -f 112 antiguas 2>/dev/null || true
+          git add -f 112 antiguas CHANGELOG.md 2>/dev/null || true
 
           git diff --cached --stat
           if git diff --cached --quiet; then
-            echo "Sin cambios en el archivo 112."
+            echo "Sin cambios que subir."
             exit 0
           fi
 
