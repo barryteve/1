@@ -26,6 +26,7 @@ ORIGENES = [
 CLAVE_BANNER = "Acepto y entiendo los términos."
 BASE_DIR = Path(__file__).resolve().parent
 CARPETA_ANTIGUAS = BASE_DIR / "antiguas"
+CHANGELOG_FILE = BASE_DIR / "CHANGELOG_113_115.md"
 INICIO_NUMERO = 113
 GRUPO_POR_DEFECTO = "LA_LIGA"
 
@@ -134,7 +135,6 @@ def intentar_saltar_banner(opener: urllib.request.OpenerDirector, url_base: str,
         except Exception:
             continue
 
-    # Intento directo por POST/GET con la clave en campos habituales si no había <form> estándar
     for campo in ("pass", "password", "clave", "codigo", "answer", "text", "frase", "banner"):
         for metodo in ("POST", "GET"):
             try:
@@ -223,9 +223,22 @@ def construir_m3u(canales: list[dict]) -> list[str]:
     return lineas
 
 
-def archivar_lista_anterior(archivo_salida: Path, marca_tiempo: str) -> None:
+def parsear_canales_m3u(texto: str) -> dict[str, tuple[str, str]]:
+    canales: dict[str, tuple[str, str]] = {}
+    lineas = [l.strip() for l in texto.splitlines() if l.strip()]
+    for i, linea in enumerate(lineas):
+        if linea.startswith("#EXTINF:") and i + 1 < len(lineas):
+            url = lineas[i + 1]
+            if url.startswith("acestream://"):
+                h = url.replace("acestream://", "", 1).strip()
+                titulo = linea.split(",", 1)[1].strip() if "," in linea else h
+                canales[h] = (titulo, linea)
+    return canales
+
+
+def archivar_lista_anterior(archivo_salida: Path, marca_tiempo: str) -> Path | None:
     if not archivo_salida.exists():
-        return
+        return None
 
     CARPETA_ANTIGUAS.mkdir(parents=True, exist_ok=True)
     nombre_base = archivo_salida.name
@@ -238,6 +251,54 @@ def archivar_lista_anterior(archivo_salida: Path, marca_tiempo: str) -> None:
 
     archivo_salida.rename(destino_backup)
     print(f"Lista anterior movida a '{destino_backup.relative_to(BASE_DIR)}'.")
+    return destino_backup
+
+
+def registrar_cambios(nombre_lista: str, backup_nombre: str, texto_anterior: str, texto_nuevo: str) -> None:
+    antes = parsear_canales_m3u(texto_anterior)
+    ahora = parsear_canales_m3u(texto_nuevo)
+
+    anadidos = [h for h in ahora if h not in antes]
+    eliminados = [h for h in antes if h not in ahora]
+    modificados = [h for h in ahora if h in antes and ahora[h][1] != antes[h][1]]
+
+    if not anadidos and not eliminados and not modificados:
+        return
+
+    fecha_legible = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    entrada = [
+        f"## {fecha_legible} — Lista `{nombre_lista}` (Backup: `{backup_nombre}`)",
+        f"- Total anterior: **{len(antes)}** | Total actual: **{len(ahora)}**",
+        f"- Añadidos: **{len(anadidos)}** | Eliminados: **{len(eliminados)}** | Modificados: **{len(modificados)}**",
+    ]
+
+    if anadidos:
+        entrada.append("### Añadidos")
+        for h in anadidos:
+            entrada.append(f"- {ahora[h][0]} (`{h}`)")
+
+    if eliminados:
+        entrada.append("### Eliminados")
+        for h in eliminados:
+            entrada.append(f"- {antes[h][0]} (`{h}`)")
+
+    if modificados:
+        entrada.append("### Modificados")
+        for h in modificados:
+            entrada.append(f"- {ahora[h][0]} (`{h}`)")
+
+    entrada.append("")
+    bloque_nuevo = "\n".join(entrada) + "\n"
+
+    cabecera = "# Log de cambios de las listas 113, 114 y 115\n\n"
+    contenido_previo = CHANGELOG_FILE.read_text(encoding="utf-8") if CHANGELOG_FILE.exists() else cabecera
+    if contenido_previo.startswith(cabecera):
+        resto = contenido_previo[len(cabecera):]
+        CHANGELOG_FILE.write_text(cabecera + bloque_nuevo + resto, encoding="utf-8")
+    else:
+        CHANGELOG_FILE.write_text(bloque_nuevo + contenido_previo, encoding="utf-8")
+
+    print(f"Cambios de '{nombre_lista}' registrados en '{CHANGELOG_FILE.name}'.")
 
 
 def main() -> None:
@@ -255,11 +316,25 @@ def main() -> None:
         if len(lineas) <= 1:
             continue
 
+        nuevo_contenido = "\n".join(lineas) + "\n"
         archivo_salida = BASE_DIR / str(numero_actual)
-        archivar_lista_anterior(archivo_salida, marca_tiempo)
-        archivo_salida.write_text("\n".join(lineas) + "\n", encoding="utf-8")
-        print(f"Guardada lista en '{archivo_salida.name}' ({(len(lineas) - 1) // 2} canales).")
 
+        if archivo_salida.exists():
+            contenido_anterior = archivo_salida.read_text(encoding="utf-8", errors="replace")
+            if contenido_anterior == nuevo_contenido:
+                print(f"La lista '{archivo_salida.name}' no ha cambiado. No se archiva.")
+                numero_actual += 1
+                archivos_creados += 1
+                continue
+
+            backup = archivar_lista_anterior(archivo_salida, marca_tiempo)
+            archivo_salida.write_text(nuevo_contenido, encoding="utf-8")
+            if backup is not None:
+                registrar_cambios(archivo_salida.name, backup.name, contenido_anterior, nuevo_contenido)
+        else:
+            archivo_salida.write_text(nuevo_contenido, encoding="utf-8")
+
+        print(f"Guardada lista en '{archivo_salida.name}' ({(len(lineas) - 1) // 2} canales).")
         numero_actual += 1
         archivos_creados += 1
 
@@ -270,4 +345,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
