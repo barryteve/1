@@ -270,7 +270,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-```[cite: 1]
 
-
-¿Quieres que revisemos algún otro detalle o que añadamos alguna regla extra en el script?
