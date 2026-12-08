@@ -25,7 +25,7 @@ jobs:
           python-version: "3.12"
 
       - name: Generar lista
-        run: python generar_lista.py
+        run: python generar_112.py
 
       - name: Archivar anterior y actualizar 112
         run: |
