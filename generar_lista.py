@@ -1,5 +1,4 @@
 from pathlib import Path
-from datetime import datetime
 import urllib.request
 import urllib.error
 import ssl
@@ -10,10 +9,7 @@ URLS = [
     "https://dweb.link/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
     "https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
 ]
-BASE_DIR = Path(__file__).resolve().parent
-CARPETA_ANTIGUAS = BASE_DIR / "antiguas"
-OUTPUT_FILE = BASE_DIR / "lista_laliga.txt"
-DESTINO_FINAL = BASE_DIR / "112"
+OUTPUT_FILE = Path(__file__).resolve().parent / "lista_laliga.txt"
 DEFAULT_GROUP = "LA_LIGA"
 
 HEADERS = {
@@ -109,22 +105,6 @@ def build_m3u_lines(items: list[dict]) -> list[str]:
     return lines
 
 
-def archivar_lista_anterior(archivo_destino: Path, marca_tiempo: str) -> None:
-    if not archivo_destino.exists():
-        return
-
-    CARPETA_ANTIGUAS.mkdir(parents=True, exist_ok=True)
-    destino_backup = CARPETA_ANTIGUAS / f"{archivo_destino.name}_{marca_tiempo}"
-
-    contador = 1
-    while destino_backup.exists():
-        destino_backup = CARPETA_ANTIGUAS / f"{archivo_destino.name}_{marca_tiempo}_{contador}"
-        contador += 1
-
-    archivo_destino.rename(destino_backup)
-    print(f"Lista anterior movida a '{destino_backup.relative_to(BASE_DIR)}'.")
-
-
 def main() -> None:
     try:
         data = fetch_json(URLS)
@@ -134,9 +114,6 @@ def main() -> None:
         lines = build_m3u_lines(items)
         if len(lines) <= 1:
             raise RuntimeError("No se generaron canales válidos.")
-
-        marca_tiempo = datetime.now().strftime("%Y%m%d_%H%M%S")
-        archivar_lista_anterior(DESTINO_FINAL, marca_tiempo)
 
         OUTPUT_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
         print(f"Archivo guardado en: {OUTPUT_FILE.resolve()}")
@@ -148,3 +125,81 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+```[cite: 2]
+
+#### 2. `actualizar-lista.yml`
+
+```yaml
+name: Actualizar lista Acestream
+
+on:
+  schedule:
+    - cron: "0 */1 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: actualizar-lista-112-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar lista
+        run: python generar_lista.py
+
+      - name: Archivar anterior y actualizar 112
+        run: |
+          if [ -f "112" ] && cmp -s "lista_laliga.txt" "112"; then
+            echo "La lista 112 no ha cambiado. No se archiva ni se actualiza."
+            rm -f lista_laliga.txt
+            exit 0
+          fi
+
+          mkdir -p antiguas
+          if [ -f "112" ]; then
+            marca_tiempo=$(date +"%Y%m%d_%H%M%S")
+            mv "112" "antiguas/112_${marca_tiempo}"
+            echo "Lista anterior movida a antiguas/112_${marca_tiempo}"
+          fi
+
+          mv lista_laliga.txt "112"
+
+      - name: Subir cambios a GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git pull --rebase --autostash origin main || {
+            git checkout --theirs -- 112 antiguas 2>/dev/null || true
+            git add -f 112 antiguas 2>/dev/null || true
+            git rebase --continue
+          }
+
+          git add -f 112 antiguas 2>/dev/null || true
+
+          git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo "Sin cambios que subir."
+            exit 0
+          fi
+
+          git commit -m "Actualizar lista 112"
+          git push
+```[cite: 2, 3]
+
+### Cómo probarlo ahora mismo para ver `antiguas/112_...`
+1. Guarda ambos archivos en `main` (asegúrate de editar el `.yml` que está dentro de `.github/workflows/`).
+2. Para forzar una prueba real aunque el origen aún no haya cambiado los canales, edita una línea cualquiera de `112` en GitHub y lanza **Actions -> Run workflow**.
+3. Verás en el log del paso **Archivar anterior y actualizar 112** el mensaje `Lista anterior movida a antiguas/112_AAAAMMDD_HHMMSS` y aparecerá la carpeta `antiguas/` en tu repositorio.
