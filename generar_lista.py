@@ -5,9 +5,9 @@ import ssl
 import json
 
 URLS = [
-    "https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
-    "https://dweb.link/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
-    "https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
+    "[https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json](https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json)",
+    "[https://dweb.link/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json](https://dweb.link/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json)",
+    "[https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json](https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json)",
 ]
 OUTPUT_FILE = Path(__file__).resolve().parent / "lista_laliga.txt"
 DEFAULT_GROUP = "LA_LIGA"
@@ -125,76 +125,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-```[cite: 2]
-
-#### 2. `actualizar-lista.yml`
-
-```yaml
-name: Actualizar lista Acestream
-
-on:
-  schedule:
-    - cron: "0 */1 * * *"
-  workflow_dispatch:
-
-concurrency:
-  group: actualizar-lista-112-${{ github.ref }}
-  cancel-in-progress: false
-
-permissions:
-  contents: write
-
-jobs:
-  update:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Generar lista
-        run: python generar_lista.py
-
-      - name: Archivar anterior y actualizar 112
-        run: |
-          if [ -f "112" ] && cmp -s "lista_laliga.txt" "112"; then
-            echo "La lista 112 no ha cambiado. No se archiva ni se actualiza."
-            rm -f lista_laliga.txt
-            exit 0
-          fi
-
-          mkdir -p antiguas
-          if [ -f "112" ]; then
-            marca_tiempo=$(date +"%Y%m%d_%H%M%S")
-            mv "112" "antiguas/112_${marca_tiempo}"
-            echo "Lista anterior movida a antiguas/112_${marca_tiempo}"
-          fi
-
-          mv lista_laliga.txt "112"
-
-      - name: Subir cambios a GitHub
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git pull --rebase --autostash origin main || {
-            git checkout --theirs -- 112 antiguas 2>/dev/null || true
-            git add -f 112 antiguas 2>/dev/null || true
-            git rebase --continue
-          }
-
-          git add -f 112 antiguas 2>/dev/null || true
-
-          git diff --cached --stat
-          if git diff --cached --quiet; then
-            echo "Sin cambios que subir."
-            exit 0
-          fi
-
-          git commit -m "Actualizar lista 112"
-          git push
-
