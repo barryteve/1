@@ -34,6 +34,12 @@
           "import": true
         },
         {
+          "name": "AUTOMATICO 05",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/115",
+          "import": true
+        },
+        {
           "name": "tokyo",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/116",
