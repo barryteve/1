@@ -2,7 +2,7 @@ name: Actualizar listas 113+
 
 on:
   schedule:
-    - cron: "0 */24 * * *"
+    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -33,16 +33,16 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git pull --rebase --autostash origin main || {
-            git checkout --theirs -- 113 114 115 antiguas 2>/dev/null || true
-            git add -f 113 114 115 antiguas 2>/dev/null || true
+            git checkout --theirs -- 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
+            git add -f 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
             git rebase --continue
           }
 
-          git add -f 113 114 115 antiguas 2>/dev/null || true
+          git add -f 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
 
           git diff --cached --stat
           if git diff --cached --quiet; then
-            echo "Sin cambios en las listas."
+            echo "Sin cambios en las listas 113, 114 y 115."
             exit 0
           fi
 
