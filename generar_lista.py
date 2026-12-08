@@ -1,4 +1,5 @@
 from pathlib import Path
+from datetime import datetime
 import urllib.request
 import urllib.error
 import ssl
@@ -9,7 +10,10 @@ URLS = [
     "https://dweb.link/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
     "https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.json",
 ]
-OUTPUT_FILE = Path(__file__).resolve().parent / "lista_laliga.txt"
+BASE_DIR = Path(__file__).resolve().parent
+CARPETA_ANTIGUAS = BASE_DIR / "antiguas"
+OUTPUT_FILE = BASE_DIR / "lista_laliga.txt"
+DESTINO_FINAL = BASE_DIR / "112"
 DEFAULT_GROUP = "LA_LIGA"
 
 HEADERS = {
@@ -105,6 +109,22 @@ def build_m3u_lines(items: list[dict]) -> list[str]:
     return lines
 
 
+def archivar_lista_anterior(archivo_destino: Path, marca_tiempo: str) -> None:
+    if not archivo_destino.exists():
+        return
+
+    CARPETA_ANTIGUAS.mkdir(parents=True, exist_ok=True)
+    destino_backup = CARPETA_ANTIGUAS / f"{archivo_destino.name}_{marca_tiempo}"
+
+    contador = 1
+    while destino_backup.exists():
+        destino_backup = CARPETA_ANTIGUAS / f"{archivo_destino.name}_{marca_tiempo}_{contador}"
+        contador += 1
+
+    archivo_destino.rename(destino_backup)
+    print(f"Lista anterior movida a '{destino_backup.relative_to(BASE_DIR)}'.")
+
+
 def main() -> None:
     try:
         data = fetch_json(URLS)
@@ -112,6 +132,12 @@ def main() -> None:
         print(f"Elementos encontrados en el JSON: {len(items)}")
 
         lines = build_m3u_lines(items)
+        if len(lines) <= 1:
+            raise RuntimeError("No se generaron canales válidos.")
+
+        marca_tiempo = datetime.now().strftime("%Y%m%d_%H%M%S")
+        archivar_lista_anterior(DESTINO_FINAL, marca_tiempo)
+
         OUTPUT_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
         print(f"Archivo guardado en: {OUTPUT_FILE.resolve()}")
         print(f"Total canales exportados: {(len(lines) - 1) // 2}")
