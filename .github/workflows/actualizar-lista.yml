@@ -2,8 +2,12 @@ name: Actualizar lista Acestream
 
 on:
   schedule:
-    - cron: "0 */1 * * *" # Cada 6 horas (ajusta según necesites)
+    - cron: "0 */1 * * *" # Cada hora (ajusta según necesites)
   workflow_dispatch: # Permite ejecutarlo a mano desde la pestaña Actions
+
+concurrency:
+  group: actualizar-lista-112-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -23,19 +27,34 @@ jobs:
       - name: Generar lista
         run: python generar_lista.py
 
-      - name: Mover o guardar en la ruta destino (112)
+      - name: Archivar anterior y guardar en ruta destino (112)
         run: |
-          mkdir -p "$(dirname "112")"
+          mkdir -p antiguas
+          if [ -f "112" ]; then
+            marca_tiempo=$(date +"%Y%m%d_%H%M%S")
+            mv "112" "antiguas/112_${marca_tiempo}"
+            echo "Lista anterior movida a antiguas/112_${marca_tiempo}"
+          fi
           mv lista_laliga.txt "112"
 
       - name: Subir cambios a GitHub
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "112"
-          if git diff --staged --quiet; then
+
+          git pull --rebase --autostash origin main || {
+            git checkout --theirs -- 112 antiguas 2>/dev/null || true
+            git add -f 112 antiguas 2>/dev/null || true
+            git rebase --continue
+          }
+
+          git add -f 112 antiguas 2>/dev/null || true
+
+          git diff --cached --stat
+          if git diff --cached --quiet; then
             echo "Sin cambios en el archivo 112."
-          else
-            git commit -m "Actualizar lista 112"
-            git push
+            exit 0
           fi
+
+          git commit -m "Actualizar lista 112"
+          git push
