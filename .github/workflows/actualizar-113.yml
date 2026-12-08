@@ -33,12 +33,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git pull --rebase --autostash origin main || {
-            git checkout --theirs -- 113 114 115 2>/dev/null || true
-            git add -f 113 114 115 2>/dev/null || true
+            git checkout --theirs -- 113 114 115 antiguas 2>/dev/null || true
+            git add -f 113 114 115 antiguas 2>/dev/null || true
             git rebase --continue
           }
 
-          git add -f 113 114 115 113_* 114_* 115_* 2>/dev/null || true
+          git add -f 113 114 115 antiguas 2>/dev/null || true
 
           git diff --cached --stat
           if git diff --cached --quiet; then
