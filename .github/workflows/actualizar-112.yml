@@ -2,7 +2,7 @@ name: actualizar-112
 
 on:
   schedule:
-    - cron: "0 */1 * * *" # Cada hora (ajusta según necesites)
+    - cron: "0 */24 * * *" # Cada 24hora (ajusta según necesites)
   workflow_dispatch: # Permite ejecutarlo a mano desde la pestaña Actions
 
 concurrency:
