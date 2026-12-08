@@ -25,6 +25,7 @@ ORIGENES = [
 
 CLAVE_BANNER = "Acepto y entiendo los términos."
 BASE_DIR = Path(__file__).resolve().parent
+CARPETA_ANTIGUAS = BASE_DIR / "antiguas"
 INICIO_NUMERO = 113
 GRUPO_POR_DEFECTO = "LA_LIGA"
 
@@ -226,16 +227,17 @@ def archivar_lista_anterior(archivo_salida: Path, marca_tiempo: str) -> None:
     if not archivo_salida.exists():
         return
 
+    CARPETA_ANTIGUAS.mkdir(parents=True, exist_ok=True)
     nombre_base = archivo_salida.name
-    destino_backup = archivo_salida.parent / f"{nombre_base}_{marca_tiempo}"
+    destino_backup = CARPETA_ANTIGUAS / f"{nombre_base}_{marca_tiempo}"
 
     contador = 1
     while destino_backup.exists():
-        destino_backup = archivo_salida.parent / f"{nombre_base}_{marca_tiempo}_{contador}"
+        destino_backup = CARPETA_ANTIGUAS / f"{nombre_base}_{marca_tiempo}_{contador}"
         contador += 1
 
     archivo_salida.rename(destino_backup)
-    print(f"Lista anterior renombrada a '{destino_backup.name}'.")
+    print(f"Lista anterior movida a '{destino_backup.relative_to(BASE_DIR)}'.")
 
 
 def main() -> None:
@@ -268,3 +270,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+```[cite: 1]
+
+
+¿Quieres que revisemos algún otro detalle o que añadamos alguna regla extra en el script?
