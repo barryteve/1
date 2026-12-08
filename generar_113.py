@@ -1,4 +1,5 @@
 from pathlib import Path
+from datetime import datetime
 import urllib.request
 import urllib.parse
 import http.cookiejar
@@ -221,10 +222,27 @@ def construir_m3u(canales: list[dict]) -> list[str]:
     return lineas
 
 
+def archivar_lista_anterior(archivo_salida: Path, marca_tiempo: str) -> None:
+    if not archivo_salida.exists():
+        return
+
+    nombre_base = archivo_salida.name
+    destino_backup = archivo_salida.parent / f"{nombre_base}_{marca_tiempo}"
+
+    contador = 1
+    while destino_backup.exists():
+        destino_backup = archivo_salida.parent / f"{nombre_base}_{marca_tiempo}_{contador}"
+        contador += 1
+
+    archivo_salida.rename(destino_backup)
+    print(f"Lista anterior renombrada a '{destino_backup.name}'.")
+
+
 def main() -> None:
     opener = crear_opener()
     numero_actual = INICIO_NUMERO
     archivos_creados = 0
+    marca_tiempo = datetime.now().strftime("%Y%m%d_%H%M%S")
 
     for urls_origen in ORIGENES:
         canales = obtener_canales_de_origen(opener, urls_origen)
@@ -236,6 +254,7 @@ def main() -> None:
             continue
 
         archivo_salida = BASE_DIR / str(numero_actual)
+        archivar_lista_anterior(archivo_salida, marca_tiempo)
         archivo_salida.write_text("\n".join(lineas) + "\n", encoding="utf-8")
         print(f"Guardada lista en '{archivo_salida.name}' ({(len(lineas) - 1) // 2} canales).")
 
