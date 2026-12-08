@@ -197,9 +197,4 @@ jobs:
 
           git commit -m "Actualizar lista 112"
           git push
-```[cite: 2, 3]
 
-### Cómo probarlo ahora mismo para ver `antiguas/112_...`
-1. Guarda ambos archivos en `main` (asegúrate de editar el `.yml` que está dentro de `.github/workflows/`).
-2. Para forzar una prueba real aunque el origen aún no haya cambiado los canales, edita una línea cualquiera de `112` en GitHub y lanza **Actions -> Run workflow**.
-3. Verás en el log del paso **Archivar anterior y actualizar 112** el mensaje `Lista anterior movida a antiguas/112_AAAAMMDD_HHMMSS` y aparecerá la carpeta `antiguas/` en tu repositorio.
