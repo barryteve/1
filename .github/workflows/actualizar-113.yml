@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generar listas desde 113
+      - name: Generar listas desde 113 y actualizar 000
         run: python generar_113.py
 
       - name: Subir listas generadas a GitHub
@@ -33,12 +33,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git pull --rebase --autostash origin main || {
-            git checkout --theirs -- 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
-            git add -f 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
+            git checkout --theirs -- 000 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
+            git add -f 000 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
             git rebase --continue
           }
 
-          git add -f 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
+          git add -f 000 113 114 115 antiguas CHANGELOG_113_115.md 2>/dev/null || true
 
           git diff --cached --stat
           if git diff --cached --quiet; then
