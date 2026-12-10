@@ -36,15 +36,52 @@
         {
           "name": "AUTOMATICO 05",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "",
+          "import": true
+        },
+        {
+          "name": "AUTOMATICO 06",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "",
+          "import": true
+        },
+        {
+          "name": "Antiguas 01",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/112",
+          "import": true
+        },
+        {
+          "name": "Antiguas 02",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/113",
+          "import": true
+        },
+        {
+          "name": "Antiguas 03",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/114",
+          "import": true
+        },
+        {
+          "name": "Antiguas 04",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/115",
           "import": true
         },
         {
-          "name": "tokyo",
+          "name": "Antiguas 05",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-          "url": "https://raw.githubusercontent.com/barryteve/1/main/116",
+          "url": "",
           "import": true
         },
+        {
+          "name": "Antiguas 06",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "",
+          "import": true
+        },
+
         {
           "name": "🏴‍☠️ FUTBOL",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -133,6 +170,12 @@
           "name": "🏴‍☠️ Reserva 9",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/104",
+          "import": true
+        },
+        {
+          "name": "tokyo",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/116",
           "import": true
         },
         {
