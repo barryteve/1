@@ -40,6 +40,30 @@ CABECERAS = {
     "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
 }
 
+PAISES_EUROPA = {
+    "AL", "AD", "AT", "BE", "BA", "BG", "HR", "CY", "CZ", "DK", "EE", "FI",
+    "FR", "DE", "GR", "HU", "IS", "IE", "IT", "XK", "LV", "LI", "LT", "LU",
+    "MT", "MD", "MC", "ME", "NL", "MK", "NO", "PL", "PT", "RO", "SM", "RS",
+    "SK", "SI", "SE", "CH", "UA", "GB", "UK", "VA",
+}
+
+
+def prioridad_canal(item: dict) -> tuple[int, str]:
+    titulo = str(item.get("title") or item.get("name") or "").strip()
+    grupo = str(item.get("group") or item.get("group-title") or item.get("group_title") or "").strip()
+    texto_busqueda = f"{titulo} {grupo}".upper()
+
+    codigos = re.findall(r"\[([A-Z]{2,3})\]", texto_busqueda)
+    if "ES" in codigos or "ESP" in codigos or any(
+        k in texto_busqueda for k in ("ESPAÑA", "SPAIN", "MOVISTAR", "DAZN LALIGA", "LALIGA TV", "M+ ")
+    ):
+        return (0, titulo.lower())
+    if any(c in PAISES_EUROPA for c in codigos):
+        return (1, titulo.lower())
+    if "RU" in codigos or "RUS" in codigos or re.search(r"[\u0400-\u04FF]", titulo):
+        return (3, titulo.lower())
+    return (2, titulo.lower())
+
 
 class _FormParser(HTMLParser):
     def __init__(self) -> None:
@@ -199,8 +223,9 @@ def obtener_canales_de_origen(opener: urllib.request.OpenerDirector, urls: list[
 
 
 def construir_m3u(canales: list[dict]) -> list[str]:
+    canales_ordenados = sorted(canales, key=prioridad_canal)
     lineas: list[str] = ["#EXTM3U"]
-    for item in canales:
+    for item in canales_ordenados:
         titulo = str(item.get("title") or item.get("name") or "").strip()
         tvg_id = str(item.get("tvg_id") or "").strip()
         logo = str(item.get("logo") or "").strip()
