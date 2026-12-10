@@ -1,6 +1,10 @@
 # Log de cambios de las listas 113, 114 y 115
 
+<<<<<<< Updated upstream
 ## 2026-12-10 13:21:12 — Lista `115` (Backup: `115_20261210_132109`)
+=======
+## 2026-12-10 13:21:24 — Lista `115` (Backup: `115_20261210_132122`)
+>>>>>>> Stashed changes
 - Total anterior: **15** | Total actual: **69**
 - Añadidos: **55** | Eliminados: **1** | Modificados: **0**
 ### Añadidos
@@ -62,7 +66,11 @@
 ### Eliminados
 - M+ Baloncesto 3 1080p ** (`4c350d453239f886f65b7fe5daeebe9f0e4fcf1e`)
 
+<<<<<<< Updated upstream
 ## 2026-12-10 13:21:11 — Lista `114` (Backup: `114_20261210_132109`)
+=======
+## 2026-12-10 13:21:24 — Lista `114` (Backup: `114_20261210_132122`)
+>>>>>>> Stashed changes
 - Total anterior: **15** | Total actual: **69**
 - Añadidos: **55** | Eliminados: **1** | Modificados: **0**
 ### Añadidos
@@ -124,7 +132,11 @@
 ### Eliminados
 - M+ Baloncesto 3 1080p ** (`4c350d453239f886f65b7fe5daeebe9f0e4fcf1e`)
 
+<<<<<<< Updated upstream
 ## 2026-12-10 13:21:10 — Lista `113` (Backup: `113_20261210_132109`)
+=======
+## 2026-12-10 13:21:23 — Lista `113` (Backup: `113_20261210_132122`)
+>>>>>>> Stashed changes
 - Total anterior: **15** | Total actual: **69**
 - Añadidos: **55** | Eliminados: **1** | Modificados: **0**
 ### Añadidos
