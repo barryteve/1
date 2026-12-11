@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080p **" tvg-logo="" group-title="LA LIGA",DAZN LaLiga 1080p **
-acestream://d617b21308586dd2e7519d100908373e016d10d6
-#EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080p **" tvg-logo="" group-title="LA LIGA",DAZN LaLiga 1080p **
 acestream://14e73312b21fca0d2b02f131ec81684fccb0b0f1
+#EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080p **" tvg-logo="" group-title="LA LIGA",DAZN LaLiga 1080p **
+acestream://d617b21308586dd2e7519d100908373e016d10d6
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 2 720p *" tvg-logo="" group-title="LA LIGA",DAZN LaLiga 2 720p *
 acestream://acc344ec3a5e06ced6294ec9b76642d6855d39fa
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 720p **" tvg-logo="" group-title="LA LIGA",DAZN LaLiga 720p **
@@ -124,13 +124,11 @@ acestream://63633adafa955d7d720e0f2753b4b59185056dcb
 #EXTINF:-1 tvg-id="" tvg-name="DAZN Baloncesto 1080p *" tvg-logo="" group-title="BALONCESTO",DAZN Baloncesto 1080p *
 acestream://f5c1472dea24100c071b50dfac30a0d1d10605c5
 #EXTINF:-1 tvg-id="" tvg-name="DAZN Baloncesto 1080p **" tvg-logo="" group-title="BALONCESTO",DAZN Baloncesto 1080p **
-acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549
-#EXTINF:-1 tvg-id="" tvg-name="DAZN Baloncesto 1080p **" tvg-logo="" group-title="BALONCESTO",DAZN Baloncesto 1080p **
 acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e
+#EXTINF:-1 tvg-id="" tvg-name="DAZN Baloncesto 1080p **" tvg-logo="" group-title="BALONCESTO",DAZN Baloncesto 1080p **
+acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549
 #EXTINF:-1 tvg-id="" tvg-name="DAZN Baloncesto 2 1080p **" tvg-logo="" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
 acestream://8706a7531516285f1379173ba9eb8776712d9e19
-#EXTINF:-1 tvg-id="" tvg-name="DAZN Baloncesto 2 720p *" tvg-logo="" group-title="BALONCESTO",DAZN Baloncesto 2 720p *
-acestream://d20221c109bb12a97d8041f3a6d98e2e1b89a179
 #EXTINF:-1 tvg-id="" tvg-name="DAZN Baloncesto 3 1080p **" tvg-logo="" group-title="BALONCESTO",DAZN Baloncesto 3 1080p **
 acestream://4cbd47856dd905cd4bfeba7b860f88a01296672b
 #EXTINF:-1 tvg-id="" tvg-name="DAZN Baloncesto 3 720p *" tvg-logo="" group-title="BALONCESTO",DAZN Baloncesto 3 720p *

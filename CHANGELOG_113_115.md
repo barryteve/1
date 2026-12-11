@@ -1,5 +1,23 @@
 # Log de cambios de las listas 113, 114 y 115
 
+## 2026-12-11 00:34:26 — Lista `115` (Backup: `115_2026-12-11_00-34`)
+- Total anterior: **86** | Total actual: **85**
+- Añadidos: **0** | Eliminados: **1** | Modificados: **0**
+### Eliminados
+- DAZN Baloncesto 2 720p * (`d20221c109bb12a97d8041f3a6d98e2e1b89a179`)
+
+## 2026-12-11 00:34:26 — Lista `114` (Backup: `114_2026-12-11_00-34`)
+- Total anterior: **86** | Total actual: **85**
+- Añadidos: **0** | Eliminados: **1** | Modificados: **0**
+### Eliminados
+- DAZN Baloncesto 2 720p * (`d20221c109bb12a97d8041f3a6d98e2e1b89a179`)
+
+## 2026-12-11 00:34:23 — Lista `113` (Backup: `113_2026-12-11_00-34`)
+- Total anterior: **86** | Total actual: **85**
+- Añadidos: **0** | Eliminados: **1** | Modificados: **0**
+### Eliminados
+- DAZN Baloncesto 2 720p * (`d20221c109bb12a97d8041f3a6d98e2e1b89a179`)
+
 ## 2026-12-10 23:30:40 — Lista `115` (Backup: `115_20261210_233038`)
 - Total anterior: **69** | Total actual: **86**
 - Añadidos: **86** | Eliminados: **69** | Modificados: **0**
