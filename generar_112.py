@@ -15,9 +15,16 @@ URLS = [
 BASE_DIR = Path(__file__).resolve().parent
 ARCHIVO_SALIDA = BASE_DIR / "112"
 CARPETA_ANTIGUAS = BASE_DIR / "antiguas"
-CHANGELOG_FILE = BASE_DIR / "CHANGELOG_112.md"
+CHANGELOG_FILE = BASE_DIR / "CHANGELOG.md"
 ARCHIVO_000 = BASE_DIR / "000"
 DEFAULT_GROUP = "LA_LIGA"
+
+MAPA_ACTIVAS_000 = {
+    "AUTOMATICO 01": ("112", "https://raw.githubusercontent.com/barryteve/1/main/112"),
+    "AUTOMATICO 02": ("113", "https://raw.githubusercontent.com/barryteve/1/main/113"),
+    "AUTOMATICO 03": ("114", "https://raw.githubusercontent.com/barryteve/1/main/114"),
+    "AUTOMATICO 04": ("115", "https://raw.githubusercontent.com/barryteve/1/main/115"),
+}
 
 MAPA_ANTIGUAS_000 = {
     "Antiguas 01": "112",
@@ -25,6 +32,14 @@ MAPA_ANTIGUAS_000 = {
     "Antiguas 03": "114",
     "Antiguas 04": "115",
 }
+
+ETIQUETA_NUMERO_000 = {
+    "112": "01",
+    "113": "02",
+    "114": "03",
+    "115": "04",
+}
+
 IMAGEN_ANTIGUA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
 RAW_BASE_ANTIGUAS = "https://raw.githubusercontent.com/barryteve/1/main/antiguas"
 
@@ -54,42 +69,4 @@ def prioridad_canal(item: dict) -> tuple[int, str]:
 
     codigos = re.findall(r"\[([A-Z]{2,3})\]", texto_busqueda)
     if "ES" in codigos or "ESP" in codigos or any(
-        k in texto_busqueda for k in ("ESPAÑA", "SPAIN", "MOVISTAR", "DAZN LALIGA", "LALIGA TV", "M+ ")
-    ):
-        return (0, titulo.lower())
-    if any(c in PAISES_EUROPA for c in codigos):
-        return (1, titulo.lower())
-    if "RU" in codigos or "RUS" in codigos or re.search(r"[\u0400-\u04FF]", titulo):
-        return (3, titulo.lower())
-    return (2, titulo.lower())
-
-
-def fetch_json(urls: list[str]):
-    ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
-
-    last_error = None
-    for url in urls:
-        try:
-            req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, context=ctx, timeout=30) as response:
-                raw = response.read().decode("utf-8", errors="replace")
-                print(f"Descargados {len(raw)} bytes desde {url}")
-                return json.loads(raw)
-        except Exception as e:
-            print(f"Fallo en {url}: {e}")
-            last_error = e
-
-    raise RuntimeError(f"No se pudo descargar el JSON en ninguna URL. Último error: {last_error}")
-
-
-def extract_items(data) -> list[dict]:
-    if isinstance(data, list):
-        return [x for x in data if isinstance(x, dict)]
-    if isinstance(data, dict):
-        for key, value in data.items():
-            if isinstance(value, list):
-                print(f"Lista encontrada en la clave: '{key}'")
-                return [x for x in value if isinstance(x, dict)]
-        items = []
+        k in texto_busqueda for k in ("ESPAÑA", "SPAIN",
