@@ -1,5 +1,51 @@
 # Log de cambios de las listas 113, 114 y 115
 
+## 2026-12-11 15:00:00 — Lista `115` (Backup: `115_2026-12-11_14-59`)
+- Total anterior: **100** | Total actual: **90**
+- Añadidos: **0** | Eliminados: **10** | Modificados: **0**
+### Eliminados
+- DAZN LaLiga 4 1080p ** (`cbfe43b7d19609bb998a9895fc2b6620c57aa337`)
+- LaLiga TV Hypermotion 2 720p * (`a79a718ce80bb339a852238bdf536c2cfcc1e9ea`)
+- M+ Baloncesto 4 1080p * (`5da012a77ff98d29c65fada9c69b83479adb5637`)
+- M+ Deportes 2 1080p ** (`f4a3f6623e747dfb9a115c9f0014d14615b0f331`)
+- M+ Deportes 4 1080p * (`7b35bfb258c52dc7632db9386bc577c0489d95e8`)
+- M+ Deportes 8 1080p ** (`0963fa7e172725bc6c298c5a2b3b12d2f1df09e7`)
+- M+ Golf 2 1080p * (`7738272e08cdca80c97db01f1ce6551101717fa5`)
+- M+ LaLiga 4 1080p * (`49958ec0244138d1262acd01fceb18ed20507b5b`)
+- DAZN 3 1080p * (`152223e19a6909d4877de2fc1566285e65fe7410`)
+- DAZN Baloncesto 720p ** (`7c999fd33e827ed6fae156a732f7ab632c9eee21`)
+
+## 2026-12-11 15:00:00 — Lista `114` (Backup: `114_2026-12-11_14-59`)
+- Total anterior: **101** | Total actual: **90**
+- Añadidos: **0** | Eliminados: **11** | Modificados: **0**
+### Eliminados
+- DAZN LaLiga 4 1080p ** (`cbfe43b7d19609bb998a9895fc2b6620c57aa337`)
+- LaLiga TV Hypermotion 2 720p * (`a79a718ce80bb339a852238bdf536c2cfcc1e9ea`)
+- M+ Baloncesto 4 1080p * (`5da012a77ff98d29c65fada9c69b83479adb5637`)
+- M+ Deportes 2 1080p ** (`f4a3f6623e747dfb9a115c9f0014d14615b0f331`)
+- M+ Deportes 4 1080p * (`7b35bfb258c52dc7632db9386bc577c0489d95e8`)
+- M+ Deportes 8 1080p ** (`0963fa7e172725bc6c298c5a2b3b12d2f1df09e7`)
+- M+ Golf 2 1080p * (`7738272e08cdca80c97db01f1ce6551101717fa5`)
+- M+ LaLiga 4 1080p * (`49958ec0244138d1262acd01fceb18ed20507b5b`)
+- M+ VAMOS 3 720p ** (`afd80941dd1305120e6725bccaaa752b66e9cc76`)
+- DAZN 3 1080p * (`152223e19a6909d4877de2fc1566285e65fe7410`)
+- DAZN Baloncesto 720p ** (`7c999fd33e827ed6fae156a732f7ab632c9eee21`)
+
+## 2026-12-11 14:59:59 — Lista `113` (Backup: `113_2026-12-11_14-59`)
+- Total anterior: **100** | Total actual: **90**
+- Añadidos: **0** | Eliminados: **10** | Modificados: **0**
+### Eliminados
+- DAZN LaLiga 4 1080p ** (`cbfe43b7d19609bb998a9895fc2b6620c57aa337`)
+- LaLiga TV Hypermotion 2 720p * (`a79a718ce80bb339a852238bdf536c2cfcc1e9ea`)
+- M+ Baloncesto 4 1080p * (`5da012a77ff98d29c65fada9c69b83479adb5637`)
+- M+ Deportes 2 1080p ** (`f4a3f6623e747dfb9a115c9f0014d14615b0f331`)
+- M+ Deportes 4 1080p * (`7b35bfb258c52dc7632db9386bc577c0489d95e8`)
+- M+ Deportes 8 1080p ** (`0963fa7e172725bc6c298c5a2b3b12d2f1df09e7`)
+- M+ Golf 2 1080p * (`7738272e08cdca80c97db01f1ce6551101717fa5`)
+- M+ LaLiga 4 1080p * (`49958ec0244138d1262acd01fceb18ed20507b5b`)
+- DAZN 3 1080p * (`152223e19a6909d4877de2fc1566285e65fe7410`)
+- DAZN Baloncesto 720p ** (`7c999fd33e827ed6fae156a732f7ab632c9eee21`)
+
 ## 2026-12-11 13:36:07 — Lista `115` (Backup: `115_2026-12-11_13-36`)
 - Total anterior: **85** | Total actual: **100**
 - Añadidos: **35** | Eliminados: **20** | Modificados: **0**

@@ -14,28 +14,28 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/112",
           "import": true,
-          "info": "Lista 112 · 86 canales · Act. 11/12/26 13:36"
+          "info": "Lista 112 · 86 canales · Act. 11/12/26 15:00"
         },
         {
           "name": "AUTOMATICO 02",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/113",
           "import": true,
-          "info": "Lista 113 · 100 canales · Act. 11/12/26 13:36"
+          "info": "Lista 113 · 90 canales · Act. 11/12/26 15:00"
         },
         {
           "name": "AUTOMATICO 03",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/114",
           "import": true,
-          "info": "Lista 114 · 101 canales · Act. 11/12/26 13:36"
+          "info": "Lista 114 · 90 canales · Act. 11/12/26 15:00"
         },
         {
           "name": "AUTOMATICO 04",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/115",
           "import": true,
-          "info": "Lista 115 · 100 canales · Act. 11/12/26 13:36"
+          "info": "Lista 115 · 90 canales · Act. 11/12/26 15:00"
         },
         {
           "name": "AUTOMATICO 05",
@@ -102,9 +102,15 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "🕒 Últimas 24 horas (2)",
+              "name": "🕒 Últimas 24 horas (3)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "groups": [
+                {
+                  "name": "02 · 2026-12-11 14:59 (hoy)",
+                  "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+                  "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/113_2026-12-11_14-59",
+                  "import": true
+                },
                 {
                   "name": "02 · 2026-12-11 13:36 (hoy)",
                   "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -174,9 +180,15 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "🕒 Últimas 24 horas (2)",
+              "name": "🕒 Últimas 24 horas (3)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "groups": [
+                {
+                  "name": "03 · 2026-12-11 14:59 (hoy)",
+                  "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+                  "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/114_2026-12-11_14-59",
+                  "import": true
+                },
                 {
                   "name": "03 · 2026-12-11 13:36 (hoy)",
                   "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -246,9 +258,15 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "🕒 Últimas 24 horas (2)",
+              "name": "🕒 Últimas 24 horas (3)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "groups": [
+                {
+                  "name": "04 · 2026-12-11 14:59 (hoy)",
+                  "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+                  "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/115_2026-12-11_14-59",
+                  "import": true
+                },
                 {
                   "name": "04 · 2026-12-11 13:36 (hoy)",
                   "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
