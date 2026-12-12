@@ -35,7 +35,7 @@ jobs:
           git pull --rebase --autostash origin main || {
             git checkout --theirs -- 000 118 antiguas CHANGELOG_118.md 2>/dev/null || true
             git add -f 000 118 antiguas CHANGELOG_118.md 2>/dev/null || true
-            git rebase --continue
+            git rebase --continue || git rebase --abort
           }
 
           git add -f 000 118 antiguas CHANGELOG_118.md 2>/dev/null || true
