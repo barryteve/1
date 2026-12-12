@@ -48,10 +48,11 @@ def limpiar_titulo(titulo: str) -> str:
 
 
 def normalizar_grupo(grupo: str) -> str:
-    g = re.sub(r"\s+", " ", str(grupo or "").strip())
-    if not g:
+    limpio = re.sub(r"[^\w\s-]", "", str(grupo or ""), flags=re.UNICODE)
+    limpio = re.sub(r"\s+", " ", limpio).strip()
+    if not limpio:
         return GRUPO_POR_DEFECTO
-    return g.upper().replace(" ", "_")
+    return limpio.upper().replace(" ", "_")
 
 
 def prioridad_canal(item: dict) -> tuple[int, str]:
@@ -198,10 +199,25 @@ def extraer_canales_dom(html: str) -> list[dict]:
     vistos: set[str] = set()
 
     for grupo_div in soup.select(".category-group"):
-        titulo_cat_el = grupo_div.select_one(".category-title")
         nombre_cat = ""
+
+        titulo_cat_el = grupo_div.select_one(".category-header .category-title") or grupo_div.select_one(".category-title")
         if titulo_cat_el:
-            nombre_cat = (titulo_cat_el.get("title") or titulo_cat_el.get_text(" ", strip=True) or "").strip()
+            nombre_cat = (
+                titulo_cat_el.get_text(" ", strip=True)
+                or titulo_cat_el.get("title")
+                or ""
+            ).strip()
+
+        if not re.search(r"[A-Za-zÀ-ÿ0-9]", nombre_cat):
+            info_cat_el = grupo_div.select_one(".channel-list .info-item")
+            if info_cat_el:
+                nombre_cat = (
+                    info_cat_el.get("title")
+                    or info_cat_el.get_text(" ", strip=True)
+                    or ""
+                ).strip()
+
         grupo_norm = normalizar_grupo(nombre_cat)
 
         for item_el in grupo_div.select(".channel-item"):
