@@ -47,8 +47,20 @@ def limpiar_hash(valor: str) -> str:
     return m.group(1).lower() if m else ""
 
 
+def limpiar_emoticonos(texto: str) -> str:
+    s = str(texto or "")
+    s = re.sub(r"[\u200d\ufe0e\ufe0f]", "", s)
+    s = re.sub(
+        r"[\U0001f1e6-\U0001f1ff\U0001f300-\U0001f9ff\U0001fa00-\U0001faff\u2600-\u27bf\u2b00-\u2bff\u25a0-\u25ff]",
+        " ",
+        s,
+    )
+    return re.sub(r"\s+", " ", s).strip()
+
+
 def limpiar_titulo(titulo: str) -> str:
-    t = re.sub(r"\s*\*+\s*$", "", str(titulo or "").strip())
+    t = limpiar_emoticonos(titulo)
+    t = re.sub(r"\s*\*+\s*$", "", t.strip())
     return re.sub(r"\s+", " ", t).strip()
 
 
@@ -64,12 +76,6 @@ def clasificar_grupo_unificado(item: dict) -> str:
     titulo = str(item.get("title") or item.get("name") or "").upper()
     grupo_orig = str(item.get("group") or "").upper()
 
-    # Baloncesto (incluyendo DAZN / NBA / Euroliga / ACB tanto en título como en grupo)
-    if any(k in titulo for k in ("BALONCESTO", "NBA", "EUROLIGA", "ACB")) or (
-        any(k in grupo_orig for k in ("BALONCESTO", "NBA", "EUROLIGA", "ACB"))
-    ):
-        return "BALONCESTO"
-
     if any(k in titulo for k in ("HYPERMOTION", "PRIMERA FEDERACIÓN", "PRIMERA FEDERACION", "RFEF")):
         return "HYPERMOTION"
     if any(k in titulo for k in ("CAMPEONES", "CHAMPIONS")):
@@ -82,6 +88,8 @@ def clasificar_grupo_unificado(item: dict) -> str:
     if "DAZN" in titulo:
         return "DAZN"
 
+    if any(k in titulo for k in ("BALONCESTO", "NBA", "EUROLIGA", "ACB")):
+        return "BALONCESTO"
     if "GOLF" in titulo:
         return "GOLF"
     if any(k in titulo for k in (
@@ -358,10 +366,10 @@ def construir_m3u(canales: list[dict]) -> list[str]:
     lineas: list[str] = ["#EXTM3U"]
     vistos_hash: set[str] = set()
     for item in canales_ordenados:
-        titulo = str(item.get("title") or item.get("name") or "").strip()
+        titulo = limpiar_titulo(item.get("title") or item.get("name") or "")
         tvg_id = str(item.get("tvg_id") or "").strip()
         logo = str(item.get("logo") or "").strip()
-        grupo = str(item.get("group") or GRUPO_POR_DEFECTO).strip() or GRUPO_POR_DEFECTO
+        grupo = limpiar_emoticonos(item.get("group") or GRUPO_POR_DEFECTO) or GRUPO_POR_DEFECTO
         h = limpiar_hash(item.get("hash") or item.get("url") or "")
         if not h or h in vistos_hash:
             continue
