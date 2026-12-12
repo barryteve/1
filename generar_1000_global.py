@@ -8,7 +8,9 @@ from playwright.sync_api import sync_playwright
 
 BASE_DIR = Path(__file__).resolve().parent
 ARCHIVO_1000 = BASE_DIR / "1000"
-CARPETA_ANTIGUAS = BASE_DIR / "antiguas" / "1000"
+ARCHIVO_UNIFICADA = BASE_DIR / "1000_UNIFICADA"
+CARPETA_ANTIGUAS_INDEX = BASE_DIR / "antiguas" / "1000"
+CARPETA_ANTIGUAS_UNIFICADA = BASE_DIR / "antiguas" / "1000_UNIFICADA"
 CHANGELOG_FILE = BASE_DIR / "CHANGELOG_1000.md"
 GRUPO_POR_DEFECTO = "GENERAL"
 
@@ -316,22 +318,23 @@ def guardar_lista_individual(ruta_lista: Path, canales: list[dict]) -> None:
         ruta_lista.write_text("\n".join(lineas) + "\n", encoding="utf-8")
 
 
-def archivar_index_anterior(archivo_salida: Path, marca_tiempo: str) -> Path | None:
+def archivar_archivo_anterior(archivo_salida: Path, carpeta_destino: Path, prefijo: str, marca_tiempo: str) -> Path | None:
     if not archivo_salida.exists():
         return None
-    CARPETA_ANTIGUAS.mkdir(parents=True, exist_ok=True)
-    destino_backup = CARPETA_ANTIGUAS / f"1000_{marca_tiempo}"
+    carpeta_destino.mkdir(parents=True, exist_ok=True)
+    destino_backup = carpeta_destino / f"{prefijo}_{marca_tiempo}"
     contador = 1
     while destino_backup.exists():
-        destino_backup = CARPETA_ANTIGUAS / f"1000_{marca_tiempo}_{contador}"
+        destino_backup = carpeta_destino / f"{prefijo}_{marca_tiempo}_{contador}"
         contador += 1
     archivo_salida.rename(destino_backup)
-    print(f"Index anterior movido a '{destino_backup.relative_to(BASE_DIR)}'.")
+    print(f"Archivo anterior movido a '{destino_backup.relative_to(BASE_DIR)}'.")
     return destino_backup
 
 
-def _parsear_fecha_backup(nombre_archivo: str) -> datetime | None:
-    sin_prefijo = nombre_archivo[5:] if nombre_archivo.startswith("1000_") else nombre_archivo
+def _parsear_fecha_backup(nombre_archivo: str, prefijo: str) -> datetime | None:
+    marca = f"{prefijo}_"
+    sin_prefijo = nombre_archivo[len(marca):] if nombre_archivo.startswith(marca) else nombre_archivo
     m = re.match(r"^(\d{4})-?(\d{2})-?(\d{2})[_-](\d{2})-?(\d{2})(?:-?(\d{2}))?", sin_prefijo)
     if not m:
         return None
@@ -343,21 +346,21 @@ def _parsear_fecha_backup(nombre_archivo: str) -> datetime | None:
         return None
 
 
-def _construir_subgrupos_antiguas(ahora: datetime) -> list[dict]:
-    if not CARPETA_ANTIGUAS.exists():
+def _construir_subgrupos_antiguas(carpeta: Path, prefijo: str, ruta_web_rel: str, ahora: datetime) -> list[dict]:
+    if not carpeta.exists():
         return []
 
     entradas: list[tuple[datetime, str, str]] = []
-    for ruta in CARPETA_ANTIGUAS.iterdir():
+    for ruta in carpeta.iterdir():
         if not ruta.is_file():
             continue
-        dt = _parsear_fecha_backup(ruta.name)
+        dt = _parsear_fecha_backup(ruta.name, prefijo)
         if dt is None:
             continue
         dias = max(0, (ahora.date() - dt.date()).days)
         etiqueta_dias = "hoy" if dias == 0 else ("hace 1 día" if dias == 1 else f"hace {dias} días")
-        titulo = f"1000 · {dt.strftime('%Y-%m-%d %H:%M')} ({etiqueta_dias})"
-        url_raw = f"{RAW_BASE_REPO}/antiguas/1000/{urllib.parse.quote(ruta.name)}"
+        titulo = f"{prefijo} · {dt.strftime('%Y-%m-%d %H:%M')} ({etiqueta_dias})"
+        url_raw = f"{RAW_BASE_REPO}/{ruta_web_rel}/{urllib.parse.quote(ruta.name)}"
         entradas.append((dt, titulo, url_raw))
 
     entradas.sort(key=lambda x: x[0], reverse=True)
@@ -398,8 +401,40 @@ def _construir_subgrupos_antiguas(ahora: datetime) -> list[dict]:
 
 
 def construir_json_1000(ahora: datetime) -> dict:
-    subgrupos_antiguas = _construir_subgrupos_antiguas(ahora)
-    groups = []
+    subgrupos_antiguas_unificada = _construir_subgrupos_antiguas(
+        CARPETA_ANTIGUAS_UNIFICADA, "1000_UNIFICADA", "antiguas/1000_UNIFICADA", ahora
+    )
+    subgrupos_antiguas_index = _construir_subgrupos_antiguas(
+        CARPETA_ANTIGUAS_INDEX, "1000", "antiguas/1000", ahora
+    )
+
+    item_antiguas_unificada: dict = {
+        "name": "Antiguas Unificada Global",
+        "image": IMAGEN_ANTIGUA,
+    }
+    if subgrupos_antiguas_unificada:
+        item_antiguas_unificada["groups"] = subgrupos_antiguas_unificada
+    else:
+        item_antiguas_unificada["url"] = ""
+        item_antiguas_unificada["import"] = True
+
+    # Lista unificada colocada al principio
+    groups = [
+        {
+            "name": "1000 Unificada Global (11 Listas)",
+            "image": IMAGEN_ANTIGUA,
+            "groups": [
+                {
+                    "name": "Lista Unificada Global",
+                    "image": IMAGEN_ANTIGUA,
+                    "url": f"{RAW_BASE_REPO}/1000_UNIFICADA",
+                    "import": True,
+                },
+                item_antiguas_unificada,
+            ],
+        }
+    ]
+
     for cfg in LISTAS_CONFIG:
         lid = cfg["id"]
         nombre = cfg["nombre"]
@@ -422,11 +457,11 @@ def construir_json_1000(ahora: datetime) -> dict:
             ],
         })
 
-    if subgrupos_antiguas:
+    if subgrupos_antiguas_index:
         groups.append({
             "name": "Antiguas 1000",
             "image": IMAGEN_ANTIGUA,
-            "groups": subgrupos_antiguas,
+            "groups": subgrupos_antiguas_index,
         })
 
     return {
@@ -479,14 +514,26 @@ def main() -> None:
 
     ahora = datetime.now()
     marca_tiempo = ahora.strftime("%Y-%m-%d_%H-%M")
-    nuevo_json = json.dumps(construir_json_1000(ahora), indent=2, ensure_ascii=False) + "\n"
 
+    # 1) Guardar lista unificada global deduplicada (1000_UNIFICADA)
+    lineas_unificadas = construir_m3u(canales_globales)
+    contenido_unificado = "\n".join(lineas_unificadas) + "\n"
+    total_unificados = (len(lineas_unificadas) - 1) // 2
+
+    if ARCHIVO_UNIFICADA.exists():
+        anterior_unificada = ARCHIVO_UNIFICADA.read_text(encoding="utf-8", errors="replace")
+        if anterior_unificada != contenido_unificado:
+            archivar_archivo_anterior(ARCHIVO_UNIFICADA, CARPETA_ANTIGUAS_UNIFICADA, "1000_UNIFICADA", marca_tiempo)
+            ARCHIVO_UNIFICADA.write_text(contenido_unificado, encoding="utf-8")
+    else:
+        ARCHIVO_UNIFICADA.write_text(contenido_unificado, encoding="utf-8")
+
+    # 2) Guardar índice 1000 con la unificada al principio
+    nuevo_json = json.dumps(construir_json_1000(ahora), indent=2, ensure_ascii=False) + "\n"
     if ARCHIVO_1000.exists():
         anterior_json = ARCHIVO_1000.read_text(encoding="utf-8", errors="replace")
         if anterior_json != nuevo_json:
-            archivar_index_anterior(ARCHIVO_1000, marca_tiempo)
-            ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
-        else:
+            archivar_archivo_anterior(ARCHIVO_1000, CARPETA_ANTIGUAS_INDEX, "1000", marca_tiempo)
             ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
     else:
         ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
@@ -494,12 +541,12 @@ def main() -> None:
     fecha_legible = ahora.strftime("%Y-%m-%d %H:%M:%S")
     entrada_log = [
         f"## {fecha_legible} — Actualización global Index `1000`",
-        f"- Total canales agregados: **{len(canales_globales)}**",
+        f"- Canales únicos en `1000_UNIFICADA`: **{total_unificados}** (de {len(canales_globales)} totales)",
         *resumen_listas,
         "",
     ]
     CHANGELOG_FILE.write_text("\n".join(entrada_log) + "\n", encoding="utf-8")
-    print(f"Index '1000' actualizado correctamente ({len(LISTAS_CONFIG)} listas procesadas).")
+    print(f"Index '1000' y '1000_UNIFICADA' ({total_unificados} canales únicos) actualizados correctamente.")
 
 
 if __name__ == "__main__":
