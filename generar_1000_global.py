@@ -1,6 +1,7 @@
 from pathlib import Path
 from datetime import datetime
 import urllib.parse
+import unicodedata
 import json
 import re
 from bs4 import BeautifulSoup
@@ -15,7 +16,7 @@ CHANGELOG_FILE = BASE_DIR / "CHANGELOG_1000.md"
 LOGOS_FILE = BASE_DIR / "logos.json"
 GRUPO_POR_DEFECTO = "GENERAL"
 
-IMAGEN_ANTIGUA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
+IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
 RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
 BASE_MYLINKPASTE = "https://mylinkpaste.pages.gay/?code="
 
@@ -40,6 +41,47 @@ PAISES_EUROPA = {
     "SK", "SI", "SE", "CH", "UA", "GB", "UK", "VA",
 }
 
+CANALES_CANONICOS = [
+    (r"\bDAZN\s*LALIGA\b", "DAZN LaLiga"),
+    (r"\bDAZN\s*F1\b|\bDAZN\s*FORMULA\s*1\b", "DAZN F1"),
+    (r"\bDAZN\s*MOTOGP\b|\bDAZN\s*MOTO\s*GP\b", "DAZN MotoGP"),
+    (r"\bDAZN\s*BALONCESTO\b|\bDAZN\s*BASKET\b", "DAZN Baloncesto"),
+    (r"\bLALIGA\s*HYPERMOTION\b|\bLIGA\s*HYPERMOTION\b|\bLALIGA\s*TV\s*HYPERMOTION\b|\bLALIGA\s*HYPER\b", "LaLiga Hypermotion"),
+    (r"\bPRIMERA\s*FEDERACION\b|\bPRIMERA\s*FEDERACIÓN\b|\bRFEF\s*TV\b|\b1RFEF\b", "Primera Federación"),
+    (r"\bLIGA\s*DE\s*CAMPEONES\b|\bM\+?\s*LIGA\s*DE\s*CAMPEONES\b|\bM\.?\s*LIGA\s*DE\s*CAMP(?:EONES)?\b", "M+ Liga de Campeones"),
+    (r"\bM\+?\s*LALIGA\b|\bM\.?\s*LALIGA\b|\bMOVISTAR\s*LA\s*LIGA\b", "M+ LaLiga"),
+    (r"\bM\+?\s*DEPORTES\b|\bM\.?\s*DEPORTES\b|\bMOVISTAR\s*DEPORTES\b", "M+ Deportes"),
+    (r"\bM\+?\s*BALONCESTO\b|\bM\.?\s*BALONCESTO\b|\bMOVISTAR\s*BALONCESTO\b", "M+ Baloncesto"),
+    (r"\bM\+?\s*VAMOS\b|\bMOVISTAR\s*VAMOS\b|\bVAMOS\b", "M+ Vamos"),
+    (r"\bM\+?\s*GOLF\b|\bMOVISTAR\s*GOLF\b|\bGOLF\b", "M+ Golf"),
+    (r"\bM\+?\s*ESTRENOS\b|\bMOVISTAR\s*ESTRENOS\b", "M+ Estrenos"),
+    (r"\bM\+?\s*ACCION\b|\bMOVISTAR\s*ACCION\b", "M+ Acción"),
+    (r"\bM\+?\s*COMEDIA\b|\bMOVISTAR\s*COMEDIA\b|\bMOVISTAR\s*CINE\s*COMEDIA\b", "M+ Comedia"),
+    (r"\bM\+?\s*DRAMA\b|\bMOVISTAR\s*DRAMA\b", "M+ Drama"),
+    (r"\bM\+?\s*DOCUMENTALES\b|\bMOVISTAR\s*DOCUMENTALES\b", "M+ Documentales"),
+    (r"\bM\+?\s*ORIGINALES\b|\bMOVISTAR\s*ORIGINALES\b", "M+ Originales"),
+    (r"\bM\+?\s*HITS\b|\bMOVISTAR\s*HITS\b|\bMOVISTAR\s*CINE\s*HITS\b", "M+ Hits"),
+    (r"\bM\+?\s*INDIE\b|\bMOVISTAR\s*INDIE\b", "M+ Indie"),
+    (r"\bM\+?\s*CLASICOS\b|\bMOVISTAR\s*CLASICOS\b", "M+ Clásicos"),
+    (r"\bM\+?\s*0\b|\bMOVISTAR\s*PLUS\b|\bMOVISTAR\s*PLUS\+", "Movistar Plus+"),
+    (r"\bEUROSPORT\s*1\b", "Eurosport 1"),
+    (r"\bEUROSPORT\s*2\b", "Eurosport 2"),
+    (r"\bTELEDEPORTE\b|\bTDP\b", "Teledeporte"),
+    (r"\bREAL\s*MADRID\s*TV\b", "Real Madrid TV"),
+    (r"\bESPORT\s*3\b|\bESPORT3\b", "Esport3"),
+    (r"\bLA\s*1\b|\bLA\s*1\s*TVE\b", "La 1"),
+    (r"\bLA\s*2\b", "La 2"),
+    (r"\bANTENA\s*3\b", "Antena 3"),
+    (r"\bCUATRO\b", "Cuatro"),
+    (r"\bTELECINCO\b", "Telecinco"),
+    (r"\bLA\s*SEXTA\b|\bLASEXTA\b", "La Sexta"),
+    (r"\b24\s*HORAS\b|\b24H\b", "24 Horas"),
+    (r"\bA\s*PUNT\b", "À Punt"),
+    (r"\bTENNIS\s*CHANNEL\b", "Tennis Channel"),
+    (r"\bUFC\s*FIGHT\s*PASS\b", "UFC Fight Pass"),
+    (r"\bNBA\s*LEAGUE\s*PASS\b", "NBA League Pass"),
+]
+
 
 def limpiar_hash(valor: str) -> str:
     s = str(valor or "").strip()
@@ -49,8 +91,32 @@ def limpiar_hash(valor: str) -> str:
     return m.group(1).lower() if m else ""
 
 
-def limpiar_emoticonos(texto: str) -> str:
+def _a_texto_plano_unicode(texto: str) -> str:
     s = str(texto or "")
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    reemplazos = {
+        "Δ": "A",
+        "Λ": "A",
+        "Γ": "R",
+        "Ξ": "E",
+        "Σ": "S",
+        "Φ": "O",
+        "Ψ": "PS",
+        "Ω": "O",
+        "Ŋ": "N",
+        "Ѳ": "O",
+        "⟆": "S",
+        "—>": " ",
+        "->": " ",
+    }
+    for k, v in reemplazos.items():
+        s = s.replace(k, v)
+    return s
+
+
+def limpiar_emoticonos(texto: str) -> str:
+    s = _a_texto_plano_unicode(texto)
     s = re.sub(r"[\u200d\ufe0e\ufe0f]", "", s)
     s = re.sub(
         r"[\U0001f1e6-\U0001f1ff\U0001f300-\U0001f9ff\U0001fa00-\U0001faff\u2600-\u27bf\u2b00-\u2bff\u25a0-\u25ff]",
@@ -60,68 +126,155 @@ def limpiar_emoticonos(texto: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+def _extraer_calidad(texto: str) -> str:
+    s = texto.upper()
+    if re.search(r"\b4K\b", s):
+        return "4K"
+    if re.search(r"\b(FHD|FHDP|1080|1080P)\b", s):
+        return "1080p"
+    if re.search(r"\b(720|720P)\b", s):
+        return "720p"
+    if re.search(r"\b(SD|SDP)\b", s):
+        return "SD"
+    return ""
+
+
+def homogeneizar_nombre_canal(titulo: str) -> str:
+    base = limpiar_emoticonos(titulo)
+    if not base:
+        return ""
+    if re.fullmatch(r"[a-fA-F0-9]{40}", base):
+        return base.lower()
+
+    calidad = _extraer_calidad(base)
+
+    sin_fuente = re.sub(r"\[[^\]]*\]", " ", base)
+    sin_fuente = re.sub(r"\s*\*+\s*$", "", sin_fuente).strip()
+    sin_fuente = re.sub(r"\s+", " ", sin_fuente).strip()
+
+    clave_busqueda = re.sub(r"[^A-Z0-9+]+", " ", sin_fuente.upper()).strip()
+    nombre_base = None
+    for patron, canonico in CANALES_CANONICOS:
+        if re.search(patron, clave_busqueda):
+            nombre_base = canonico
+            if not re.search(r"\s+\d+$", canonico):
+                m_num = re.search(
+                    patron + r"\s+(\d{1,2})\b",
+                    re.sub(r"\b(4K|FHD|FHDP|1080P?|720P?|SDP?)\b", " ", clave_busqueda),
+                )
+                if m_num:
+                    nombre_base = f"{canonico} {m_num.group(1)}"
+            break
+
+    if not nombre_base:
+        limpio = re.sub(r"\b(4K|FHD|FHDP|1080P?|720P?|SDP?)\b", " ", sin_fuente, flags=re.IGNORECASE)
+        limpio = re.sub(r"\s+", " ", limpio).strip(" -_")
+        nombre_base = limpio if limpio else sin_fuente
+
+    if calidad and calidad.lower() not in nombre_base.lower():
+        return f"{nombre_base} {calidad}"
+    return nombre_base
+
+
 def limpiar_titulo(titulo: str) -> str:
-    t = limpiar_emoticonos(titulo)
-    t = re.sub(r"\s*\*+\s*$", "", t.strip())
-    return re.sub(r"\s+", " ", t).strip()
+    return homogeneizar_nombre_canal(titulo)
 
 
-def normalizar_nombre_logo(texto: str) -> str:
-    s = str(texto or "").upper().strip()
-    s = s.replace("M+", "M").replace("M.", "M")
+def _clave_logo(texto: str) -> str:
+    s = limpiar_emoticonos(texto).upper()
+    s = s.replace("M+", "M").replace("M.", "M").replace("MOVISTAR", "M")
     s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s)
     s = re.sub(
-        r"\b(TR|DE|EL|SAT|FHD|FHDP|UHD|HD|SD|4K|1080P?|720P?|MULTIAUDIO|MULTIADUIO|SPAIN|TVE)\b",
+        r"\b(TR|DE|EL|SAT|FHD|FHDP|UHD|HD|SD|4K|1080P?|720P?|MULTIAUDIO|MULTIADUIO|SPAIN|ESP|TVE)\b",
         " ",
         s,
     )
+    # Normaliza ceros a la izquierda en números de canal (ej. "02" -> "2")
+    s = re.sub(r"\b0+(\d+)\b", r"\1", s)
     s = re.sub(r"[^A-Z0-9]+", " ", s)
     return re.sub(r"\s+", " ", s).strip()
 
 
+def _familia_y_numero_logo(texto: str) -> tuple[str, str]:
+    s = _clave_logo(texto)
+    m_num = re.search(r"\b(\d{1,2})\b", s)
+    num = m_num.group(1) if m_num else ""
+    sin_num = re.sub(r"\b\d{1,2}\b", " ", s)
+    sin_num = re.sub(r"\s+", " ", sin_num).strip()
+    return (sin_num, num)
+
+
 def cargar_mapa_logos() -> dict:
     exactos: dict[str, str] = {}
-    normalizados: dict[str, str] = {}
-    default_url = IMAGEN_ANTIGUA
+    por_clave: dict[str, str] = {}
+    por_familia_num: dict[tuple[str, str], str] = {}
+    por_familia: dict[str, str] = {}
 
     if LOGOS_FILE.exists():
         try:
             data = json.loads(LOGOS_FILE.read_text(encoding="utf-8"))
             if isinstance(data, dict):
-                if str(data.get("default") or "").strip():
-                    default_url = str(data["default"]).strip()
                 for nombre, url in data.items():
-                    if nombre == "default" or not str(url or "").strip():
+                    url_limpia = str(url or "").strip()
+                    if not url_limpia or not url_limpia.startswith(("http://", "https://")):
                         continue
-                    url_limpia = str(url).strip()
-                    exactos[str(nombre).strip().upper()] = url_limpia
-                    clave_norm = normalizar_nombre_logo(nombre)
-                    if clave_norm and clave_norm not in normalizados:
-                        normalizados[clave_norm] = url_limpia
+                    nombre_limpio = str(nombre or "").strip()
+                    if not nombre_limpio:
+                        continue
+
+                    exactos[nombre_limpio.upper()] = url_limpia
+
+                    clave = _clave_logo(nombre_limpio)
+                    if clave and clave not in por_clave:
+                        por_clave[clave] = url_limpia
+
+                    fam, num = _familia_y_numero_logo(nombre_limpio)
+                    if fam and num and (fam, num) not in por_familia_num:
+                        por_familia_num[(fam, num)] = url_limpia
+                    if fam and not num and fam not in por_familia:
+                        por_familia[fam] = url_limpia
         except Exception as e:
             print(f"Aviso al leer '{LOGOS_FILE.name}': {e}")
 
     return {
-        "default": default_url,
         "exactos": exactos,
-        "normalizados": normalizados,
+        "por_clave": por_clave,
+        "por_familia_num": por_familia_num,
+        "por_familia": por_familia,
     }
 
 
-def obtener_logo_unificada(titulo: str, mapa_logos: dict) -> str:
-    titulo_upper = str(titulo or "").strip().upper()
-    if titulo_upper in mapa_logos["exactos"]:
-        return mapa_logos["exactos"][titulo_upper]
+def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: dict) -> str:
+    candidatos = [str(titulo_original or "").strip(), str(titulo_homogeneo or "").strip()]
 
-    clave_norm = normalizar_nombre_logo(titulo)
-    if clave_norm in mapa_logos["normalizados"]:
-        return mapa_logos["normalizados"][clave_norm]
+    for cand in candidatos:
+        if not cand:
+            continue
+        if cand.upper() in mapa_logos["exactos"]:
+            return mapa_logos["exactos"][cand.upper()]
 
-    return mapa_logos["default"]
+    for cand in candidatos:
+        if not cand:
+            continue
+        clave = _clave_logo(cand)
+        if clave in mapa_logos["por_clave"]:
+            return mapa_logos["por_clave"][clave]
+
+    for cand in candidatos:
+        if not cand:
+            continue
+        fam, num = _familia_y_numero_logo(cand)
+        if fam and num and (fam, num) in mapa_logos["por_familia_num"]:
+            return mapa_logos["por_familia_num"][(fam, num)]
+        if fam and fam in mapa_logos["por_familia"]:
+            return mapa_logos["por_familia"][fam]
+
+    return ""
 
 
 def normalizar_grupo(grupo: str) -> str:
-    limpio = re.sub(r"[^\w\s-]", "", str(grupo or ""), flags=re.UNICODE)
+    limpio = limpiar_emoticonos(grupo)
+    limpio = re.sub(r"[^\w\s-]", "", limpio, flags=re.UNICODE)
     limpio = re.sub(r"\s+", " ", limpio).strip()
     if not limpio:
         return GRUPO_POR_DEFECTO
@@ -130,7 +283,7 @@ def normalizar_grupo(grupo: str) -> str:
 
 def clasificar_grupo_unificado(item: dict) -> str:
     titulo = str(item.get("title") or item.get("name") or "").upper()
-    grupo_orig = str(item.get("group") or "").upper()
+    grupo_orig = normalizar_grupo(item.get("group") or "")
 
     if any(k in titulo for k in ("HYPERMOTION", "PRIMERA FEDERACIÓN", "PRIMERA FEDERACION", "RFEF")):
         return "HYPERMOTION"
@@ -183,6 +336,12 @@ def clasificar_grupo_unificado(item: dict) -> str:
     return "GENERAL"
 
 
+def homogeneizar_grupo_lista(item: dict, es_unificada: bool = False) -> str:
+    if es_unificada:
+        return normalizar_grupo(clasificar_grupo_unificado(item))
+    return normalizar_grupo(item.get("group") or GRUPO_POR_DEFECTO)
+
+
 def _normalizar_nombre_orden(titulo: str) -> str:
     limpio = re.sub(r"[^\w\s+]", " ", str(titulo or ""), flags=re.UNICODE)
     limpio = re.sub(r"\s+", " ", limpio).strip().lower()
@@ -227,10 +386,10 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
                         elem.get("url") or elem.get("hash") or elem.get("acestream") or elem.get("link") or ""
                     )
                     if h:
-                        titulo = limpiar_titulo(
-                            elem.get("name") or elem.get("title") or elem.get("canal") or h
-                        ) or h
+                        titulo_crudo = str(elem.get("name") or elem.get("title") or elem.get("canal") or h).strip()
+                        titulo = limpiar_titulo(titulo_crudo) or h
                         canales.append({
+                            "title_raw": titulo_crudo,
                             "title": titulo,
                             "hash": h,
                             "group": normalizar_grupo(nombre_cat),
@@ -311,16 +470,17 @@ def extraer_canales_dom(html: str) -> list[dict]:
             if not h or h in vistos:
                 continue
 
-            raw_titulo = (
+            raw_titulo = str(
                 item_el.get("data-name")
                 or item_el.get("title")
                 or item_el.get_text(" ", strip=True)
                 or h
-            )
+            ).strip()
             titulo = limpiar_titulo(raw_titulo) or h
 
             vistos.add(h)
             canales.append({
+                "title_raw": raw_titulo,
                 "title": titulo,
                 "hash": h,
                 "group": grupo_actual,
@@ -349,10 +509,11 @@ def extraer_canales_dom(html: str) -> list[dict]:
         h = limpiar_hash(raw_url)
         if not h or h in vistos:
             continue
-        raw_titulo = item_el.get("data-name") or item_el.get("title") or h
+        raw_titulo = str(item_el.get("data-name") or item_el.get("title") or h).strip()
         titulo = limpiar_titulo(raw_titulo) or h
         vistos.add(h)
         canales.append({
+            "title_raw": raw_titulo,
             "title": titulo,
             "hash": h,
             "group": GRUPO_POR_DEFECTO,
@@ -419,20 +580,32 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
 
 def construir_m3u(
     canales: list[dict],
-    aplicar_logos: bool = False,
-    mapa_logos: dict | None = None,
+    mapa_logos: dict,
+    es_unificada: bool = False,
 ) -> list[str]:
-    canales_ordenados = sorted(canales, key=prioridad_canal)
+    canales_homogeneos = []
+    for item in canales:
+        titulo_raw = str(item.get("title_raw") or item.get("title") or item.get("name") or "").strip()
+        titulo_limpio = homogeneizar_nombre_canal(titulo_raw)
+        logo = obtener_logo_canal(titulo_raw, titulo_limpio, mapa_logos)
+        canales_homogeneos.append({
+            **item,
+            "title": titulo_limpio,
+            "group": homogeneizar_grupo_lista(item, es_unificada=es_unificada),
+            "logo": logo,
+        })
+
+    canales_ordenados = sorted(canales_homogeneos, key=prioridad_canal)
     lineas: list[str] = ["#EXTM3U"]
     vistos_hash: set[str] = set()
+
     for item in canales_ordenados:
-        titulo = limpiar_titulo(item.get("title") or item.get("name") or "")
+        titulo = str(item.get("title") or "").strip()
+        if not titulo:
+            continue
         tvg_id = str(item.get("tvg_id") or "").strip()
-        if aplicar_logos and mapa_logos is not None:
-            logo = obtener_logo_unificada(titulo, mapa_logos)
-        else:
-            logo = str(item.get("logo") or "").strip()
-        grupo = limpiar_emoticonos(item.get("group") or GRUPO_POR_DEFECTO) or GRUPO_POR_DEFECTO
+        logo = str(item.get("logo") or "").strip()
+        grupo = str(item.get("group") or GRUPO_POR_DEFECTO).strip() or GRUPO_POR_DEFECTO
         h = limpiar_hash(item.get("hash") or item.get("url") or "")
         if not h or h in vistos_hash:
             continue
@@ -463,8 +636,8 @@ def archivar_si_cambia(archivo_salida: Path, nuevo_contenido: str, carpeta_desti
     archivo_salida.write_text(nuevo_contenido, encoding="utf-8")
 
 
-def guardar_lista_individual(ruta_lista: Path, canales: list[dict], marca_tiempo: str) -> None:
-    lineas = construir_m3u(canales, aplicar_logos=False)
+def guardar_lista_individual(ruta_lista: Path, canales: list[dict], marca_tiempo: str, mapa_logos: dict) -> None:
+    lineas = construir_m3u(canales, mapa_logos=mapa_logos, es_unificada=False)
     if len(lineas) > 1:
         contenido = "\n".join(lineas) + "\n"
         carpeta_antiguas = CARPETA_ANTIGUAS_BASE / ruta_lista.name
@@ -507,7 +680,7 @@ def _construir_items_antiguas(carpeta: Path, prefijo: str, ruta_web_rel: str, ah
     return [
         {
             "name": titulo,
-            "image": IMAGEN_ANTIGUA,
+            "image": IMAGEN_CARPETA,
             "url": url_raw,
             "import": True,
         }
@@ -528,7 +701,7 @@ def _construir_bloque_lista(
     subgrupos: list[dict] = [
         {
             "name": nombre_actual,
-            "image": IMAGEN_ANTIGUA,
+            "image": IMAGEN_CARPETA,
             "url": f"{RAW_BASE_REPO}/{archivo_rel}",
             "import": True,
         }
@@ -536,13 +709,13 @@ def _construir_bloque_lista(
     if items_antiguas:
         subgrupos.append({
             "name": f"Antiguas ({len(items_antiguas)})",
-            "image": IMAGEN_ANTIGUA,
+            "image": IMAGEN_CARPETA,
             "groups": items_antiguas,
         })
 
     return {
         "name": titulo_grupo,
-        "image": IMAGEN_ANTIGUA,
+        "image": IMAGEN_CARPETA,
         "groups": subgrupos,
     }
 
@@ -578,7 +751,7 @@ def construir_json_1000(ahora: datetime) -> dict:
     return {
         "name": "1000 · Mylinkpaste Index",
         "author": f"Actualizada {ahora.strftime('%d/%m/%y')}",
-        "image": IMAGEN_ANTIGUA,
+        "image": IMAGEN_CARPETA,
         "groups": groups,
     }
 
@@ -618,7 +791,7 @@ def main() -> None:
             print(f"[{lid} {nombre}] -> {len(canales_lista)} canales")
             resumen_listas.append(f"- **{lid} {nombre}** (`{codigo}`): **{len(canales_lista)}** canales")
             if canales_lista:
-                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo)
+                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo, mapa_logos)
                 canales_globales.extend(canales_lista)
 
         browser.close()
@@ -626,14 +799,10 @@ def main() -> None:
     if not canales_globales:
         raise ValueError("No se encontraron canales válidos en ninguna de las listas configuradas.")
 
-    canales_para_unificada = [
-        {**canal, "group": clasificar_grupo_unificado(canal)}
-        for canal in canales_globales
-    ]
     lineas_unificadas = construir_m3u(
-        canales_para_unificada,
-        aplicar_logos=True,
+        canales_globales,
         mapa_logos=mapa_logos,
+        es_unificada=True,
     )
     contenido_unificado = "\n".join(lineas_unificadas) + "\n"
     total_unificados = (len(lineas_unificadas) - 1) // 2
