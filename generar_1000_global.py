@@ -11,6 +11,7 @@ ARCHIVO_1000 = BASE_DIR / "1000"
 ARCHIVO_UNIFICADA = BASE_DIR / "1000_UNIFICADA"
 CARPETA_ANTIGUAS_UNIFICADA = BASE_DIR / "antiguas" / "1000_UNIFICADA"
 CHANGELOG_FILE = BASE_DIR / "CHANGELOG_1000.md"
+LOGOS_FILE = BASE_DIR / "logos.json"
 GRUPO_POR_DEFECTO = "GENERAL"
 
 IMAGEN_ANTIGUA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
@@ -62,6 +63,60 @@ def limpiar_titulo(titulo: str) -> str:
     t = limpiar_emoticonos(titulo)
     t = re.sub(r"\s*\*+\s*$", "", t.strip())
     return re.sub(r"\s+", " ", t).strip()
+
+
+def normalizar_nombre_logo(texto: str) -> str:
+    s = str(texto or "").upper().strip()
+    s = s.replace("M+", "M").replace("M.", "M")
+    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s)
+    s = re.sub(
+        r"\b(TR|DE|EL|SAT|FHD|FHDP|UHD|HD|SD|4K|1080P?|720P?|MULTIAUDIO|MULTIADUIO|SPAIN|TVE)\b",
+        " ",
+        s,
+    )
+    s = re.sub(r"[^A-Z0-9]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def cargar_mapa_logos() -> dict:
+    exactos: dict[str, str] = {}
+    normalizados: dict[str, str] = {}
+    default_url = IMAGEN_ANTIGUA
+
+    if LOGOS_FILE.exists():
+        try:
+            data = json.loads(LOGOS_FILE.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                if str(data.get("default") or "").strip():
+                    default_url = str(data["default"]).strip()
+                for nombre, url in data.items():
+                    if nombre == "default" or not str(url or "").strip():
+                        continue
+                    url_limpia = str(url).strip()
+                    exactos[str(nombre).strip().upper()] = url_limpia
+                    clave_norm = normalizar_nombre_logo(nombre)
+                    if clave_norm and clave_norm not in normalizados:
+                        normalizados[clave_norm] = url_limpia
+        except Exception as e:
+            print(f"Aviso al leer '{LOGOS_FILE.name}': {e}")
+
+    return {
+        "default": default_url,
+        "exactos": exactos,
+        "normalizados": normalizados,
+    }
+
+
+def obtener_logo_unificada(titulo: str, mapa_logos: dict) -> str:
+    titulo_upper = str(titulo or "").strip().upper()
+    if titulo_upper in mapa_logos["exactos"]:
+        return mapa_logos["exactos"][titulo_upper]
+
+    clave_norm = normalizar_nombre_logo(titulo)
+    if clave_norm in mapa_logos["normalizados"]:
+        return mapa_logos["normalizados"][clave_norm]
+
+    return mapa_logos["default"]
 
 
 def normalizar_grupo(grupo: str) -> str:
@@ -361,14 +416,21 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
         page.remove_listener("response", al_recibir_respuesta)
 
 
-def construir_m3u(canales: list[dict]) -> list[str]:
+def construir_m3u(
+    canales: list[dict],
+    aplicar_logos: bool = False,
+    mapa_logos: dict | None = None,
+) -> list[str]:
     canales_ordenados = sorted(canales, key=prioridad_canal)
     lineas: list[str] = ["#EXTM3U"]
     vistos_hash: set[str] = set()
     for item in canales_ordenados:
         titulo = limpiar_titulo(item.get("title") or item.get("name") or "")
         tvg_id = str(item.get("tvg_id") or "").strip()
-        logo = str(item.get("logo") or "").strip()
+        if aplicar_logos and mapa_logos is not None:
+            logo = obtener_logo_unificada(titulo, mapa_logos)
+        else:
+            logo = str(item.get("logo") or "").strip()
         grupo = limpiar_emoticonos(item.get("group") or GRUPO_POR_DEFECTO) or GRUPO_POR_DEFECTO
         h = limpiar_hash(item.get("hash") or item.get("url") or "")
         if not h or h in vistos_hash:
@@ -386,7 +448,7 @@ def construir_m3u(canales: list[dict]) -> list[str]:
 
 
 def guardar_lista_individual(ruta_lista: Path, canales: list[dict]) -> None:
-    lineas = construir_m3u(canales)
+    lineas = construir_m3u(canales, aplicar_logos=False)
     if len(lineas) > 1:
         ruta_lista.write_text("\n".join(lineas) + "\n", encoding="utf-8")
 
@@ -499,6 +561,7 @@ def construir_json_1000(ahora: datetime) -> dict:
 def main() -> None:
     canales_globales: list[dict] = []
     resumen_listas: list[str] = []
+    mapa_logos = cargar_mapa_logos()
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
@@ -543,7 +606,11 @@ def main() -> None:
         {**canal, "group": clasificar_grupo_unificado(canal)}
         for canal in canales_globales
     ]
-    lineas_unificadas = construir_m3u(canales_para_unificada)
+    lineas_unificadas = construir_m3u(
+        canales_para_unificada,
+        aplicar_logos=True,
+        mapa_logos=mapa_logos,
+    )
     contenido_unificado = "\n".join(lineas_unificadas) + "\n"
     total_unificados = (len(lineas_unificadas) - 1) // 2
 
