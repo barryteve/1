@@ -5,7 +5,7 @@ import unicodedata
 import json
 import re
 from bs4 import BeautifulSoup
-from playwright.sync_api import sync_playwright
+from patchright.sync_api import sync_playwright
 
 BASE_DIR = Path(__file__).resolve().parent
 ARCHIVO_1000 = BASE_DIR / "1000"
@@ -847,24 +847,17 @@ def main() -> None:
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
-            headless=True,
+            headless=False,
             args=[
                 "--no-sandbox",
                 "--disable-dev-shm-usage",
-                "--disable-blink-features=AutomationControlled",
                 "--window-size=1920,1080",
             ],
         )
         context = browser.new_context(
-            user_agent=(
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                "Chrome/133.0.0.0 Safari/537.36"
-            ),
             locale="es-ES",
             viewport={"width": 1920, "height": 1080},
         )
-        context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
         page = context.new_page()
 
         for cfg in LISTAS_CONFIG:
