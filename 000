@@ -352,8 +352,20 @@
         {
           "name": "Antiguas 06",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-          "url": "",
-          "import": true
+          "groups": [
+            {
+              "name": "🕒 Últimas 24 horas (1)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "groups": [
+                {
+                  "name": "06 · 2026-12-12 14:22 (hoy)",
+                  "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+                  "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/06/06_2026-12-12_14-22",
+                  "import": true
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "🏴‍☠️ FUTBOL",
