@@ -93,23 +93,76 @@ def crear_opener() -> urllib.request.OpenerDirector:
     )
 
 
-def extraer_desde_html(html: str) -> list[dict]:
-    match = re.search(r"const\s+links\s*=\s*(\[\s*\{.*?\}\s*\])\s*;", html, re.DOTALL)
-    if match:
-        raw_lista = json.loads(match.group(1))
-        canales: list[dict] = []
-        for item in raw_lista:
-            if isinstance(item, dict):
-                canales.append({
-                    "title": item.get("name") or item.get("title") or "",
-                    "hash": item.get("url") or item.get("hash") or "",
-                    "group": item.get("group") or "",
-                    "logo": item.get("logo") or "",
-                    "tvg_id": item.get("tvg_id") or "",
-                })
-        return canales
+def extraer_desde_json_obj(data) -> list[dict]:
+    if isinstance(data, list):
+        return [x for x in data if isinstance(x, dict) and (x.get("hash") or x.get("url") or x.get("id"))]
+    if isinstance(data, dict):
+        if "groups" in data and isinstance(data["groups"], list):
+            salida: list[dict] = []
+            def recorrer_w3u(nodo: dict, grupo_padre: str = GRUPO_POR_DEFECTO) -> None:
+                nombre_g = str(nodo.get("name") or grupo_padre).strip()
+                for st in nodo.get("stations", []) or []:
+                    if isinstance(st, dict) and st.get("url"):
+                        salida.append({
+                            "title": st.get("name") or "",
+                            "hash": st.get("url") or "",
+                            "group": nombre_g,
+                            "logo": st.get("image") or "",
+                        })
+                for sub in nodo.get("groups", []) or []:
+                    if isinstance(sub, dict):
+                        recorrer_w3u(sub, nombre_g)
+            recorrer_w3u(data)
+            if salida:
+                return salida
 
-    # Soporte adicional si la web incluye enlaces acestream:// directos en HTML o M3U incrustado
+        for val in data.values():
+            if isinstance(val, list):
+                candidatos = [x for x in val if isinstance(x, dict) and (x.get("hash") or x.get("url") or x.get("id"))]
+                if candidatos:
+                    return candidatos
+
+        salida_dict = []
+        for k, v in data.items():
+            if isinstance(v, dict):
+                v.setdefault("hash", k)
+                salida_dict.append(v)
+        if salida_dict:
+            return salida_dict
+    return []
+
+
+def extraer_desde_html(html: str) -> list[dict]:
+    for m in re.finditer(r"(?:const|let|var)\s+\w+\s*=\s*(\[\s*\{.*?\}\s*\])\s*;", html, re.DOTALL):
+        try:
+            raw_lista = json.loads(m.group(1))
+            canales: list[dict] = []
+            for item in raw_lista:
+                if isinstance(item, dict) and (item.get("url") or item.get("hash") or item.get("acestream")):
+                    canales.append({
+                        "title": item.get("name") or item.get("title") or item.get("canal") or "",
+                        "hash": item.get("url") or item.get("hash") or item.get("acestream") or "",
+                        "group": item.get("group") or item.get("categoria") or "",
+                        "logo": item.get("logo") or item.get("image") or "",
+                        "tvg_id": item.get("tvg_id") or "",
+                    })
+            if canales:
+                return canales
+        except Exception:
+            continue
+
+    pares = re.findall(r'href=["\']acestream://([a-fA-F0-9]{40})["\'][^>]*>([^<]+)<', html, re.IGNORECASE)
+    if pares:
+        vistos = set()
+        canales_a: list[dict] = []
+        for h, nombre in pares:
+            h_low = h.lower()
+            if h_low in vistos:
+                continue
+            vistos.add(h_low)
+            canales_a.append({"title": nombre.strip() or h_low, "hash": h_low, "group": GRUPO_POR_DEFECTO})
+        return canales_a
+
     hashes = re.findall(r"acestream://([a-fA-F0-9]{40})", html)
     if hashes:
         vistos = set()
@@ -156,8 +209,17 @@ def parsear_m3u_texto(texto: str) -> list[dict]:
     return canales
 
 
+def _respuesta_tiene_canales(texto: str) -> bool:
+    return (
+        "const links" in texto
+        or "#EXTM3U" in texto
+        or "#EXTINF:" in texto
+        or "acestream://" in texto
+    )
+
+
 def intentar_saltar_banner(opener: urllib.request.OpenerDirector, url_base: str, html: str) -> str:
-    if "const links" in html or "#EXTM3U" in html:
+    if _respuesta_tiene_canales(html):
         return html
 
     parser = _FormParser()
@@ -191,12 +253,62 @@ def intentar_saltar_banner(opener: urllib.request.OpenerDirector, url_base: str,
                 req = urllib.request.Request(action, data=datos, headers=headers)
             with opener.open(req, timeout=30) as resp:
                 respuesta = resp.read().decode("utf-8", errors="replace")
-                if "const links" in respuesta or "#EXTM3U" in respuesta or "acestream://" in respuesta:
+                if _respuesta_tiene_canales(respuesta):
                     return respuesta
         except Exception:
             continue
 
+    campos = (
+        "pass", "password", "clave", "codigo", "answer", "text", "frase",
+        "banner", "terms", "terminos", "consent", "accept", "input",
+    )
+    for campo in campos:
+        for metodo in ("POST", "GET"):
+            try:
+                headers = dict(CABECERAS, Referer=url_base, Origin=url_base)
+                if metodo == "GET":
+                    sep = "&" if "?" in url_base else "?"
+                    q = urllib.parse.urlencode({campo: CLAVE_BANNER})
+                    req = urllib.request.Request(f"{url_base}{sep}{q}", headers=headers)
+                else:
+                    datos = urllib.parse.urlencode({campo: CLAVE_BANNER}).encode("utf-8")
+                    req = urllib.request.Request(url_base, data=datos, headers=headers)
+                with opener.open(req, timeout=30) as resp:
+                    respuesta = resp.read().decode("utf-8", errors="replace")
+                    if _respuesta_tiene_canales(respuesta):
+                        return respuesta
+            except Exception:
+                continue
+
     return html
+
+
+def buscar_endpoints_en_html(opener: urllib.request.OpenerDirector, url_base: str, html: str) -> list[dict]:
+    rutas = set(re.findall(r'["\']([^"\']+\.(?:json|m3u8?|w3u|txt)(?:\?[^"\']*)?)["\']', html, re.IGNORECASE))
+    rutas.update(re.findall(r'fetch\(\s*["\']([^"\']+)["\']', html, re.IGNORECASE))
+    rutas.update(["hashes.json", "lista.m3u", "canales.json", "channels.json", "playlist.m3u", "acestream.m3u"])
+
+    for ruta in rutas:
+        if ruta.startswith(("http://", "https://")) and "wasmer.app" not in ruta and "ipfs" not in ruta:
+            continue
+        url_candidata = urllib.parse.urljoin(url_base, ruta)
+        try:
+            req = urllib.request.Request(url_candidata, headers=dict(CABECERAS, Referer=url_base))
+            with opener.open(req, timeout=15) as resp:
+                cuerpo = resp.read().decode("utf-8", errors="replace").lstrip()
+            if cuerpo.startswith("#EXTM3U") or "#EXTINF:" in cuerpo:
+                c = parsear_m3u_texto(cuerpo)
+                if c:
+                    print(f"Canales encontrados en sub-ruta M3U: {url_candidata}")
+                    return c
+            if cuerpo.startswith("{") or cuerpo.startswith("["):
+                c = extraer_desde_json_obj(json.loads(cuerpo))
+                if c:
+                    print(f"Canales encontrados en sub-ruta JSON: {url_candidata}")
+                    return c
+        except Exception:
+            continue
+    return []
 
 
 def extraer_canales(opener: urllib.request.OpenerDirector, url: str, contenido: str) -> list[dict]:
@@ -208,20 +320,9 @@ def extraer_canales(opener: urllib.request.OpenerDirector, url: str, contenido: 
             return canales_m3u
 
     if limpio.startswith("{") or limpio.startswith("["):
-        data = json.loads(limpio)
-        if isinstance(data, list):
-            return [x for x in data if isinstance(x, dict)]
-        if isinstance(data, dict):
-            for val in data.values():
-                if isinstance(val, list):
-                    return [x for x in val if isinstance(x, dict)]
-            salida = []
-            for k, v in data.items():
-                if isinstance(v, dict):
-                    v.setdefault("hash", k)
-                    salida.append(v)
-            if salida:
-                return salida
+        canales_json = extraer_desde_json_obj(json.loads(limpio))
+        if canales_json:
+            return canales_json
 
     html_final = intentar_saltar_banner(opener, url, contenido)
     if "#EXTM3U" in html_final or "#EXTINF:" in html_final:
@@ -233,6 +334,13 @@ def extraer_canales(opener: urllib.request.OpenerDirector, url: str, contenido: 
     if canales_html:
         return canales_html
 
+    canales_sub = buscar_endpoints_en_html(opener, url, html_final)
+    if canales_sub:
+        return canales_sub
+
+    print("=== DIAGNÓSTICO HTML RECIBIDO (primeros 2000 caracteres) ===")
+    print(html_final[:2000])
+    print("===========================================================")
     raise ValueError("No se encontraron canales válidos en el origen.")
 
 
