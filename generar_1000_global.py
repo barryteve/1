@@ -205,36 +205,47 @@ def _familia_y_numero_logo(texto: str) -> tuple[str, str]:
 
 
 def cargar_mapa_logos() -> dict:
+    ruta_logos = _resolver_archivo_logos()
     exactos: dict[str, str] = {}
     por_clave: dict[str, str] = {}
     por_familia_num: dict[tuple[str, str], str] = {}
     por_familia: dict[str, str] = {}
 
-    if LOGOS_FILE.exists():
-        try:
-            data = json.loads(LOGOS_FILE.read_text(encoding="utf-8"))
-            if isinstance(data, dict):
-                for nombre, url in data.items():
-                    url_limpia = str(url or "").strip()
-                    if not url_limpia or not url_limpia.startswith(("http://", "https://")):
-                        continue
-                    nombre_limpio = str(nombre or "").strip()
-                    if not nombre_limpio:
-                        continue
+    if not ruta_logos.exists():
+        print(f"AVISO: No se encontró archivo de logos en {BASE_DIR} (buscado: logos.json / LOGOS.JSON).")
+        return {
+            "exactos": exactos,
+            "por_clave": por_clave,
+            "por_familia_num": por_familia_num,
+            "por_familia": por_familia,
+        }
 
-                    exactos[nombre_limpio.upper()] = url_limpia
+    try:
+        data = json.loads(ruta_logos.read_text(encoding="utf-8"))
+        if isinstance(data, dict):
+            for nombre, url in data.items():
+                url_limpia = str(url or "").strip()
+                if not url_limpia or not url_limpia.startswith(("http://", "https://")):
+                    continue
+                nombre_limpio = str(nombre or "").strip()
+                if not nombre_limpio:
+                    continue
 
-                    clave = _clave_logo(nombre_limpio)
-                    if clave and clave not in por_clave:
-                        por_clave[clave] = url_limpia
+                exactos[nombre_limpio.upper()] = url_limpia
 
-                    fam, num = _familia_y_numero_logo(nombre_limpio)
-                    if fam and num and (fam, num) not in por_familia_num:
-                        por_familia_num[(fam, num)] = url_limpia
-                    if fam and not num and fam not in por_familia:
-                        por_familia[fam] = url_limpia
-        except Exception as e:
-            print(f"Aviso al leer '{LOGOS_FILE.name}': {e}")
+                clave = _clave_logo(nombre_limpio)
+                if clave and clave not in por_clave:
+                    por_clave[clave] = url_limpia
+
+                fam, num = _familia_y_numero_logo(nombre_limpio)
+                if fam and num and (fam, num) not in por_familia_num:
+                    por_familia_num[(fam, num)] = url_limpia
+                if fam and fam not in por_familia:
+                    por_familia[fam] = url_limpia
+
+        print(f"Cargados {len(exactos)} logos desde '{ruta_logos.name}'.")
+    except Exception as e:
+        print(f"Error al leer '{ruta_logos.name}': {e}")
 
     return {
         "exactos": exactos,
@@ -243,16 +254,15 @@ def cargar_mapa_logos() -> dict:
         "por_familia": por_familia,
     }
 
-
 def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: dict) -> str:
     candidatos = [str(titulo_original or "").strip(), str(titulo_homogeneo or "").strip()]
 
+    # 1. Coincidencia exacta (ignorando mayúsculas/minúsculas)
     for cand in candidatos:
-        if not cand:
-            continue
-        if cand.upper() in mapa_logos["exactos"]:
+        if cand and cand.upper() in mapa_logos["exactos"]:
             return mapa_logos["exactos"][cand.upper()]
 
+    # 2. Coincidencia por clave normalizada
     for cand in candidatos:
         if not cand:
             continue
@@ -260,17 +270,32 @@ def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: 
         if clave in mapa_logos["por_clave"]:
             return mapa_logos["por_clave"][clave]
 
+    # 3. Coincidencia por familia + número de canal (ej. DAZN 2, M LIGA DE CAMPEONES 3)
     for cand in candidatos:
         if not cand:
             continue
         fam, num = _familia_y_numero_logo(cand)
         if fam and num and (fam, num) in mapa_logos["por_familia_num"]:
             return mapa_logos["por_familia_num"][(fam, num)]
+
+    # 4. Coincidencia por familia base (ej. DAZN LALIGA, EUROSPORT, MOVISTAR PLUS)
+    for cand in candidatos:
+        if not cand:
+            continue
+        fam, _ = _familia_y_numero_logo(cand)
         if fam and fam in mapa_logos["por_familia"]:
             return mapa_logos["por_familia"][fam]
 
-    return ""
+    # 5. Búsqueda parcial por clave contenida (priorizando claves más largas)
+    for cand in candidatos:
+        clave_cand = _clave_logo(cand)
+        if not clave_cand:
+            continue
+        for clave_logo, url in sorted(mapa_logos["por_clave"].items(), key=lambda x: len(x[0]), reverse=True):
+            if len(clave_logo) >= 4 and clave_logo in clave_cand:
+                return url
 
+    return ""
 
 def normalizar_grupo(grupo: str) -> str:
     limpio = limpiar_emoticonos(grupo)
@@ -754,7 +779,15 @@ def construir_json_1000(ahora: datetime) -> dict:
         "image": IMAGEN_CARPETA,
         "groups": groups,
     }
+def _resolver_archivo_logos() -> Path:
+    for candidato in ("logos.json", "LOGOS.JSON", "Logos.json"):
+        ruta = BASE_DIR / candidato
+        if ruta.exists():
+            return ruta
+    return BASE_DIR / "LOGOS.JSON"
 
+
+LOGOS_FILE = _resolver_archivo_logos()
 
 def main() -> None:
     ahora = datetime.now()
