@@ -1,0 +1,31 @@
+# Log de cambios de la lista 117 (AUTOMATICO 05)
+
+## 2026-12-12 13:49:28 — Lista `117` / AUTOMATICO 05 (Backup: `antiguas/05/05_2026-12-12_13-49`)
+- Total anterior: **0** | Total actual: **24**
+- Añadidos: **24** | Eliminados: **0** | Modificados: **0**
+### Añadidos
+- LaLiga TV Hypermotion 1080p * (`e4cbd1a425120b1f44b523a55bd1a98c31cad9fe`)
+- LALIGA TV HYPERMOTION 1080p ** (`4636ed75106cb00e9c70cc2029edf0a4df7ad73f`)
+- LaLiga TV Hypermotion 720p * (`2c54a4def58f41fc0d2163450a63f12955b656aa`)
+- LALIGA TV HYPERMOTION 720p ** (`1f75d92098580443857caa95a719103cb83781b0`)
+- M+ Liga de Campeones 1080p * (`91af434b0bb521189286f8cbbab1aed39d7536fe`)
+- M+ Liga de Campeones 1080p * (`97df5b7824948972d041d8ca2a4d29c90b641bc9`)
+- M+ Vamos 1080p * (`7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16`)
+- MOVISTAR PLUS 1080p * (`1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78`)
+- DAZN Baloncesto 1080p * (`6fbd92735502bdebbf1ea58f4298e49759c0cf07`)
+- DAZN Baloncesto 720p * (`9dd9cd78f0b08097a0ad290606dbbee999709fa5`)
+- Esport3 720p * (`ed6524f8f73c30cf102fde66f2cb520f4b5842e3`)
+- ESPORT3 720p ** (`739792a3225e5eb3056f4faa7b1137c7f161f23c`)
+- Eurosport 1 1080p * (`8522af51ae7189b12effabbb448dcb707195ce1a`)
+- EUROSPORT 1 1080p ** (`48a589dbeab3544662fafd79888aada7d834cfe9`)
+- Eurosport 1 720p * (`313213b3b99c0f7437f68c8ea5a7b2b6d7b8a153`)
+- La 1 TVE * (`379192c3ee5a15570e2c685179bc53cb7133cc6c`)
+- La 1 TVE * (`979d3b873871a5a9a56d3eb481ca77b707e01102`)
+- La 2 TVE 1080p * (`b80cd193286a7df788c07649667c1e6f64fc9dc7`)
+- M LIGA DE CAMPEONES 720p ** (`63e4713e8379f2ebf5e6ed9aa00fbf78ebae7439`)
+- Teledeporte 1080p * (`77cf022557c56cdf8d8115f50e61f846ad72ee05`)
+- Teledeporte 1080p * (`3b50a1dca0977e3761d016edd79314ab797f74f6`)
+- TELEDEPORTE 1080p ** (`b35b3eb8e22365bf3469efd6d1f3b82618a6e18a`)
+- Teledeporte 720p * (`b0d1489c9f3239349665ad5ab423363f2b02e5ae`)
+- Tennis Channel 1080p * (`43c549e5781f5a923b76f8f29cde122b5be164eb`)
+
