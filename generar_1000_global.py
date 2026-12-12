@@ -154,21 +154,14 @@ def _obtener_nombre_categoria_de_grupo(grupo_div) -> str:
     return ""
 
 
-def extraer_canales_dom(html: str, prefijo_grupo: str = "") -> list[dict]:
+def extraer_canales_dom(html: str) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
     canales: list[dict] = []
     vistos: set[str] = set()
-    grupo_base = normalizar_grupo(prefijo_grupo) if prefijo_grupo else GRUPO_POR_DEFECTO
-
-    def combinar_grupo(cat_propia: str) -> str:
-        cat_limpia = normalizar_grupo(cat_propia) if cat_propia else ""
-        if prefijo_grupo and cat_limpia and cat_limpia != GRUPO_POR_DEFECTO:
-            return f"{grupo_base}_{cat_limpia}"
-        return cat_limpia or grupo_base
 
     def procesar_grupo(grupo_div, grupo_heredado: str) -> None:
         nombre_propio = _obtener_nombre_categoria_de_grupo(grupo_div)
-        grupo_actual = combinar_grupo(nombre_propio) if nombre_propio else grupo_heredado
+        grupo_actual = normalizar_grupo(nombre_propio) if nombre_propio else grupo_heredado
 
         for item_el in grupo_div.find_all(class_="channel-item"):
             if item_el.find_parent(class_="category-group") is not grupo_div:
@@ -213,7 +206,7 @@ def extraer_canales_dom(html: str, prefijo_grupo: str = "") -> list[dict]:
         if g.find_parent(class_="category-group") is None
     ]
     for raiz in grupos_raiz:
-        procesar_grupo(raiz, grupo_base)
+        procesar_grupo(raiz, GRUPO_POR_DEFECTO)
 
     for item_el in soup.find_all(class_="channel-item"):
         if item_el.find_parent(class_="category-group") is not None:
@@ -231,7 +224,7 @@ def extraer_canales_dom(html: str, prefijo_grupo: str = "") -> list[dict]:
         canales.append({
             "title": titulo,
             "hash": h,
-            "group": grupo_base,
+            "group": GRUPO_POR_DEFECTO,
             "logo": "",
             "tvg_id": "",
         })
@@ -239,7 +232,7 @@ def extraer_canales_dom(html: str, prefijo_grupo: str = "") -> list[dict]:
     return canales
 
 
-def obtener_canales_codigo(page, codigo: str, prefijo_grupo: str) -> list[dict]:
+def obtener_canales_codigo(page, codigo: str) -> list[dict]:
     url = f"{BASE_MYLINKPASTE}{codigo}"
     canales_red: list[dict] = []
 
@@ -250,7 +243,7 @@ def obtener_canales_codigo(page, codigo: str, prefijo_grupo: str) -> list[dict]:
                 cuerpo = resp.text()
                 if "acestream://" in cuerpo or re.search(r"\b[a-fA-F0-9]{40}\b", cuerpo):
                     parsed = json.loads(cuerpo)
-                    extraidos = _extraer_desde_estructura_json(parsed, prefijo_grupo)
+                    extraidos = _extraer_desde_estructura_json(parsed, GRUPO_POR_DEFECTO)
                     if extraidos:
                         canales_red.clear()
                         canales_red.extend(extraidos)
@@ -288,7 +281,7 @@ def obtener_canales_codigo(page, codigo: str, prefijo_grupo: str) -> list[dict]:
             page.wait_for_timeout(1000)
 
         html = page.content()
-        return extraer_canales_dom(html, prefijo_grupo) or canales_red
+        return extraer_canales_dom(html) or canales_red
     finally:
         page.remove_listener("response", al_recibir_respuesta)
 
@@ -472,8 +465,7 @@ def main() -> None:
             lid = cfg["id"]
             nombre = cfg["nombre"]
             codigo = cfg["code"]
-            etiqueta_grupo = f"{lid}_{nombre}"
-            canales_lista = obtener_canales_codigo(page, codigo, etiqueta_grupo)
+            canales_lista = obtener_canales_codigo(page, codigo)
             print(f"[{lid} {nombre}] -> {len(canales_lista)} canales")
             resumen_listas.append(f"- **{lid} {nombre}** (`{codigo}`): **{len(canales_lista)}** canales")
             if canales_lista:
