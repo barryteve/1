@@ -68,9 +68,12 @@ def prioridad_canal(item: dict) -> tuple[int, str]:
     return (2, titulo.lower())
 
 
-def obtener_html_renderizado(url: str) -> str:
+def obtener_html_renderizado(url: str) -> tuple[str, str]:
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        browser = p.chromium.launch(
+            headless=True,
+            args=["--no-sandbox", "--disable-dev-shm-usage"],
+        )
         context = browser.new_context(
             user_agent=(
                 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -80,9 +83,13 @@ def obtener_html_renderizado(url: str) -> str:
             locale="es-ES",
         )
         page = context.new_page()
-        page.goto(url, wait_until="networkidle", timeout=45000)
+        page.goto(url, wait_until="domcontentloaded", timeout=45000)
 
-        # Si existe un input de términos/banner, intentar rellenarlo y enviar
+        try:
+            page.wait_for_load_state("networkidle", timeout=20000)
+        except Exception:
+            pass
+
         try:
             inp = page.locator("input[type='text']").first
             if inp.is_visible(timeout=2000):
@@ -94,14 +101,18 @@ def obtener_html_renderizado(url: str) -> str:
         except Exception:
             pass
 
-        try:
-            page.wait_for_selector(".channel-item", timeout=20000)
-        except Exception:
-            page.wait_for_timeout(3000)
+        for _ in range(10):
+            if page.locator(".channel-item").count() > 0:
+                break
+            page.wait_for_timeout(1000)
 
         html = page.content()
+        try:
+            texto_visible = page.locator("body").inner_text(timeout=5000)
+        except Exception:
+            texto_visible = ""
         browser.close()
-        return html
+        return html, texto_visible
 
 
 def extraer_canales_dom(html: str) -> list[dict]:
@@ -148,7 +159,6 @@ def extraer_canales_dom(html: str) -> list[dict]:
                 "tvg_id": "",
             })
 
-    # Respaldo por si algún .channel-item queda fuera de .category-group
     for item_el in soup.select(".channel-item"):
         clases = item_el.get("class") or []
         if "web" in clases and "acestream" not in clases:
@@ -368,9 +378,14 @@ def actualizar_000_json() -> None:
 
 
 def main() -> None:
-    html = obtener_html_renderizado(URL_ORIGEN)
+    html, texto_visible = obtener_html_renderizado(URL_ORIGEN)
     canales = extraer_canales_dom(html)
     if not canales:
+        print("=== DIAGNÓSTICO DOM RENDERIZADO ===")
+        print(f"Longitud HTML: {len(html)}")
+        print("Texto visible (primeros 1000 chars):")
+        print(texto_visible[:1000])
+        print("==================================")
         raise ValueError("No se encontraron canales válidos en el DOM renderizado.")
 
     print(f"OK ({len(canales)} canales) desde: {URL_ORIGEN}")
