@@ -1,0 +1,50 @@
+name: Actualizar-118
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: actualizar-lista-118-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-118:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar lista 118 (AUTOMATICO 06) y actualizar 000
+        run: python generar_118.py
+
+      - name: Subir cambios a GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git pull --rebase --autostash origin main || {
+            git checkout --theirs -- 000 118 antiguas CHANGELOG_118.md 2>/dev/null || true
+            git add -f 000 118 antiguas CHANGELOG_118.md 2>/dev/null || true
+            git rebase --continue
+          }
+
+          git add -f 000 118 antiguas CHANGELOG_118.md 2>/dev/null || true
+
+          git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo "Sin cambios en la lista 118."
+            exit 0
+          fi
+
+          git commit -m "Actualizar lista 118 (AUTOMATICO 06)"
+          git push
