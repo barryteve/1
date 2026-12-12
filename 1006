@@ -35,8 +35,6 @@ acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
 #EXTINF:-1 tvg-id="" tvg-name="🅃🄴🄽🄽🄸🅂 🄲🄷🄰🄽🄽🄴🄻" tvg-logo="" group-title="GENERAL",🅃🄴🄽🄽🄸🅂 🄲🄷🄰🄽🄽🄴🄻
 acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
-#EXTINF:-1 tvg-id="" tvg-name="🟧🟧🟧🟧🟧🟧🟧" tvg-logo="" group-title="GENERAL",🟧🟧🟧🟧🟧🟧🟧
-acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
 #EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+" tvg-logo="" group-title="GENERAL",🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+" tvg-logo="" group-title="GENERAL",🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+
@@ -79,6 +77,8 @@ acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
 acestream://8b5f9d967384afab226dd759e6e9dfaee9993869
 #EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 5" tvg-logo="" group-title="GENERAL",🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 5
 acestream://3230cdca852a10325222e3c546e499e31d547a90
+#EXTINF:-1 tvg-id="" tvg-name="91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920" tvg-logo="" group-title="GENERAL",91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
+acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
 #EXTINF:-1 tvg-id="" tvg-name="AXN MOVIES" tvg-logo="" group-title="GENERAL",AXN MOVIES
 acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c
 #EXTINF:-1 tvg-id="" tvg-name="CALLE 13" tvg-logo="" group-title="GENERAL",CALLE 13
