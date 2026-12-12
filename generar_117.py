@@ -193,34 +193,58 @@ def obtener_datos_pagina(url: str) -> tuple[str, str, list[dict]]:
         return html, texto_visible, canales_red
 
 
+def _es_texto_fecha_o_estado(texto: str) -> bool:
+    t = re.sub(r"[^\w\s:/.-]", "", str(texto or ""), flags=re.UNICODE).strip().upper()
+    if not t:
+        return True
+    if re.search(r"\bACTUALIZADO\b", t) or re.search(r"\bUTC\b", t) or re.search(r"\bGMT\b", t):
+        return True
+    if re.fullmatch(r"[\d\s:/.-]+", t):
+        return True
+    return False
+
+
+def _obtener_nombre_categoria_de_grupo(grupo_div) -> str:
+    # 1) Si existe .channel-list con un .info-item directo (hijo directo o inmediato) que no sea fecha/estado,
+    #    ese es el título real de la categoría (ej. BALONCESTO, DAZN) en estructuras anidadas de Mylinkpaste.
+    for info_el in grupo_div.select(":scope > .channel-list > .info-item"):
+        candidato = (
+            info_el.get("title")
+            or info_el.get_text(" ", strip=True)
+            or ""
+        ).strip()
+        if re.search(r"[A-Za-zÀ-ÿ0-9]", candidato) and not _es_texto_fecha_o_estado(candidato):
+            return candidato
+
+    # 2) Revisar .category-header > .category-title solo si no es fecha/estado
+    cat_title_el = grupo_div.select_one(":scope > .category-header .category-title")
+    if cat_title_el:
+        candidato = (
+            cat_title_el.get_text(" ", strip=True)
+            or cat_title_el.get("title")
+            or ""
+        ).strip()
+        if re.search(r"[A-Za-zÀ-ÿ0-9]", candidato) and not _es_texto_fecha_o_estado(candidato):
+            return candidato
+
+    return ""
+
+
 def extraer_canales_dom(html: str) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
     canales: list[dict] = []
     vistos: set[str] = set()
 
-    for grupo_div in soup.select(".category-group"):
-        nombre_cat = ""
+    def procesar_grupo(grupo_div, grupo_heredado: str) -> None:
+        nombre_propio = _obtener_nombre_categoria_de_grupo(grupo_div)
+        grupo_actual = normalizar_grupo(nombre_propio) if nombre_propio else grupo_heredado
 
-        titulo_cat_el = grupo_div.select_one(".category-header .category-title") or grupo_div.select_one(".category-title")
-        if titulo_cat_el:
-            nombre_cat = (
-                titulo_cat_el.get_text(" ", strip=True)
-                or titulo_cat_el.get("title")
-                or ""
-            ).strip()
+        # Canales directos que pertenecen a este grupo (no a un sub-.category-group anidado)
+        for item_el in grupo_div.find_all(class_="channel-item"):
+            grupo_cercano = item_el.find_parent(class_="category-group")
+            if grupo_cercano is not grupo_div:
+                continue
 
-        if not re.search(r"[A-Za-zÀ-ÿ0-9]", nombre_cat):
-            info_cat_el = grupo_div.select_one(".channel-list .info-item")
-            if info_cat_el:
-                nombre_cat = (
-                    info_cat_el.get("title")
-                    or info_cat_el.get_text(" ", strip=True)
-                    or ""
-                ).strip()
-
-        grupo_norm = normalizar_grupo(nombre_cat)
-
-        for item_el in grupo_div.select(".channel-item"):
             clases = item_el.get("class") or []
             if "web" in clases and "acestream" not in clases:
                 continue
@@ -247,12 +271,28 @@ def extraer_canales_dom(html: str) -> list[dict]:
             canales.append({
                 "title": titulo,
                 "hash": h,
-                "group": grupo_norm,
+                "group": grupo_actual,
                 "logo": "",
                 "tvg_id": "",
             })
 
-    for item_el in soup.select(".channel-item"):
+        # Procesar subgrupos anidados pasando el grupo actual como respaldo
+        for sub_grupo in grupo_div.find_all(class_="category-group"):
+            if sub_grupo.find_parent(class_="category-group") is grupo_div:
+                procesar_grupo(sub_grupo, grupo_actual)
+
+    # Grupos de nivel superior
+    grupos_raiz = [
+        g for g in soup.find_all(class_="category-group")
+        if g.find_parent(class_="category-group") is None
+    ]
+    for raiz in grupos_raiz:
+        procesar_grupo(raiz, GRUPO_POR_DEFECTO)
+
+    # Cualquier .channel-item suelto fuera de un .category-group
+    for item_el in soup.find_all(class_="channel-item"):
+        if item_el.find_parent(class_="category-group") is not None:
+            continue
         clases = item_el.get("class") or []
         if "web" in clases and "acestream" not in clases:
             continue
