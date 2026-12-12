@@ -1,1 +1,97 @@
-
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="M+ CINE ESPAÑOL" tvg-logo="" group-title="1006_EUPHORBIA",M+ CINE ESPAÑOL
+acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72
+#EXTINF:-1 tvg-id="" tvg-name="M+ COMEDIA" tvg-logo="" group-title="1006_EUPHORBIA",M+ COMEDIA
+acestream://e8cd9088fee41413df360e4539c9e7184a63ffcb
+#EXTINF:-1 tvg-id="" tvg-name="M+ DOCUMENTALES" tvg-logo="" group-title="1006_EUPHORBIA",M+ DOCUMENTALES
+acestream://6317bdcbe852dce829e5c647cce4da04a7dcb7f5
+#EXTINF:-1 tvg-id="" tvg-name="M+ Estrenos" tvg-logo="" group-title="1006_EUPHORBIA",M+ Estrenos
+acestream://984053fd86da52b0085947109f54a882d3177da0
+#EXTINF:-1 tvg-id="" tvg-name="M+ HITS" tvg-logo="" group-title="1006_EUPHORBIA",M+ HITS
+acestream://0bb012ac0e815b413831687a4a9b61777b3338f4
+#EXTINF:-1 tvg-id="" tvg-name="M+ NAVIDAD" tvg-logo="" group-title="1006_EUPHORBIA",M+ NAVIDAD
+acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed
+#EXTINF:-1 tvg-id="" tvg-name="M+ ORIGINALES" tvg-logo="" group-title="1006_EUPHORBIA",M+ ORIGINALES
+acestream://0364449064d322a1bc0f97d568452053810ef8bc
+#EXTINF:-1 tvg-id="" tvg-name="M+ THRILLER" tvg-logo="" group-title="1006_EUPHORBIA",M+ THRILLER
+acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
+#EXTINF:-1 tvg-id="" tvg-name="AXN MOVIES" tvg-logo="" group-title="1006_EUPHORBIA",AXN MOVIES
+acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c
+#EXTINF:-1 tvg-id="" tvg-name="CALLE 13" tvg-logo="" group-title="1006_EUPHORBIA",CALLE 13
+acestream://91d38e143c3495dabf3ddf0497af98a227aeb613
+#EXTINF:-1 tvg-id="" tvg-name="CAZA Y PESCA" tvg-logo="" group-title="1006_EUPHORBIA",CAZA Y PESCA
+acestream://bf81155a02b00125b1b96d026f9808cc9acee93a
+#EXTINF:-1 tvg-id="" tvg-name="GOL TV" tvg-logo="" group-title="1006_EUPHORBIA",GOL TV
+acestream://6605130035de561a705c8e68bf3b765922f9637b
+#EXTINF:-1 tvg-id="" tvg-name="HBO MAX AVANCES" tvg-logo="" group-title="1006_EUPHORBIA",HBO MAX AVANCES
+acestream://039719b35e6987a9b5888a8f4b903b3d31d2552d
+#EXTINF:-1 tvg-id="" tvg-name="RTVE 70 ANIVERSARIO" tvg-logo="" group-title="1006_EUPHORBIA",RTVE 70 ANIVERSARIO
+acestream://3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181
+#EXTINF:-1 tvg-id="" tvg-name="SKYSHOWTIME 1" tvg-logo="" group-title="1006_EUPHORBIA",SKYSHOWTIME 1
+acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf
+#EXTINF:-1 tvg-id="" tvg-name="SYFY" tvg-logo="" group-title="1006_EUPHORBIA",SYFY
+acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 1" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 1
+acestream://626f30abf7243049bbb9035218784265976d3108
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 2" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 2
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 3" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 3
+acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 3" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 3
+acestream://85fd2f5f6a38fead496a8e8697c874f459f92bab
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 4" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 4
+acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰
+acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰
+acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰 2" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰 2
+acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c
+#EXTINF:-1 tvg-id="" tvg-name="🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿" tvg-logo="" group-title="1006_EUPHORBIA",🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿
+acestream://aaf8f939186264a31449c5e31ebf424965b0369f
+#EXTINF:-1 tvg-id="" tvg-name="🄴🅄🅁🄾🅂🄿🄾🅁🅃 1" tvg-logo="" group-title="1006_EUPHORBIA",🄴🅄🅁🄾🅂🄿🄾🅁🅃 1
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-id="" tvg-name="🄴🅄🅁🄾🅂🄿🄾🅁🅃 2" tvg-logo="" group-title="1006_EUPHORBIA",🄴🅄🅁🄾🅂🄿🄾🅁🅃 2
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-id="" tvg-name="🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽" tvg-logo="" group-title="1006_EUPHORBIA",🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽
+acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-id="" tvg-name="🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽" tvg-logo="" group-title="1006_EUPHORBIA",🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽
+acestream://a19cada553b895e719796741d9d86785c986fce0
+#EXTINF:-1 tvg-id="" tvg-name="🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂" tvg-logo="" group-title="1006_EUPHORBIA",🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂
+acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
+#EXTINF:-1 tvg-id="" tvg-name="🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 2" tvg-logo="" group-title="1006_EUPHORBIA",🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 2
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+#EXTINF:-1 tvg-id="" tvg-name="🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 3" tvg-logo="" group-title="1006_EUPHORBIA",🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 3
+acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7
+#EXTINF:-1 tvg-id="" tvg-name="🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 4" tvg-logo="" group-title="1006_EUPHORBIA",🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 4
+acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 2" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 2
+acestream://3afe1af18f8ff78e9946856911b00c67477052b5
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 3" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 3
+acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 4" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 4
+acestream://8b5f9d967384afab226dd759e6e9dfaee9993869
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 5" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 5
+acestream://3230cdca852a10325222e3c546e499e31d547a90
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰 2" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰 2
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+
+acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 2" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 2
+acestream://8fd3ab88c95744e502aca1cdb369e07941914344
+#EXTINF:-1 tvg-id="" tvg-name="🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 3" tvg-logo="" group-title="1006_EUPHORBIA",🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 3
+acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d
+#EXTINF:-1 tvg-id="" tvg-name="🅃🄴🄽🄽🄸🅂 🄲🄷🄰🄽🄽🄴🄻" tvg-logo="" group-title="1006_EUPHORBIA",🅃🄴🄽🄽🄸🅂 🄲🄷🄰🄽🄽🄴🄻
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-id="" tvg-name="🟧🟧🟧🟧🟧🟧🟧" tvg-logo="" group-title="1006_EUPHORBIA",🟧🟧🟧🟧🟧🟧🟧
+acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
