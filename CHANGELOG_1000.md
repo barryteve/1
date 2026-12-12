@@ -1,5 +1,5 @@
-## 2026-12-12 17:15:40 — Actualización global Index `1000`
-- Total canales agregados: **563**
+## 2026-12-12 17:21:03 — Actualización global Index `1000`
+- Canales únicos en `1000_UNIFICADA`: **308** (de 563 totales)
 - **1001 Elcano** (`681fc74c1833d17ffd9a9c59`): **79** canales
 - **1002 Mamandurrias** (`682cb7103451b27a40bc9aa2`): **130** canales
 - **1003 Shickat** (`68769ab93451b27a40bc9f6b`): **27** canales
