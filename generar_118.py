@@ -28,6 +28,12 @@ PAISES_EUROPA = {
 }
 
 
+def obtener_codigo_url(url: str) -> str:
+    parsed = urllib.parse.urlparse(url)
+    qs = urllib.parse.parse_qs(parsed.query)
+    return (qs.get("code", [""])[0] or "").strip()
+
+
 def limpiar_hash(valor: str) -> str:
     s = str(valor or "").strip()
     if s.lower().startswith("acestream://"):
@@ -69,6 +75,7 @@ def prioridad_canal(item: dict) -> tuple[int, str]:
 
 
 def obtener_html_renderizado(url: str) -> tuple[str, str]:
+    codigo = obtener_codigo_url(url)
     with sync_playwright() as p:
         browser = p.chromium.launch(
             headless=True,
@@ -90,16 +97,23 @@ def obtener_html_renderizado(url: str) -> tuple[str, str]:
         except Exception:
             pass
 
+        # Si aparece "Código no encontrado o inválido" o no hay canales, probar rellenar el input y pulsar "Ver Contenido"
         try:
-            inp = page.locator("input[type='text']").first
-            if inp.is_visible(timeout=2000):
-                inp.fill(CLAVE_BANNER)
-                btn = page.locator("button[type='submit'], button").first
-                if btn.is_visible(timeout=1500):
-                    btn.click()
-                    page.wait_for_timeout(1500)
+            cuerpo_actual = page.locator("body").inner_text(timeout=3000)
         except Exception:
-            pass
+            cuerpo_actual = ""
+
+        if codigo and (page.locator(".channel-item").count() == 0 or "Código no encontrado" in cuerpo_actual):
+            try:
+                inp = page.locator("input[type='text']").first
+                if inp.is_visible(timeout=2000):
+                    inp.fill(codigo)
+                    btn = page.locator("button:has-text('Ver Contenido'), button[type='submit'], button").first
+                    if btn.is_visible(timeout=2000):
+                        btn.click()
+                        page.wait_for_timeout(2000)
+            except Exception:
+                pass
 
         for _ in range(10):
             if page.locator(".channel-item").count() > 0:
