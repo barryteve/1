@@ -14,15 +14,9 @@
           "import": true
         },
         {
-          "name": "Antiguas (4)",
+          "name": "Antiguas",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
-            {
-              "name": "1000_UNIFICADA · 2026-12-12 18:02 (hoy)",
-              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-              "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/1000_UNIFICADA/1000_UNIFICADA_2026-12-12_18-02",
-              "import": true
-            },
             {
               "name": "1000_UNIFICADA · 2026-12-12 17:42 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -54,18 +48,6 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/1001",
           "import": true
-        },
-        {
-          "name": "Antiguas (1)",
-          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-          "groups": [
-            {
-              "name": "1001 · 2026-12-12 18:02 (hoy)",
-              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-              "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/1001/1001_2026-12-12_18-02",
-              "import": true
-            }
-          ]
         }
       ]
     },
@@ -78,18 +60,6 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/1002",
           "import": true
-        },
-        {
-          "name": "Antiguas (1)",
-          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-          "groups": [
-            {
-              "name": "1002 · 2026-12-12 18:02 (hoy)",
-              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-              "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/1002/1002_2026-12-12_18-02",
-              "import": true
-            }
-          ]
         }
       ]
     },
@@ -162,18 +132,6 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/1009",
           "import": true
-        },
-        {
-          "name": "Antiguas (1)",
-          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-          "groups": [
-            {
-              "name": "1009 · 2026-12-12 18:02 (hoy)",
-              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
-              "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/1009/1009_2026-12-12_18-02",
-              "import": true
-            }
-          ]
         }
       ]
     },
