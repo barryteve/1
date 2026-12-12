@@ -189,6 +189,7 @@ def _clave_logo(texto: str) -> str:
         " ",
         s,
     )
+    # Normaliza ceros a la izquierda en números de canal (ej. "02" -> "2")
     s = re.sub(r"\b0+(\d+)\b", r"\1", s)
     s = re.sub(r"[^A-Z0-9]+", " ", s)
     return re.sub(r"\s+", " ", s).strip()
@@ -253,14 +254,15 @@ def cargar_mapa_logos() -> dict:
         "por_familia": por_familia,
     }
 
-
 def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: dict) -> str:
     candidatos = [str(titulo_original or "").strip(), str(titulo_homogeneo or "").strip()]
 
+    # 1. Coincidencia exacta (ignorando mayúsculas/minúsculas)
     for cand in candidatos:
         if cand and cand.upper() in mapa_logos["exactos"]:
             return mapa_logos["exactos"][cand.upper()]
 
+    # 2. Coincidencia por clave normalizada
     for cand in candidatos:
         if not cand:
             continue
@@ -268,6 +270,7 @@ def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: 
         if clave in mapa_logos["por_clave"]:
             return mapa_logos["por_clave"][clave]
 
+    # 3. Coincidencia por familia + número de canal (ej. DAZN 2, M LIGA DE CAMPEONES 3)
     for cand in candidatos:
         if not cand:
             continue
@@ -275,6 +278,7 @@ def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: 
         if fam and num and (fam, num) in mapa_logos["por_familia_num"]:
             return mapa_logos["por_familia_num"][(fam, num)]
 
+    # 4. Coincidencia por familia base (ej. DAZN LALIGA, EUROSPORT, MOVISTAR PLUS)
     for cand in candidatos:
         if not cand:
             continue
@@ -282,6 +286,7 @@ def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: 
         if fam and fam in mapa_logos["por_familia"]:
             return mapa_logos["por_familia"][fam]
 
+    # 5. Búsqueda parcial por clave contenida (priorizando claves más largas)
     for cand in candidatos:
         clave_cand = _clave_logo(cand)
         if not clave_cand:
@@ -291,7 +296,6 @@ def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: 
                 return url
 
     return ""
-
 
 def normalizar_grupo(grupo: str) -> str:
     limpio = limpiar_emoticonos(grupo)
@@ -364,9 +368,7 @@ def homogeneizar_grupo_lista(item: dict, es_unificada: bool = False) -> str:
 
 
 def _normalizar_nombre_orden(titulo: str) -> str:
-    # Ignora el prefijo numérico (ej. "01 ") al ordenar alfabéticamente para mantener juntos los mismos canales
-    sin_prefijo = re.sub(r"^\d{2}\s+", "", str(titulo or ""))
-    limpio = re.sub(r"[^\w\s+]", " ", sin_prefijo, flags=re.UNICODE)
+    limpio = re.sub(r"[^\w\s+]", " ", str(titulo or ""), flags=re.UNICODE)
     limpio = re.sub(r"\s+", " ", limpio).strip().lower()
     return limpio
 
@@ -606,30 +608,19 @@ def construir_m3u(
     mapa_logos: dict,
     es_unificada: bool = False,
 ) -> list[str]:
-    canales_procesados = []
+    canales_homogeneos = []
     for item in canales:
         titulo_raw = str(item.get("title_raw") or item.get("title") or item.get("name") or "").strip()
-        titulo_homogeneo = homogeneizar_nombre_canal(titulo_raw)
-        logo = obtener_logo_canal(titulo_raw, titulo_homogeneo, mapa_logos)
-
-        if es_unificada:
-            prefijo = str(item.get("lista_num") or "").strip()
-            titulo_final = f"{prefijo} {titulo_homogeneo}".strip() if prefijo else titulo_homogeneo
-        else:
-            # En las listas individuales se respeta exactamente el nombre original
-            titulo_final = titulo_raw
-
-        canales_procesados.append({
+        titulo_limpio = homogeneizar_nombre_canal(titulo_raw)
+        logo = obtener_logo_canal(titulo_raw, titulo_limpio, mapa_logos)
+        canales_homogeneos.append({
             **item,
-            "title": titulo_final,
-            "group": homogeneizar_grupo_lista(
-                {**item, "title": titulo_homogeneo},
-                es_unificada=es_unificada,
-            ),
+            "title": titulo_limpio,
+            "group": homogeneizar_grupo_lista(item, es_unificada=es_unificada),
             "logo": logo,
         })
 
-    canales_ordenados = sorted(canales_procesados, key=prioridad_canal)
+    canales_ordenados = sorted(canales_homogeneos, key=prioridad_canal)
     lineas: list[str] = ["#EXTM3U"]
     vistos_hash: set[str] = set()
 
@@ -645,11 +636,9 @@ def construir_m3u(
             continue
         vistos_hash.add(h)
 
-        # Limpia comillas dobles en tvg-name por seguridad en formato M3U
-        tvg_name_seguro = titulo.replace('"', "'")
         lineas.append(
             f'#EXTINF:-1 tvg-id="{tvg_id}" '
-            f'tvg-name="{tvg_name_seguro}" '
+            f'tvg-name="{titulo}" '
             f'tvg-logo="{logo}" '
             f'group-title="{grupo}",{titulo}'
         )
@@ -790,8 +779,6 @@ def construir_json_1000(ahora: datetime) -> dict:
         "image": IMAGEN_CARPETA,
         "groups": groups,
     }
-
-
 def _resolver_archivo_logos() -> Path:
     for candidato in ("logos.json", "LOGOS.JSON", "Logos.json"):
         ruta = BASE_DIR / candidato
@@ -801,7 +788,6 @@ def _resolver_archivo_logos() -> Path:
 
 
 LOGOS_FILE = _resolver_archivo_logos()
-
 
 def main() -> None:
     ahora = datetime.now()
@@ -834,15 +820,12 @@ def main() -> None:
             lid = cfg["id"]
             nombre = cfg["nombre"]
             codigo = cfg["code"]
-            lista_num = lid[-2:]  # "1001" -> "01", ..., "1012" -> "12"
-
             canales_lista = obtener_canales_codigo(page, codigo)
             print(f"[{lid} {nombre}] -> {len(canales_lista)} canales")
             resumen_listas.append(f"- **{lid} {nombre}** (`{codigo}`): **{len(canales_lista)}** canales")
             if canales_lista:
                 guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo, mapa_logos)
-                for c in canales_lista:
-                    canales_globales.append({**c, "lista_num": lista_num})
+                canales_globales.extend(canales_lista)
 
         browser.close()
 
