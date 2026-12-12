@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones
-acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6
-#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 2" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 2
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 3" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 3
-acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 4" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 4
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 5" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 5
-acestream://42464375d3070ef1cbba2e7b2106bf8c80037076
-#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 6" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 6
-acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb
-#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 7" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 7
-acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a
-#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 8" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 8
-acestream://9732997a3f8e243f8a4b2bb780892909b32f9990
 #EXTINF:-1 tvg-id="" tvg-name="🔹24 horas" tvg-logo="" group-title="LA_TDT",🔹24 horas
 acestream://1f437623c3ecd0cd62225af3046c6458628c6446
 #EXTINF:-1 tvg-id="" tvg-name="🔹Antena 3" tvg-logo="" group-title="LA_TDT",🔹Antena 3
@@ -107,14 +91,30 @@ acestream://571ce113b9d600a145766443d7417eccab2e1846
 acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
 #EXTINF:-1 tvg-id="" tvg-name="🔹Movistar La Liga 4 [ El Cano ]" tvg-logo="" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga 4 [ El Cano ]
 acestream://49958ec0244138d1262acd01fceb18ed20507b5b
-#EXTINF:-1 tvg-id="" tvg-name="🔹Movistar La Liga [ Shickat ]" tvg-logo="" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga [ Shickat ]
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-id="" tvg-name="🔹Movistar La Liga HDR 💯" tvg-logo="" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga HDR 💯
+acestream://7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 tvg-id="" tvg-name="🔹Movistar La Liga HDR [ El Cano ] 📍" tvg-logo="" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga HDR [ El Cano ] 📍
 acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
 #EXTINF:-1 tvg-id="" tvg-name="🔹Movistar La Liga HDR [ Shickat ]" tvg-logo="" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga HDR [ Shickat ]
 acestream://79c9dbec46dfa7de3acea6e5e05118e17dc0f065
-#EXTINF:-1 tvg-id="" tvg-name="🔹Movistar La Liga HDR 💯" tvg-logo="" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga HDR 💯
-acestream://7108ad98920a87cc7dc857748e69a5d725890b98
+#EXTINF:-1 tvg-id="" tvg-name="🔹Movistar La Liga [ Shickat ]" tvg-logo="" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga [ Shickat ]
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones
+acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6
+#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 2" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 2
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 3" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 3
+acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 4" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 4
+acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
+#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 5" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 5
+acestream://42464375d3070ef1cbba2e7b2106bf8c80037076
+#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 6" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 6
+acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb
+#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 7" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 7
+acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a
+#EXTINF:-1 tvg-id="" tvg-name="🔹 Movistar Liga de Campeones 8" tvg-logo="" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹 Movistar Liga de Campeones 8
+acestream://9732997a3f8e243f8a4b2bb780892909b32f9990
 #EXTINF:-1 tvg-id="" tvg-name="🔹Movistar Originales" tvg-logo="" group-title="GENERAL",🔹Movistar Originales
 acestream://0364449064d322a1bc0f97d568452053810ef8bc
 #EXTINF:-1 tvg-id="" tvg-name="🔹Movistar Plus" tvg-logo="" group-title="GENERAL",🔹Movistar Plus
@@ -141,8 +141,6 @@ acestream://6870d548807cbbfa17a7c2eba92f8f35d0e22508
 acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
 #EXTINF:-1 tvg-id="" tvg-name="🔹TDP [ El Cano]" tvg-logo="" group-title="LA_TDT",🔹TDP [ El Cano]
 acestream://285cef3fd38897effbb649df459bc56ef013cb48
-#EXTINF:-1 tvg-id="" tvg-name="♨️ Evento" tvg-logo="" group-title="UTILIDADES_WEB",♨️ Evento
-acestream://4228faa494bcc8c5f6549bce4bdfe6f6d6abeb05
 #EXTINF:-1 tvg-id="" tvg-name="🔹AXN Movies" tvg-logo="" group-title="GENERAL",🔹AXN Movies
 acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c
 #EXTINF:-1 tvg-id="" tvg-name="🔹Calle 13" tvg-logo="" group-title="GENERAL",🔹Calle 13
@@ -181,6 +179,8 @@ acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
 acestream://2ff2d0672c4518b745427d0650d77b803189e763
 #EXTINF:-1 tvg-id="" tvg-name="🔹Esport 3 [ El Cano ]" tvg-logo="" group-title="MÁS_DEPORTE",🔹Esport 3 [ El Cano ]
 acestream://a76e54c2e2e04efb9720f93fb434a07ece1bb71c
+#EXTINF:-1 tvg-id="" tvg-name="♨️ Evento" tvg-logo="" group-title="UTILIDADES_WEB",♨️ Evento
+acestream://4228faa494bcc8c5f6549bce4bdfe6f6d6abeb05
 #EXTINF:-1 tvg-id="" tvg-name="🔹RePlay" tvg-logo="" group-title="MÁS_DEPORTE",🔹RePlay
 acestream://6605130035de561a705c8e68bf3b765922f9637b
 #EXTINF:-1 tvg-id="" tvg-name="🔹SyFy" tvg-logo="" group-title="GENERAL",🔹SyFy
