@@ -9,7 +9,6 @@ from playwright.sync_api import sync_playwright
 BASE_DIR = Path(__file__).resolve().parent
 ARCHIVO_1000 = BASE_DIR / "1000"
 ARCHIVO_UNIFICADA = BASE_DIR / "1000_UNIFICADA"
-CARPETA_ANTIGUAS_INDEX = BASE_DIR / "antiguas" / "1000"
 CARPETA_ANTIGUAS_UNIFICADA = BASE_DIR / "antiguas" / "1000_UNIFICADA"
 CHANGELOG_FILE = BASE_DIR / "CHANGELOG_1000.md"
 GRUPO_POR_DEFECTO = "GENERAL"
@@ -59,6 +58,59 @@ def normalizar_grupo(grupo: str) -> str:
     if not limpio:
         return GRUPO_POR_DEFECTO
     return limpio.upper().replace(" ", "_")
+
+
+def clasificar_grupo_unificado(item: dict) -> str:
+    titulo = str(item.get("title") or item.get("name") or "").upper()
+    grupo_orig = str(item.get("group") or "").upper()
+
+    if any(k in titulo for k in ("HYPERMOTION", "PRIMERA FEDERACIÓN", "PRIMERA FEDERACION", "RFEF")):
+        return "HYPERMOTION"
+    if any(k in titulo for k in ("CAMPEONES", "CHAMPIONS")):
+        return "LIGA_DE_CAMPEONES"
+    if any(k in titulo for k in ("LALIGA", "LA LIGA")):
+        return "LA_LIGA"
+
+    if any(k in titulo for k in ("F1", "FORMULA 1", "FÓRMULA 1", "MOTOGP", "MOTO GP")):
+        return "F1_Y_MOTOR"
+    if "DAZN" in titulo:
+        return "DAZN"
+
+    if any(k in titulo for k in ("BALONCESTO", "NBA", "EUROLIGA", "ACB")):
+        return "BALONCESTO"
+    if "GOLF" in titulo:
+        return "GOLF"
+    if any(k in titulo for k in (
+        "DEPORTES", "VAMOS", "EUROSPORT", "TELEDEPORTE", "TDP",
+        "REAL MADRID TV", "ESPORT3", "BARÇA", "BETIS TV", "SEVILLA FC"
+    )):
+        return "MOVISTAR_DEPORTES"
+
+    if any(k in titulo for k in ("DOCUMENTAL", "CAZA Y PESCA", "NAT GEO", "DISCOVERY", "HISTORIA")):
+        return "DOCUMENTALES"
+    if any(k in titulo for k in (
+        "CINE", "ESTRENOS", "ACCIÓN", "ACCION", "COMEDIA", "DRAMA", "CLÁSICOS", "CLASICOS",
+        "INDIE", "HITS", "THRILLER", "ORIGINALES", "NAVIDAD", "TEMÁTICO", "TEMATICO",
+        "AXN", "CALLE 13", "HBO", "WARNER", "STAR CHANNEL", "SYFY", "COSMO", "AMC"
+    )):
+        return "CINE_Y_SERIES"
+
+    if any(k in titulo for k in (
+        "LA 1", "LA 2", "ANTENA 3", "CUATRO", "TELECINCO", "LA SEXTA", "LASEXTA",
+        "24 HORAS", "24H", "A PUNT", "TV3", "TELEMADRID", "CANAL SUR", "ETB",
+        "MOVISTAR PLUS", "M+ PLUS", "M+ 0", "MOVISTAR 0"
+    )):
+        return "TDT_Y_GENERALISTAS"
+
+    grupos_ignorar = {
+        "GENERAL", "ELCANO", "MAMANDURRIAS", "SHICKAT", "ORDÓÑEZ", "ORDONEZ",
+        "NANOSTREAMS", "EUPHORBIA", "MATTEO", "LUCASTOKYO", "LUCASTOKYO_UNIFICADO",
+        "EUPHORBIA_CHAMPION", "EUPHORBIA_F1", "EUPHORBIA_MOTOGP", "AYUDANOS"
+    }
+    if grupo_orig and grupo_orig not in grupos_ignorar:
+        return grupo_orig
+
+    return "GENERAL"
 
 
 def prioridad_canal(item: dict) -> tuple[int, str]:
@@ -346,7 +398,7 @@ def _parsear_fecha_backup(nombre_archivo: str, prefijo: str) -> datetime | None:
         return None
 
 
-def _construir_subgrupos_antiguas(carpeta: Path, prefijo: str, ruta_web_rel: str, ahora: datetime) -> list[dict]:
+def _construir_items_antiguas(carpeta: Path, prefijo: str, ruta_web_rel: str, ahora: datetime) -> list[dict]:
     if not carpeta.exists():
         return []
 
@@ -365,73 +417,37 @@ def _construir_subgrupos_antiguas(carpeta: Path, prefijo: str, ruta_web_rel: str
 
     entradas.sort(key=lambda x: x[0], reverse=True)
 
-    buckets: dict[str, list[dict]] = {
-        "🕒 Últimas 24 horas": [],
-        "📅 Últimos 7 días": [],
-        "🗓️ Hace 8 a 30 días": [],
-        "📦 Hace más de 30 días": [],
-    }
-
-    for dt, titulo, url_raw in entradas:
-        dias = max(0, (ahora.date() - dt.date()).days)
-        item_w3u = {
+    return [
+        {
             "name": titulo,
             "image": IMAGEN_ANTIGUA,
             "url": url_raw,
             "import": True,
         }
-        if dias == 0:
-            buckets["🕒 Últimas 24 horas"].append(item_w3u)
-        elif dias <= 7:
-            buckets["📅 Últimos 7 días"].append(item_w3u)
-        elif dias <= 30:
-            buckets["🗓️ Hace 8 a 30 días"].append(item_w3u)
-        else:
-            buckets["📦 Hace más de 30 días"].append(item_w3u)
-
-    subgrupos: list[dict] = []
-    for nombre_grupo, lista_items in buckets.items():
-        if lista_items:
-            subgrupos.append({
-                "name": f"{nombre_grupo} ({len(lista_items)})",
-                "image": IMAGEN_ANTIGUA,
-                "groups": lista_items,
-            })
-    return subgrupos
+        for _, titulo, url_raw in entradas
+    ]
 
 
 def construir_json_1000(ahora: datetime) -> dict:
-    subgrupos_antiguas_unificada = _construir_subgrupos_antiguas(
+    items_antiguas_unificada = _construir_items_antiguas(
         CARPETA_ANTIGUAS_UNIFICADA, "1000_UNIFICADA", "antiguas/1000_UNIFICADA", ahora
     )
-    subgrupos_antiguas_index = _construir_subgrupos_antiguas(
-        CARPETA_ANTIGUAS_INDEX, "1000", "antiguas/1000", ahora
-    )
 
-    item_antiguas_unificada: dict = {
-        "name": "Antiguas Unificada Global",
-        "image": IMAGEN_ANTIGUA,
-    }
-    if subgrupos_antiguas_unificada:
-        item_antiguas_unificada["groups"] = subgrupos_antiguas_unificada
-    else:
-        item_antiguas_unificada["url"] = ""
-        item_antiguas_unificada["import"] = True
+    subgrupos_unificada = [
+        {
+            "name": "Lista Unificada Global",
+            "image": IMAGEN_ANTIGUA,
+            "url": f"{RAW_BASE_REPO}/1000_UNIFICADA",
+            "import": True,
+        },
+        *items_antiguas_unificada,
+    ]
 
-    # Lista unificada colocada al principio
     groups = [
         {
             "name": "1000 Unificada Global (11 Listas)",
             "image": IMAGEN_ANTIGUA,
-            "groups": [
-                {
-                    "name": "Lista Unificada Global",
-                    "image": IMAGEN_ANTIGUA,
-                    "url": f"{RAW_BASE_REPO}/1000_UNIFICADA",
-                    "import": True,
-                },
-                item_antiguas_unificada,
-            ],
+            "groups": subgrupos_unificada,
         }
     ]
 
@@ -447,21 +463,8 @@ def construir_json_1000(ahora: datetime) -> dict:
                     "image": IMAGEN_ANTIGUA,
                     "url": f"{RAW_BASE_REPO}/{lid}",
                     "import": True,
-                },
-                {
-                    "name": f"Antiguas {lid}",
-                    "image": IMAGEN_ANTIGUA,
-                    "url": "",
-                    "import": True,
-                },
+                }
             ],
-        })
-
-    if subgrupos_antiguas_index:
-        groups.append({
-            "name": "Antiguas 1000",
-            "image": IMAGEN_ANTIGUA,
-            "groups": subgrupos_antiguas_index,
         })
 
     return {
@@ -515,8 +518,11 @@ def main() -> None:
     ahora = datetime.now()
     marca_tiempo = ahora.strftime("%Y-%m-%d_%H-%M")
 
-    # 1) Guardar lista unificada global deduplicada (1000_UNIFICADA)
-    lineas_unificadas = construir_m3u(canales_globales)
+    canales_para_unificada = [
+        {**canal, "group": clasificar_grupo_unificado(canal)}
+        for canal in canales_globales
+    ]
+    lineas_unificadas = construir_m3u(canales_para_unificada)
     contenido_unificado = "\n".join(lineas_unificadas) + "\n"
     total_unificados = (len(lineas_unificadas) - 1) // 2
 
@@ -528,15 +534,8 @@ def main() -> None:
     else:
         ARCHIVO_UNIFICADA.write_text(contenido_unificado, encoding="utf-8")
 
-    # 2) Guardar índice 1000 con la unificada al principio
     nuevo_json = json.dumps(construir_json_1000(ahora), indent=2, ensure_ascii=False) + "\n"
-    if ARCHIVO_1000.exists():
-        anterior_json = ARCHIVO_1000.read_text(encoding="utf-8", errors="replace")
-        if anterior_json != nuevo_json:
-            archivar_archivo_anterior(ARCHIVO_1000, CARPETA_ANTIGUAS_INDEX, "1000", marca_tiempo)
-            ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
-    else:
-        ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
+    ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
 
     fecha_legible = ahora.strftime("%Y-%m-%d %H:%M:%S")
     entrada_log = [
