@@ -1,0 +1,56 @@
+name: Actualizar-1000
+
+on:
+  schedule:
+    - cron: "30 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: actualizar-lista-1000-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-1000:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias de navegador
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright beautifulsoup4
+          python -m playwright install --with-deps chromium
+
+      - name: Generar listas globales y actualizar index 1000
+        run: python generar_1000_global.py
+
+      - name: Subir cambios a GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git pull --rebase --autostash origin main || {
+            git checkout --theirs -- 1000 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
+            git add -f 1000 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
+            git rebase --continue || git rebase --abort
+          }
+
+          git add -f 1000 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
+
+          git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo "Sin cambios en el index 1000 ni en sus listas."
+            exit 0
+          fi
+
+          git commit -m "Actualizar listas globales e index 1000"
+          git push
