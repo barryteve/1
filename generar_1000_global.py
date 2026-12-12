@@ -64,6 +64,12 @@ def clasificar_grupo_unificado(item: dict) -> str:
     titulo = str(item.get("title") or item.get("name") or "").upper()
     grupo_orig = str(item.get("group") or "").upper()
 
+    # Baloncesto (incluyendo DAZN / NBA / Euroliga / ACB tanto en título como en grupo)
+    if any(k in titulo for k in ("BALONCESTO", "NBA", "EUROLIGA", "ACB")) or (
+        any(k in grupo_orig for k in ("BALONCESTO", "NBA", "EUROLIGA", "ACB"))
+    ):
+        return "BALONCESTO"
+
     if any(k in titulo for k in ("HYPERMOTION", "PRIMERA FEDERACIÓN", "PRIMERA FEDERACION", "RFEF")):
         return "HYPERMOTION"
     if any(k in titulo for k in ("CAMPEONES", "CHAMPIONS")):
@@ -76,14 +82,14 @@ def clasificar_grupo_unificado(item: dict) -> str:
     if "DAZN" in titulo:
         return "DAZN"
 
-    if any(k in titulo for k in ("BALONCESTO", "NBA", "EUROLIGA", "ACB")):
-        return "BALONCESTO"
     if "GOLF" in titulo:
         return "GOLF"
     if any(k in titulo for k in (
         "DEPORTES", "VAMOS", "EUROSPORT", "TELEDEPORTE", "TDP",
         "REAL MADRID TV", "ESPORT3", "BARÇA", "BETIS TV", "SEVILLA FC"
     )):
+        if "DAZN" in grupo_orig and ("BALONCESTO" in grupo_orig or "NBA" in grupo_orig or "ACB" in grupo_orig):
+            return "BALONCESTO"
         return "MOVISTAR_DEPORTES"
 
     if any(k in titulo for k in ("DOCUMENTAL", "CAZA Y PESCA", "NAT GEO", "DISCOVERY", "HISTORIA")):
@@ -113,10 +119,17 @@ def clasificar_grupo_unificado(item: dict) -> str:
     return "GENERAL"
 
 
-def prioridad_canal(item: dict) -> tuple[int, str]:
+def _normalizar_nombre_orden(titulo: str) -> str:
+    limpio = re.sub(r"[^\w\s+]", " ", str(titulo or ""), flags=re.UNICODE)
+    limpio = re.sub(r"\s+", " ", limpio).strip().lower()
+    return limpio
+
+
+def prioridad_canal(item: dict) -> tuple[int, str, str]:
     titulo = str(item.get("title") or item.get("name") or "").strip()
     grupo = str(item.get("group") or item.get("group-title") or item.get("group_title") or "").strip()
     texto_busqueda = f"{titulo} {grupo}".upper()
+    nombre_ord = _normalizar_nombre_orden(titulo)
 
     codigos = re.findall(r"\[([A-Z]{2,3})\]", texto_busqueda)
     if "ES" in codigos or "ESP" in codigos or any(
@@ -125,12 +138,12 @@ def prioridad_canal(item: dict) -> tuple[int, str]:
             "HYPERMOTION", "M+ ", "TDT", "RFEF", "TELEDEPORTE", "REAL MADRID TV", "ESPORT3"
         )
     ):
-        return (0, titulo.lower())
+        return (0, nombre_ord, titulo.lower())
     if any(c in PAISES_EUROPA for c in codigos):
-        return (1, titulo.lower())
+        return (1, nombre_ord, titulo.lower())
     if "RU" in codigos or "RUS" in codigos or re.search(r"[\u0400-\u04FF]", titulo):
-        return (3, titulo.lower())
-    return (2, titulo.lower())
+        return (3, nombre_ord, titulo.lower())
+    return (2, nombre_ord, titulo.lower())
 
 
 def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -> list[dict]:
