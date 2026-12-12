@@ -224,9 +224,15 @@
       "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
       "groups": [
         {
-          "name": "🕒 Últimas 24 horas (3)",
+          "name": "🕒 Últimas 24 horas (4)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "1000 · 2026-12-12 17:23 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/1000/1000_2026-12-12_17-23",
+              "import": true
+            },
             {
               "name": "1000 · 2026-12-12 17:21 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
