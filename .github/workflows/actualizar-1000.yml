@@ -26,12 +26,13 @@ jobs:
 
       - name: Instalar dependencias de navegador
         run: |
+          sudo apt-get update && sudo apt-get install -y xvfb
           python -m pip install --upgrade pip
-          pip install playwright beautifulsoup4
-          python -m playwright install --with-deps chromium
+          pip install patchright beautifulsoup4
+          python -m patchright install chromium
 
       - name: Generar listas globales, unificada e index 1000
-        run: python generar_1000_global.py
+        run: xvfb-run --auto-servernum --server-args="-screen 0 1920x1080x24" python generar_1000_global.py
 
       - name: Subir cambios a GitHub
         run: |
