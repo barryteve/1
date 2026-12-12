@@ -1,14 +1,12 @@
 from pathlib import Path
 from datetime import datetime
-import urllib.request
 import urllib.parse
-import http.cookiejar
-import ssl
 import json
 import re
-from html.parser import HTMLParser
+from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright
 
-URL_ORIGEN = "https://andrenalina.wasmer.app/"
+URL_ORIGEN = "https://mylinkpaste.pages.gay/?code=681fc74c1833d17ffd9a9c59"
 CLAVE_BANNER = "Acepto y entiendo los términos."
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -22,22 +20,38 @@ GRUPO_POR_DEFECTO = "LA_LIGA"
 IMAGEN_ANTIGUA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
 RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
 
-CABECERAS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/131.0.0.0 Safari/537.36"
-    ),
-    "Accept": "text/html,application/xhtml+xml,application/xml,application/json,*/*",
-    "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
-}
-
 PAISES_EUROPA = {
     "AL", "AD", "AT", "BE", "BA", "BG", "HR", "CY", "CZ", "DK", "EE", "FI",
     "FR", "DE", "GR", "HU", "IS", "IE", "IT", "XK", "LV", "LI", "LT", "LU",
     "MT", "MD", "MC", "ME", "NL", "MK", "NO", "PL", "PT", "RO", "SM", "RS",
     "SK", "SI", "SE", "CH", "UA", "GB", "UK", "VA",
 }
+
+
+def obtener_codigo_url(url: str) -> str:
+    parsed = urllib.parse.urlparse(url)
+    qs = urllib.parse.parse_qs(parsed.query)
+    return (qs.get("code", [""])[0] or "").strip()
+
+
+def limpiar_hash(valor: str) -> str:
+    s = str(valor or "").strip()
+    if s.lower().startswith("acestream://"):
+        s = s[len("acestream://"):].strip()
+    m = re.search(r"\b([a-fA-F0-9]{40})\b", s)
+    return m.group(1).lower() if m else ""
+
+
+def limpiar_titulo(titulo: str) -> str:
+    t = re.sub(r"\s*\*+\s*$", "", str(titulo or "").strip())
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def normalizar_grupo(grupo: str) -> str:
+    g = re.sub(r"\s+", " ", str(grupo or "").strip())
+    if not g:
+        return GRUPO_POR_DEFECTO
+    return g.upper().replace(" ", "_")
 
 
 def prioridad_canal(item: dict) -> tuple[int, str]:
@@ -47,7 +61,10 @@ def prioridad_canal(item: dict) -> tuple[int, str]:
 
     codigos = re.findall(r"\[([A-Z]{2,3})\]", texto_busqueda)
     if "ES" in codigos or "ESP" in codigos or any(
-        k in texto_busqueda for k in ("ESPAÑA", "SPAIN", "MOVISTAR", "DAZN LALIGA", "LALIGA TV", "M+ ")
+        k in texto_busqueda for k in (
+            "ESPAÑA", "SPAIN", "MOVISTAR", "DAZN LALIGA", "LALIGA",
+            "HYPERMOTION", "M+ ", "TDT", "RFEF", "TELEDEPORTE", "REAL MADRID TV", "ESPORT3"
+        )
     ):
         return (0, titulo.lower())
     if any(c in PAISES_EUROPA for c in codigos):
@@ -57,291 +74,188 @@ def prioridad_canal(item: dict) -> tuple[int, str]:
     return (2, titulo.lower())
 
 
-class _FormParser(HTMLParser):
-    def __init__(self) -> None:
-        super().__init__()
-        self.forms: list[dict] = []
-        self._actual: dict | None = None
-
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        d = {k.lower(): (v or "") for k, v in attrs}
-        if tag.lower() == "form":
-            self._actual = {
-                "action": d.get("action", ""),
-                "method": (d.get("method") or "POST").upper(),
-                "inputs": {},
-            }
-        elif self._actual is not None and tag.lower() in ("input", "textarea", "select"):
-            nombre = d.get("name") or d.get("id")
-            if nombre:
-                self._actual["inputs"][nombre] = d.get("value", "")
-
-    def handle_endtag(self, tag: str) -> None:
-        if tag.lower() == "form" and self._actual is not None:
-            self.forms.append(self._actual)
-            self._actual = None
-
-
-def crear_opener() -> urllib.request.OpenerDirector:
-    ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
-    cj = http.cookiejar.CookieJar()
-    return urllib.request.build_opener(
-        urllib.request.HTTPSHandler(context=ctx),
-        urllib.request.HTTPCookieProcessor(cj),
-    )
-
-
-def extraer_desde_json_obj(data) -> list[dict]:
-    if isinstance(data, list):
-        return [x for x in data if isinstance(x, dict) and (x.get("hash") or x.get("url") or x.get("id"))]
-    if isinstance(data, dict):
-        if "groups" in data and isinstance(data["groups"], list):
-            salida: list[dict] = []
-            def recorrer_w3u(nodo: dict, grupo_padre: str = GRUPO_POR_DEFECTO) -> None:
-                nombre_g = str(nodo.get("name") or grupo_padre).strip()
-                for st in nodo.get("stations", []) or []:
-                    if isinstance(st, dict) and st.get("url"):
-                        salida.append({
-                            "title": st.get("name") or "",
-                            "hash": st.get("url") or "",
-                            "group": nombre_g,
-                            "logo": st.get("image") or "",
-                        })
-                for sub in nodo.get("groups", []) or []:
-                    if isinstance(sub, dict):
-                        recorrer_w3u(sub, nombre_g)
-            recorrer_w3u(data)
-            if salida:
-                return salida
-
-        for val in data.values():
-            if isinstance(val, list):
-                candidatos = [x for x in val if isinstance(x, dict) and (x.get("hash") or x.get("url") or x.get("id"))]
-                if candidatos:
-                    return candidatos
-
-        salida_dict = []
-        for k, v in data.items():
-            if isinstance(v, dict):
-                v.setdefault("hash", k)
-                salida_dict.append(v)
-        if salida_dict:
-            return salida_dict
-    return []
-
-
-def extraer_desde_html(html: str) -> list[dict]:
-    for m in re.finditer(r"(?:const|let|var)\s+\w+\s*=\s*(\[\s*\{.*?\}\s*\])\s*;", html, re.DOTALL):
-        try:
-            raw_lista = json.loads(m.group(1))
-            canales: list[dict] = []
-            for item in raw_lista:
-                if isinstance(item, dict) and (item.get("url") or item.get("hash") or item.get("acestream")):
-                    canales.append({
-                        "title": item.get("name") or item.get("title") or item.get("canal") or "",
-                        "hash": item.get("url") or item.get("hash") or item.get("acestream") or "",
-                        "group": item.get("group") or item.get("categoria") or "",
-                        "logo": item.get("logo") or item.get("image") or "",
-                        "tvg_id": item.get("tvg_id") or "",
-                    })
-            if canales:
-                return canales
-        except Exception:
-            continue
-
-    pares = re.findall(r'href=["\']acestream://([a-fA-F0-9]{40})["\'][^>]*>([^<]+)<', html, re.IGNORECASE)
-    if pares:
-        vistos = set()
-        canales_a: list[dict] = []
-        for h, nombre in pares:
-            h_low = h.lower()
-            if h_low in vistos:
-                continue
-            vistos.add(h_low)
-            canales_a.append({"title": nombre.strip() or h_low, "hash": h_low, "group": GRUPO_POR_DEFECTO})
-        return canales_a
-
-    hashes = re.findall(r"acestream://([a-fA-F0-9]{40})", html)
-    if hashes:
-        vistos = set()
-        canales_raw: list[dict] = []
-        for idx, h in enumerate(hashes, start=1):
-            h_low = h.lower()
-            if h_low in vistos:
-                continue
-            vistos.add(h_low)
-            canales_raw.append({"title": f"Canal {idx}", "hash": h_low, "group": GRUPO_POR_DEFECTO})
-        return canales_raw
-
-    return []
-
-
-def parsear_m3u_texto(texto: str) -> list[dict]:
+def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -> list[dict]:
     canales: list[dict] = []
-    lineas = [l.strip() for l in texto.splitlines() if l.strip()]
-    titulo_actual = ""
-    grupo_actual = GRUPO_POR_DEFECTO
-    logo_actual = ""
-    tvg_id_actual = ""
-
-    for linea in lineas:
-        if linea.startswith("#EXTINF:"):
-            m_grupo = re.search(r'group-title="([^"]*)"', linea)
-            m_logo = re.search(r'tvg-logo="([^"]*)"', linea)
-            m_id = re.search(r'tvg-id="([^"]*)"', linea)
-            grupo_actual = m_grupo.group(1).strip() if m_grupo and m_grupo.group(1).strip() else GRUPO_POR_DEFECTO
-            logo_actual = m_logo.group(1).strip() if m_logo else ""
-            tvg_id_actual = m_id.group(1).strip() if m_id else ""
-            titulo_actual = linea.split(",", 1)[1].strip() if "," in linea else "Canal"
-        elif linea.startswith("acestream://"):
-            h = linea.replace("acestream://", "", 1).strip()
-            if h:
-                canales.append({
-                    "title": titulo_actual or h,
-                    "hash": h,
-                    "group": grupo_actual,
-                    "logo": logo_actual,
-                    "tvg_id": tvg_id_actual,
-                })
-            titulo_actual = ""
+    if isinstance(obj, list):
+        for elem in obj:
+            if isinstance(elem, dict):
+                nombre_cat = str(
+                    elem.get("category") or elem.get("categoria") or elem.get("group") or grupo_actual
+                ).strip()
+                if isinstance(elem.get("channels"), list):
+                    canales.extend(_extraer_desde_estructura_json(elem["channels"], nombre_cat))
+                elif isinstance(elem.get("items"), list):
+                    canales.extend(_extraer_desde_estructura_json(elem["items"], nombre_cat))
+                else:
+                    h = limpiar_hash(
+                        elem.get("url") or elem.get("hash") or elem.get("acestream") or elem.get("link") or ""
+                    )
+                    if h:
+                        titulo = limpiar_titulo(
+                            elem.get("name") or elem.get("title") or elem.get("canal") or h
+                        ) or h
+                        canales.append({
+                            "title": titulo,
+                            "hash": h,
+                            "group": normalizar_grupo(nombre_cat),
+                            "logo": str(elem.get("logo") or elem.get("image") or ""),
+                            "tvg_id": str(elem.get("tvg_id") or ""),
+                        })
+    elif isinstance(obj, dict):
+        for clave, valor in obj.items():
+            if isinstance(valor, list):
+                cat_hint = (
+                    clave
+                    if clave.lower() not in ("data", "result", "results", "paste", "versions", "items", "channels", "groups")
+                    else grupo_actual
+                )
+                canales.extend(_extraer_desde_estructura_json(valor, cat_hint))
+            elif isinstance(valor, dict):
+                canales.extend(_extraer_desde_estructura_json(valor, grupo_actual))
     return canales
 
 
-def _respuesta_tiene_canales(texto: str) -> bool:
-    return (
-        "const links" in texto
-        or "#EXTM3U" in texto
-        or "#EXTINF:" in texto
-        or "acestream://" in texto
-    )
+def obtener_datos_pagina(url: str) -> tuple[str, str, list[dict]]:
+    codigo = obtener_codigo_url(url)
+    canales_red: list[dict] = []
 
+    with sync_playwright() as p:
+        browser = p.chromium.launch(
+            headless=True,
+            args=[
+                "--no-sandbox",
+                "--disable-dev-shm-usage",
+                "--disable-blink-features=AutomationControlled",
+            ],
+        )
+        context = browser.new_context(
+            user_agent=(
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/131.0.0.0 Safari/537.36"
+            ),
+            locale="es-ES",
+        )
+        context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+        page = context.new_page()
 
-def intentar_saltar_banner(opener: urllib.request.OpenerDirector, url_base: str, html: str) -> str:
-    if _respuesta_tiene_canales(html):
-        return html
-
-    parser = _FormParser()
-    parser.feed(html)
-
-    for form in parser.forms:
-        action = urllib.parse.urljoin(url_base, form["action"] or url_base)
-        payload: dict[str, str] = dict(form["inputs"])
-        if payload:
-            for clave in list(payload.keys()):
-                payload[clave] = CLAVE_BANNER
-        else:
-            payload = {
-                "pass": CLAVE_BANNER,
-                "password": CLAVE_BANNER,
-                "clave": CLAVE_BANNER,
-                "codigo": CLAVE_BANNER,
-                "answer": CLAVE_BANNER,
-                "banner": CLAVE_BANNER,
-                "text": CLAVE_BANNER,
-                "input": CLAVE_BANNER,
-            }
-
-        datos = urllib.parse.urlencode(payload).encode("utf-8")
-        headers = dict(CABECERAS, Referer=url_base, Origin=url_base)
-        try:
-            if form["method"] == "GET":
-                sep = "&" if "?" in action else "?"
-                req = urllib.request.Request(f"{action}{sep}{urllib.parse.urlencode(payload)}", headers=headers)
-            else:
-                req = urllib.request.Request(action, data=datos, headers=headers)
-            with opener.open(req, timeout=30) as resp:
-                respuesta = resp.read().decode("utf-8", errors="replace")
-                if _respuesta_tiene_canales(respuesta):
-                    return respuesta
-        except Exception:
-            continue
-
-    campos = (
-        "pass", "password", "clave", "codigo", "answer", "text", "frase",
-        "banner", "terms", "terminos", "consent", "accept", "input",
-    )
-    for campo in campos:
-        for metodo in ("POST", "GET"):
+        def al_recibir_respuesta(resp):
             try:
-                headers = dict(CABECERAS, Referer=url_base, Origin=url_base)
-                if metodo == "GET":
-                    sep = "&" if "?" in url_base else "?"
-                    q = urllib.parse.urlencode({campo: CLAVE_BANNER})
-                    req = urllib.request.Request(f"{url_base}{sep}{q}", headers=headers)
-                else:
-                    datos = urllib.parse.urlencode({campo: CLAVE_BANNER}).encode("utf-8")
-                    req = urllib.request.Request(url_base, data=datos, headers=headers)
-                with opener.open(req, timeout=30) as resp:
-                    respuesta = resp.read().decode("utf-8", errors="replace")
-                    if _respuesta_tiene_canales(respuesta):
-                        return respuesta
+                ct = (resp.headers.get("content-type") or "").lower()
+                if "json" in ct or "text" in ct:
+                    cuerpo = resp.text()
+                    if "acestream://" in cuerpo or re.search(r"\b[a-fA-F0-9]{40}\b", cuerpo):
+                        parsed = json.loads(cuerpo)
+                        extraidos = _extraer_desde_estructura_json(parsed)
+                        if extraidos:
+                            canales_red.clear()
+                            canales_red.extend(extraidos)
             except Exception:
+                pass
+
+        page.on("response", al_recibir_respuesta)
+        page.goto(url, wait_until="domcontentloaded", timeout=45000)
+
+        try:
+            page.wait_for_load_state("networkidle", timeout=20000)
+        except Exception:
+            pass
+
+        try:
+            cuerpo_actual = page.locator("body").inner_text(timeout=3000)
+        except Exception:
+            cuerpo_actual = ""
+
+        if codigo and (page.locator(".channel-item").count() == 0 or "Código no encontrado" in cuerpo_actual):
+            try:
+                inp = page.locator("input[type='text']").first
+                if inp.is_visible(timeout=2000):
+                    inp.fill(codigo)
+                    btn = page.locator("button:has-text('Ver Contenido'), button[type='submit'], button").first
+                    if btn.is_visible(timeout=2000):
+                        btn.click()
+                        page.wait_for_timeout(2000)
+            except Exception:
+                pass
+
+        for _ in range(10):
+            if page.locator(".channel-item").count() > 0 or canales_red:
+                break
+            page.wait_for_timeout(1000)
+
+        html = page.content()
+        try:
+            texto_visible = page.locator("body").inner_text(timeout=5000)
+        except Exception:
+            texto_visible = ""
+        browser.close()
+        return html, texto_visible, canales_red
+
+
+def extraer_canales_dom(html: str) -> list[dict]:
+    soup = BeautifulSoup(html, "html.parser")
+    canales: list[dict] = []
+    vistos: set[str] = set()
+
+    for grupo_div in soup.select(".category-group"):
+        titulo_cat_el = grupo_div.select_one(".category-title")
+        nombre_cat = ""
+        if titulo_cat_el:
+            nombre_cat = (titulo_cat_el.get("title") or titulo_cat_el.get_text(" ", strip=True) or "").strip()
+        grupo_norm = normalizar_grupo(nombre_cat)
+
+        for item_el in grupo_div.select(".channel-item"):
+            clases = item_el.get("class") or []
+            if "web" in clases and "acestream" not in clases:
                 continue
 
-    return html
+            raw_url = (
+                item_el.get("data-url")
+                or item_el.get("data-acestream")
+                or item_el.get("href")
+                or ""
+            )
+            h = limpiar_hash(raw_url)
+            if not h or h in vistos:
+                continue
 
+            raw_titulo = (
+                item_el.get("data-name")
+                or item_el.get("title")
+                or item_el.get_text(" ", strip=True)
+                or h
+            )
+            titulo = limpiar_titulo(raw_titulo) or h
 
-def buscar_endpoints_en_html(opener: urllib.request.OpenerDirector, url_base: str, html: str) -> list[dict]:
-    rutas = set(re.findall(r'["\']([^"\']+\.(?:json|m3u8?|w3u|txt)(?:\?[^"\']*)?)["\']', html, re.IGNORECASE))
-    rutas.update(re.findall(r'fetch\(\s*["\']([^"\']+)["\']', html, re.IGNORECASE))
-    rutas.update(["hashes.json", "lista.m3u", "canales.json", "channels.json", "playlist.m3u", "acestream.m3u"])
+            vistos.add(h)
+            canales.append({
+                "title": titulo,
+                "hash": h,
+                "group": grupo_norm,
+                "logo": "",
+                "tvg_id": "",
+            })
 
-    for ruta in rutas:
-        if ruta.startswith(("http://", "https://")) and "wasmer.app" not in ruta and "ipfs" not in ruta:
+    for item_el in soup.select(".channel-item"):
+        clases = item_el.get("class") or []
+        if "web" in clases and "acestream" not in clases:
             continue
-        url_candidata = urllib.parse.urljoin(url_base, ruta)
-        try:
-            req = urllib.request.Request(url_candidata, headers=dict(CABECERAS, Referer=url_base))
-            with opener.open(req, timeout=15) as resp:
-                cuerpo = resp.read().decode("utf-8", errors="replace").lstrip()
-            if cuerpo.startswith("#EXTM3U") or "#EXTINF:" in cuerpo:
-                c = parsear_m3u_texto(cuerpo)
-                if c:
-                    print(f"Canales encontrados en sub-ruta M3U: {url_candidata}")
-                    return c
-            if cuerpo.startswith("{") or cuerpo.startswith("["):
-                c = extraer_desde_json_obj(json.loads(cuerpo))
-                if c:
-                    print(f"Canales encontrados en sub-ruta JSON: {url_candidata}")
-                    return c
-        except Exception:
+        raw_url = item_el.get("data-url") or item_el.get("href") or ""
+        h = limpiar_hash(raw_url)
+        if not h or h in vistos:
             continue
-    return []
+        raw_titulo = item_el.get("data-name") or item_el.get("title") or h
+        titulo = limpiar_titulo(raw_titulo) or h
+        vistos.add(h)
+        canales.append({
+            "title": titulo,
+            "hash": h,
+            "group": GRUPO_POR_DEFECTO,
+            "logo": "",
+            "tvg_id": "",
+        })
 
-
-def extraer_canales(opener: urllib.request.OpenerDirector, url: str, contenido: str) -> list[dict]:
-    limpio = contenido.lstrip()
-
-    if limpio.startswith("#EXTM3U") or "#EXTINF:" in limpio:
-        canales_m3u = parsear_m3u_texto(limpio)
-        if canales_m3u:
-            return canales_m3u
-
-    if limpio.startswith("{") or limpio.startswith("["):
-        canales_json = extraer_desde_json_obj(json.loads(limpio))
-        if canales_json:
-            return canales_json
-
-    html_final = intentar_saltar_banner(opener, url, contenido)
-    if "#EXTM3U" in html_final or "#EXTINF:" in html_final:
-        canales_m3u = parsear_m3u_texto(html_final)
-        if canales_m3u:
-            return canales_m3u
-
-    canales_html = extraer_desde_html(html_final)
-    if canales_html:
-        return canales_html
-
-    canales_sub = buscar_endpoints_en_html(opener, url, html_final)
-    if canales_sub:
-        return canales_sub
-
-    print("=== DIAGNÓSTICO HTML RECIBIDO (primeros 2000 caracteres) ===")
-    print(html_final[:2000])
-    print("===========================================================")
-    raise ValueError("No se encontraron canales válidos en el origen.")
+    return canales
 
 
 def construir_m3u(canales: list[dict]) -> list[str]:
@@ -351,13 +265,9 @@ def construir_m3u(canales: list[dict]) -> list[str]:
         titulo = str(item.get("title") or item.get("name") or "").strip()
         tvg_id = str(item.get("tvg_id") or "").strip()
         logo = str(item.get("logo") or "").strip()
-        grupo = str(
-            item.get("group") or item.get("group-title") or item.get("group_title") or ""
-        ).strip() or GRUPO_POR_DEFECTO
-
-        raw_hash = str(item.get("hash") or item.get("url") or "").strip()
-        hash_limpio = raw_hash.replace("acestream://", "").strip()
-        if not hash_limpio:
+        grupo = str(item.get("group") or GRUPO_POR_DEFECTO).strip() or GRUPO_POR_DEFECTO
+        h = limpiar_hash(item.get("hash") or item.get("url") or "")
+        if not h:
             continue
 
         lineas.append(
@@ -366,7 +276,7 @@ def construir_m3u(canales: list[dict]) -> list[str]:
             f'tvg-logo="{logo}" '
             f'group-title="{grupo}",{titulo}'
         )
-        lineas.append(f"acestream://{hash_limpio}")
+        lineas.append(f"acestream://{h}")
     return lineas
 
 
@@ -377,7 +287,7 @@ def parsear_canales_m3u(texto: str) -> dict[str, tuple[str, str]]:
         if linea.startswith("#EXTINF:") and i + 1 < len(lineas):
             url = lineas[i + 1]
             if url.startswith("acestream://"):
-                h = url.replace("acestream://", "", 1).strip()
+                h = limpiar_hash(url)
                 titulo = linea.split(",", 1)[1].strip() if "," in linea else h
                 canales[h] = (titulo, linea)
     return canales
@@ -545,12 +455,16 @@ def actualizar_000_json() -> None:
 
 
 def main() -> None:
-    opener = crear_opener()
-    req = urllib.request.Request(URL_ORIGEN, headers=CABECERAS)
-    with opener.open(req, timeout=30) as resp:
-        texto = resp.read().decode("utf-8", errors="replace")
+    html, texto_visible, canales_red = obtener_datos_pagina(URL_ORIGEN)
+    canales = extraer_canales_dom(html) or canales_red
+    if not canales:
+        print("=== DIAGNÓSTICO DOM RENDERIZADO ===")
+        print(f"Longitud HTML: {len(html)}")
+        print("Texto visible (primeros 1000 chars):")
+        print(texto_visible[:1000])
+        print("==================================")
+        raise ValueError("No se encontraron canales válidos en el DOM renderizado.")
 
-    canales = extraer_canales(opener, URL_ORIGEN, texto)
     print(f"OK ({len(canales)} canales) desde: {URL_ORIGEN}")
 
     lineas = construir_m3u(canales)
