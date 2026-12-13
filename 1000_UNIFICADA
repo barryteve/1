@@ -16,9 +16,9 @@ acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 #EXTINF:-1 tvg-id="" tvg-name="06 DAZN LaLiga" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",06 DAZN LaLiga
 acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
 #EXTINF:-1 tvg-id="" tvg-name="01 DAZN LaLiga 1080p" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",01 DAZN LaLiga 1080p
-acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
-#EXTINF:-1 tvg-id="" tvg-name="01 DAZN LaLiga 1080p" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",01 DAZN LaLiga 1080p
 acestream://6164f5fed6b14e5a6509f259d72dee7570090021
+#EXTINF:-1 tvg-id="" tvg-name="01 DAZN LaLiga 1080p" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",01 DAZN LaLiga 1080p
+acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
 #EXTINF:-1 tvg-id="" tvg-name="08 DAZN LaLiga 1080p" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",08 DAZN LaLiga 1080p
 acestream://3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa
 #EXTINF:-1 tvg-id="" tvg-name="03 DAZN LaLiga 2" tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA_LIGA",03 DAZN LaLiga 2
@@ -356,9 +356,9 @@ acestream://60484aaafddbf861a37db13ea37a220e32d9dded
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://3f52451253294e42588a410d70b513faad1feb2d
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
-acestream://7ffd4497735b70a2bfe66b9ea383b24c57d8e165
-#EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://fabc9eb481d7a02acceb967b8242d2158aec153f
+#EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
+acestream://7ffd4497735b70a2bfe66b9ea383b24c57d8e165
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://9df1a3bf49f2f4dd2d25a1e3628d438a5fadbca7
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
@@ -366,19 +366,19 @@ acestream://6a6160ff35cd140e7cb56eca5e7a806b4f9e4351
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://67723a23285909ddac305872c43590ec208c2765
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
-acestream://49d827e41bc40d946b7cec2a4325f9bb6dee7fbb
-#EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://d708a83bda096c0a0fa24b00f9912d41dbb6fe9f
-#EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
-acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e
+#EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
+acestream://49d827e41bc40d946b7cec2a4325f9bb6dee7fbb
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd
+#EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
+acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://e4dba39302cc1deed27678e94e0eaf36978a08ce
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
-acestream://7461a2312849421e9a34e87a54a311830e6813d5
-#EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://60009be8fc98e40110c646ae912e5ccaca873686
+#EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
+acestream://7461a2312849421e9a34e87a54a311830e6813d5
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/CLNbrz5x/Liga-de-Campeones-6-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
 acestream://5f8758ed866124bb83252c42b0d450659fbbb3e5
 #EXTINF:-1 tvg-id="" tvg-name="01 M+ Liga de Campeones None 1080p" tvg-logo="https://i.postimg.cc/CLNbrz5x/Liga-de-Campeones-6-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",01 M+ Liga de Campeones None 1080p
@@ -646,9 +646,9 @@ acestream://27fdc342ae5fae5012eaf9502415107d94eb1f11
 #EXTINF:-1 tvg-id="" tvg-name="01 DAZN MotoGP None 1080p" tvg-logo="" group-title="F1_Y_MOTOR",01 DAZN MotoGP None 1080p
 acestream://5a9a366c7f597f4ca9da0202a76620e1b037e225
 #EXTINF:-1 tvg-id="" tvg-name="01 DAZN MotoGP None 1080p" tvg-logo="" group-title="F1_Y_MOTOR",01 DAZN MotoGP None 1080p
-acestream://3f09d19bc336875c69cc1887afca91b9d64aec1b
-#EXTINF:-1 tvg-id="" tvg-name="01 DAZN MotoGP None 1080p" tvg-logo="" group-title="F1_Y_MOTOR",01 DAZN MotoGP None 1080p
 acestream://cfb79a738e5a98ac64ab29a2a8ac6798dac8242e
+#EXTINF:-1 tvg-id="" tvg-name="01 DAZN MotoGP None 1080p" tvg-logo="" group-title="F1_Y_MOTOR",01 DAZN MotoGP None 1080p
+acestream://3f09d19bc336875c69cc1887afca91b9d64aec1b
 #EXTINF:-1 tvg-id="" tvg-name="01 DAZN MotoGP None 1080p" tvg-logo="" group-title="F1_Y_MOTOR",01 DAZN MotoGP None 1080p
 acestream://a03585df80be3c4618a55ba17a6144bf8e6d2496
 #EXTINF:-1 tvg-id="" tvg-name="01 DAZN MotoGP None 720p" tvg-logo="" group-title="F1_Y_MOTOR",01 DAZN MotoGP None 720p
@@ -704,9 +704,9 @@ acestream://b09e23be942d6cdd0311bd3ecd023a595c6de095
 #EXTINF:-1 tvg-id="" tvg-name="01 À Punt 1080p" tvg-logo="" group-title="SUBLINKS",01 À Punt 1080p
 acestream://a6952983b263e00783f302614e899aab8c70a84d
 #EXTINF:-1 tvg-id="" tvg-name="01 À Punt 1080p" tvg-logo="" group-title="SUBLINKS",01 À Punt 1080p
-acestream://05d2c4cf442a49187a35b7db1a66ca747c297a2d
-#EXTINF:-1 tvg-id="" tvg-name="01 À Punt 1080p" tvg-logo="" group-title="SUBLINKS",01 À Punt 1080p
 acestream://a09037d4f4246d5750e379c802aa59d80c00b255
+#EXTINF:-1 tvg-id="" tvg-name="01 À Punt 1080p" tvg-logo="" group-title="SUBLINKS",01 À Punt 1080p
+acestream://05d2c4cf442a49187a35b7db1a66ca747c297a2d
 #EXTINF:-1 tvg-id="" tvg-name="02 À Punt 1080p" tvg-logo="" group-title="SUBLINKS",02 À Punt 1080p
 acestream://89b7355df8e8a8f78c9d6e849b012c608d53a19c
 #EXTINF:-1 tvg-id="" tvg-name="02 À Punt 1080p" tvg-logo="" group-title="SUBLINKS",02 À Punt 1080p
