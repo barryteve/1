@@ -17,7 +17,7 @@ GRUPO_POR_DEFECTO = "GENERAL"
 
 IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
 RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
-BASE_MYLINKPASTE = "https://mylinkpaste.pages.gay/?code="
+BASE_MYLINKPASTE = "https://test.bytokyo.dpdns.org"
 
 LISTAS_CONFIG = [
     {"id": "1001", "nombre": "Elcano", "code": "681fc74c1833d17ffd9a9c59"},
@@ -401,250 +401,289 @@ def prioridad_canal(item: dict) -> tuple[int, str, str]:
     return (2, nombre_ord, titulo.lower())
 
 
+def _parsear_texto_m3u(texto: str, grupo_default: str = GRUPO_POR_DEFECTO) -> list[dict]:
+    canales: list[dict] = []
+    vistos: set[str] = set()
+    titulo_pendiente = ""
+    grupo_pendiente = grupo_default
+    logo_pendiente = ""
+    tvg_id_pendiente = ""
+
+    for linea_raw in str(texto or "").splitlines():
+        linea = linea_raw.strip()
+        if not linea:
+            continue
+        if linea.startswith("#EXTINF"):
+            m_grupo = re.search(r'group-title="([^"]*)"', linea, flags=re.IGNORECASE)
+            if m_grupo and m_grupo.group(1).strip():
+                grupo_pendiente = normalizar_grupo(m_grupo.group(1))
+            m_logo = re.search(r'tvg-logo="([^"]*)"', linea, flags=re.IGNORECASE)
+            logo_pendiente = m_logo.group(1).strip() if m_logo else ""
+            m_tvg = re.search(r'tvg-id="([^"]*)"', linea, flags=re.IGNORECASE)
+            tvg_id_pendiente = m_tvg.group(1).strip() if m_tvg else ""
+            if "," in linea:
+                titulo_pendiente = linea.split(",", 1)[1].strip()
+        elif not linea.startswith("#"):
+            h = limpiar_hash(linea)
+            if h and h not in vistos:
+                vistos.add(h)
+                raw_t = titulo_pendiente or h
+                canales.append({
+                    "title_raw": raw_t,
+                    "title": limpiar_titulo(raw_t) or h,
+                    "hash": h,
+                    "group": grupo_pendiente,
+                    "logo": logo_pendiente,
+                    "tvg_id": tvg_id_pendiente,
+                })
+            titulo_pendiente = ""
+            grupo_pendiente = grupo_default
+            logo_pendiente = ""
+            tvg_id_pendiente = ""
+    return canales
+
+
 def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -> list[dict]:
     canales: list[dict] = []
+    if isinstance(obj, str):
+        if "#EXTM3U" in obj or "#EXTINF" in obj or "acestream://" in obj:
+            return _parsear_texto_m3u(obj, grupo_actual)
+        return canales
+
     if isinstance(obj, list):
         for elem in obj:
             if isinstance(elem, dict):
                 nombre_cat = str(
-                    elem.get("category") or elem.get("categoria") or elem.get("group") or grupo_actual
+                    elem.get("category")
+                    or elem.get("categoria")
+                    or elem.get("group")
+                    or elem.get("group_title")
+                    or elem.get("group-title")
+                    or elem.get("title")
+                    or grupo_actual
                 ).strip()
                 if isinstance(elem.get("channels"), list):
                     canales.extend(_extraer_desde_estructura_json(elem["channels"], nombre_cat))
                 elif isinstance(elem.get("items"), list):
                     canales.extend(_extraer_desde_estructura_json(elem["items"], nombre_cat))
+                elif isinstance(elem.get("streams"), list):
+                    canales.extend(_extraer_desde_estructura_json(elem["streams"], nombre_cat))
                 else:
                     h = limpiar_hash(
-                        elem.get("url") or elem.get("hash") or elem.get("acestream") or elem.get("link") or ""
+                        elem.get("url")
+                        or elem.get("hash")
+                        or elem.get("acestream")
+                        or elem.get("acestream_id")
+                        or elem.get("id")
+                        or elem.get("link")
+                        or ""
                     )
                     if h:
-                        titulo_crudo = str(elem.get("name") or elem.get("title") or elem.get("canal") or h).strip()
+                        titulo_crudo = str(
+                            elem.get("name") or elem.get("title") or elem.get("canal") or h
+                        ).strip()
                         titulo = limpiar_titulo(titulo_crudo) or h
                         canales.append({
                             "title_raw": titulo_crudo,
                             "title": titulo,
                             "hash": h,
-                            "group": normalizar_grupo(nombre_cat),
+                            "group": normalizar_grupo(
+                                elem.get("category")
+                                or elem.get("categoria")
+                                or elem.get("group")
+                                or elem.get("group_title")
+                                or elem.get("group-title")
+                                or grupo_actual
+                            ),
                             "logo": str(elem.get("logo") or elem.get("image") or ""),
                             "tvg_id": str(elem.get("tvg_id") or ""),
                         })
+            elif isinstance(elem, str):
+                canales.extend(_extraer_desde_estructura_json(elem, grupo_actual))
+
     elif isinstance(obj, dict):
-        for clave, valor in obj.items():
-            if isinstance(valor, list):
-                cat_hint = (
-                    clave
-                    if clave.lower() not in ("data", "result", "results", "paste", "versions", "items", "channels", "groups")
-                    else grupo_actual
-                )
-                canales.extend(_extraer_desde_estructura_json(valor, cat_hint))
-            elif isinstance(valor, dict):
-                canales.extend(_extraer_desde_estructura_json(valor, grupo_actual))
-    return canales
-
-
-def _es_texto_fecha_o_estado(texto: str) -> bool:
-    t = re.sub(r"[^\w\s:/.-]", "", str(texto or ""), flags=re.UNICODE).strip().upper()
-    if not t:
-        return True
-    if re.search(r"\bACTUALIZADO\b", t) or re.search(r"\bUTC\b", t) or re.search(r"\bGMT\b", t):
-        return True
-    if re.fullmatch(r"[\d\s:/.-]+", t):
-        return True
-    return False
-
-
-def _obtener_nombre_categoria_de_grupo(grupo_div) -> str:
-    for info_el in grupo_div.select(":scope > .channel-list > .info-item"):
-        candidato = (
-            info_el.get("title")
-            or info_el.get_text(" ", strip=True)
+        # Si el propio dict es un canal individual con hash/url
+        h_directo = limpiar_hash(
+            obj.get("url")
+            or obj.get("hash")
+            or obj.get("acestream")
+            or obj.get("acestream_id")
+            or obj.get("link")
             or ""
-        ).strip()
-        if re.search(r"[A-Za-zÀ-ÿ0-9]", candidato) and not _es_texto_fecha_o_estado(candidato):
-            return candidato
-
-    cat_title_el = grupo_div.select_one(":scope > .category-header .category-title")
-    if cat_title_el:
-        candidato = (
-            cat_title_el.get_text(" ", strip=True)
-            or cat_title_el.get("title")
-            or ""
-        ).strip()
-        if re.search(r"[A-Za-zÀ-ÿ0-9]", candidato) and not _es_texto_fecha_o_estado(candidato):
-            return candidato
-
-    return ""
-
-
-def extraer_canales_dom(html: str) -> list[dict]:
-    soup = BeautifulSoup(html, "html.parser")
-    canales: list[dict] = []
-    vistos: set[str] = set()
-
-    def procesar_grupo(grupo_div, grupo_heredado: str) -> None:
-        nombre_propio = _obtener_nombre_categoria_de_grupo(grupo_div)
-        grupo_actual = normalizar_grupo(nombre_propio) if nombre_propio else grupo_heredado
-
-        for item_el in grupo_div.find_all(class_="channel-item"):
-            if item_el.find_parent(class_="category-group") is not grupo_div:
-                continue
-            clases = item_el.get("class") or []
-            if "web" in clases and "acestream" not in clases:
-                continue
-
-            raw_url = (
-                item_el.get("data-url")
-                or item_el.get("data-acestream")
-                or item_el.get("href")
-                or ""
-            )
-            h = limpiar_hash(raw_url)
-            if not h or h in vistos:
-                continue
-
-            raw_titulo = str(
-                item_el.get("data-name")
-                or item_el.get("title")
-                or item_el.get_text(" ", strip=True)
-                or h
-            ).strip()
-            titulo = limpiar_titulo(raw_titulo) or h
-
-            vistos.add(h)
+        )
+        if h_directo:
+            titulo_crudo = str(obj.get("name") or obj.get("title") or obj.get("canal") or h_directo).strip()
             canales.append({
-                "title_raw": raw_titulo,
-                "title": titulo,
-                "hash": h,
-                "group": grupo_actual,
-                "logo": "",
-                "tvg_id": "",
+                "title_raw": titulo_crudo,
+                "title": limpiar_titulo(titulo_crudo) or h_directo,
+                "hash": h_directo,
+                "group": normalizar_grupo(
+                    obj.get("category")
+                    or obj.get("categoria")
+                    or obj.get("group")
+                    or obj.get("group_title")
+                    or grupo_actual
+                ),
+                "logo": str(obj.get("logo") or obj.get("image") or ""),
+                "tvg_id": str(obj.get("tvg_id") or ""),
             })
 
-        for sub_grupo in grupo_div.find_all(class_="category-group"):
-            if sub_grupo.find_parent(class_="category-group") is grupo_div:
-                procesar_grupo(sub_grupo, grupo_actual)
-
-    grupos_raiz = [
-        g for g in soup.find_all(class_="category-group")
-        if g.find_parent(class_="category-group") is None
-    ]
-    for raiz in grupos_raiz:
-        procesar_grupo(raiz, GRUPO_POR_DEFECTO)
-
-    for item_el in soup.find_all(class_="channel-item"):
-        if item_el.find_parent(class_="category-group") is not None:
-            continue
-        clases = item_el.get("class") or []
-        if "web" in clases and "acestream" not in clases:
-            continue
-        raw_url = item_el.get("data-url") or item_el.get("href") or ""
-        h = limpiar_hash(raw_url)
-        if not h or h in vistos:
-            continue
-        raw_titulo = str(item_el.get("data-name") or item_el.get("title") or h).strip()
-        titulo = limpiar_titulo(raw_titulo) or h
-        vistos.add(h)
-        canales.append({
-            "title_raw": raw_titulo,
-            "title": titulo,
-            "hash": h,
-            "group": GRUPO_POR_DEFECTO,
-            "logo": "",
-            "tvg_id": "",
-        })
+        claves_contenedor = {
+            "data", "result", "results", "paste", "content", "payload",
+            "versions", "items", "channels", "groups", "categories", "streams", "list"
+        }
+        for clave, valor in obj.items():
+            if isinstance(valor, (list, dict)):
+                cat_hint = clave if clave.lower() not in claves_contenedor else grupo_actual
+                canales.extend(_extraer_desde_estructura_json(valor, cat_hint))
+            elif isinstance(valor, str) and (
+                "#EXTM3U" in valor or "#EXTINF" in valor or "acestream://" in valor
+            ):
+                canales.extend(_parsear_texto_m3u(valor, grupo_actual))
 
     return canales
 
 
-def extraer_canales_fallback_html(html: str) -> list[dict]:
-    soup = BeautifulSoup(html, "html.parser")
-    canales: list[dict] = []
+def _deduplicar_canales(canales: list[dict]) -> list[dict]:
+    unicos: list[dict] = []
     vistos: set[str] = set()
-
-    for a in soup.find_all("a", href=True):
-        href = str(a.get("href") or "")
-        h = limpiar_hash(href)
+    for c in canales:
+        h = limpiar_hash(c.get("hash") or "")
         if not h or h in vistos:
             continue
-        raw_titulo = (
-            a.get("data-name")
-            or a.get("title")
-            or a.get_text(" ", strip=True)
-            or h
-        ).strip()
         vistos.add(h)
-        canales.append({
-            "title_raw": raw_titulo,
-            "title": limpiar_titulo(raw_titulo) or h,
-            "hash": h,
-            "group": GRUPO_POR_DEFECTO,
-            "logo": "",
-            "tvg_id": "",
-        })
-    return canales
+        unicos.append({**c, "hash": h})
+    return unicos
+
+
+def _parsear_cuerpo_respuesta(cuerpo: str) -> list[dict]:
+    texto = str(cuerpo or "").strip()
+    if not texto:
+        return []
+    try:
+        parsed = json.loads(texto)
+        extraidos = _extraer_desde_estructura_json(parsed, GRUPO_POR_DEFECTO)
+        if extraidos:
+            return _deduplicar_canales(extraidos)
+    except Exception:
+        pass
+
+    if "#EXTM3U" in texto or "#EXTINF" in texto or "acestream://" in texto:
+        return _parsear_texto_m3u(texto, GRUPO_POR_DEFECTO)
+    return []
 
 
 def obtener_canales_codigo(page, codigo: str) -> list[dict]:
-    url = f"{BASE_MYLINKPASTE}{codigo}"
+    codigo = str(codigo or "").strip()
+    url_api = f"{BASE_MYLINKPASTE}/resolve/{codigo}"
+    url_query = f"{BASE_MYLINKPASTE}/?code={codigo}"
     canales_red: list[dict] = []
 
     def al_recibir_respuesta(resp):
         try:
+            url_resp = resp.url or ""
+            if codigo not in url_resp and "resolve" not in url_resp:
+                return
             ct = (resp.headers.get("content-type") or "").lower()
-            if "json" in ct or "text" in ct:
+            if "json" in ct or "text/plain" in ct:
                 cuerpo = resp.text()
-                if "acestream://" in cuerpo or re.search(r"\b[a-fA-F0-9]{40}\b", cuerpo):
-                    parsed = json.loads(cuerpo)
-                    extraidos = _extraer_desde_estructura_json(parsed, GRUPO_POR_DEFECTO)
-                    if extraidos:
-                        canales_red.clear()
-                        canales_red.extend(extraidos)
+                extraidos = _parsear_cuerpo_respuesta(cuerpo)
+                if extraidos:
+                    canales_red.clear()
+                    canales_red.extend(extraidos)
         except Exception:
             pass
 
     page.on("response", al_recibir_respuesta)
     try:
-        page.goto(url, wait_until="domcontentloaded", timeout=45000)
+        # 1. Intentar petición directa como cliente API (Accept: application/json)
         try:
-            page.wait_for_load_state("networkidle", timeout=20000)
+            resp_api = page.context.request.get(
+                url_api,
+                headers={"Accept": "application/json"},
+                timeout=20000,
+            )
+            if resp_api.ok:
+                ct_api = (resp_api.headers.get("content-type") or "").lower()
+                if "json" in ct_api:
+                    extraidos_api = _parsear_cuerpo_respuesta(resp_api.text())
+                    if extraidos_api:
+                        return extraidos_api
         except Exception:
             pass
 
+        # 2. Navegar a la URL /resolve/{codigo} o /?code={codigo}
+        page.goto(url_api, wait_until="domcontentloaded", timeout=45000)
         try:
-            cuerpo_actual = page.locator("body").inner_text(timeout=3000)
+            page.wait_for_load_state("networkidle", timeout=15000)
         except Exception:
-            cuerpo_actual = ""
+            pass
 
-        if codigo and (page.locator(".channel-item").count() == 0 or "Código no encontrado" in cuerpo_actual):
-            try:
-                inp = page.locator("input[type='text']").first
-                if inp.is_visible(timeout=2000):
+        if canales_red:
+            return canales_red
+
+        # Si el navegador muestra el JSON directamente en <body> o <pre>
+        try:
+            texto_body = page.locator("body").inner_text(timeout=3000)
+            extraidos_body = _parsear_cuerpo_respuesta(texto_body)
+            if extraidos_body:
+                return extraidos_body
+        except Exception:
+            texto_body = ""
+
+        # 3. Si Cloudflare mostró el formulario HTML con la casilla name="code" y botón "Resolver"
+        if page.locator("input[name='code']").count() > 0 or "Just a moment" in texto_body:
+            if "Just a moment" in texto_body:
+                page.wait_for_timeout(5000)
+
+            inp = page.locator("input[name='code']").first
+            if inp.count() > 0:
+                try:
                     inp.fill(codigo)
-                    btn = page.locator("button:has-text('Ver Contenido'), button[type='submit'], button").first
-                    if btn.is_visible(timeout=2000):
+                    btn = page.locator("button[type='submit'], button:has-text('Resolver')").first
+                    if btn.count() > 0:
                         btn.click()
-                        page.wait_for_timeout(3000)
-            except Exception:
-                pass
+                    else:
+                        inp.press("Enter")
+                    page.wait_for_load_state("domcontentloaded", timeout=20000)
+                    page.wait_for_timeout(2500)
+                except Exception:
+                    pass
 
-        for _ in range(15):
-            if page.locator(".channel-item").count() > 0 or canales_red:
-                break
-            page.wait_for_timeout(1000)
+            if canales_red:
+                return canales_red
 
-        html = page.content()
-        resultado = extraer_canales_dom(html) or canales_red or extraer_canales_fallback_html(html)
-
-        if not resultado:
-            titulo_pag = ""
             try:
-                titulo_pag = page.title()
+                texto_tras_submit = page.locator("body").inner_text(timeout=3000)
+                extraidos_submit = _parsear_cuerpo_respuesta(texto_tras_submit)
+                if extraidos_submit:
+                    return extraidos_submit
             except Exception:
                 pass
-            snippet = re.sub(r"\s+", " ", cuerpo_actual)[:200]
-            print(f"  [DEBUG {codigo}] Título: '{titulo_pag}' | Texto: '{snippet}'")
 
-        return resultado
+        # 4. Último intento vía query /?code={codigo} con las cookies ya resueltas de Cloudflare
+        try:
+            resp_q = page.context.request.get(
+                url_query,
+                headers={"Accept": "application/json"},
+                timeout=20000,
+            )
+            if resp_q.ok:
+                extraidos_q = _parsear_cuerpo_respuesta(resp_q.text())
+                if extraidos_q:
+                    return extraidos_q
+        except Exception:
+            pass
+
+        titulo_pag = ""
+        try:
+            titulo_pag = page.title()
+            texto_body = page.locator("body").inner_text(timeout=2000)
+        except Exception:
+            pass
+        snippet = re.sub(r"\s+", " ", texto_body)[:220]
+        print(f"  [DEBUG {codigo}] Título: '{titulo_pag}' | Respuesta: '{snippet}'")
+        return []
     finally:
         page.remove_listener("response", al_recibir_respuesta)
 
@@ -658,7 +697,7 @@ def construir_m3u(
     for item in canales:
         titulo_raw = str(item.get("title_raw") or item.get("title") or item.get("name") or "").strip()
         titulo_homogeneo = homogeneizar_nombre_canal(titulo_raw)
-        logo = obtener_logo_canal(titulo_raw, titulo_homogeneo, mapa_logos)
+        logo = obtener_logo_canal(titulo_raw, titulo_homogeneo, mapa_logos) or str(item.get("logo") or "").strip()
 
         if es_unificada:
             prefijo = str(item.get("lista_num") or "").strip()
@@ -857,8 +896,16 @@ def main() -> None:
         context = browser.new_context(
             locale="es-ES",
             viewport={"width": 1920, "height": 1080},
+            extra_http_headers={"Accept": "application/json, text/html;q=0.9, */*;q=0.8"},
         )
         page = context.new_page()
+
+        # Precargar portada para resolver cualquier reto inicial de Cloudflare
+        try:
+            page.goto(BASE_MYLINKPASTE, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(3000)
+        except Exception:
+            pass
 
         for cfg in LISTAS_CONFIG:
             lid = cfg["id"]
