@@ -96,10 +96,16 @@ CLAVES_CATEGORIA = (
     "groupTitle", "section", "seccion", "folder", "carpeta"
 )
 
+CLAVES_SUBLISTAS = (
+    "channels", "items", "streams", "links", "sublinks", "sub_links",
+    "entries", "categories", "subcategories", "groups", "children", "nodes", "list"
+)
+
 CLAVES_CONTENEDOR = {
     "data", "result", "results", "paste", "content", "payload", "body",
-    "versions", "items", "channels", "groups", "categories", "streams", "list",
-    "links", "entries", "records"
+    "versions", "items", "channels", "groups", "categories", "subcategories",
+    "subcategorias", "streams", "list", "links", "sublinks", "sub_links",
+    "entries", "records", "children", "nodes", "meta", "info"
 }
 
 
@@ -385,7 +391,7 @@ def clasificar_grupo_unificado(item: dict) -> str:
         return "TDT_Y_GENERALISTAS"
 
     grupos_ignorar = {
-        "GENERAL", "ELCANO", "MAMANDURRIAS", "SHICKAT", "ORDÓÑEZ", "ORDONEZ",
+        "GENERAL", "SUBLINKS", "ELCANO", "MAMANDURRIAS", "SHICKAT", "ORDÓÑEZ", "ORDONEZ",
         "NANOSTREAMS", "EUPHORBIA", "MATTEO", "LUCASTOKYO", "LUCASTOKYO_UNIFICADO",
         "EUPHORBIA_CHAMPION", "EUPHORBIA_F1", "EUPHORBIA_MOTOGP", "AYUDANOS"
     }
@@ -430,13 +436,11 @@ def prioridad_canal(item: dict) -> tuple[int, str, str]:
 
 
 def _obtener_valor_por_claves(diccionario: dict, claves: tuple[str, ...]) -> str:
-    # Primero búsqueda exacta respetando prioridad de claves
     for k in claves:
         if k in diccionario and diccionario[k] is not None:
             val = str(diccionario[k]).strip()
             if val:
                 return val
-    # Después insensible a mayúsculas/minúsculas
     mapa_lower = {str(k).lower(): v for k, v in diccionario.items()}
     for k in claves:
         kl = k.lower()
@@ -447,13 +451,26 @@ def _obtener_valor_por_claves(diccionario: dict, claves: tuple[str, ...]) -> str
     return ""
 
 
+def _es_texto_fecha_o_estado(texto: str) -> bool:
+    t = re.sub(r"[^\w\s:/.-]", "", str(texto or ""), flags=re.UNICODE).strip().upper()
+    if not t:
+        return True
+    if re.search(r"\bACTUALIZADO\b", t) or re.search(r"\bUTC\b", t) or re.search(r"\bGMT\b", t):
+        return True
+    if re.fullmatch(r"[\d\s:/.-]+", t):
+        return True
+    return False
+
+
 def _extraer_nombre_de_dict(elem: dict) -> str:
     candidato = _obtener_valor_por_claves(elem, CLAVES_NOMBRE_CANAL)
     if candidato and not _es_hash(candidato):
         return candidato
-    # Si ninguna clave conocida tiene nombre, buscar cualquier valor string corto que no sea URL/hash/fecha
     for k, v in elem.items():
-        if str(k).lower() in {"url", "hash", "acestream", "link", "href", "logo", "image", "tvg_id", "updated", "date", "created_at", "updated_at"}:
+        if str(k).lower() in {
+            "url", "hash", "acestream", "link", "href", "logo", "image",
+            "tvg_id", "updated", "date", "created_at", "updated_at", "type", "tipo"
+        }:
             continue
         if isinstance(v, str):
             s = v.strip()
@@ -499,7 +516,6 @@ def _parsear_texto_m3u(texto: str, grupo_default: str = GRUPO_POR_DEFECTO) -> li
             if "," in linea:
                 titulo_pendiente = linea.split(",", 1)[1].strip()
         elif not linea.startswith("#"):
-            # Soporta líneas tipo "Nombre del canal: acestream://hash" o "Nombre | hash"
             if ":" in linea and not linea.lower().startswith(("acestream://", "http://", "https://")):
                 posible_nombre, resto = linea.split(":", 1)
                 h = limpiar_hash(resto)
@@ -547,19 +563,23 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
         for elem in obj:
             if isinstance(elem, dict):
                 cat_elem = _obtener_valor_por_claves(elem, CLAVES_CATEGORIA)
-                nombre_cat = cat_elem or grupo_actual
 
-                # Caso 1: Objeto contenedor de categoría con lista de canales dentro
+                # Caso 1: Objeto categoría con sublistas ('sublinks', 'channels', 'items', 'categories', etc.)
                 sublistas = [
-                    k for k in ("channels", "items", "streams", "links", "entries")
-                    if isinstance(elem.get(k), list)
+                    k for k in elem.keys()
+                    if str(k).lower() in {c.lower() for c in CLAVES_SUBLISTAS}
+                    and isinstance(elem.get(k), list)
                 ]
                 if sublistas:
-                    nombre_grupo_cont = (
+                    nombre_candidato = (
                         cat_elem
                         or _obtener_valor_por_claves(elem, CLAVES_NOMBRE_CANAL)
-                        or grupo_actual
                     )
+                    if nombre_candidato and not _es_texto_fecha_o_estado(nombre_candidato):
+                        nombre_grupo_cont = nombre_candidato
+                    else:
+                        nombre_grupo_cont = grupo_actual
+
                     for k_sub in sublistas:
                         canales.extend(_extraer_desde_estructura_json(elem[k_sub], nombre_grupo_cont))
                     continue
@@ -567,6 +587,7 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
                 # Caso 2: Objeto de canal individual (p. ej. {"name": "DAZN 1", "url": "acestream://..."})
                 h = _extraer_hash_de_dict(elem)
                 if h:
+                    nombre_cat = cat_elem or grupo_actual
                     titulo_crudo = _extraer_nombre_de_dict(elem) or h
                     titulo = limpiar_titulo(titulo_crudo) or titulo_crudo
                     canales.append({
@@ -580,60 +601,89 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
                     continue
 
                 # Caso 3: Diccionario mapeando {"Nombre Canal": "acestream://hash"} dentro de una lista
+                nombre_cat_dict = (
+                    cat_elem
+                    or _obtener_valor_por_claves(elem, CLAVES_NOMBRE_CANAL)
+                    or grupo_actual
+                )
                 for k, v in elem.items():
-                    if isinstance(v, str) and limpiar_hash(v) and str(k).lower() not in CLAVES_URL_HASH:
+                    k_str = str(k).strip()
+                    if isinstance(v, str) and limpiar_hash(v) and k_str.lower() not in CLAVES_URL_HASH:
                         h_kv = limpiar_hash(v)
-                        titulo_crudo = str(k).strip()
-                        titulo = limpiar_titulo(titulo_crudo) or titulo_crudo
+                        titulo = limpiar_titulo(k_str) or k_str
                         canales.append({
-                            "title_raw": titulo_crudo,
+                            "title_raw": k_str,
                             "title": titulo,
                             "hash": h_kv,
-                            "group": normalizar_grupo(nombre_cat),
+                            "group": normalizar_grupo(nombre_cat_dict),
                             "logo": "",
                             "tvg_id": "",
                         })
                     elif isinstance(v, (dict, list)):
-                        cat_next = str(k).strip() if str(k).lower() not in CLAVES_CONTENEDOR else nombre_cat
+                        cat_next = (
+                            k_str
+                            if k_str.lower() not in CLAVES_CONTENEDOR
+                            else nombre_cat_dict
+                        )
                         canales.extend(_extraer_desde_estructura_json(v, cat_next))
 
             elif isinstance(elem, str):
                 canales.extend(_extraer_desde_estructura_json(elem, grupo_actual))
 
     elif isinstance(obj, dict):
-        # Si el propio dict es un canal con claves de nombre + url/hash
-        h_directo = _extraer_hash_de_dict(obj)
-        nombre_directo = _extraer_nombre_de_dict(obj)
-        if h_directo and nombre_directo:
-            cat_dir = _obtener_valor_por_claves(obj, CLAVES_CATEGORIA) or grupo_actual
-            canales.append({
-                "title_raw": nombre_directo,
-                "title": limpiar_titulo(nombre_directo) or nombre_directo,
-                "hash": h_directo,
-                "group": normalizar_grupo(cat_dir),
-                "logo": str(obj.get("logo") or obj.get("image") or ""),
-                "tvg_id": str(obj.get("tvg_id") or ""),
-            })
-            return canales
+        # Detectar si este diccionario es una categoría con su propio 'name'/'title' y sublistas ('sublinks', 'channels', etc.)
+        cat_propia = (
+            _obtener_valor_por_claves(obj, CLAVES_CATEGORIA)
+            or _obtener_valor_por_claves(obj, CLAVES_NOMBRE_CANAL)
+        )
+        grupo_para_hijos = (
+            cat_propia
+            if (cat_propia and not _es_hash(cat_propia) and not _es_texto_fecha_o_estado(cat_propia))
+            else grupo_actual
+        )
 
-        # Recorrer claves del diccionario (soporta {"Categoría": [...]} y {"Nombre Canal": "acestream://..."})
+        # Si el propio dict es un canal individual con claves de nombre + url/hash (y sin sublistas)
+        tiene_sublistas = any(
+            str(k).lower() in {c.lower() for c in CLAVES_SUBLISTAS} and isinstance(v, list)
+            for k, v in obj.items()
+        )
+        if not tiene_sublistas:
+            h_directo = _extraer_hash_de_dict(obj)
+            nombre_directo = _extraer_nombre_de_dict(obj)
+            if h_directo and nombre_directo:
+                cat_dir = _obtener_valor_por_claves(obj, CLAVES_CATEGORIA) or grupo_actual
+                canales.append({
+                    "title_raw": nombre_directo,
+                    "title": limpiar_titulo(nombre_directo) or nombre_directo,
+                    "hash": h_directo,
+                    "group": normalizar_grupo(cat_dir),
+                    "logo": str(obj.get("logo") or obj.get("image") or ""),
+                    "tvg_id": str(obj.get("tvg_id") or ""),
+                })
+                return canales
+
+        # Recorrer claves del diccionario respetando grupo_para_hijos e ignorando claves estructurales ('sublinks', etc.)
         for clave, valor in obj.items():
             clave_str = str(clave).strip()
             if isinstance(valor, str):
                 if "#EXTM3U" in valor or "#EXTINF" in valor:
-                    canales.extend(_parsear_texto_m3u(valor, grupo_actual))
+                    canales.extend(_parsear_texto_m3u(valor, grupo_para_hijos))
                 elif limpiar_hash(valor) and clave_str.lower() not in CLAVES_URL_HASH:
                     h_kv = limpiar_hash(valor)
                     canales.append({
                         "title_raw": clave_str,
                         "title": limpiar_titulo(clave_str) or clave_str,
                         "hash": h_kv,
-                        "group": normalizar_grupo(grupo_actual),
+                        "group": normalizar_grupo(grupo_para_hijos),
                         "logo": "",
                         "tvg_id": "",
                     })
             elif isinstance(valor, (list, dict)):
-                cat_hint = clave_str if clave_str.lower() not in CLAVES_CONTENEDOR else grupo_actual
+                cat_hint = (
+                    clave_str
+                    if clave_str.lower() not in CLAVES_CONTENEDOR
+                    else grupo_para_hijos
+                )
                 canales.extend(_extraer_desde_estructura_json(valor, cat_hint))
 
     return canales
@@ -660,7 +710,6 @@ def _parsear_cuerpo_respuesta(cuerpo: str, codigo_debug: str = "") -> list[dict]
         extraidos = _extraer_desde_estructura_json(parsed, GRUPO_POR_DEFECTO)
         if extraidos:
             dedup = _deduplicar_canales(extraidos)
-            # Si todos los nombres siguen saliendo iguales al hash, imprimir muestra para diagnosticar
             if codigo_debug and all(_es_hash(c.get("title_raw", "")) for c in dedup):
                 print(f"  [DEBUG JSON {codigo_debug}] Muestra sin nombres: {texto[:300]}")
             return dedup
@@ -695,7 +744,7 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
 
     page.on("response", al_recibir_respuesta)
     try:
-        # 1. Intentar petición directa como cliente API (Accept: application/json)
+        # 1. Petición directa como cliente API (Accept: application/json)
         try:
             resp_api = page.context.request.get(
                 url_api,
@@ -711,7 +760,7 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
         except Exception:
             pass
 
-        # 2. Navegar a la URL /resolve/{codigo}
+        # 2. Navegar a /resolve/{codigo}
         page.goto(url_api, wait_until="domcontentloaded", timeout=45000)
         try:
             page.wait_for_load_state("networkidle", timeout=15000)
@@ -729,7 +778,7 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
         except Exception:
             texto_body = ""
 
-        # 3. Si Cloudflare mostró el formulario HTML con la casilla name="code" y botón "Resolver"
+        # 3. Formulario HTML con casilla name="code" y botón "Resolver"
         if page.locator("input[name='code']").count() > 0 or "Just a moment" in texto_body:
             if "Just a moment" in texto_body:
                 page.wait_for_timeout(5000)
@@ -759,7 +808,7 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
             except Exception:
                 pass
 
-        # 4. Último intento vía query /?code={codigo} con las cookies ya resueltas de Cloudflare
+        # 4. Último intento vía query /?code={codigo}
         try:
             resp_q = page.context.request.get(
                 url_query,
