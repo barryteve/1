@@ -4,12 +4,12 @@ import urllib.parse
 import unicodedata
 import json
 import re
-from bs4 import BeautifulSoup
 from patchright.sync_api import sync_playwright
 
 BASE_DIR = Path(__file__).resolve().parent
 ARCHIVO_1000 = BASE_DIR / "1000"
 ARCHIVO_UNIFICADA = BASE_DIR / "1000_UNIFICADA"
+ARCHIVO_CANALES_UNICOS = BASE_DIR / "CANALES_UNICOS"
 CARPETA_ANTIGUAS_BASE = BASE_DIR / "antiguas"
 CARPETA_ANTIGUAS_UNIFICADA = CARPETA_ANTIGUAS_BASE / "1000_UNIFICADA"
 CHANGELOG_FILE = BASE_DIR / "CHANGELOG_1000.md"
@@ -40,47 +40,6 @@ PAISES_EUROPA = {
     "SK", "SI", "SE", "CH", "UA", "GB", "UK", "VA",
 }
 
-CANALES_CANONICOS = [
-    (r"\bDAZN\s*LALIGA\b", "DAZN LaLiga"),
-    (r"\bDAZN\s*F1\b|\bDAZN\s*FORMULA\s*1\b", "DAZN F1"),
-    (r"\bDAZN\s*MOTOGP\b|\bDAZN\s*MOTO\s*GP\b", "DAZN MotoGP"),
-    (r"\bDAZN\s*BALONCESTO\b|\bDAZN\s*BASKET\b", "DAZN Baloncesto"),
-    (r"\bLALIGA\s*HYPERMOTION\b|\bLIGA\s*HYPERMOTION\b|\bLALIGA\s*TV\s*HYPERMOTION\b|\bLALIGA\s*HYPER\b", "LaLiga Hypermotion"),
-    (r"\bPRIMERA\s*FEDERACION\b|\bPRIMERA\s*FEDERACIÓN\b|\bRFEF\s*TV\b|\b1RFEF\b", "Primera Federación"),
-    (r"\bLIGA\s*DE\s*CAMPEONES\b|\bM\+?\s*LIGA\s*DE\s*CAMPEONES\b|\bM\.?\s*LIGA\s*DE\s*CAMP(?:EONES)?\b", "M+ Liga de Campeones"),
-    (r"\bM\+?\s*LALIGA\b|\bM\.?\s*LALIGA\b|\bMOVISTAR\s*LA\s*LIGA\b", "M+ LaLiga"),
-    (r"\bM\+?\s*DEPORTES\b|\bM\.?\s*DEPORTES\b|\bMOVISTAR\s*DEPORTES\b", "M+ Deportes"),
-    (r"\bM\+?\s*BALONCESTO\b|\bM\.?\s*BALONCESTO\b|\bMOVISTAR\s*BALONCESTO\b", "M+ Baloncesto"),
-    (r"\bM\+?\s*VAMOS\b|\bMOVISTAR\s*VAMOS\b|\bVAMOS\b", "M+ Vamos"),
-    (r"\bM\+?\s*GOLF\b|\bMOVISTAR\s*GOLF\b|\bGOLF\b", "M+ Golf"),
-    (r"\bM\+?\s*ESTRENOS\b|\bMOVISTAR\s*ESTRENOS\b", "M+ Estrenos"),
-    (r"\bM\+?\s*ACCION\b|\bMOVISTAR\s*ACCION\b", "M+ Acción"),
-    (r"\bM\+?\s*COMEDIA\b|\bMOVISTAR\s*COMEDIA\b|\bMOVISTAR\s*CINE\s*COMEDIA\b", "M+ Comedia"),
-    (r"\bM\+?\s*DRAMA\b|\bMOVISTAR\s*DRAMA\b", "M+ Drama"),
-    (r"\bM\+?\s*DOCUMENTALES\b|\bMOVISTAR\s*DOCUMENTALES\b", "M+ Documentales"),
-    (r"\bM\+?\s*ORIGINALES\b|\bMOVISTAR\s*ORIGINALES\b", "M+ Originales"),
-    (r"\bM\+?\s*HITS\b|\bMOVISTAR\s*HITS\b|\bMOVISTAR\s*CINE\s*HITS\b", "M+ Hits"),
-    (r"\bM\+?\s*INDIE\b|\bMOVISTAR\s*INDIE\b", "M+ Indie"),
-    (r"\bM\+?\s*CLASICOS\b|\bMOVISTAR\s*CLASICOS\b", "M+ Clásicos"),
-    (r"\bM\+?\s*0\b|\bMOVISTAR\s*PLUS\b|\bMOVISTAR\s*PLUS\+", "Movistar Plus+"),
-    (r"\bEUROSPORT\s*1\b", "Eurosport 1"),
-    (r"\bEUROSPORT\s*2\b", "Eurosport 2"),
-    (r"\bTELEDEPORTE\b|\bTDP\b", "Teledeporte"),
-    (r"\bREAL\s*MADRID\s*TV\b", "Real Madrid TV"),
-    (r"\bESPORT\s*3\b|\bESPORT3\b", "Esport3"),
-    (r"\bLA\s*1\b|\bLA\s*1\s*TVE\b", "La 1"),
-    (r"\bLA\s*2\b", "La 2"),
-    (r"\bANTENA\s*3\b", "Antena 3"),
-    (r"\bCUATRO\b", "Cuatro"),
-    (r"\bTELECINCO\b", "Telecinco"),
-    (r"\bLA\s*SEXTA\b|\bLASEXTA\b", "La Sexta"),
-    (r"\b24\s*HORAS\b|\b24H\b", "24 Horas"),
-    (r"\bA\s*PUNT\b", "À Punt"),
-    (r"\bTENNIS\s*CHANNEL\b", "Tennis Channel"),
-    (r"\bUFC\s*FIGHT\s*PASS\b", "UFC Fight Pass"),
-    (r"\bNBA\s*LEAGUE\s*PASS\b", "NBA League Pass"),
-]
-
 CLAVES_NOMBRE_CANAL = (
     "name", "title", "canal", "channel", "channel_name", "channelName",
     "nombre", "label", "text", "display_name", "displayName", "tvg_name", "tvg-name"
@@ -107,17 +66,6 @@ CLAVES_CONTENEDOR = {
     "subcategorias", "streams", "list", "links", "sublinks", "sub_links",
     "entries", "records", "children", "nodes", "meta", "info"
 }
-
-
-def _resolver_archivo_logos() -> Path:
-    for candidato in ("logos.json", "LOGOS.JSON", "Logos.json"):
-        ruta = BASE_DIR / candidato
-        if ruta.exists():
-            return ruta
-    return BASE_DIR / "LOGOS.JSON"
-
-
-LOGOS_FILE = _resolver_archivo_logos()
 
 
 def limpiar_hash(valor: str) -> str:
@@ -170,173 +118,6 @@ def limpiar_emoticonos(texto: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
-def _extraer_calidad(texto: str) -> str:
-    s = texto.upper()
-    if re.search(r"\b4K\b", s):
-        return "4K"
-    if re.search(r"\b(FHD|FHDP|1080|1080P)\b", s):
-        return "1080p"
-    if re.search(r"\b(720|720P)\b", s):
-        return "720p"
-    if re.search(r"\b(SD|SDP)\b", s):
-        return "SD"
-    return ""
-
-
-def homogeneizar_nombre_canal(titulo: str) -> str:
-    base = limpiar_emoticonos(titulo)
-    if not base:
-        return ""
-    if re.fullmatch(r"[a-fA-F0-9]{40}", base):
-        return base.lower()
-
-    calidad = _extraer_calidad(base)
-
-    sin_fuente = re.sub(r"\[[^\]]*\]", " ", base)
-    sin_fuente = re.sub(r"\s*\*+\s*$", "", sin_fuente).strip()
-    sin_fuente = re.sub(r"\s+", " ", sin_fuente).strip()
-
-    clave_busqueda = re.sub(r"[^A-Z0-9+]+", " ", sin_fuente.upper()).strip()
-    nombre_base = None
-    for patron, canonico in CANALES_CANONICOS:
-        if re.search(patron, clave_busqueda):
-            nombre_base = canonico
-            if not re.search(r"\s+\d+$", canonico):
-                m_num = re.search(
-                    patron + r"\s+(\d{1,2})\b",
-                    re.sub(r"\b(4K|FHD|FHDP|1080P?|720P?|SDP?)\b", " ", clave_busqueda),
-                )
-                if m_num:
-                    nombre_base = f"{canonico} {m_num.group(1)}"
-            break
-
-    if not nombre_base:
-        limpio = re.sub(r"\b(4K|FHD|FHDP|1080P?|720P?|SDP?)\b", " ", sin_fuente, flags=re.IGNORECASE)
-        limpio = re.sub(r"\s+", " ", limpio).strip(" -_")
-        nombre_base = limpio if limpio else sin_fuente
-
-    if calidad and calidad.lower() not in nombre_base.lower():
-        return f"{nombre_base} {calidad}"
-    return nombre_base
-
-
-def limpiar_titulo(titulo: str) -> str:
-    return homogeneizar_nombre_canal(titulo)
-
-
-def _clave_logo(texto: str) -> str:
-    s = limpiar_emoticonos(texto).upper()
-    s = s.replace("M+", "M").replace("M.", "M").replace("MOVISTAR", "M")
-    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s)
-    s = re.sub(
-        r"\b(TR|DE|EL|SAT|FHD|FHDP|UHD|HD|SD|4K|1080P?|720P?|MULTIAUDIO|MULTIADUIO|SPAIN|ESP|TVE)\b",
-        " ",
-        s,
-    )
-    s = re.sub(r"\b0+(\d+)\b", r"\1", s)
-    s = re.sub(r"[^A-Z0-9]+", " ", s)
-    return re.sub(r"\s+", " ", s).strip()
-
-
-def _familia_y_numero_logo(texto: str) -> tuple[str, str]:
-    s = _clave_logo(texto)
-    m_num = re.search(r"\b(\d{1,2})\b", s)
-    num = m_num.group(1) if m_num else ""
-    sin_num = re.sub(r"\b\d{1,2}\b", " ", s)
-    sin_num = re.sub(r"\s+", " ", sin_num).strip()
-    return (sin_num, num)
-
-
-def cargar_mapa_logos() -> dict:
-    ruta_logos = _resolver_archivo_logos()
-    exactos: dict[str, str] = {}
-    por_clave: dict[str, str] = {}
-    por_familia_num: dict[tuple[str, str], str] = {}
-    por_familia: dict[str, str] = {}
-
-    if not ruta_logos.exists():
-        print(f"AVISO: No se encontró archivo de logos en {BASE_DIR} (buscado: logos.json / LOGOS.JSON).")
-        return {
-            "exactos": exactos,
-            "por_clave": por_clave,
-            "por_familia_num": por_familia_num,
-            "por_familia": por_familia,
-        }
-
-    try:
-        data = json.loads(ruta_logos.read_text(encoding="utf-8"))
-        if isinstance(data, dict):
-            for nombre, url in data.items():
-                url_limpia = str(url or "").strip()
-                if not url_limpia or not url_limpia.startswith(("http://", "https://")):
-                    continue
-                nombre_limpio = str(nombre or "").strip()
-                if not nombre_limpio:
-                    continue
-
-                exactos[nombre_limpio.upper()] = url_limpia
-
-                clave = _clave_logo(nombre_limpio)
-                if clave and clave not in por_clave:
-                    por_clave[clave] = url_limpia
-
-                fam, num = _familia_y_numero_logo(nombre_limpio)
-                if fam and num and (fam, num) not in por_familia_num:
-                    por_familia_num[(fam, num)] = url_limpia
-                if fam and fam not in por_familia:
-                    por_familia[fam] = url_limpia
-
-        print(f"Cargados {len(exactos)} logos desde '{ruta_logos.name}'.")
-    except Exception as e:
-        print(f"Error al leer '{ruta_logos.name}': {e}")
-
-    return {
-        "exactos": exactos,
-        "por_clave": por_clave,
-        "por_familia_num": por_familia_num,
-        "por_familia": por_familia,
-    }
-
-
-def obtener_logo_canal(titulo_original: str, titulo_homogeneo: str, mapa_logos: dict) -> str:
-    candidatos = [str(titulo_original or "").strip(), str(titulo_homogeneo or "").strip()]
-
-    for cand in candidatos:
-        if cand and cand.upper() in mapa_logos["exactos"]:
-            return mapa_logos["exactos"][cand.upper()]
-
-    for cand in candidatos:
-        if not cand:
-            continue
-        clave = _clave_logo(cand)
-        if clave in mapa_logos["por_clave"]:
-            return mapa_logos["por_clave"][clave]
-
-    for cand in candidatos:
-        if not cand:
-            continue
-        fam, num = _familia_y_numero_logo(cand)
-        if fam and num and (fam, num) in mapa_logos["por_familia_num"]:
-            return mapa_logos["por_familia_num"][(fam, num)]
-
-    for cand in candidatos:
-        if not cand:
-            continue
-        fam, _ = _familia_y_numero_logo(cand)
-        if fam and fam in mapa_logos["por_familia"]:
-            return mapa_logos["por_familia"][fam]
-
-    for cand in candidatos:
-        clave_cand = _clave_logo(cand)
-        if not clave_cand:
-            continue
-        for clave_logo, url in sorted(mapa_logos["por_clave"].items(), key=lambda x: len(x[0]), reverse=True):
-            if len(clave_logo) >= 4 and clave_logo in clave_cand:
-                return url
-
-    return ""
-
-
 def normalizar_grupo(grupo: str) -> str:
     limpio = limpiar_emoticonos(grupo)
     limpio = re.sub(r"[^\w\s-]", "", limpio, flags=re.UNICODE)
@@ -347,7 +128,7 @@ def normalizar_grupo(grupo: str) -> str:
 
 
 def clasificar_grupo_unificado(item: dict) -> str:
-    titulo = str(item.get("title") or item.get("name") or "").upper()
+    titulo = str(item.get("title_raw") or item.get("title") or item.get("name") or "").upper()
     grupo_orig = normalizar_grupo(item.get("group") or "")
 
     if any(k in titulo for k in ("HYPERMOTION", "PRIMERA FEDERACIÓN", "PRIMERA FEDERACION", "RFEF")):
@@ -408,8 +189,8 @@ def homogeneizar_grupo_lista(item: dict, es_unificada: bool = False) -> str:
 
 
 def _normalizar_nombre_orden(titulo: str) -> str:
-    sin_prefijo = re.sub(r"^\d{2}\s+", "", str(titulo or ""))
-    limpio = re.sub(r"[^\w\s+]", " ", sin_prefijo, flags=re.UNICODE)
+    limpio = limpiar_emoticonos(str(titulo or ""))
+    limpio = re.sub(r"[^\w\s+]", " ", limpio, flags=re.UNICODE)
     limpio = re.sub(r"\s+", " ", limpio).strip().lower()
     return limpio
 
@@ -498,7 +279,6 @@ def _parsear_texto_m3u(texto: str, grupo_default: str = GRUPO_POR_DEFECTO) -> li
     vistos: set[str] = set()
     titulo_pendiente = ""
     grupo_pendiente = grupo_default
-    logo_pendiente = ""
     tvg_id_pendiente = ""
 
     for linea_raw in str(texto or "").splitlines():
@@ -509,8 +289,6 @@ def _parsear_texto_m3u(texto: str, grupo_default: str = GRUPO_POR_DEFECTO) -> li
             m_grupo = re.search(r'group-title="([^"]*)"', linea, flags=re.IGNORECASE)
             if m_grupo and m_grupo.group(1).strip():
                 grupo_pendiente = normalizar_grupo(m_grupo.group(1))
-            m_logo = re.search(r'tvg-logo="([^"]*)"', linea, flags=re.IGNORECASE)
-            logo_pendiente = m_logo.group(1).strip() if m_logo else ""
             m_tvg = re.search(r'tvg-id="([^"]*)"', linea, flags=re.IGNORECASE)
             tvg_id_pendiente = m_tvg.group(1).strip() if m_tvg else ""
             if "," in linea:
@@ -524,10 +302,10 @@ def _parsear_texto_m3u(texto: str, grupo_default: str = GRUPO_POR_DEFECTO) -> li
                     raw_t = posible_nombre.strip() or titulo_pendiente or h
                     canales.append({
                         "title_raw": raw_t,
-                        "title": limpiar_titulo(raw_t) or raw_t,
+                        "title": raw_t,
                         "hash": h,
                         "group": grupo_pendiente,
-                        "logo": logo_pendiente,
+                        "logo": "",
                         "tvg_id": tvg_id_pendiente,
                     })
                     titulo_pendiente = ""
@@ -539,15 +317,14 @@ def _parsear_texto_m3u(texto: str, grupo_default: str = GRUPO_POR_DEFECTO) -> li
                 raw_t = titulo_pendiente or h
                 canales.append({
                     "title_raw": raw_t,
-                    "title": limpiar_titulo(raw_t) or raw_t,
+                    "title": raw_t,
                     "hash": h,
                     "group": grupo_pendiente,
-                    "logo": logo_pendiente,
+                    "logo": "",
                     "tvg_id": tvg_id_pendiente,
                 })
             titulo_pendiente = ""
             grupo_pendiente = grupo_default
-            logo_pendiente = ""
             tvg_id_pendiente = ""
     return canales
 
@@ -564,7 +341,6 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
             if isinstance(elem, dict):
                 cat_elem = _obtener_valor_por_claves(elem, CLAVES_CATEGORIA)
 
-                # Caso 1: Objeto categoría con sublistas ('sublinks', 'channels', 'items', 'categories', etc.)
                 sublistas = [
                     k for k in elem.keys()
                     if str(k).lower() in {c.lower() for c in CLAVES_SUBLISTAS}
@@ -584,23 +360,20 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
                         canales.extend(_extraer_desde_estructura_json(elem[k_sub], nombre_grupo_cont))
                     continue
 
-                # Caso 2: Objeto de canal individual (p. ej. {"name": "DAZN 1", "url": "acestream://..."})
                 h = _extraer_hash_de_dict(elem)
                 if h:
                     nombre_cat = cat_elem or grupo_actual
                     titulo_crudo = _extraer_nombre_de_dict(elem) or h
-                    titulo = limpiar_titulo(titulo_crudo) or titulo_crudo
                     canales.append({
                         "title_raw": titulo_crudo,
-                        "title": titulo,
+                        "title": titulo_crudo,
                         "hash": h,
                         "group": normalizar_grupo(nombre_cat),
-                        "logo": str(elem.get("logo") or elem.get("image") or ""),
+                        "logo": "",
                         "tvg_id": str(elem.get("tvg_id") or ""),
                     })
                     continue
 
-                # Caso 3: Diccionario mapeando {"Nombre Canal": "acestream://hash"} dentro de una lista
                 nombre_cat_dict = (
                     cat_elem
                     or _obtener_valor_por_claves(elem, CLAVES_NOMBRE_CANAL)
@@ -610,10 +383,9 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
                     k_str = str(k).strip()
                     if isinstance(v, str) and limpiar_hash(v) and k_str.lower() not in CLAVES_URL_HASH:
                         h_kv = limpiar_hash(v)
-                        titulo = limpiar_titulo(k_str) or k_str
                         canales.append({
                             "title_raw": k_str,
-                            "title": titulo,
+                            "title": k_str,
                             "hash": h_kv,
                             "group": normalizar_grupo(nombre_cat_dict),
                             "logo": "",
@@ -631,7 +403,6 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
                 canales.extend(_extraer_desde_estructura_json(elem, grupo_actual))
 
     elif isinstance(obj, dict):
-        # Detectar si este diccionario es una categoría con su propio 'name'/'title' y sublistas ('sublinks', 'channels', etc.)
         cat_propia = (
             _obtener_valor_por_claves(obj, CLAVES_CATEGORIA)
             or _obtener_valor_por_claves(obj, CLAVES_NOMBRE_CANAL)
@@ -642,7 +413,6 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
             else grupo_actual
         )
 
-        # Si el propio dict es un canal individual con claves de nombre + url/hash (y sin sublistas)
         tiene_sublistas = any(
             str(k).lower() in {c.lower() for c in CLAVES_SUBLISTAS} and isinstance(v, list)
             for k, v in obj.items()
@@ -654,15 +424,14 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
                 cat_dir = _obtener_valor_por_claves(obj, CLAVES_CATEGORIA) or grupo_actual
                 canales.append({
                     "title_raw": nombre_directo,
-                    "title": limpiar_titulo(nombre_directo) or nombre_directo,
+                    "title": nombre_directo,
                     "hash": h_directo,
                     "group": normalizar_grupo(cat_dir),
-                    "logo": str(obj.get("logo") or obj.get("image") or ""),
+                    "logo": "",
                     "tvg_id": str(obj.get("tvg_id") or ""),
                 })
                 return canales
 
-        # Recorrer claves del diccionario respetando grupo_para_hijos e ignorando claves estructurales ('sublinks', etc.)
         for clave, valor in obj.items():
             clave_str = str(clave).strip()
             if isinstance(valor, str):
@@ -672,7 +441,7 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -
                     h_kv = limpiar_hash(valor)
                     canales.append({
                         "title_raw": clave_str,
-                        "title": limpiar_titulo(clave_str) or clave_str,
+                        "title": clave_str,
                         "hash": h_kv,
                         "group": normalizar_grupo(grupo_para_hijos),
                         "logo": "",
@@ -744,7 +513,6 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
 
     page.on("response", al_recibir_respuesta)
     try:
-        # 1. Petición directa como cliente API (Accept: application/json)
         try:
             resp_api = page.context.request.get(
                 url_api,
@@ -760,7 +528,6 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
         except Exception:
             pass
 
-        # 2. Navegar a /resolve/{codigo}
         page.goto(url_api, wait_until="domcontentloaded", timeout=45000)
         try:
             page.wait_for_load_state("networkidle", timeout=15000)
@@ -778,7 +545,6 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
         except Exception:
             texto_body = ""
 
-        # 3. Formulario HTML con casilla name="code" y botón "Resolver"
         if page.locator("input[name='code']").count() > 0 or "Just a moment" in texto_body:
             if "Just a moment" in texto_body:
                 page.wait_for_timeout(5000)
@@ -808,7 +574,6 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
             except Exception:
                 pass
 
-        # 4. Último intento vía query /?code={codigo}
         try:
             resp_q = page.context.request.get(
                 url_query,
@@ -837,7 +602,6 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
 
 def construir_m3u(
     canales: list[dict],
-    mapa_logos: dict,
     es_unificada: bool = False,
 ) -> list[str]:
     canales_procesados = []
@@ -847,24 +611,15 @@ def construir_m3u(
         if not titulo_raw or _es_hash(titulo_raw):
             titulo_raw = str(item.get("title") or "").strip() or h
 
-        titulo_homogeneo = homogeneizar_nombre_canal(titulo_raw)
-        logo = obtener_logo_canal(titulo_raw, titulo_homogeneo, mapa_logos) or str(item.get("logo") or "").strip()
-
-        if es_unificada:
-            prefijo = str(item.get("lista_num") or "").strip()
-            titulo_final = f"{prefijo} {titulo_homogeneo}".strip() if prefijo else titulo_homogeneo
-        else:
-            titulo_final = titulo_raw
-
         canales_procesados.append({
             **item,
             "hash": h,
-            "title": titulo_final,
+            "title": titulo_raw,
             "group": homogeneizar_grupo_lista(
-                {**item, "title": titulo_homogeneo},
+                {**item, "title_raw": titulo_raw},
                 es_unificada=es_unificada,
             ),
-            "logo": logo,
+            "logo": "",
         })
 
     canales_ordenados = sorted(canales_procesados, key=prioridad_canal)
@@ -876,7 +631,6 @@ def construir_m3u(
         if not titulo:
             continue
         tvg_id = str(item.get("tvg_id") or "").strip()
-        logo = str(item.get("logo") or "").strip()
         grupo = str(item.get("group") or GRUPO_POR_DEFECTO).strip() or GRUPO_POR_DEFECTO
         h = limpiar_hash(item.get("hash") or item.get("url") or "")
         if not h or h in vistos_hash:
@@ -887,11 +641,29 @@ def construir_m3u(
         lineas.append(
             f'#EXTINF:-1 tvg-id="{tvg_id}" '
             f'tvg-name="{tvg_name_seguro}" '
-            f'tvg-logo="{logo}" '
+            f'tvg-logo="" '
             f'group-title="{grupo}",{titulo}'
         )
         lineas.append(f"acestream://{h}")
     return lineas
+
+
+def guardar_lista_canales_unicos(canales_globales: list[dict]) -> int:
+    nombres_unicos: set[str] = set()
+    for item in canales_globales:
+        nombre = str(item.get("title_raw") or item.get("title") or "").strip()
+        if nombre and not _es_hash(nombre):
+            nombres_unicos.add(nombre)
+
+    ordenados = sorted(
+        nombres_unicos,
+        key=lambda n: (_normalizar_nombre_orden(n), n.lower()),
+    )
+    ARCHIVO_CANALES_UNICOS.write_text(
+        "\n".join(ordenados) + ("\n" if ordenados else ""),
+        encoding="utf-8",
+    )
+    return len(ordenados)
 
 
 def archivar_si_cambia(archivo_salida: Path, nuevo_contenido: str, carpeta_destino: Path, prefijo: str, marca_tiempo: str) -> None:
@@ -909,8 +681,8 @@ def archivar_si_cambia(archivo_salida: Path, nuevo_contenido: str, carpeta_desti
     archivo_salida.write_text(nuevo_contenido, encoding="utf-8")
 
 
-def guardar_lista_individual(ruta_lista: Path, canales: list[dict], marca_tiempo: str, mapa_logos: dict) -> None:
-    lineas = construir_m3u(canales, mapa_logos=mapa_logos, es_unificada=False)
+def guardar_lista_individual(ruta_lista: Path, canales: list[dict], marca_tiempo: str) -> None:
+    lineas = construir_m3u(canales, es_unificada=False)
     if len(lineas) > 1:
         contenido = "\n".join(lineas) + "\n"
         carpeta_antiguas = CARPETA_ANTIGUAS_BASE / ruta_lista.name
@@ -1034,7 +806,6 @@ def main() -> None:
     marca_tiempo = ahora.strftime("%Y-%m-%d_%H-%M")
     canales_globales: list[dict] = []
     resumen_listas: list[str] = []
-    mapa_logos = cargar_mapa_logos()
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
@@ -1062,15 +833,13 @@ def main() -> None:
             lid = cfg["id"]
             nombre = cfg["nombre"]
             codigo = cfg["code"]
-            lista_num = lid[-2:]  # "1001" -> "01", ..., "1012" -> "12"
 
             canales_lista = obtener_canales_codigo(page, codigo)
             print(f"[{lid} {nombre}] -> {len(canales_lista)} canales")
             resumen_listas.append(f"- **{lid} {nombre}** (`{codigo}`): **{len(canales_lista)}** canales")
             if canales_lista:
-                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo, mapa_logos)
-                for c in canales_lista:
-                    canales_globales.append({**c, "lista_num": lista_num})
+                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo)
+                canales_globales.extend(canales_lista)
 
         browser.close()
 
@@ -1080,7 +849,6 @@ def main() -> None:
 
     lineas_unificadas = construir_m3u(
         canales_globales,
-        mapa_logos=mapa_logos,
         es_unificada=True,
     )
     contenido_unificado = "\n".join(lineas_unificadas) + "\n"
@@ -1094,6 +862,8 @@ def main() -> None:
         marca_tiempo,
     )
 
+    total_nombres_unicos = guardar_lista_canales_unicos(canales_globales)
+
     nuevo_json = json.dumps(construir_json_1000(ahora), indent=2, ensure_ascii=False) + "\n"
     ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
 
@@ -1101,11 +871,12 @@ def main() -> None:
     entrada_log = [
         f"## {fecha_legible} — Actualización global Index `1000`",
         f"- Canales únicos en `1000_UNIFICADA`: **{total_unificados}** (de {len(canales_globales)} totales)",
+        f"- Nombres únicos de canal en `CANALES_UNICOS`: **{total_nombres_unicos}**",
         *resumen_listas,
         "",
     ]
     CHANGELOG_FILE.write_text("\n".join(entrada_log) + "\n", encoding="utf-8")
-    print(f"Index '1000' y '1000_UNIFICADA' ({total_unificados} canales únicos) actualizados correctamente.")
+    print(f"Index '1000', '1000_UNIFICADA' ({total_unificados} enlaces) y 'CANALES_UNICOS' ({total_nombres_unicos} nombres) actualizados.")
 
 
 if __name__ == "__main__":
