@@ -7,6 +7,8 @@ acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
 acestream://6164f5fed6b14e5a6509f259d72dee7570090021
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 720" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 720
 acestream://5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac
+#EXTINF:-1 tvg-id="" tvg-name="Deportes 8 por Movistar+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" group-title="ELCANO",Deportes 8 por Movistar+
+acestream://29b1e1f1009f52d5adf95e4d6089154d8ec0365b
 #EXTINF:-1 tvg-id="" tvg-name="Esport3 1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="DEPORTES",Esport3 1080
 acestream://0da3c66021482f05ccd5d03c3ce8ce3928e3e6b6
 #EXTINF:-1 tvg-id="" tvg-name="Esport3 1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="DEPORTES",Esport3 1080
@@ -31,38 +33,18 @@ acestream://be93edb36056187656714f66c84026662f483e2f
 acestream://5ba57eae303be35f8b551d2ba27b27ef0dd649b0
 #EXTINF:-1 tvg-id="" tvg-name="M+ Baloncesto FHD" tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" group-title="ELCANO",M+ Baloncesto FHD
 acestream://7afd36951b7c47b2d784ad1282f0d8fa532d0fe0
-#EXTINF:-1 tvg-id="" tvg-name="Golf 2 FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" group-title="ELCANO",Golf 2 FHD
-acestream://8c22182e8ebe7320c97d87d030a6b5741c84f782
-#EXTINF:-1 tvg-id="" tvg-name="Golf FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" group-title="ELCANO",Golf FHD
-acestream://f96a97afa44dd515c09eb6e7863f6cd465c8a90e
-#EXTINF:-1 tvg-id="" tvg-name="Golf FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" group-title="ELCANO",Golf FHD
-acestream://c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9
-#EXTINF:-1 tvg-id="" tvg-name="Golf SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" group-title="ELCANO",Golf SD
-acestream://c50eeeff75b016cc115842cd2db4e80c5615e89a
-#EXTINF:-1 tvg-id="" tvg-name="Deportes 8 por Movistar+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" group-title="ELCANO",Deportes 8 por Movistar+
-acestream://29b1e1f1009f52d5adf95e4d6089154d8ec0365b
-#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
-acestream://9311a4590f5966acbb77e4c2d13e1be17fd258b4
-#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
-acestream://9e5da99bac88a4a3ed200d3bdf260b683145ca57
-#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
-acestream://1b0374aae74e9792034b21298d6b3dfa25bc60c1
-#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
-acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d
-#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
-acestream://acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e
 #EXTINF:-1 tvg-id="" tvg-name="Primera Federación RFEF" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="ELCANO",Primera Federación RFEF
 acestream://0664b139ecacfe236cab92ebbb26f2d5a6816455
 #EXTINF:-1 tvg-id="" tvg-name="Primera Federación RFEF" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="ELCANO",Primera Federación RFEF
 acestream://af565d3fa5193d629eaf01b4fe080b734170d14e
 #EXTINF:-1 tvg-id="" tvg-name="Primera Federación RFEF" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="ELCANO",Primera Federación RFEF
 acestream://eb1a92754ca21883e4473646eed3a5d69202e629
-#EXTINF:-1 tvg-id="" tvg-name="Teledeporte1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" group-title="DEPORTES",Teledeporte1080
-acestream://c9003f80224a0595e6e5d9745c4843ae357aad68
 #EXTINF:-1 tvg-id="" tvg-name="Teledeporte 1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" group-title="DEPORTES",Teledeporte 1080
 acestream://c963fb897fb22007f20452bdf741430ebd46a83d
 #EXTINF:-1 tvg-id="" tvg-name="Teledeporte 720" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" group-title="DEPORTES",Teledeporte 720
 acestream://7871eb2e71066203f9b6fa7301c1b82f5b839734
+#EXTINF:-1 tvg-id="" tvg-name="Teledeporte1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" group-title="DEPORTES",Teledeporte1080
+acestream://c9003f80224a0595e6e5d9745c4843ae357aad68
 #EXTINF:-1 tvg-id="" tvg-name="À Punt FHD" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.Gn3s-V8C0iNJTTzX5lK4-gHaHa%3Fpid%3DApi&f=1&ipt=d576ecb748e51c62eecf3436bd6e1efcffecfd31ee83696d89a3376dc527adf4&ipo=images" group-title="ELCANO",À Punt FHD
 acestream://89b7355df8e8a8f78c9d6e849b012c608d53a19c
 #EXTINF:-1 tvg-id="" tvg-name="À Punt FHD" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.Gn3s-V8C0iNJTTzX5lK4-gHaHa%3Fpid%3DApi&f=1&ipt=d576ecb748e51c62eecf3436bd6e1efcffecfd31ee83696d89a3376dc527adf4&ipo=images" group-title="ELCANO",À Punt FHD
@@ -101,6 +83,14 @@ acestream://aaf8f939186264a31449c5e31ebf424965b0369f
 acestream://27fdc342ae5fae5012eaf9502415107d94eb1f11
 #EXTINF:-1 tvg-id="" tvg-name="Fox Sports 2" tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" group-title="ELCANO",Fox Sports 2
 acestream://59dd9b2b117440550340921aa6bc98b1bb08f4d6
+#EXTINF:-1 tvg-id="" tvg-name="Golf 2 FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" group-title="ELCANO",Golf 2 FHD
+acestream://8c22182e8ebe7320c97d87d030a6b5741c84f782
+#EXTINF:-1 tvg-id="" tvg-name="Golf FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" group-title="ELCANO",Golf FHD
+acestream://f96a97afa44dd515c09eb6e7863f6cd465c8a90e
+#EXTINF:-1 tvg-id="" tvg-name="Golf FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" group-title="ELCANO",Golf FHD
+acestream://c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9
+#EXTINF:-1 tvg-id="" tvg-name="Golf SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" group-title="ELCANO",Golf SD
+acestream://c50eeeff75b016cc115842cd2db4e80c5615e89a
 #EXTINF:-1 tvg-id="" tvg-name="La 1" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images" group-title="ELCANO",La 1
 acestream://4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29
 #EXTINF:-1 tvg-id="" tvg-name="La 1" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images" group-title="ELCANO",La 1
@@ -111,12 +101,22 @@ acestream://303502c689c33f8ff8539a036225c029e42e2bf8
 acestream://fd4e2f0d5cd849a9f2f64f33c05aea5278031542
 #EXTINF:-1 tvg-id="" tvg-name="LUZ —> New Era" tvg-logo="" group-title="REF_RESOLVED",LUZ —> New Era
 acestream://41a051a26256fc31000166d642bf0c407221bcc5
+#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
+acestream://9311a4590f5966acbb77e4c2d13e1be17fd258b4
+#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
+acestream://9e5da99bac88a4a3ed200d3bdf260b683145ca57
+#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
+acestream://1b0374aae74e9792034b21298d6b3dfa25bc60c1
+#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
+acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d
+#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="ELCANO",M+Vamos 1
+acestream://acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e
+#EXTINF:-1 tvg-id="" tvg-name="NBA League Pass" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw7.pngwing.com%2Fpngs%2F709%2F787%2Fpng-transparent-national-basketball-association-nba-logo.png&f=1&nofb=1&ipt=ae19ed9298c5be3737cc45ec0cd3635117f59defe3ae12f93370e3988a5b4a88&ipo=images" group-title="ELCANO",NBA League Pass
+acestream://2eedcbcc7173d3622804609460687d3e5a19e1ff
 #EXTINF:-1 tvg-id="" tvg-name="NBA League Pass 1080p *" tvg-logo="" group-title="NBA",NBA League Pass 1080p *
 acestream://20b2969310ff2e6c430247f44ede3ee7fec6e94e
 #EXTINF:-1 tvg-id="" tvg-name="NBA League Pass 1080p **" tvg-logo="" group-title="NBA",NBA League Pass 1080p **
 acestream://f465ca1864d69432c321b56b34a4a2405456f64f
-#EXTINF:-1 tvg-id="" tvg-name="NBA League Pass" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw7.pngwing.com%2Fpngs%2F709%2F787%2Fpng-transparent-national-basketball-association-nba-logo.png&f=1&nofb=1&ipt=ae19ed9298c5be3737cc45ec0cd3635117f59defe3ae12f93370e3988a5b4a88&ipo=images" group-title="ELCANO",NBA League Pass
-acestream://2eedcbcc7173d3622804609460687d3e5a19e1ff
 #EXTINF:-1 tvg-id="" tvg-name="NBC Sports" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e40af%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ENBC%20SPORTS%3C/text%3E%3C/svg%3E" group-title="ELCANO",NBC Sports
 acestream://9e3925c9bef352725ea7226a29662b8fa29485df
 #EXTINF:-1 tvg-id="" tvg-name="Sky Sports Tennis" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKY%20SPORT%20TENNIS%3C/text%3E%3C/svg%3E" group-title="ELCANO",Sky Sports Tennis

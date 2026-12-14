@@ -13,12 +13,12 @@ acestream://0da3c66021482f05ccd5d03c3ce8ce3928e3e6b6
 acestream://761e7f978a36dff56a37a78003356e41c2202c75
 #EXTINF:-1 tvg-id="" tvg-name="Esport3 720" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="DEPORTES",Esport3 720
 acestream://50403627a4a5dfc3e13447ac29612cbbdfbd5b50
-#EXTINF:-1 tvg-id="" tvg-name="Teledeporte1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" group-title="DEPORTES",Teledeporte1080
-acestream://c9003f80224a0595e6e5d9745c4843ae357aad68
 #EXTINF:-1 tvg-id="" tvg-name="Teledeporte 1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" group-title="DEPORTES",Teledeporte 1080
 acestream://c963fb897fb22007f20452bdf741430ebd46a83d
 #EXTINF:-1 tvg-id="" tvg-name="Teledeporte 720" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" group-title="DEPORTES",Teledeporte 720
 acestream://7871eb2e71066203f9b6fa7301c1b82f5b839734
+#EXTINF:-1 tvg-id="" tvg-name="Teledeporte1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" group-title="DEPORTES",Teledeporte1080
+acestream://c9003f80224a0595e6e5d9745c4843ae357aad68
 #EXTINF:-1 tvg-id="" tvg-name="AYUDANOS *" tvg-logo="" group-title="AYUDANOS",AYUDANOS *
 acestream://e44fc871b950417a67ec9851e2c1ed2b1d1c547f
 #EXTINF:-1 tvg-id="" tvg-name="AYUDANOS **" tvg-logo="" group-title="AYUDANOS",AYUDANOS **
