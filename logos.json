@@ -96,6 +96,12 @@
     "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg"
   },
   {
+    "canal_raw": "M+ LaLiga Bar 1080p **",
+    "canal_estandarizado": "M+ LaLiga tv Bar 1080",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png"
+  },
+  {
     "canal_raw": "🐸🐸🐸 MOVISTAR LIGA🐸🐸🐸",
     "canal_estandarizado": "MLaLiga",
     "group_title": "LA LIGA",
@@ -738,6 +744,12 @@
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23"
   },
   {
+    "canal_raw": "🔹Dazn 2 [ El Cano ]",
+    "canal_estandarizado": "DAZN 2",
+    "group_title": "DAZN",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495"
+  },
+  {
     "canal_raw": "DAZN 2",
     "canal_estandarizado": "DAZN 2",
     "group_title": "DAZN",
@@ -924,6 +936,12 @@
     "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad"
   },
   {
+    "canal_raw": "🏀🏀🏀BASKET🏀🏀🏀",
+    "canal_estandarizado": "M+ Baloncesto 1  1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad"
+  },
+  {
     "canal_raw": "M+ Baloncesto 2 1080p *",
     "canal_estandarizado": "M+ Baloncesto 2 1080",
     "group_title": "BALONCESTO",
@@ -1006,12 +1024,6 @@
     "canal_estandarizado": "NBA League Pass",
     "group_title": "BALONCESTO",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw7.pngwing.com%2Fpngs%2F709%2F787%2Fpng-transparent-national-basketball-association-nba-logo.png&f=1&nofb=1&ipt=ae19ed9298c5be3737cc45ec0cd3635117f59defe3ae12f93370e3988a5b4a88&ipo=images"
-  },
-  {
-    "canal_raw": "🏀🏀🏀BASKET🏀🏀🏀",
-    "canal_estandarizado": "ZBASKET",
-    "group_title": "BALONCESTO",
-    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EBASKET%3C/text%3E%3C/svg%3E"
   },
   {
     "canal_raw": "MOVISTAR DEPORTES 8",
@@ -1320,10 +1332,52 @@
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png"
   },
   {
+    "canal_raw": "M+ VAMOS 3 720p **",
+    "canal_estandarizado": "M+Vamos 3 720",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png"
+  },
+  {
     "canal_raw": "Movistar Ellas Vamos",
     "canal_estandarizado": "M+Vamos Ellas",
     "group_title": "MOVISTAR DEPORTES",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png"
+  },
+  {
+    "canal_raw": "🔹RePlay",
+    "canal_estandarizado": "RePlay",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EREPLAY%3C/text%3E%3C/svg%3E"
+  },
+  {
+    "canal_raw": "🔹Eleven Sports 1 4k",
+    "canal_estandarizado": "🔹Eleven Sports 1 4k",
+    "group_title": "MAS DEPORTE",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.engage.it%2F2020%2F2%2Feleven-sports-logo_88978.jpg&f=1&nofb=1&ipt=a12112e70e7f24e552e570dd54b879de81941dc7e0fc8aca107deaa7240fc4f4&ipo=images"
+  },
+  {
+    "canal_raw": "🔹Match! Futbol 1",
+    "canal_estandarizado": "🔹Match! Futbol 1",
+    "group_title": "MAS DEPORTE",
+    "logo": ""
+  },
+  {
+    "canal_raw": "🔹Match! Futbol 3",
+    "canal_estandarizado": "🔹Match! Futbol 3",
+    "group_title": "MAS DEPORTE",
+    "logo": ""
+  },
+  {
+    "canal_raw": "🔹Premier Sports 1",
+    "canal_estandarizado": "🔹Premier Sports 1",
+    "group_title": "MAS DEPORTE",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F61d2b76d43379007dcce233433b2c34d8fdf10a89e473dc167c36af55a65d5b8%2Flightyear_networkapi%2Fresizefill_w1200%253Bquality_80%253Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2Fa1c9b7083f100c57d6bf692f63035e77.jpg&f=1&nofb=1&ipt=e8982c3a4c40b4f4d0c9e0d7abc30ed8dcbd572cd9c7c8eabc4df850ffa470e7&ipo=images"
+  },
+  {
+    "canal_raw": "🔹Premier Sports 2",
+    "canal_estandarizado": "🔹Premier Sports 2",
+    "group_title": "MAS DEPORTE",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F61d2b76d43379007dcce233433b2c34d8fdf10a89e473dc167c36af55a65d5b8%2Flightyear_networkapi%2Fresizefill_w1200%253Bquality_80%253Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2Fa1c9b7083f100c57d6bf692f63035e77.jpg&f=1&nofb=1&ipt=e8982c3a4c40b4f4d0c9e0d7abc30ed8dcbd572cd9c7c8eabc4df850ffa470e7&ipo=images"
   },
   {
     "canal_raw": "Azteca 7 SDp **",
@@ -1374,6 +1428,12 @@
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
   },
   {
+    "canal_raw": "SPORT TV3 1080p **",
+    "canal_estandarizado": "Esport3 1080",
+    "group_title": "MAS DEPORTE",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
+  },
+  {
     "canal_raw": "Esport3 FHDp *",
     "canal_estandarizado": "Esport3 FHD",
     "group_title": "MAS DEPORTE",
@@ -1386,6 +1446,18 @@
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
   },
   {
+    "canal_raw": "SPORT TV3 FHDp *",
+    "canal_estandarizado": "Esport3 FHD",
+    "group_title": "MAS DEPORTE",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
+  },
+  {
+    "canal_raw": "SPORT TV3 FHDp **",
+    "canal_estandarizado": "Esport3 FHD",
+    "group_title": "MAS DEPORTE",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
+  },
+  {
     "canal_raw": "Esport3 SDp *",
     "canal_estandarizado": "Esport3 SD",
     "group_title": "MAS DEPORTE",
@@ -1393,6 +1465,12 @@
   },
   {
     "canal_raw": "Esport3 SDp **",
+    "canal_estandarizado": "Esport3 SD",
+    "group_title": "MAS DEPORTE",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
+  },
+  {
+    "canal_raw": "SPORT TV3 SDp **",
     "canal_estandarizado": "Esport3 SD",
     "group_title": "MAS DEPORTE",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
@@ -1540,30 +1618,6 @@
     "canal_estandarizado": "SkyShowtime",
     "group_title": "MAS DEPORTE",
     "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKYSHOWTIME%201%3C/text%3E%3C/svg%3E"
-  },
-  {
-    "canal_raw": "SPORT TV3 1080p **",
-    "canal_estandarizado": "Sport TV3",
-    "group_title": "MAS DEPORTE",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
-  },
-  {
-    "canal_raw": "SPORT TV3 FHDp *",
-    "canal_estandarizado": "Sport TV3",
-    "group_title": "MAS DEPORTE",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
-  },
-  {
-    "canal_raw": "SPORT TV3 FHDp **",
-    "canal_estandarizado": "Sport TV3",
-    "group_title": "MAS DEPORTE",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
-  },
-  {
-    "canal_raw": "SPORT TV3 SDp **",
-    "canal_estandarizado": "Sport TV3",
-    "group_title": "MAS DEPORTE",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images"
   },
   {
     "canal_raw": "🔹TDP  [ El Cano]",
@@ -1812,6 +1866,18 @@
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.Gn3s-V8C0iNJTTzX5lK4-gHaHa%3Fpid%3DApi&f=1&ipt=d576ecb748e51c62eecf3436bd6e1efcffecfd31ee83696d89a3376dc527adf4&ipo=images"
   },
   {
+    "canal_raw": "La 1 TVE 4K *",
+    "canal_estandarizado": "La 1 TVE 4K *",
+    "group_title": "TDT y generalistas",
+    "logo": ""
+  },
+  {
+    "canal_raw": "La 1 TVE 720p *",
+    "canal_estandarizado": "La 1 TVE 720p *",
+    "group_title": "TDT y generalistas",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images"
+  },
+  {
     "canal_raw": "AXN MOVIES",
     "canal_estandarizado": "AXN Movies",
     "group_title": "Cine y Series",
@@ -2046,6 +2112,42 @@
     "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%234f46e5%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ESYFY%3C/text%3E%3C/svg%3E"
   },
   {
+    "canal_raw": "M+ NAVIDAD",
+    "canal_estandarizado": "M+ NAVIDAD",
+    "group_title": "Cine y Series",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
+  },
+  {
+    "canal_raw": "🇪🇸M+ NAVIDAD 🇪🇸",
+    "canal_estandarizado": "M+ NAVIDAD",
+    "group_title": "Cine y Series",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
+  },
+  {
+    "canal_raw": "🇪🇸M+Originales🇪🇸",
+    "canal_estandarizado": "Movistar+ Originales",
+    "group_title": "Cine y Series",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
+  },
+  {
+    "canal_raw": "M+ ORIGINALES",
+    "canal_estandarizado": "Movistar+ Originales",
+    "group_title": "Cine y Series",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
+  },
+  {
+    "canal_raw": "Movistar Originales",
+    "canal_estandarizado": "Originales por Movistar+",
+    "group_title": "Cine y Series",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
+  },
+  {
+    "canal_raw": "🔹Movistar Originales",
+    "canal_estandarizado": "Originales por Movistar+",
+    "group_title": "Cine y Series",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
+  },
+  {
     "canal_raw": "CAZA Y PESCA",
     "canal_estandarizado": "Caza y Pesca",
     "group_title": "DOCUMENTALES",
@@ -2082,33 +2184,15 @@
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/documentales-por-movistar-plus-es.png"
   },
   {
-    "canal_raw": "M+ NAVIDAD",
-    "canal_estandarizado": "M+ NAVIDAD",
-    "group_title": "OTROS",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
-  },
-  {
-    "canal_raw": "🇪🇸M+ NAVIDAD 🇪🇸",
-    "canal_estandarizado": "M+ NAVIDAD",
-    "group_title": "OTROS",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
-  },
-  {
     "canal_raw": "🔹Movistar Temático 1",
     "canal_estandarizado": "M+ Tematico 1",
-    "group_title": "OTROS",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
-  },
-  {
-    "canal_raw": "🇪🇸M+Originales🇪🇸",
-    "canal_estandarizado": "Movistar+ Originales",
-    "group_title": "OTROS",
+    "group_title": "DOCUMENTALES",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
   },
   {
     "canal_raw": "🔹Movistar Temático 2",
     "canal_estandarizado": "M+ Tematico 2",
-    "group_title": "OTROS",
+    "group_title": "DOCUMENTALES",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
   },
   {
@@ -2164,30 +2248,6 @@
     "canal_estandarizado": "Movistar Plus+ 1080",
     "group_title": "OTROS",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
-  },
-  {
-    "canal_raw": "M+ ORIGINALES",
-    "canal_estandarizado": "Movistar+ Originales",
-    "group_title": "OTROS",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png"
-  },
-  {
-    "canal_raw": "Movistar Originales",
-    "canal_estandarizado": "Originales por Movistar+",
-    "group_title": "OTROS",
-    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EMOVISTAR%20ORIGINALES%3C/text%3E%3C/svg%3E"
-  },
-  {
-    "canal_raw": "🔹Movistar Originales",
-    "canal_estandarizado": "Originales por Movistar+",
-    "group_title": "OTROS",
-    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EMOVISTAR%20ORIGINALES%3C/text%3E%3C/svg%3E"
-  },
-  {
-    "canal_raw": "🔹RePlay",
-    "canal_estandarizado": "RePlay",
-    "group_title": "OTROS",
-    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EREPLAY%3C/text%3E%3C/svg%3E"
   },
   {
     "canal_raw": "M+ Golf 1080p *",
@@ -2280,68 +2340,8 @@
     "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%2315803d%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ETENNIS%20CHANNEL%3C/text%3E%3C/svg%3E"
   },
   {
-    "canal_raw": "M+ LaLiga Bar 1080p **",
-    "canal_estandarizado": "M+ LaLiga Bar 1080p **",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "M+ VAMOS 3 720p **",
-    "canal_estandarizado": "M+ VAMOS 3 720p **",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "La 1 TVE 4K *",
-    "canal_estandarizado": "La 1 TVE 4K *",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "La 1 TVE 720p *",
-    "canal_estandarizado": "La 1 TVE 720p *",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
     "canal_raw": "LUZ —> New Era",
     "canal_estandarizado": "LUZ —> New Era",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "🔹Dazn 2 [ El Cano ]",
-    "canal_estandarizado": "🔹Dazn 2 [ El Cano ]",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "🔹Eleven Sports 1 4k",
-    "canal_estandarizado": "🔹Eleven Sports 1 4k",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "🔹Match! Futbol 1",
-    "canal_estandarizado": "🔹Match! Futbol 1",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "🔹Match! Futbol 3",
-    "canal_estandarizado": "🔹Match! Futbol 3",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "🔹Premier Sports 1",
-    "canal_estandarizado": "🔹Premier Sports 1",
-    "group_title": "SIN ASIGNAR",
-    "logo": ""
-  },
-  {
-    "canal_raw": "🔹Premier Sports 2",
-    "canal_estandarizado": "🔹Premier Sports 2",
     "group_title": "SIN ASIGNAR",
     "logo": ""
   },
