@@ -1,6 +1,6 @@
-## 2026-12-14 23:01:27 — Actualización global Index `1000`
+## 2026-12-14 23:15:48 — Actualización global Index `1000`
 - Canales únicos en `1000_UNIFICADA`: **297** (de 530 totales)
-- Nombres únicos de canal en `CANALES_UNICOS`: **171**
+- Nombres únicos de canal en `CANALES_UNICOS`: **168**
 - Canales nuevos añadidos a `logos.json` (`SIN ASIGNAR`): **0**
 - **1001 Elcano** (`681fc74c1833d17ffd9a9c59`): **64** canales
 - **1002 Mamandurrias** (`682cb7103451b27a40bc9aa2`): **115** canales

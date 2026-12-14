@@ -23,16 +23,14 @@ acestream://6f41a6b0d844cbba61aa75df5da7d80568d222c5
 acestream://df1f7f9c8b82c681c93ce71aa9ad69c6c89f01d8
 #EXTINF:-1 tvg-id="" tvg-name="La 1 TVE 4K *" tvg-logo="" group-title="TDT",La 1 TVE 4K *
 acestream://5e8f5d5f2a252c2a6c3b36e454d79652f3c18937
-#EXTINF:-1 tvg-id="" tvg-name="La 1 TVE 720p *" tvg-logo="" group-title="TDT",La 1 TVE 720p *
+#EXTINF:-1 tvg-id="" tvg-name="La 1 TVE 720p *" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images" group-title="TDT",La 1 TVE 720p *
 acestream://8e71870b80abdc37cc39b757f00f6ff5826d905c
 #EXTINF:-1 tvg-id="" tvg-name="M+ Baloncesto 1  1080" tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" group-title="BALONCESTO",M+ Baloncesto 1  1080
 acestream://97c78b66136c3db93d9e7f330f4aeba0134015b1
 #EXTINF:-1 tvg-id="" tvg-name="M+ Baloncesto 2 1080" tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mbam2.png?w=96&h=72&tok=24c7fd" group-title="BALONCESTO",M+ Baloncesto 2 1080
 acestream://1703783cabf9deb881d770f480bd401c8364afe9
-#EXTINF:-1 tvg-id="" tvg-name="M+ LaLiga Bar 1080p **" tvg-logo="" group-title="LA_LIGA",M+ LaLiga Bar 1080p **
+#EXTINF:-1 tvg-id="" tvg-name="M+ LaLiga tv Bar 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",M+ LaLiga tv Bar 1080
 acestream://f5b418381a11f4d960430d7527a43de02cf8dbc9
-#EXTINF:-1 tvg-id="" tvg-name="M+ VAMOS 3 720p **" tvg-logo="" group-title="MOVISTAR_DEPORTES",M+ VAMOS 3 720p **
-acestream://a790943bc14f8fea8ebb89d2b932895e7c200f34
 #EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="MOVISTAR_DEPORTES",M+Vamos 1 1080
 acestream://067cb27a186f2d8807e9628de72eef18c7fcfdab
 #EXTINF:-1 tvg-id="" tvg-name="M+Vamos 1 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="MOVISTAR_DEPORTES",M+Vamos 1 1080
@@ -43,6 +41,8 @@ acestream://0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
 acestream://21f0cc260f8bf89b0070ac0fbb1be8c3f39d80a6
 #EXTINF:-1 tvg-id="" tvg-name="M+Vamos 3 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="MOVISTAR_DEPORTES",M+Vamos 3 1080
 acestream://1aa635da41d4ee65e2bb5ef839d5764cf52eca37
+#EXTINF:-1 tvg-id="" tvg-name="M+Vamos 3 720" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="MOVISTAR_DEPORTES",M+Vamos 3 720
+acestream://a790943bc14f8fea8ebb89d2b932895e7c200f34
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 1080
 acestream://8447a80157b7127bac855d6da9ba67e6477b2efd
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 1080

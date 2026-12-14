@@ -13,6 +13,8 @@ acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
 #EXTINF:-1 tvg-id="" tvg-name="LaLiga Hypermotion 2" tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" group-title="GENERAL",LaLiga Hypermotion 2
 acestream://e63fbcafbfc9bcb7e1cffa1d2eea97cc77f7a198
+#EXTINF:-1 tvg-id="" tvg-name="M+ Baloncesto 1  1080" tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" group-title="GENERAL",M+ Baloncesto 1  1080
+acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-id="" tvg-name="M+ NAVIDAD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="GENERAL",M+ NAVIDAD
 acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="GENERAL",MLaLiga
@@ -95,5 +97,3 @@ acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf
 acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
 #EXTINF:-1 tvg-id="" tvg-name="UFC Fight Pass" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%23b91c1c%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EUFC%20FIGHT%20PASS%3C/text%3E%3C/svg%3E" group-title="GENERAL",UFC Fight Pass
 acestream://31b39590a7c8e5925b58672eee5b796022f13fce
-#EXTINF:-1 tvg-id="" tvg-name="ZBASKET" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EBASKET%3C/text%3E%3C/svg%3E" group-title="GENERAL",ZBASKET
-acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
