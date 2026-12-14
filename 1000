@@ -1,10 +1,10 @@
 {
-  "name": "TebasTV",
+  "name": "1000 · Mylinkpaste Index",
   "author": "Actualizada 14/12/26",
   "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
   "groups": [
     {
-      "name": "Lista Unificada Global",
+      "name": "1000 Unificada Global (11 Listas)",
       "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
       "groups": [
         {
@@ -14,9 +14,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (22)",
+          "name": "Antiguas (23)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "1000_UNIFICADA · 2026-12-14 23:46 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/1000_UNIFICADA/1000_UNIFICADA_2026-12-14_23-46",
+              "import": true
+            },
             {
               "name": "1000_UNIFICADA · 2026-12-14 23:41 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -512,9 +518,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (12)",
+          "name": "Antiguas (13)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "1004 · 2026-12-14 23:46 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/antiguas/1004/1004_2026-12-14_23-46",
+              "import": true
+            },
             {
               "name": "1004 · 2026-12-14 23:15 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
