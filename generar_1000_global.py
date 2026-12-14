@@ -147,7 +147,7 @@ def cargar_mapa_logos(ruta_logos: Path = ARCHIVO_LOGOS) -> tuple[dict[str, dict]
     por_normalizado: dict[str, dict] = {}
 
     if not ruta_logos.exists():
-        print(f"AVISO: No se encontró '{ruta_logos.name}'. Se mantienen nombres y logos sin cambios.")
+        print(f"AVISO: No se encontró '{ruta_logos.name}'. Se creará con los nuevos canales.")
         return por_exacto, por_normalizado
 
     try:
@@ -157,7 +157,6 @@ def cargar_mapa_logos(ruta_logos: Path = ARCHIVO_LOGOS) -> tuple[dict[str, dict]
         return por_exacto, por_normalizado
 
     if isinstance(datos, dict):
-        # Soporta formato agrupado {"GRUPO": [ ... ]} o {"canales": [ ... ]}
         lista_plana: list[dict] = []
         for k, v in datos.items():
             if isinstance(v, list):
@@ -174,9 +173,10 @@ def cargar_mapa_logos(ruta_logos: Path = ARCHIVO_LOGOS) -> tuple[dict[str, dict]
         return por_exacto, por_normalizado
 
     grupo_heredado = ""
-    orden_por_std: dict[str, int] = {}
+    orden_grupos: list[str] = []
+    por_grupo_items: dict[str, list[dict]] = {}
 
-    for idx, elem in enumerate(datos):
+    for elem in datos:
         if not isinstance(elem, dict):
             continue
         raw = str(elem.get("canal_raw") or elem.get("name") or elem.get("title") or "").strip()
@@ -185,32 +185,112 @@ def cargar_mapa_logos(ruta_logos: Path = ARCHIVO_LOGOS) -> tuple[dict[str, dict]
         grupo_elem = _extraer_grupo_de_entrada_logo(elem)
         if grupo_elem:
             grupo_heredado = grupo_elem
+        grupo_final = grupo_elem or grupo_heredado or "SIN_ASIGNAR"
 
         if not raw and not std:
             continue
 
-        clave_std = _clave_logo(std or raw)
-        if clave_std not in orden_por_std:
-            orden_por_std[clave_std] = idx
+        if grupo_final not in por_grupo_items:
+            orden_grupos.append(grupo_final)
+            por_grupo_items[grupo_final] = []
 
-        info = {
-            "nombre": std or raw,
+        por_grupo_items[grupo_final].append({
+            "raw": raw,
+            "std": std or raw,
             "logo": logo,
-            "grupo": grupo_elem or grupo_heredado,
-            "orden": orden_por_std[clave_std],
-        }
+            "grupo": grupo_final,
+        })
 
-        if raw and raw not in por_exacto:
-            por_exacto[raw] = info
-        if std and std not in por_exacto:
-            por_exacto[std] = info
+    # Reconstruir respetando estrictamente el orden de grupos y canales del JSON
+    orden_global = 0
+    for grp in orden_grupos:
+        for entry in por_grupo_items[grp]:
+            info = {
+                "nombre": entry["std"],
+                "logo": entry["logo"],
+                "grupo": entry["grupo"],
+                "orden": orden_global,
+            }
+            orden_global += 1
 
-        for texto_clave in (raw, std):
-            clave = _clave_logo(texto_clave)
-            if clave and clave not in por_normalizado:
-                por_normalizado[clave] = info
+            if entry["raw"] and entry["raw"] not in por_exacto:
+                por_exacto[entry["raw"]] = info
+            if entry["std"] and entry["std"] not in por_exacto:
+                por_exacto[entry["std"]] = info
+
+            for texto_clave in (entry["raw"], entry["std"]):
+                clave = _clave_logo(texto_clave)
+                if clave and clave not in por_normalizado:
+                    por_normalizado[clave] = info
 
     return por_exacto, por_normalizado
+
+
+def registrar_nuevos_canales_en_logos_json(
+    canales_globales: list[dict],
+    mapa_logos: tuple[dict[str, dict], dict[str, dict]],
+    ruta_logos: Path = ARCHIVO_LOGOS,
+) -> int:
+    por_exacto, por_normalizado = mapa_logos
+
+    datos_actuales: list[dict] = []
+    if ruta_logos.exists():
+        try:
+            contenido = json.loads(ruta_logos.read_text(encoding="utf-8"))
+            if isinstance(contenido, list):
+                datos_actuales = contenido
+        except Exception as e:
+            print(f"AVISO: No se pudo leer '{ruta_logos.name}' para añadir nuevos canales: {e}")
+            return 0
+
+    claves_vistas_en_json: set[str] = set()
+    raws_vistos_en_json: set[str] = set()
+    for elem in datos_actuales:
+        if not isinstance(elem, dict):
+            continue
+        r = str(elem.get("canal_raw") or elem.get("name") or elem.get("title") or "").strip()
+        s = str(elem.get("canal_estandarizado") or r).strip()
+        if r:
+            raws_vistos_en_json.add(r)
+            claves_vistas_en_json.add(_clave_logo(r))
+        if s:
+            raws_vistos_en_json.add(s)
+            claves_vistas_en_json.add(_clave_logo(s))
+
+    nuevos_agregados = 0
+    for item in canales_globales:
+        raw = str(item.get("title_raw") or item.get("title") or "").strip()
+        if not raw or _es_hash(raw):
+            continue
+
+        clave = _clave_logo(raw)
+        ya_existe = (
+            raw in por_exacto
+            or raw in raws_vistos_en_json
+            or (clave and (clave in por_normalizado or clave in claves_vistas_en_json))
+        )
+        if ya_existe:
+            continue
+
+        datos_actuales.append({
+            "canal_raw": raw,
+            "canal_estandarizado": raw,
+            "group_title": "SIN ASIGNAR",
+            "logo": "",
+        })
+        raws_vistos_en_json.add(raw)
+        if clave:
+            claves_vistas_en_json.add(clave)
+        nuevos_agregados += 1
+
+    if nuevos_agregados > 0:
+        ruta_logos.write_text(
+            json.dumps(datos_actuales, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+        print(f"Se añadieron {nuevos_agregados} canales nuevos a '{ruta_logos.name}' con grupo 'SIN ASIGNAR'.")
+
+    return nuevos_agregados
 
 
 def resolver_info_logo(
@@ -884,166 +964,4 @@ def _construir_items_antiguas(carpeta: Path, prefijo: str, ruta_web_rel: str, ah
         url_raw = f"{RAW_BASE_REPO}/{ruta_web_rel}/{urllib.parse.quote(ruta.name)}"
         entradas.append((dt, titulo, url_raw))
 
-    entradas.sort(key=lambda x: x[0], reverse=True)
-
-    return [
-        {
-            "name": titulo,
-            "image": IMAGEN_CARPETA,
-            "url": url_raw,
-            "import": True,
-        }
-        for _, titulo, url_raw in entradas
-    ]
-
-
-def _construir_bloque_lista(
-    titulo_grupo: str,
-    nombre_actual: str,
-    archivo_rel: str,
-    carpeta_antiguas: Path,
-    prefijo_antiguas: str,
-    ruta_web_antiguas: str,
-    ahora: datetime,
-) -> dict:
-    items_antiguas = _construir_items_antiguas(carpeta_antiguas, prefijo_antiguas, ruta_web_antiguas, ahora)
-    subgrupos: list[dict] = [
-        {
-            "name": nombre_actual,
-            "image": IMAGEN_CARPETA,
-            "url": f"{RAW_BASE_REPO}/{archivo_rel}",
-            "import": True,
-        }
-    ]
-    if items_antiguas:
-        subgrupos.append({
-            "name": f"Antiguas ({len(items_antiguas)})",
-            "image": IMAGEN_CARPETA,
-            "groups": items_antiguas,
-        })
-
-    return {
-        "name": titulo_grupo,
-        "image": IMAGEN_CARPETA,
-        "groups": subgrupos,
-    }
-
-
-def construir_json_1000(ahora: datetime) -> dict:
-    groups = [
-        _construir_bloque_lista(
-            titulo_grupo="1000 Unificada Global (11 Listas)",
-            nombre_actual="Lista Unificada Global",
-            archivo_rel="1000_UNIFICADA",
-            carpeta_antiguas=CARPETA_ANTIGUAS_UNIFICADA,
-            prefijo_antiguas="1000_UNIFICADA",
-            ruta_web_antiguas="antiguas/1000_UNIFICADA",
-            ahora=ahora,
-        )
-    ]
-
-    for cfg in LISTAS_CONFIG:
-        lid = cfg["id"]
-        nombre = cfg["nombre"]
-        groups.append(
-            _construir_bloque_lista(
-                titulo_grupo=f"{lid} {nombre}",
-                nombre_actual=f"Lista {lid} ({nombre})",
-                archivo_rel=lid,
-                carpeta_antiguas=CARPETA_ANTIGUAS_BASE / lid,
-                prefijo_antiguas=lid,
-                ruta_web_antiguas=f"antiguas/{lid}",
-                ahora=ahora,
-            )
-        )
-
-    return {
-        "name": "1000 · Mylinkpaste Index",
-        "author": f"Actualizada {ahora.strftime('%d/%m/%y')}",
-        "image": IMAGEN_CARPETA,
-        "groups": groups,
-    }
-
-
-def main() -> None:
-    ahora = datetime.now()
-    marca_tiempo = ahora.strftime("%Y-%m-%d_%H-%M")
-    mapa_logos = cargar_mapa_logos()
-    canales_globales: list[dict] = []
-    resumen_listas: list[str] = []
-
-    with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=False,
-            args=[
-                "--no-sandbox",
-                "--disable-dev-shm-usage",
-                "--window-size=1920,1080",
-            ],
-        )
-        context = browser.new_context(
-            locale="es-ES",
-            viewport={"width": 1920, "height": 1080},
-            extra_http_headers={"Accept": "application/json, text/html;q=0.9, */*;q=0.8"},
-        )
-        page = context.new_page()
-
-        try:
-            page.goto(BASE_MYLINKPASTE, wait_until="domcontentloaded", timeout=30000)
-            page.wait_for_timeout(3000)
-        except Exception:
-            pass
-
-        for cfg in LISTAS_CONFIG:
-            lid = cfg["id"]
-            nombre = cfg["nombre"]
-            codigo = cfg["code"]
-
-            canales_lista = obtener_canales_codigo(page, codigo)
-            print(f"[{lid} {nombre}] -> {len(canales_lista)} canales")
-            resumen_listas.append(f"- **{lid} {nombre}** (`{codigo}`): **{len(canales_lista)}** canales")
-            if canales_lista:
-                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo, mapa_logos=mapa_logos)
-                canales_globales.extend(canales_lista)
-
-        browser.close()
-
-    if not canales_globales:
-        print("AVISO: No se obtuvieron canales en esta ejecución (posible bloqueo temporal o caída de la fuente). Se mantienen las listas actuales.")
-        return
-
-    lineas_unificadas = construir_m3u(
-        canales_globales,
-        es_unificada=True,
-        mapa_logos=mapa_logos,
-    )
-    contenido_unificado = "\n".join(lineas_unificadas) + "\n"
-    total_unificados = (len(lineas_unificadas) - 1) // 2
-
-    archivar_si_cambia(
-        ARCHIVO_UNIFICADA,
-        contenido_unificado,
-        CARPETA_ANTIGUAS_UNIFICADA,
-        "1000_UNIFICADA",
-        marca_tiempo,
-    )
-
-    total_nombres_unicos = guardar_lista_canales_unicos(canales_globales, mapa_logos=mapa_logos)
-
-    nuevo_json = json.dumps(construir_json_1000(ahora), indent=2, ensure_ascii=False) + "\n"
-    ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
-
-    fecha_legible = ahora.strftime("%Y-%m-%d %H:%M:%S")
-    entrada_log = [
-        f"## {fecha_legible} — Actualización global Index `1000`",
-        f"- Canales únicos en `1000_UNIFICADA`: **{total_unificados}** (de {len(canales_globales)} totales)",
-        f"- Nombres únicos de canal en `CANALES_UNICOS`: **{total_nombres_unicos}**",
-        *resumen_listas,
-        "",
-    ]
-    CHANGELOG_FILE.write_text("\n".join(entrada_log) + "\n", encoding="utf-8")
-    print(f"Index '1000', '1000_UNIFICADA' ({total_unificados} enlaces) y 'CANALES_UNICOS' ({total_nombres_unicos} nombres) actualizados.")
-
-
-if __name__ == "__main__":
-    main()
+    entradas.sort(key=lambda x
