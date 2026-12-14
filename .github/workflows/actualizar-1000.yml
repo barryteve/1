@@ -40,8 +40,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git pull --rebase --autostash origin main || {
-            git checkout --theirs -- 1000 1000_UNIFICADA 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
-            git add -f 1000 1000_UNIFICADA 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
+            git checkout --theirs -- 1000 1000_UNIFICADA CANALES_UNICOS 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
+            git add -f 1000 1000_UNIFICADA CANALES_UNICOS 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
             git rebase --continue || git rebase --abort
           }
 
