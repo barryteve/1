@@ -125,6 +125,23 @@ def _clave_logo(texto: str) -> str:
     return re.sub(r"\s+", " ", limpio).strip()
 
 
+def normalizar_grupo(grupo: str) -> str:
+    limpio = limpiar_emoticonos(grupo)
+    limpio = re.sub(r"[^\w\s-]", "", limpio, flags=re.UNICODE)
+    limpio = re.sub(r"\s+", " ", limpio).strip()
+    if not limpio:
+        return GRUPO_POR_DEFECTO
+    return limpio.upper().replace(" ", "_")
+
+
+def _extraer_grupo_de_entrada_logo(elem: dict) -> str:
+    for clave in ("group", "group-title", "group_title", "groupTitle", "grupo", "category", "categoria", "seccion", "section"):
+        val = elem.get(clave)
+        if val is not None and str(val).strip():
+            return normalizar_grupo(str(val))
+    return ""
+
+
 def cargar_mapa_logos(ruta_logos: Path = ARCHIVO_LOGOS) -> tuple[dict[str, dict], dict[str, dict]]:
     por_exacto: dict[str, dict] = {}
     por_normalizado: dict[str, dict] = {}
@@ -139,28 +156,96 @@ def cargar_mapa_logos(ruta_logos: Path = ARCHIVO_LOGOS) -> tuple[dict[str, dict]
         print(f"AVISO: No se pudo leer '{ruta_logos.name}': {e}")
         return por_exacto, por_normalizado
 
+    if isinstance(datos, dict):
+        # Soporta formato agrupado {"GRUPO": [ ... ]} o {"canales": [ ... ]}
+        lista_plana: list[dict] = []
+        for k, v in datos.items():
+            if isinstance(v, list):
+                grupo_clave = "" if str(k).lower() in CLAVES_CONTENEDOR else normalizar_grupo(str(k))
+                for item in v:
+                    if isinstance(item, dict):
+                        copia = dict(item)
+                        if grupo_clave and not _extraer_grupo_de_entrada_logo(copia):
+                            copia["group"] = grupo_clave
+                        lista_plana.append(copia)
+        datos = lista_plana
+
     if not isinstance(datos, list):
         return por_exacto, por_normalizado
 
-    for elem in datos:
+    grupo_heredado = ""
+    orden_por_std: dict[str, int] = {}
+
+    for idx, elem in enumerate(datos):
         if not isinstance(elem, dict):
             continue
-        raw = str(elem.get("canal_raw") or "").strip()
-        std = str(elem.get("canal_estandarizado") or "").strip()
+        raw = str(elem.get("canal_raw") or elem.get("name") or elem.get("title") or "").strip()
+        std = str(elem.get("canal_estandarizado") or raw).strip()
         logo = str(elem.get("logo") or "").strip()
-        if not raw:
+        grupo_elem = _extraer_grupo_de_entrada_logo(elem)
+        if grupo_elem:
+            grupo_heredado = grupo_elem
+
+        if not raw and not std:
             continue
+
+        clave_std = _clave_logo(std or raw)
+        if clave_std not in orden_por_std:
+            orden_por_std[clave_std] = idx
 
         info = {
             "nombre": std or raw,
             "logo": logo,
+            "grupo": grupo_elem or grupo_heredado,
+            "orden": orden_por_std[clave_std],
         }
-        por_exacto[raw] = info
-        clave = _clave_logo(raw)
-        if clave and clave not in por_normalizado:
-            por_normalizado[clave] = info
+
+        if raw and raw not in por_exacto:
+            por_exacto[raw] = info
+        if std and std not in por_exacto:
+            por_exacto[std] = info
+
+        for texto_clave in (raw, std):
+            clave = _clave_logo(texto_clave)
+            if clave and clave not in por_normalizado:
+                por_normalizado[clave] = info
 
     return por_exacto, por_normalizado
+
+
+def resolver_info_logo(
+    titulo_actual: str,
+    titulo_raw: str,
+    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None,
+) -> dict:
+    nombre_base = str(titulo_actual or titulo_raw or "").strip()
+    if not mapa_logos:
+        return {"nombre": nombre_base, "logo": "", "grupo": "", "orden": None}
+
+    por_exacto, por_normalizado = mapa_logos
+    for candidato in (titulo_raw, titulo_actual):
+        cand = str(candidato or "").strip()
+        if cand in por_exacto:
+            entry = por_exacto[cand]
+            return {
+                "nombre": entry["nombre"] or nombre_base,
+                "logo": entry["logo"],
+                "grupo": entry.get("grupo", ""),
+                "orden": entry.get("orden"),
+            }
+
+    for candidato in (titulo_raw, titulo_actual):
+        clave = _clave_logo(candidato)
+        if clave and clave in por_normalizado:
+            entry = por_normalizado[clave]
+            return {
+                "nombre": entry["nombre"] or nombre_base,
+                "logo": entry["logo"],
+                "grupo": entry.get("grupo", ""),
+                "orden": entry.get("orden"),
+            }
+
+    return {"nombre": nombre_base, "logo": "", "grupo": "", "orden": None}
 
 
 def resolver_nombre_y_logo(
@@ -168,33 +253,8 @@ def resolver_nombre_y_logo(
     titulo_raw: str,
     mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None,
 ) -> tuple[str, str]:
-    nombre_base = str(titulo_actual or titulo_raw or "").strip()
-    if not mapa_logos:
-        return nombre_base, ""
-
-    por_exacto, por_normalizado = mapa_logos
-    for candidato in (titulo_raw, titulo_actual):
-        cand = str(candidato or "").strip()
-        if cand in por_exacto:
-            entry = por_exacto[cand]
-            return (entry["nombre"] or nombre_base), entry["logo"]
-
-    for candidato in (titulo_raw, titulo_actual):
-        clave = _clave_logo(candidato)
-        if clave and clave in por_normalizado:
-            entry = por_normalizado[clave]
-            return (entry["nombre"] or nombre_base), entry["logo"]
-
-    return nombre_base, ""
-
-
-def normalizar_grupo(grupo: str) -> str:
-    limpio = limpiar_emoticonos(grupo)
-    limpio = re.sub(r"[^\w\s-]", "", limpio, flags=re.UNICODE)
-    limpio = re.sub(r"\s+", " ", limpio).strip()
-    if not limpio:
-        return GRUPO_POR_DEFECTO
-    return limpio.upper().replace(" ", "_")
+    info = resolver_info_logo(titulo_actual, titulo_raw, mapa_logos)
+    return info["nombre"], info["logo"]
 
 
 def clasificar_grupo_unificado(item: dict) -> str:
@@ -252,8 +312,10 @@ def clasificar_grupo_unificado(item: dict) -> str:
     return "GENERAL"
 
 
-def homogeneizar_grupo_lista(item: dict, es_unificada: bool = False) -> str:
+def homogeneizar_grupo_lista(item: dict, es_unificada: bool = False, grupo_logo: str = "") -> str:
     if es_unificada:
+        if grupo_logo:
+            return normalizar_grupo(grupo_logo)
         return normalizar_grupo(clasificar_grupo_unificado(item))
     return normalizar_grupo(item.get("group") or GRUPO_POR_DEFECTO)
 
@@ -676,16 +738,33 @@ def construir_m3u(
     mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None = None,
 ) -> list[str]:
     canales_procesados = []
-    for item in canales:
+    for idx_entrada, item in enumerate(canales):
         h = limpiar_hash(item.get("hash") or item.get("url") or "")
         titulo_raw = str(item.get("title_raw") or item.get("title") or item.get("name") or "").strip()
         if not titulo_raw or _es_hash(titulo_raw):
             titulo_raw = str(item.get("title") or "").strip() or h
 
         item_con_raw = {**item, "title_raw": titulo_raw, "hash": h}
-        grupo_resuelto = homogeneizar_grupo_lista(item_con_raw, es_unificada=es_unificada)
-        orden_resuelto = prioridad_canal(item_con_raw)
-        nombre_final, logo_final = resolver_nombre_y_logo(titulo_raw, titulo_raw, mapa_logos)
+        info_logo = resolver_info_logo(titulo_raw, titulo_raw, mapa_logos)
+        nombre_final = info_logo["nombre"]
+        logo_final = info_logo["logo"]
+        grupo_logo = info_logo["grupo"] if es_unificada else ""
+        orden_logo = info_logo["orden"]
+
+        grupo_resuelto = homogeneizar_grupo_lista(
+            item_con_raw,
+            es_unificada=es_unificada,
+            grupo_logo=grupo_logo,
+        )
+
+        if es_unificada:
+            if orden_logo is not None:
+                orden_resuelto = (0, orden_logo, _normalizar_nombre_orden(nombre_final), idx_entrada)
+            else:
+                prio_base = prioridad_canal({**item_con_raw, "title": nombre_final, "group": grupo_resuelto})
+                orden_resuelto = (1, prio_base[0], prio_base[1], idx_entrada)
+        else:
+            orden_resuelto = prioridad_canal({**item_con_raw, "title": nombre_final, "group": grupo_resuelto})
 
         canales_procesados.append({
             **item_con_raw,
