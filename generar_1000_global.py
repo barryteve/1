@@ -964,4 +964,171 @@ def _construir_items_antiguas(carpeta: Path, prefijo: str, ruta_web_rel: str, ah
         url_raw = f"{RAW_BASE_REPO}/{ruta_web_rel}/{urllib.parse.quote(ruta.name)}"
         entradas.append((dt, titulo, url_raw))
 
-    entradas.sort(key=lambda x
+    entradas.sort(key=lambda x: x[0], reverse=True)
+
+    return [
+        {
+            "name": titulo,
+            "image": IMAGEN_CARPETA,
+            "url": url_raw,
+            "import": True,
+        }
+        for _, titulo, url_raw in entradas
+    ]
+
+
+def _construir_bloque_lista(
+    titulo_grupo: str,
+    nombre_actual: str,
+    archivo_rel: str,
+    carpeta_antiguas: Path,
+    prefijo_antiguas: str,
+    ruta_web_antiguas: str,
+    ahora: datetime,
+) -> dict:
+    items_antiguas = _construir_items_antiguas(carpeta_antiguas, prefijo_antiguas, ruta_web_antiguas, ahora)
+    subgrupos: list[dict] = [
+        {
+            "name": nombre_actual,
+            "image": IMAGEN_CARPETA,
+            "url": f"{RAW_BASE_REPO}/{archivo_rel}",
+            "import": True,
+        }
+    ]
+    if items_antiguas:
+        subgrupos.append({
+            "name": f"Antiguas ({len(items_antiguas)})",
+            "image": IMAGEN_CARPETA,
+            "groups": items_antiguas,
+        })
+
+    return {
+        "name": titulo_grupo,
+        "image": IMAGEN_CARPETA,
+        "groups": subgrupos,
+    }
+
+
+def construir_json_1000(ahora: datetime) -> dict:
+    groups = [
+        _construir_bloque_lista(
+            titulo_grupo="1000 Unificada Global (11 Listas)",
+            nombre_actual="Lista Unificada Global",
+            archivo_rel="1000_UNIFICADA",
+            carpeta_antiguas=CARPETA_ANTIGUAS_UNIFICADA,
+            prefijo_antiguas="1000_UNIFICADA",
+            ruta_web_antiguas="antiguas/1000_UNIFICADA",
+            ahora=ahora,
+        )
+    ]
+
+    for cfg in LISTAS_CONFIG:
+        lid = cfg["id"]
+        nombre = cfg["nombre"]
+        groups.append(
+            _construir_bloque_lista(
+                titulo_grupo=f"{lid} {nombre}",
+                nombre_actual=f"Lista {lid} ({nombre})",
+                archivo_rel=lid,
+                carpeta_antiguas=CARPETA_ANTIGUAS_BASE / lid,
+                prefijo_antiguas=lid,
+                ruta_web_antiguas=f"antiguas/{lid}",
+                ahora=ahora,
+            )
+        )
+
+    return {
+        "name": "1000 · Mylinkpaste Index",
+        "author": f"Actualizada {ahora.strftime('%d/%m/%y')}",
+        "image": IMAGEN_CARPETA,
+        "groups": groups,
+    }
+
+
+def main() -> None:
+    ahora = datetime.now()
+    marca_tiempo = ahora.strftime("%Y-%m-%d_%H-%M")
+    mapa_logos = cargar_mapa_logos()
+    canales_globales: list[dict] = []
+    resumen_listas: list[str] = []
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(
+            headless=False,
+            args=[
+                "--no-sandbox",
+                "--disable-dev-shm-usage",
+                "--window-size=1920,1080",
+            ],
+        )
+        context = browser.new_context(
+            locale="es-ES",
+            viewport={"width": 1920, "height": 1080},
+            extra_http_headers={"Accept": "application/json, text/html;q=0.9, */*;q=0.8"},
+        )
+        page = context.new_page()
+
+        try:
+            page.goto(BASE_MYLINKPASTE, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(3000)
+        except Exception:
+            pass
+
+        for cfg in LISTAS_CONFIG:
+            lid = cfg["id"]
+            nombre = cfg["nombre"]
+            codigo = cfg["code"]
+
+            canales_lista = obtener_canales_codigo(page, codigo)
+            print(f"[{lid} {nombre}] -> {len(canales_lista)} canales")
+            resumen_listas.append(f"- **{lid} {nombre}** (`{codigo}`): **{len(canales_lista)}** canales")
+            if canales_lista:
+                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo, mapa_logos=mapa_logos)
+                canales_globales.extend(canales_lista)
+
+        browser.close()
+
+    if not canales_globales:
+        print("AVISO: No se obtuvieron canales en esta ejecución (posible bloqueo temporal o caída de la fuente). Se mantienen las listas actuales.")
+        return
+
+    nuevos_en_logos = registrar_nuevos_canales_en_logos_json(canales_globales, mapa_logos)
+    if nuevos_en_logos > 0:
+        mapa_logos = cargar_mapa_logos()
+
+    lineas_unificadas = construir_m3u(
+        canales_globales,
+        es_unificada=True,
+        mapa_logos=mapa_logos,
+    )
+    contenido_unificado = "\n".join(lineas_unificadas) + "\n"
+    total_unificados = (len(lineas_unificadas) - 1) // 2
+
+    archivar_si_cambia(
+        ARCHIVO_UNIFICADA,
+        contenido_unificado,
+        CARPETA_ANTIGUAS_UNIFICADA,
+        "1000_UNIFICADA",
+        marca_tiempo,
+    )
+
+    total_nombres_unicos = guardar_lista_canales_unicos(canales_globales, mapa_logos=mapa_logos)
+
+    nuevo_json = json.dumps(construir_json_1000(ahora), indent=2, ensure_ascii=False) + "\n"
+    ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
+
+    fecha_legible = ahora.strftime("%Y-%m-%d %H:%M:%S")
+    entrada_log = [
+        f"## {fecha_legible} — Actualización global Index `1000`",
+        f"- Canales únicos en `1000_UNIFICADA`: **{total_unificados}** (de {len(canales_globales)} totales)",
+        f"- Nombres únicos de canal en `CANALES_UNICOS`: **{total_nombres_unicos}**",
+        f"- Canales nuevos añadidos a `logos.json` (`SIN ASIGNAR`): **{nuevos_en_logos}**",
+        *resumen_listas,
+        "",
+    ]
+    CHANGELOG_FILE.write_text("\n".join(entrada_log) + "\n", encoding="utf-8")
+    print(f"Index '1000', '1000_UNIFICADA' ({total_unificados} enlaces) y 'CANALES_UNICOS' ({total_nombres_unicos} nombres) actualizados.")
+
+
+if __name__ == "__main__":
+    main()
