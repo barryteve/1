@@ -39,19 +39,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git pull --rebase --autostash origin main || {
-            git checkout --theirs -- 1000 1000_UNIFICADA CANALES_UNICOS 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
-            git add -f 1000 1000_UNIFICADA CANALES_UNICOS 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
-            git rebase --continue || git rebase --abort
-          }
-
-          git add -f 1000 1000_UNIFICADA 1001 1002 1003 1004 1005 1006 1008 1009 1010 1011 1012 antiguas CHANGELOG_1000.md 2>/dev/null || true
-
-          git diff --cached --stat
+          git add -A
           if git diff --cached --quiet; then
-            echo "Sin cambios en el index 1000, la unificada ni en sus listas."
+            echo "Sin cambios en el repositorio."
             exit 0
           fi
 
-          git commit -m "Actualizar listas globales, unificada e index 1000"
+          git commit -m "Actualizar listas globales, unificada, canales unicos e index 1000"
+          git pull --rebase origin main || true
           git push
