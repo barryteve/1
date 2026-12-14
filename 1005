@@ -41,8 +41,6 @@ acestream://205cf36437bf4e0643398f62f212832d4b8e271f
 acestream://0364449064d322a1bc0f97d568452053810ef8bc
 #EXTINF:-1 tvg-id="" tvg-name="Movistar+ Suspense" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/cine-por-movistar-plus-es.png" group-title="GENERAL",Movistar+ Suspense
 acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
-#EXTINF:-1 tvg-id="" tvg-name="BASKET" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EBASKET%3C/text%3E%3C/svg%3E" group-title="GENERAL",BASKET
-acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-id="" tvg-name="Caza y Pesca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/caza-y-pesca-es.png" group-title="GENERAL",Caza y Pesca
 acestream://bf81155a02b00125b1b96d026f9808cc9acee93a
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 1" tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="GENERAL",DAZN 1
@@ -97,3 +95,5 @@ acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf
 acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
 #EXTINF:-1 tvg-id="" tvg-name="UFC Fight Pass" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%23b91c1c%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EUFC%20FIGHT%20PASS%3C/text%3E%3C/svg%3E" group-title="GENERAL",UFC Fight Pass
 acestream://31b39590a7c8e5925b58672eee5b796022f13fce
+#EXTINF:-1 tvg-id="" tvg-name="ZBASKET" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EBASKET%3C/text%3E%3C/svg%3E" group-title="GENERAL",ZBASKET
+acestream://67121cbb722b88ce4489717e9a87a26f60184ec9

@@ -1,4 +1,4 @@
-## 2026-12-14 17:53:40 — Actualización global Index `1000`
+## 2026-12-14 18:05:00 — Actualización global Index `1000`
 - Canales únicos en `1000_UNIFICADA`: **253** (de 395 totales)
 - Nombres únicos de canal en `CANALES_UNICOS`: **150**
 - **1001 Elcano** (`681fc74c1833d17ffd9a9c59`): **19** canales
