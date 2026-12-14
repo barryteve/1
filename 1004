@@ -118,8 +118,6 @@ acestream://0364449064d322a1bc0f97d568452053810ef8bc
 #EXTINF:-1 tvg-id="" tvg-name="Movistar Plus+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="MOVISTAR",Movistar Plus+
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 #EXTINF:-1 tvg-id="" tvg-name="Movistar Plus+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="MOVISTAR",Movistar Plus+
-acestream://c56dd26f3ef4589bc1e739972c36822189bd2f39
-#EXTINF:-1 tvg-id="" tvg-name="Movistar Plus+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="MOVISTAR",Movistar Plus+
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-id="" tvg-name="Movistar Tematico 1" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EMOVISTAR%20TEMATICO%201%3C/text%3E%3C/svg%3E" group-title="MOVISTAR",Movistar Tematico 1
 acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed
@@ -135,6 +133,8 @@ acestream://f0967542e51b0aef673faa78ecc7a4dfc20fdf4d
 acestream://46eb90714b463fa91d155530e3605a47a9ee25f4
 #EXTINF:-1 tvg-id="" tvg-name="Vamos por Movistar+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="MOVISTAR_DEPORTES",Vamos por Movistar+
 acestream://6870d548807cbbfa17a7c2eba92f8f35d0e22508
+#EXTINF:-1 tvg-id="" tvg-name="🔹Nova" tvg-logo="" group-title="LA_TDT",🔹Nova
+acestream://d88f53277cbff8bca0d63d17502d72746b115efe
 #EXTINF:-1 tvg-id="" tvg-name="SkyShowtime" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKYSHOWTIME%201%3C/text%3E%3C/svg%3E" group-title="MOVISTAR",SkyShowtime
 acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf
 #EXTINF:-1 tvg-id="" tvg-name="SYFY" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESYFY%3C/text%3E%3C/svg%3E" group-title="MOVISTAR",SYFY
@@ -149,6 +149,8 @@ acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 acestream://7d5ecb35d49a7f8d191df5c8201e8521d799142a
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 2" tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" group-title="TODO_DAZN",DAZN 2
 acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-id="" tvg-name="🔹Dazn 2 [ El Cano ]" tvg-logo="" group-title="TODO_DAZN",🔹Dazn 2 [ El Cano ]
+acestream://1235f45fac2da318c556ac3a7aae44c018e6a2f3
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 3" tvg-logo="https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75" group-title="TODO_DAZN",DAZN 3
 acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 3" tvg-logo="https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75" group-title="TODO_DAZN",DAZN 3
@@ -171,6 +173,8 @@ acestream://173578a13c94732e3ab2860cb1d4d31fef357882
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
 #EXTINF:-1 tvg-id="" tvg-name="DAZN MotoGP" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%23090d16%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23ef4444%22%20text-anchor%3D%22middle%22%3EDAZN%20MOTOGP%3C/text%3E%3C/svg%3E" group-title="TODO_DAZN",DAZN MotoGP
 acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
+#EXTINF:-1 tvg-id="" tvg-name="🔹Eleven Sports 1 4k" tvg-logo="" group-title="MAS_DEPORTE",🔹Eleven Sports 1 4k
+acestream://7ac2d74ef6df9d15012992d7e0e635a95f58c652
 #EXTINF:-1 tvg-id="" tvg-name="Esport3" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="MAS_DEPORTE",Esport3
 acestream://a76e54c2e2e04efb9720f93fb434a07ece1bb71c
 #EXTINF:-1 tvg-id="" tvg-name="Eurosport 1" tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" group-title="EUROSPORT",Eurosport 1
@@ -191,7 +195,19 @@ acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
 acestream://6c40db4a124582e3ef9b6417873a20a509aadf85
 #EXTINF:-1 tvg-id="" tvg-name="Evento" tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" group-title="REF_RESOLVED",Evento
 acestream://4228faa494bcc8c5f6549bce4bdfe6f6d6abeb05
+#EXTINF:-1 tvg-id="" tvg-name="🔹Match! Futbol 1" tvg-logo="" group-title="MAS_DEPORTE",🔹Match! Futbol 1
+acestream://b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-id="" tvg-name="🔹Match! Futbol 3" tvg-logo="" group-title="MAS_DEPORTE",🔹Match! Futbol 3
+acestream://b6baa046075d82da300fc1b16de96067a8b9540e
+#EXTINF:-1 tvg-id="" tvg-name="🔹Premier Sports 1" tvg-logo="" group-title="MAS_DEPORTE",🔹Premier Sports 1
+acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
+#EXTINF:-1 tvg-id="" tvg-name="🔹Premier Sports 2" tvg-logo="" group-title="MAS_DEPORTE",🔹Premier Sports 2
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
 #EXTINF:-1 tvg-id="" tvg-name="Primera Federación RFEF" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%23991b1b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2245%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22bold%22%20fill%3D%22%23fbbf24%22%20text-anchor%3D%22middle%22%3E1%C2%AA%20FEDERACI%C3%93N%3C/text%3E%3Ctext%20x%3D%22120%22%20y%3D%2270%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23fbbf24%22%20opacity%3D%220.88%22%20text-anchor%3D%22middle%22%3ERFEF%3C/text%3E%3C/svg%3E" group-title="PRIMERA_FEDERACION",Primera Federación RFEF
 acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
 #EXTINF:-1 tvg-id="" tvg-name="RePlay" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EREPLAY%3C/text%3E%3C/svg%3E" group-title="MAS_DEPORTE",RePlay
 acestream://6605130035de561a705c8e68bf3b765922f9637b
+#EXTINF:-1 tvg-id="" tvg-name="RTVE 70 ANIVERSARIO" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ERTVE%2070%20ANIVERSARIO%3C/text%3E%3C/svg%3E" group-title="ТЕСТ",RTVE 70 ANIVERSARIO
+acestream://3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181
+#EXTINF:-1 tvg-id="" tvg-name="Tennis Channel" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%2315803d%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ETENNIS%20CHANNEL%3C/text%3E%3C/svg%3E" group-title="MAS_DEPORTE",Tennis Channel
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
