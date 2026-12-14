@@ -1,10 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 1080
-acestream://6164f5fed6b14e5a6509f259d72dee7570090021
-#EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 1080
 acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 1080
 acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
+#EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 1080
+acestream://6164f5fed6b14e5a6509f259d72dee7570090021
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 720" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 720
 acestream://5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac
 #EXTINF:-1 tvg-id="" tvg-name="Esport3 1080" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="DEPORTES",Esport3 1080

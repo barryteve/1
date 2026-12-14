@@ -35,7 +35,7 @@ acestream://50553edb5e8c54d15e0d43161369b3b4cef95065
 acestream://7716c9fd5bd4413715e4e26f97efb91802f6ee80
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="MOVISTAR_DEPORTES",MLaLiga 1
 acestream://107c3ce5a5d2527c9f06e4eab87477201791f231
-#EXTINF:-1 tvg-id="" tvg-name="LCampeones 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-por-movistar-plus-es.png" group-title="MOVISTAR_DEPORTES",LCampeones 1
+#EXTINF:-1 tvg-id="" tvg-name="LCampeones 1" tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="MOVISTAR_DEPORTES",LCampeones 1
 acestream://0f7842f8b6c26571e5a974407b61623e56e6a052
 #EXTINF:-1 tvg-id="" tvg-name="Originales por Movistar+" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EMOVISTAR%20ORIGINALES%3C/text%3E%3C/svg%3E" group-title="MOVISTAR_CINE",Originales por Movistar+
 acestream://096b817fcc836535f608facb15fca6408fae3162

@@ -1,10 +1,10 @@
-## 2026-12-14 13:22:12 — Actualización global Index `1000`
-- Canales únicos en `1000_UNIFICADA`: **255** (de 397 totales)
-- Nombres únicos de canal en `CANALES_UNICOS`: **151**
+## 2026-12-14 17:47:52 — Actualización global Index `1000`
+- Canales únicos en `1000_UNIFICADA`: **253** (de 395 totales)
+- Nombres únicos de canal en `CANALES_UNICOS`: **150**
 - **1001 Elcano** (`681fc74c1833d17ffd9a9c59`): **19** canales
 - **1002 Mamandurrias** (`682cb7103451b27a40bc9aa2`): **70** canales
 - **1003 Shickat** (`68769ab93451b27a40bc9f6b`): **27** canales
-- **1004 Ordóñez** (`694a9cd6d05ee80b5cd7eb19`): **106** canales
+- **1004 Ordóñez** (`694a9cd6d05ee80b5cd7eb19`): **104** canales
 - **1005 Nanostreams** (`68a975d43451b27a40bca0b3`): **49** canales
 - **1006 Euphorbia** (`6983264cd05ee80b5cd83776`): **49** canales
 - **1008 Matteo** (`68b1dfe33451b27a40bca11d`): **22** canales

@@ -31,7 +31,7 @@ acestream://623f9ce3c4adfcd9771da41a6cc433632cf2c680
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="GENERAL",MLaLiga 2
 acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-id="" tvg-name="MLaLiga 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="GENERAL",MLaLiga 3
+#EXTINF:-1 tvg-id="" tvg-name="MLaLiga 3 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="GENERAL",MLaLiga 3 1080
 acestream://571ce113b9d600a145766443d7417eccab2e1846
 #EXTINF:-1 tvg-id="" tvg-name="BASKET" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EBASKET%3C/text%3E%3C/svg%3E" group-title="GENERAL",BASKET
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
@@ -67,7 +67,7 @@ acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
 acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
 #EXTINF:-1 tvg-id="" tvg-name="LCampeones 3" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="GENERAL",LCampeones 3
 acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1 tvg-id="" tvg-name="LCampeones 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-por-movistar-plus-es.png" group-title="GENERAL",LCampeones 4
+#EXTINF:-1 tvg-id="" tvg-name="LCampeones 4" tvg-logo="https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png" group-title="GENERAL",LCampeones 4
 acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
 #EXTINF:-1 tvg-id="" tvg-name="M+CineEsp" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/cine-por-movistar-plus-es.png" group-title="GENERAL",M+CineEsp
 acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72
@@ -83,11 +83,11 @@ acestream://0364449064d322a1bc0f97d568452053810ef8bc
 acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
 #EXTINF:-1 tvg-id="" tvg-name="NBA" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw7.pngwing.com%2Fpngs%2F709%2F787%2Fpng-transparent-national-basketball-association-nba-logo.png&f=1&nofb=1&ipt=ae19ed9298c5be3737cc45ec0cd3635117f59defe3ae12f93370e3988a5b4a88&ipo=images" group-title="GENERAL",NBA
 acestream://e72d03fb9694164317260f684470be9ab781ed95
-#EXTINF:-1 tvg-id="" tvg-name="Sky Sports MotoGP" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKY%20MOTO%20GP%3C/text%3E%3C/svg%3E" group-title="GENERAL",Sky Sports MotoGP
+#EXTINF:-1 tvg-id="" tvg-name="Sky Sports MotoGP" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images" group-title="GENERAL",Sky Sports MotoGP
 acestream://342ca6975a4884d81f9fec5c4085a47060bd2028
 #EXTINF:-1 tvg-id="" tvg-name="SkyShowtime" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKY%20SHOWTIME%3C/text%3E%3C/svg%3E" group-title="GENERAL",SkyShowtime
 acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf
-#EXTINF:-1 tvg-id="" tvg-name="Sky Sports F1" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKY%20SPORT%20F1%3C/text%3E%3C/svg%3E" group-title="GENERAL",Sky Sports F1
+#EXTINF:-1 tvg-id="" tvg-name="Sky Sports F1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="GENERAL",Sky Sports F1
 acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
 #EXTINF:-1 tvg-id="" tvg-name="SYFY" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%234f46e5%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ESYFY%3C/text%3E%3C/svg%3E" group-title="GENERAL",SYFY
 acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
