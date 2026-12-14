@@ -10,6 +10,7 @@ BASE_DIR = Path(__file__).resolve().parent
 ARCHIVO_1000 = BASE_DIR / "1000"
 ARCHIVO_UNIFICADA = BASE_DIR / "1000_UNIFICADA"
 ARCHIVO_CANALES_UNICOS = BASE_DIR / "CANALES_UNICOS"
+ARCHIVO_LOGOS = BASE_DIR / "logos.json"
 CARPETA_ANTIGUAS_BASE = BASE_DIR / "antiguas"
 CARPETA_ANTIGUAS_UNIFICADA = CARPETA_ANTIGUAS_BASE / "1000_UNIFICADA"
 CHANGELOG_FILE = BASE_DIR / "CHANGELOG_1000.md"
@@ -116,6 +117,75 @@ def limpiar_emoticonos(texto: str) -> str:
         s,
     )
     return re.sub(r"\s+", " ", s).strip()
+
+
+def _clave_logo(texto: str) -> str:
+    limpio = limpiar_emoticonos(str(texto or "")).lower()
+    limpio = re.sub(r"[^\w\s+]", " ", limpio, flags=re.UNICODE)
+    return re.sub(r"\s+", " ", limpio).strip()
+
+
+def cargar_mapa_logos(ruta_logos: Path = ARCHIVO_LOGOS) -> tuple[dict[str, dict], dict[str, dict]]:
+    por_exacto: dict[str, dict] = {}
+    por_normalizado: dict[str, dict] = {}
+
+    if not ruta_logos.exists():
+        print(f"AVISO: No se encontró '{ruta_logos.name}'. Se mantienen nombres y logos sin cambios.")
+        return por_exacto, por_normalizado
+
+    try:
+        datos = json.loads(ruta_logos.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"AVISO: No se pudo leer '{ruta_logos.name}': {e}")
+        return por_exacto, por_normalizado
+
+    if not isinstance(datos, list):
+        return por_exacto, por_normalizado
+
+    for elem in datos:
+        if not isinstance(elem, dict):
+            continue
+        raw = str(elem.get("canal_raw") or "").strip()
+        std = str(elem.get("canal_estandarizado") or "").strip()
+        logo = str(elem.get("logo") or "").strip()
+        if not raw:
+            continue
+
+        info = {
+            "nombre": std or raw,
+            "logo": logo,
+        }
+        por_exacto[raw] = info
+        clave = _clave_logo(raw)
+        if clave and clave not in por_normalizado:
+            por_normalizado[clave] = info
+
+    return por_exacto, por_normalizado
+
+
+def resolver_nombre_y_logo(
+    titulo_actual: str,
+    titulo_raw: str,
+    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None,
+) -> tuple[str, str]:
+    nombre_base = str(titulo_actual or titulo_raw or "").strip()
+    if not mapa_logos:
+        return nombre_base, ""
+
+    por_exacto, por_normalizado = mapa_logos
+    for candidato in (titulo_raw, titulo_actual):
+        cand = str(candidato or "").strip()
+        if cand in por_exacto:
+            entry = por_exacto[cand]
+            return (entry["nombre"] or nombre_base), entry["logo"]
+
+    for candidato in (titulo_raw, titulo_actual):
+        clave = _clave_logo(candidato)
+        if clave and clave in por_normalizado:
+            entry = por_normalizado[clave]
+            return (entry["nombre"] or nombre_base), entry["logo"]
+
+    return nombre_base, ""
 
 
 def normalizar_grupo(grupo: str) -> str:
@@ -603,6 +673,7 @@ def obtener_canales_codigo(page, codigo: str) -> list[dict]:
 def construir_m3u(
     canales: list[dict],
     es_unificada: bool = False,
+    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None = None,
 ) -> list[str]:
     canales_procesados = []
     for item in canales:
@@ -611,18 +682,20 @@ def construir_m3u(
         if not titulo_raw or _es_hash(titulo_raw):
             titulo_raw = str(item.get("title") or "").strip() or h
 
+        item_con_raw = {**item, "title_raw": titulo_raw, "hash": h}
+        grupo_resuelto = homogeneizar_grupo_lista(item_con_raw, es_unificada=es_unificada)
+        orden_resuelto = prioridad_canal(item_con_raw)
+        nombre_final, logo_final = resolver_nombre_y_logo(titulo_raw, titulo_raw, mapa_logos)
+
         canales_procesados.append({
-            **item,
-            "hash": h,
-            "title": titulo_raw,
-            "group": homogeneizar_grupo_lista(
-                {**item, "title_raw": titulo_raw},
-                es_unificada=es_unificada,
-            ),
-            "logo": "",
+            **item_con_raw,
+            "title": nombre_final,
+            "group": grupo_resuelto,
+            "logo": logo_final,
+            "_orden": orden_resuelto,
         })
 
-    canales_ordenados = sorted(canales_procesados, key=prioridad_canal)
+    canales_ordenados = sorted(canales_procesados, key=lambda x: x["_orden"])
     lineas: list[str] = ["#EXTM3U"]
     vistos_hash: set[str] = set()
 
@@ -632,28 +705,35 @@ def construir_m3u(
             continue
         tvg_id = str(item.get("tvg_id") or "").strip()
         grupo = str(item.get("group") or GRUPO_POR_DEFECTO).strip() or GRUPO_POR_DEFECTO
+        logo = str(item.get("logo") or "").strip()
         h = limpiar_hash(item.get("hash") or item.get("url") or "")
         if not h or h in vistos_hash:
             continue
         vistos_hash.add(h)
 
         tvg_name_seguro = titulo.replace('"', "'")
+        tvg_logo_seguro = logo.replace('"', "%22")
         lineas.append(
             f'#EXTINF:-1 tvg-id="{tvg_id}" '
             f'tvg-name="{tvg_name_seguro}" '
-            f'tvg-logo="" '
+            f'tvg-logo="{tvg_logo_seguro}" '
             f'group-title="{grupo}",{titulo}'
         )
         lineas.append(f"acestream://{h}")
     return lineas
 
 
-def guardar_lista_canales_unicos(canales_globales: list[dict]) -> int:
+def guardar_lista_canales_unicos(
+    canales_globales: list[dict],
+    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None = None,
+) -> int:
     nombres_unicos: set[str] = set()
     for item in canales_globales:
-        nombre = str(item.get("title_raw") or item.get("title") or "").strip()
-        if nombre and not _es_hash(nombre):
-            nombres_unicos.add(nombre)
+        raw = str(item.get("title_raw") or item.get("title") or "").strip()
+        nombre, _ = resolver_nombre_y_logo(raw, raw, mapa_logos)
+        nombre_final = (nombre or raw).strip()
+        if nombre_final and not _es_hash(nombre_final):
+            nombres_unicos.add(nombre_final)
 
     ordenados = sorted(
         nombres_unicos,
@@ -681,8 +761,13 @@ def archivar_si_cambia(archivo_salida: Path, nuevo_contenido: str, carpeta_desti
     archivo_salida.write_text(nuevo_contenido, encoding="utf-8")
 
 
-def guardar_lista_individual(ruta_lista: Path, canales: list[dict], marca_tiempo: str) -> None:
-    lineas = construir_m3u(canales, es_unificada=False)
+def guardar_lista_individual(
+    ruta_lista: Path,
+    canales: list[dict],
+    marca_tiempo: str,
+    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None = None,
+) -> None:
+    lineas = construir_m3u(canales, es_unificada=False, mapa_logos=mapa_logos)
     if len(lineas) > 1:
         contenido = "\n".join(lineas) + "\n"
         carpeta_antiguas = CARPETA_ANTIGUAS_BASE / ruta_lista.name
@@ -804,6 +889,7 @@ def construir_json_1000(ahora: datetime) -> dict:
 def main() -> None:
     ahora = datetime.now()
     marca_tiempo = ahora.strftime("%Y-%m-%d_%H-%M")
+    mapa_logos = cargar_mapa_logos()
     canales_globales: list[dict] = []
     resumen_listas: list[str] = []
 
@@ -838,7 +924,7 @@ def main() -> None:
             print(f"[{lid} {nombre}] -> {len(canales_lista)} canales")
             resumen_listas.append(f"- **{lid} {nombre}** (`{codigo}`): **{len(canales_lista)}** canales")
             if canales_lista:
-                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo)
+                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo, mapa_logos=mapa_logos)
                 canales_globales.extend(canales_lista)
 
         browser.close()
@@ -850,6 +936,7 @@ def main() -> None:
     lineas_unificadas = construir_m3u(
         canales_globales,
         es_unificada=True,
+        mapa_logos=mapa_logos,
     )
     contenido_unificado = "\n".join(lineas_unificadas) + "\n"
     total_unificados = (len(lineas_unificadas) - 1) // 2
@@ -862,7 +949,7 @@ def main() -> None:
         marca_tiempo,
     )
 
-    total_nombres_unicos = guardar_lista_canales_unicos(canales_globales)
+    total_nombres_unicos = guardar_lista_canales_unicos(canales_globales, mapa_logos=mapa_logos)
 
     nuevo_json = json.dumps(construir_json_1000(ahora), indent=2, ensure_ascii=False) + "\n"
     ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
