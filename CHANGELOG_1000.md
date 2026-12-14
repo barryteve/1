@@ -1,4 +1,4 @@
-## 2026-12-14 23:55:42 — Actualización global Index `1000`
+## 2026-12-14 23:59:18 — Actualización global Index `1000`
 - Canales únicos en `1000_UNIFICADA`: **297** (de 530 totales)
 - Nombres únicos de canal en `CANALES_UNICOS`: **168**
 - Canales nuevos añadidos a `logos.json` (`SIN ASIGNAR`): **0**
