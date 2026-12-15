@@ -405,11 +405,8 @@ def fase_1_guardar_json_originales(
         nombre_lista_archivo = re.sub(r'[<>:"/\\|?*]+', "_", nom_lista or lid or "lista")
         nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
         codigo_limpio = re.sub(r'[<>:"/\\|?*\s]+', "_", code or "").strip("_")
-        base_fichero = (
-            f"{nombre_lista_archivo}_{codigo_limpio}_{timestamp_str}"
-            if codigo_limpio
-            else f"{nombre_lista_archivo}_{timestamp_str}"
-        )
+        partes_fichero = [p for p in (timestamp_str, nombre_lista_archivo, codigo_limpio) if p]
+        base_fichero = "_".join(partes_fichero) or timestamp_str
 
         # 1) Snapshot JSON dentro de listas/snapshots/json/<id>_<nombre>/
         dir_json = os.path.join(CARPETA_SNAPSHOTS_JSON, subcarpeta)
@@ -909,7 +906,7 @@ def fase_2_crear_listas_2000_y_unificada(
     with open(RUTA_CHANGELOG_2000, "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
-        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}`\n")
+        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/{timestamp_str}_<nombre>_<code>.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/{timestamp_str}_<nombre>_<code>`\n")
         f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
         f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
         f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
@@ -945,8 +942,14 @@ def _recolectar_antiguas_de_carpeta(dir_snap_m3u: str, subcarpeta_url: str, patr
         )
         for fn in archivos_m3u:
             fn_sin_ext = fn[:-4] if fn.endswith(".m3u") else fn
-            m_ts = re.match(rf"^{re.escape(patron_prefijo)}_(.+)$", fn_sin_ext)
-            ts_item = m_ts.group(1) if m_ts else fn_sin_ext
+            m_ts_inicio = re.match(r"^(\d{4}-\d{2}-\d{2}_\d{2}-\d{2}(?:-\d{2})?)", fn_sin_ext)
+            if m_ts_inicio:
+                ts_item = m_ts_inicio.group(1)
+            elif patron_prefijo:
+                m_ts = re.match(rf"^{re.escape(patron_prefijo)}_(.+)$", fn_sin_ext)
+                ts_item = m_ts.group(1) if m_ts else fn_sin_ext
+            else:
+                ts_item = fn_sin_ext
             url_raw_snap = f"{URL_RAW_BASE_2000}/listas/snapshots/m3u/{subcarpeta_url}/{fn}"
             entradas_por_url[url_raw_snap] = {
                 "name": _formatear_etiqueta_snapshot(etiqueta_base, ts_item, fecha_hoy_iso),
@@ -1036,13 +1039,10 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         nombre_fichero_lista = nombre_archivo_lista_2000(lista_cfg)
         subcarpeta_snap = nombre_carpeta_lista(lista_cfg)
 
-        nombre_lista_archivo = re.sub(r'[<>:"/\|?*]+', "_", nom or lid or "lista")
-        nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
-
         antiguas_lista = _recolectar_antiguas_de_carpeta(
             dir_snap_m3u=os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta_snap),
             subcarpeta_url=subcarpeta_snap,
-            patron_prefijo=f"{nombre_lista_archivo}_{str(lista_cfg.get('code') or '').strip()}",
+            patron_prefijo="",
             etiqueta_base=f"{lid}_{nom}".strip("_"),
             fecha_hoy_iso=fecha_hoy_iso,
             previas_por_url=previas_por_url,
