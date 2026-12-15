@@ -354,6 +354,28 @@ def fase_1_guardar_json_originales(
 ) -> tuple[list[dict], list[str]]:
     resultados_consulta: list[dict] = []
     rutas_guardadas: list[str] = []
+    logos_init = cargar_logos_json(RUTA_LOGOS_JSON)
+    por_raw_init: dict[str, dict] = {}
+    por_norm_init: dict[str, dict] = {}
+    por_ace_logo_init: dict[str, str] = {}
+    por_nombre_logo_init: dict[str, str] = {}
+    for entry_i in logos_init:
+        if not isinstance(entry_i, dict):
+            continue
+        rk_i = str(entry_i.get("canal_raw") or "").strip().lower()
+        ek_i = limpiar_nombre_clave(entry_i.get("canal_estandarizado") or entry_i.get("canal_raw") or "")
+        if rk_i and rk_i not in por_raw_init:
+            por_raw_init[rk_i] = entry_i
+        if ek_i and ek_i not in por_norm_init:
+            por_norm_init[ek_i] = entry_i
+        lp_i = _extraer_logo_de_dict(entry_i)
+        ap_i = str(entry_i.get("acestream_id") or "").strip().lower()
+        if lp_i:
+            if ap_i and ap_i not in por_ace_logo_init:
+                por_ace_logo_init[ap_i] = lp_i
+            bp_i = limpiar_nombre_clave(normalizar_nombre_canal(entry_i.get("tvg_name") or entry_i.get("canal_raw") or ""))
+            if bp_i and bp_i not in por_nombre_logo_init:
+                por_nombre_logo_init[bp_i] = lp_i
 
     for lista_cfg in LISTAS_CONFIG:
         lid = str(lista_cfg.get("id") or "").strip()
@@ -421,23 +443,43 @@ def fase_1_guardar_json_originales(
             json.dump(documento_json, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
-        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/ (incluyendo tvg-logo / tv-logo)
         dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
         os.makedirs(dir_m3u, exist_ok=True)
         ruta_fichero_m3u = os.path.join(dir_m3u, base_fichero)
 
         lineas_m3u_snap = ["#EXTM3U", ""]
         for e in entradas:
+            raw_s = str(e.get("canal_raw") or "").strip()
             grp_s = str(e.get("group_title_lista") or "").strip()
             nom_s = str(e.get("tvg_name") or e.get("canal_raw") or "Canal").strip()
             ace_s = str(e.get("acestream_id") or "").strip()
             url_s = str(e.get("url") or f"acestream://{ace_s}").strip()
+            raw_entry_s = e.get("raw_entry") if isinstance(e.get("raw_entry"), dict) else {}
+            nom_base_s = limpiar_sufijos_hex_finales(normalizar_nombre_canal(nom_s or raw_s))
+            grp_norm_s = normalizar_grupo_canal(grp_s, nom_base_s)
+            logo_res_s, _ = _resolver_logo_entrada_2000(
+                raw=raw_s,
+                nombre_base_canal=nom_base_s,
+                grupo_nombre=grp_norm_s,
+                ace_id=ace_s,
+                tvg_logo_item=str(e.get("tvg_logo") or "").strip(),
+                raw_entry_item=raw_entry_s,
+                por_raw=por_raw_init,
+                por_norm=por_norm_init,
+                por_ace_logo=por_ace_logo_init,
+                por_nombre_logo=por_nombre_logo_init,
+            )
+            if logo_res_s and not e.get("tvg_logo"):
+                e["tvg_logo"] = logo_res_s
             partes_nom_s = [p for p in (grp_s, nom_s) if p]
             nom_mostrado_s = " - ".join(partes_nom_s)
             attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
-            attr_logo_s = f' tvg-logo="{_escapar_atributo_m3u(e.get("tvg_logo") or "")}"'
+            logo_esc_s = _escapar_atributo_m3u(logo_res_s)
+            attr_logo_s = f' tvg-logo="{logo_esc_s}"'
+            attr_tvlogo_s = f' tv-logo="{logo_esc_s}"' if logo_esc_s else ""
             attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
-            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_grp_s},{nom_mostrado_s}")
+            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_tvlogo_s}{attr_grp_s},{nom_mostrado_s}")
             lineas_m3u_snap.append(url_s)
 
         with open(ruta_fichero_m3u, "w", encoding="utf-8") as f_m3u:
@@ -609,6 +651,35 @@ def _extraer_logo_de_dict(datos: dict) -> str:
     return ""
 
 
+
+def _resolver_logo_entrada_2000(
+    raw: str,
+    nombre_base_canal: str,
+    grupo_nombre: str,
+    ace_id: str,
+    tvg_logo_item: str,
+    raw_entry_item: dict,
+    por_raw: dict[str, dict],
+    por_norm: dict[str, dict],
+    por_ace_logo: dict[str, str],
+    por_nombre_logo: dict[str, str],
+) -> tuple[str, dict]:
+    cfg_canal = por_raw.get(str(raw or "").strip().lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
+    ace_k = str(ace_id or "").strip().lower()
+    base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
+    grupo_norm_k = limpiar_nombre_clave(grupo_nombre)
+    logo_url = (
+        LOGOS_MANUALES_CANAL.get(base_norm_k, "").strip()
+        or _extraer_logo_de_dict(cfg_canal)
+        or str(tvg_logo_item or "").strip()
+        or _extraer_logo_de_dict(raw_entry_item)
+        or por_ace_logo.get(ace_k, "")
+        or por_nombre_logo.get(base_norm_k, "")
+        or LOGOS_MANUALES_GRUPO.get(grupo_norm_k, "").strip()
+    )
+    return logo_url, cfg_canal
+
+
 def _construir_extinf_con_info_completa(
     raw: str,
     grupo_nombre: str,
@@ -713,32 +784,31 @@ def fase_2_crear_listas_2000_y_unificada(
             tvg_logo_item = item.get("tvg_logo") or ""
             raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
 
-            cfg_canal = por_raw.get(str(raw or "").strip().lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
-
-            activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
-            if not activo:
-                continue
-
             # Normalizar siempre desde el nombre original de la fuente (sin arrastrar sufijos hex previos de logos.json)
             nombre_base_canal = limpiar_sufijos_hex_finales(
                 normalizar_nombre_canal(str(tvg_name_item or raw).strip())
             )
             # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = normalizar_grupo_canal(grupo_lista, nombre_base_canal)
+            logo_url, cfg_canal = _resolver_logo_entrada_2000(
+                raw=raw,
+                nombre_base_canal=nombre_base_canal,
+                grupo_nombre=grupo_nombre,
+                ace_id=ace_id,
+                tvg_logo_item=tvg_logo_item,
+                raw_entry_item=raw_entry_item,
+                por_raw=por_raw,
+                por_norm=por_norm,
+                por_ace_logo=por_ace_logo,
+                por_nombre_logo=por_nombre_logo,
+            )
+
+            activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
+            if not activo:
+                continue
+
             tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
             tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
-            ace_k = str(ace_id or "").strip().lower()
-            base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
-            grupo_norm_k = limpiar_nombre_clave(grupo_nombre)
-            logo_url = (
-                LOGOS_MANUALES_CANAL.get(base_norm_k, "").strip()
-                or _extraer_logo_de_dict(cfg_canal)
-                or str(tvg_logo_item or "").strip()
-                or _extraer_logo_de_dict(raw_entry_item)
-                or por_ace_logo.get(ace_k, "")
-                or por_nombre_logo.get(base_norm_k, "")
-                or LOGOS_MANUALES_GRUPO.get(grupo_norm_k, "").strip()
-            )
 
             extinf_linea = _construir_extinf_con_info_completa(
                 raw=raw,
