@@ -414,8 +414,6 @@ def _construir_extinf_con_info_completa(
         atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
     logo_limpio = _escapar_atributo_m3u(logo_url)
     atributos.append(f'tvg-logo="{logo_limpio}"')
-    if logo_limpio:
-        atributos.append(f'tv-logo="{logo_limpio}"')
     if grupo_nombre:
         atributos.append(f'group-title="{_escapar_atributo_m3u(grupo_nombre)}"')
     if ace_id:
@@ -432,7 +430,7 @@ def _construir_extinf_con_info_completa(
             "canal_raw", "canal_estandarizado", "name", "title", "canal",
             "group_title", "group_title_original", "group", "categoria",
             "tvg_id", "tvg-id", "tvg_name", "tvg-name",
-            "tvg_logo", "tvg-logo", "logo",
+            "tvg_logo", "tvg-logo", "tv_logo", "tv-logo", "logo",
             "acestream_id", "acestream", "id", "url", "link", "stream", "extinf",
         }:
             continue
@@ -667,7 +665,6 @@ def fase_2_crear_listas_2000_y_unificada(
             if not activo:
                 continue
 
-            # Prioriza group_title de logos.json si existe, y si no usa el grupo real del canal en la fuente
             grupo_mapeado = str(cfg_canal.get("group_title") or "").strip()
             grupo_nombre = grupo_mapeado or grupo_lista
 
@@ -760,7 +757,6 @@ def fase_2_crear_listas_2000_y_unificada(
     with open(ruta_unif, "w", encoding="utf-8") as f_unif:
         f_unif.write(contenido_nuevo_unif)
 
-    # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
     dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_m3u_unif, exist_ok=True)
     ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}")
@@ -768,7 +764,6 @@ def fase_2_crear_listas_2000_y_unificada(
         f_snap_unif.write(contenido_nuevo_unif)
     print(f"[SNAPSHOT M3U 2000_UNIFICADA] Creado en: {ruta_snap_m3u_unif}")
 
-    # Guardar buffer de cambios y canales no mapeados sin machacar logos.json
     _guardar_buffer_cambios(
         timestamp_str=timestamp_str,
         fecha_now=fecha_now,
