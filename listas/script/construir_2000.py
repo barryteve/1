@@ -456,7 +456,7 @@ def fase_1_guardar_json_originales(
             ace_s = str(e.get("acestream_id") or "").strip()
             url_s = str(e.get("url") or f"acestream://{ace_s}").strip()
             raw_entry_s = e.get("raw_entry") if isinstance(e.get("raw_entry"), dict) else {}
-            nom_base_s = limpiar_sufijos_hex_finales(normalizar_nombre_canal(nom_s or raw_s))
+            nom_base_s = limpiar_sufijos_hex_finales(normalizar_nombre_canal(nom_s or raw_s, grupo=grp_s))
             grp_norm_s = normalizar_grupo_canal(grp_s, nom_base_s)
             logo_res_s, _ = _resolver_logo_entrada_2000(
                 raw=raw_s,
@@ -479,7 +479,8 @@ def fase_1_guardar_json_originales(
             attr_logo_s = f' tvg-logo="{logo_esc_s}"'
             attr_tvlogo_s = f' tv-logo="{logo_esc_s}"' if logo_esc_s else ""
             attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
-            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_tvlogo_s}{attr_grp_s},{nom_mostrado_s}")
+            attr_raw_s = f' canal-raw="{_escapar_atributo_m3u(raw_s)}"' if raw_s else ""
+            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_tvlogo_s}{attr_grp_s}{attr_raw_s},{nom_mostrado_s}")
             lineas_m3u_snap.append(url_s)
 
         with open(ruta_fichero_m3u, "w", encoding="utf-8") as f_m3u:
@@ -530,6 +531,7 @@ CANAL_CANON_RULES = [
     (r"\bDAZN\s+LALIGA\b", "DAZN LaLiga"),
     (r"\bDAZN\s+BALONCESTO\s*2\b", "DAZN Baloncesto 2"),
     (r"\bDAZN\s+BALONCESTO\b", "DAZN Baloncesto"),
+    (r"\bDAZN\s*(\d+)\b", lambda m: f"DAZN {m.group(1)}"),
     (r"\bLALIGA\s+TV\s+HYPERMOTION\b|\bHYPERMOTION\b", "LaLiga TV Hypermotion"),
     (
         r"\b(?:LIGA\s+DE\s+CAMPEONES|LCAMPEONES)\s*(\d+)\b",
@@ -565,7 +567,28 @@ def _extraer_resolucion_limpia(texto: str) -> str:
     return RES_CANON_MAP.get(matched_txt.upper(), matched_txt)
 
 
-def normalizar_nombre_canal(texto: str, conservar_resolucion: bool = True) -> str:
+def _quitar_prefijo_repetido_grupo(texto: str, grupo: str = "") -> str:
+    s = str(texto or "").strip()
+    if not s:
+        return s
+    if " -> " in s:
+        izq, der = s.split(" -> ", 1)
+        if not grupo or limpiar_nombre_clave(izq) == limpiar_nombre_clave(grupo) or limpiar_nombre_clave(der).startswith(limpiar_nombre_clave(izq)):
+            s = der.strip()
+    m_dash = re.match(r"^([A-Za-z0-9+]+)\s*-\s*(.+)$", s)
+    if m_dash:
+        pref, resto = m_dash.group(1).strip(), m_dash.group(2).strip()
+        if re.match(rf"^{re.escape(pref)}\b", resto, flags=re.IGNORECASE):
+            s = resto
+    if grupo:
+        g_clean = re.sub(r"[^\w\s]+", " ", str(grupo)).strip()
+        if g_clean:
+            s = re.sub(rf"^(?:{re.escape(g_clean)}\s+)+(?={re.escape(g_clean)}\b)", "", s, flags=re.IGNORECASE).strip()
+    s = re.sub(r"^([A-Za-z0-9+]+)(?:\s+\1\b)+", r"\1", s, flags=re.IGNORECASE).strip()
+    return s
+
+
+def normalizar_nombre_canal(texto: str, conservar_resolucion: bool = True, grupo: str = "") -> str:
     s = unicodedata.normalize("NFKC", str(texto or ""))
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
     s = re.sub(r"[🔹🟧⭐✨🔥📺🎬📌•·]+", " ", s)
@@ -573,8 +596,10 @@ def normalizar_nombre_canal(texto: str, conservar_resolucion: bool = True) -> st
     s = re.sub(r"(?<!\w)\*+(?!\w)", " ", s)
     s = re.sub(r"[*_~`]+", " ", s)
     s = re.sub(r"\s*[—–-]+\s*>\s*", " -> ", s)
+    s = _quitar_prefijo_repetido_grupo(s, grupo=grupo)
     s = re.sub(r"[^\w\s.->]+", " ", s, flags=re.UNICODE)
     s = re.sub(r"\s+", " ", s).strip(" -.")
+    s = _quitar_prefijo_repetido_grupo(s, grupo=grupo)
 
     resolucion = _extraer_resolucion_limpia(s)
     base = RES_REGEX.sub(" ", s)
@@ -625,9 +650,9 @@ def limpiar_sufijos_hex_finales(texto: str) -> str:
     return s
 
 
-def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str) -> str:
+def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str, grupo: str = "") -> str:
     limpio_raw = str(nombre or "").strip()
-    base = limpiar_sufijos_hex_finales(normalizar_nombre_canal(limpio_raw))
+    base = limpiar_sufijos_hex_finales(normalizar_nombre_canal(limpio_raw, grupo=grupo))
     sufijo = str(ace_id or "").strip()[-4:].lower()
     if not base:
         return sufijo
@@ -649,7 +674,6 @@ def _extraer_logo_de_dict(datos: dict) -> str:
         if isinstance(val, str) and val.strip():
             return val.strip()
     return ""
-
 
 
 def _resolver_logo_entrada_2000(
@@ -709,7 +733,8 @@ def _construir_extinf_con_info_completa(
     if code_lista:
         atributos.append(f'paste-code="{_escapar_atributo_m3u(code_lista)}"')
     if raw:
-        atributos.append(f'canal-raw="{_escapar_atributo_m3u(raw)}"')
+        raw_esc = _escapar_atributo_m3u(raw)
+        atributos.append(f'canal-raw="{raw_esc}"')
 
     for k, v in sorted((info_extra or {}).items()):
         if k in {
@@ -727,7 +752,7 @@ def _construir_extinf_con_info_completa(
 
     attrs_str = (" " + " ".join(atributos)) if atributos else ""
     nombre_base = str(tvg_name or raw or "Canal").strip()
-    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
+    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id, grupo=grupo_nombre)
     return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
 
 
@@ -786,7 +811,7 @@ def fase_2_crear_listas_2000_y_unificada(
 
             # Normalizar siempre desde el nombre original de la fuente (sin arrastrar sufijos hex previos de logos.json)
             nombre_base_canal = limpiar_sufijos_hex_finales(
-                normalizar_nombre_canal(str(tvg_name_item or raw).strip())
+                normalizar_nombre_canal(str(tvg_name_item or raw).strip(), grupo=grupo_lista)
             )
             # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = normalizar_grupo_canal(grupo_lista, nombre_base_canal)
@@ -808,8 +833,11 @@ def fase_2_crear_listas_2000_y_unificada(
                 continue
 
             tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
-            tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
+            tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id, grupo=grupo_nombre)
 
+            info_extra_con_raw = dict(raw_entry_item)
+            if raw and "raw_name" not in info_extra_con_raw:
+                info_extra_con_raw["raw_name"] = raw
             extinf_linea = _construir_extinf_con_info_completa(
                 raw=raw,
                 grupo_nombre=grupo_nombre,
@@ -819,7 +847,7 @@ def fase_2_crear_listas_2000_y_unificada(
                 ace_id=ace_id,
                 lista_origen=etiqueta_lista,
                 code_lista=code_lista,
-                info_extra=raw_entry_item,
+                info_extra=info_extra_con_raw,
             )
             url_linea = f"acestream://{ace_id}"
 
@@ -888,10 +916,7 @@ def fase_2_crear_listas_2000_y_unificada(
     return len(logos_actualizados)
 
 
-
-
 IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
-URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 
 
 def _formatear_etiqueta_snapshot(prefijo: str, timestamp_str: str, fecha_hoy_iso: str) -> str:
