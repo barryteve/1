@@ -584,13 +584,13 @@
     "tvg_id": "",
     "tvg_name": "M LaLiga 1080p",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "43c4c353da63ad806e2c26a4ec747965c2ee045c",
-    "url": "acestream://43c4c353da63ad806e2c26a4ec747965c2ee045c",
+    "acestream_id": "5e70d92b0bb5d520867937bd4fb5fb7a5248e938",
+    "url": "acestream://5e70d92b0bb5d520867937bd4fb5fb7a5248e938",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
       "name": "M+ LaLiga 1080p **",
-      "url": "acestream://43c4c353da63ad806e2c26a4ec747965c2ee045c"
+      "url": "acestream://5e70d92b0bb5d520867937bd4fb5fb7a5248e938"
     },
     "activo": true
   },
@@ -601,13 +601,13 @@
     "tvg_id": "",
     "tvg_name": "M LaLiga 1080p",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "5e70d92b0bb5d520867937bd4fb5fb7a5248e938",
-    "url": "acestream://5e70d92b0bb5d520867937bd4fb5fb7a5248e938",
+    "acestream_id": "43c4c353da63ad806e2c26a4ec747965c2ee045c",
+    "url": "acestream://43c4c353da63ad806e2c26a4ec747965c2ee045c",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
       "name": "M+ LaLiga 1080p **",
-      "url": "acestream://5e70d92b0bb5d520867937bd4fb5fb7a5248e938"
+      "url": "acestream://43c4c353da63ad806e2c26a4ec747965c2ee045c"
     },
     "activo": true
   },
@@ -1246,7 +1246,7 @@
     "group_title": "TDT Y GENERALISTAS",
     "tvg_id": "",
     "tvg_name": "La 1 TVE 4K",
-    "logo": "",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
     "acestream_id": "98a59036053921ce00fae9db0a0207519b896164",
     "url": "acestream://98a59036053921ce00fae9db0a0207519b896164",
     "lista_origen": "2001 Elcano",
@@ -1468,6 +1468,23 @@
     "tvg_id": "",
     "tvg_name": "Sky Sport Golf",
     "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKY%20SPORT%20GOLF%3C/text%3E%3C/svg%3E",
+    "acestream_id": "45329accbadc9d1c7986c2beed97733be8acf6d2",
+    "url": "acestream://45329accbadc9d1c7986c2beed97733be8acf6d2",
+    "lista_origen": "2001 Elcano",
+    "code": "681fc74c1833d17ffd9a9c59",
+    "info_completa": {
+      "name": "Sky Sport Golf **",
+      "url": "acestream://45329accbadc9d1c7986c2beed97733be8acf6d2"
+    },
+    "activo": true
+  },
+  {
+    "canal_raw": "Sky Sport Golf **",
+    "canal_estandarizado": "Sky Sport Golf",
+    "group_title": "GOLF",
+    "tvg_id": "",
+    "tvg_name": "Sky Sport Golf",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKY%20SPORT%20GOLF%3C/text%3E%3C/svg%3E",
     "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7",
     "url": "acestream://263eb5021d5dcb362cdbdb55fc15a8d853a737e7",
     "lista_origen": "2001 Elcano",
@@ -1479,19 +1496,19 @@
     "activo": true
   },
   {
-    "canal_raw": "Sky Sport Golf **",
-    "canal_estandarizado": "Sky Sport Golf",
-    "group_title": "GOLF",
+    "canal_raw": "Dazn MotoGP 1080p **",
+    "canal_estandarizado": "DAZN MotoGP 1080p",
+    "group_title": "MOTOGP",
     "tvg_id": "",
-    "tvg_name": "Sky Sport Golf",
-    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ESKY%20SPORT%20GOLF%3C/text%3E%3C/svg%3E",
-    "acestream_id": "45329accbadc9d1c7986c2beed97733be8acf6d2",
-    "url": "acestream://45329accbadc9d1c7986c2beed97733be8acf6d2",
+    "tvg_name": "DAZN MotoGP 1080p",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
+    "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf",
+    "url": "acestream://dd2c5fb5dce25c267d5aee033a69860cb23f87bf",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
-      "name": "Sky Sport Golf **",
-      "url": "acestream://45329accbadc9d1c7986c2beed97733be8acf6d2"
+      "name": "Dazn MotoGP 1080p **",
+      "url": "acestream://dd2c5fb5dce25c267d5aee033a69860cb23f87bf"
     },
     "activo": true
   },
@@ -1526,23 +1543,6 @@
     "info_completa": {
       "name": "Dazn MotoGP 1080p **",
       "url": "acestream://07f8e78a1a3caf3b0af7f53bf421f974483c0db5"
-    },
-    "activo": true
-  },
-  {
-    "canal_raw": "Dazn MotoGP 1080p **",
-    "canal_estandarizado": "DAZN MotoGP 1080p",
-    "group_title": "MOTOGP",
-    "tvg_id": "",
-    "tvg_name": "DAZN MotoGP 1080p",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
-    "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf",
-    "url": "acestream://dd2c5fb5dce25c267d5aee033a69860cb23f87bf",
-    "lista_origen": "2001 Elcano",
-    "code": "681fc74c1833d17ffd9a9c59",
-    "info_completa": {
-      "name": "Dazn MotoGP 1080p **",
-      "url": "acestream://dd2c5fb5dce25c267d5aee033a69860cb23f87bf"
     },
     "activo": true
   },
@@ -3626,7 +3626,7 @@
     "group_title": "MOVISTAR LA LIGA",
     "tvg_id": "",
     "tvg_name": "Movistar La Liga El Cano",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b",
     "url": "acestream://8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b",
     "lista_origen": "2004 Ordóñez",
@@ -4646,7 +4646,7 @@
     "group_title": "DIRECTOS EVENTOS",
     "tvg_id": "",
     "tvg_name": "Eventos Shickat",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "79c9dbec46dfa7de3acea6e5e05118e17dc0f065",
     "url": "acestream://79c9dbec46dfa7de3acea6e5e05118e17dc0f065",
     "lista_origen": "2004 Ordóñez",
@@ -4833,7 +4833,7 @@
     "group_title": "MAS DEPORTE",
     "tvg_id": "",
     "tvg_name": "Match Futbol 2",
-    "logo": "",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ELA%20LIGA%20EN%20RUSO%3C/text%3E%3C/svg%3E",
     "acestream_id": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
     "url": "acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
     "lista_origen": "2004 Ordóñez",
@@ -6346,7 +6346,7 @@
     "group_title": "OTROS",
     "tvg_id": "",
     "tvg_name": "SUPER TENNIS",
-    "logo": "",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6",
     "acestream_id": "12a4595f177744ff0d7312c411db81893bc78727",
     "url": "acestream://12a4595f177744ff0d7312c411db81893bc78727",
     "lista_origen": "2006 Euphorbia",
