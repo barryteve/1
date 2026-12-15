@@ -29,8 +29,6 @@ permissions:
 jobs:
   build-2000:
     runs-on: ubuntu-latest
-    env:
-      CARPETA_SNAPSHOTS_2000: snapshots_2000
     steps:
       - name: Checkout repositorio
         uses: actions/checkout@v4
@@ -40,8 +38,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Construir 2000_UNIFICADA y guardar JSON originales por lista y fecha/hora
-        run: python scripts/construir_2000.py
+      - name: Construir 2000_UNIFICADA y snapshots
+        run: python listas/script/construir_2000.py
 
       - name: Commit y push de cambios
         run: |
