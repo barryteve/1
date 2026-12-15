@@ -54,7 +54,7 @@ acestream://872608e734992db636eb79426802cd08f4029afb
 acestream://a0be4c8e580f963568b83537b73f36ef9f98a690
 #EXTINF:-1 tvg-name="Movistar Vamos 0e98" group-title="🔹Movistar Deportes" acestream-id="86262568aa72b956b06ac67b1c310a32248a0e98" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Movistar Vamos 0e98
 acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-name="Movistar Vamos cc38" group-title="🔹Movistar Deportes" acestream-id="f35418bcdbdf47c2d88adef411e9ed15cb2ccc38" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Movistar Vamos cc38
+#EXTINF:-1 tvg-name="Movistar Vamos 0e98 cc38" group-title="🔹Movistar Deportes" acestream-id="f35418bcdbdf47c2d88adef411e9ed15cb2ccc38" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Movistar Vamos 0e98 cc38
 acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
 #EXTINF:-1 tvg-name="Movistar Vamos El Cano 2508" group-title="🔹Movistar Deportes" acestream-id="6870d548807cbbfa17a7c2eba92f8f35d0e22508" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Movistar Vamos El Cano 2508
 acestream://6870d548807cbbfa17a7c2eba92f8f35d0e22508
@@ -106,7 +106,7 @@ acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
 acestream://6630f03a4f6dac7ec64fcf70e16fb7710f5f29de
 #EXTINF:-1 tvg-name="Dazn F1 4be2" group-title="🔹Todo Dazn" acestream-id="d65257bb934b73647374224fd62d836815804be2" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Dazn F1 4be2
 acestream://d65257bb934b73647374224fd62d836815804be2
-#EXTINF:-1 tvg-name="Dazn F1 2d19" group-title="🔹Todo Dazn" acestream-id="c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Dazn F1 2d19
+#EXTINF:-1 tvg-name="Dazn F1 4be2 2d19" group-title="🔹Todo Dazn" acestream-id="c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Dazn F1 4be2 2d19
 acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
 #EXTINF:-1 tvg-name="Dazn F1 Shickat 7cde" group-title="🔹Todo Dazn" acestream-id="ee4646aae30d862e0d9d453998a344a60aaa7cde" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Dazn F1 Shickat 7cde
 acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
@@ -128,17 +128,17 @@ acestream://15a248cca55d2fe77b047f78316bd1ad040c83c7
 acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
 #EXTINF:-1 tvg-name="Eurosport 1 cb4a" group-title="🔹Eurosport" acestream-id="05004eac5955c789c41c4799cfedcf3b4468cb4a" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 1 cb4a
 acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
-#EXTINF:-1 tvg-name="Eurosport 1 f766" group-title="🔹Eurosport" acestream-id="b8cad4710b1c3b2b84a82c1ece40c08517b8f766" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 1 f766
+#EXTINF:-1 tvg-name="Eurosport 1 cb4a f766" group-title="🔹Eurosport" acestream-id="b8cad4710b1c3b2b84a82c1ece40c08517b8f766" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 1 cb4a f766
 acestream://b8cad4710b1c3b2b84a82c1ece40c08517b8f766
-#EXTINF:-1 tvg-name="Eurosport 1 0a62" group-title="🔹Eurosport" acestream-id="1b0bc4d4dcd609d3c092712e721392b199f50a62" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 1 0a62
+#EXTINF:-1 tvg-name="Eurosport 1 cb4a 0a62" group-title="🔹Eurosport" acestream-id="1b0bc4d4dcd609d3c092712e721392b199f50a62" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 1 cb4a 0a62
 acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62
 #EXTINF:-1 tvg-name="Eurosport 1 El Cano 3484" group-title="🔹Eurosport" acestream-id="4c07ff1d1b205dd5a84ee5348cf2fea8adb73484" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 1 El Cano 3484
 acestream://4c07ff1d1b205dd5a84ee5348cf2fea8adb73484
 #EXTINF:-1 tvg-name="Eurosport 2 8727" group-title="🔹Eurosport" acestream-id="12a4595f177744ff0d7312c411db81893bc78727" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 2 8727
 acestream://12a4595f177744ff0d7312c411db81893bc78727
-#EXTINF:-1 tvg-name="Eurosport 2 32c6" group-title="🔹Eurosport" acestream-id="ac675c82d6dfd4a201532c18b42e48dacb7c32c6" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 2 32c6
+#EXTINF:-1 tvg-name="Eurosport 2 8727 32c6" group-title="🔹Eurosport" acestream-id="ac675c82d6dfd4a201532c18b42e48dacb7c32c6" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 2 8727 32c6
 acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
-#EXTINF:-1 tvg-name="Eurosport 2 b8e0" group-title="🔹Eurosport" acestream-id="6176281b9c46a5621a0e88524f8dc621f173b8e0" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 2 b8e0
+#EXTINF:-1 tvg-name="Eurosport 2 8727 b8e0" group-title="🔹Eurosport" acestream-id="6176281b9c46a5621a0e88524f8dc621f173b8e0" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 2 8727 b8e0
 acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
 #EXTINF:-1 tvg-name="Eurosport 2 El Cano df85" group-title="🔹Eurosport" acestream-id="6c40db4a124582e3ef9b6417873a20a509aadf85" lista-origen="2004 Ordóñez" paste-code="694a9cd6d05ee80b5cd7eb19",Eurosport 2 El Cano df85
 acestream://6c40db4a124582e3ef9b6417873a20a509aadf85
