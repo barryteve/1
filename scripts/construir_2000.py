@@ -141,12 +141,13 @@ def _extraer_atributo_extinf(linea: str, attr: str) -> str:
     return m.group(1).strip() if m else ""
 
 
-def _extraer_de_lista_json(obj_lista: list) -> list[dict]:
+def _extraer_de_lista_json(obj_lista: list, grupo_heredado: str = "") -> list[dict]:
     entradas: list[dict] = []
     for entry in obj_lista:
         if not isinstance(entry, dict):
             continue
-        nom = str(
+
+        nombre_nodo = str(
             entry.get("canal_raw")
             or entry.get("name")
             or entry.get("title")
@@ -155,6 +156,25 @@ def _extraer_de_lista_json(obj_lista: list) -> list[dict]:
             or entry.get("canal_estandarizado")
             or ""
         ).strip()
+
+        grupo_actual = str(
+            entry.get("group_title_original")
+            or entry.get("group_title")
+            or entry.get("group")
+            or entry.get("categoria")
+            or ""
+        ).strip()
+
+        # Si el nodo tiene subLinks o ref_resolved, su "name" suele representar el nombre del grupo/categoría
+        es_contenedor = isinstance(entry.get("subLinks"), list) or isinstance(entry.get("ref_resolved"), list)
+        grupo_para_hijos = grupo_actual or (nombre_nodo if es_contenedor and nombre_nodo else grupo_heredado)
+
+        if isinstance(entry.get("ref_resolved"), list):
+            entradas.extend(_extraer_de_lista_json(entry["ref_resolved"], grupo_heredado=grupo_para_hijos))
+
+        if isinstance(entry.get("subLinks"), list):
+            entradas.extend(_extraer_de_lista_json(entry["subLinks"], grupo_heredado=grupo_para_hijos))
+
         ace_raw = " ".join(
             str(entry.get(k) or "")
             for k in ("acestream_id", "acestream", "id", "url", "link", "stream")
@@ -162,23 +182,21 @@ def _extraer_de_lista_json(obj_lista: list) -> list[dict]:
         m_ace = re.search(r"([0-9a-fA-F]{40})", ace_raw)
         if not m_ace:
             continue
+
         h = m_ace.group(1).lower()
-        grp = str(
-            entry.get("group_title_original")
-            or entry.get("group_title")
-            or entry.get("group")
-            or entry.get("categoria")
-            or ""
-        ).strip()
+        grp_final = grupo_actual or grupo_heredado
         tvg_id = str(entry.get("tvg_id") or entry.get("tvg-id") or "").strip()
         tvg_name = str(entry.get("tvg_name") or entry.get("tvg-name") or "").strip()
         tvg_logo = str(entry.get("tvg_logo") or entry.get("tvg-logo") or entry.get("logo") or "").strip()
         extinf = str(entry.get("extinf") or "").strip()
+
+        nom = nombre_nodo
         if _es_ruido_json_o_clave(nom):
             nom = h
+
         entradas.append({
             "canal_raw": nom,
-            "group_title_lista": grp,
+            "group_title_lista": grp_final,
             "tvg_id": tvg_id,
             "tvg_name": tvg_name,
             "tvg_logo": tvg_logo,
@@ -204,7 +222,7 @@ def parsear_contenido_a_entradas(contenido_util: str) -> list[dict]:
                 if entradas:
                     return entradas
             elif isinstance(obj, dict):
-                for clave in ("canales", "channels", "items", "list", "data", "streams", "entries"):
+                for clave in ("canales", "channels", "items", "list", "data", "streams", "entries", "ref_resolved", "subLinks"):
                     sub = obj.get(clave)
                     if isinstance(sub, list):
                         entradas = _extraer_de_lista_json(sub)
@@ -420,8 +438,12 @@ def _construir_extinf_con_info_completa(
                 atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
 
     attrs_str = (" " + " ".join(atributos)) if atributos else ""
-    nombre_raw_limpio = str(raw or "Canal").strip()
-    return f"#EXTINF:-1{attrs_str},{nombre_raw_limpio}"
+    grupo_limpio = str(grupo_nombre or "").strip()
+    nombre_canal = str(tvg_name or raw or "Canal").strip()
+    url_canal = f"acestream://{ace_id}" if ace_id else ""
+    partes_nombre = [p for p in (grupo_limpio, nombre_canal, url_canal) if p]
+    nombre_mostrado = " - ".join(partes_nombre)
+    return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
 
 
 def fase_2_crear_listas_2000_y_unificada(
@@ -472,11 +494,8 @@ def fase_2_crear_listas_2000_y_unificada(
             if not activo:
                 continue
 
-            # group-title toma el nombre del grupo (priorizando group_title del canal/grupo)
-            grupo_nombre = (
-                str(grupo_lista or cfg_canal.get("group_title") or "SIN ASIGNAR").strip()
-                or "SIN ASIGNAR"
-            )
+            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
+            grupo_nombre = str(grupo_lista or "").strip()
             tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or "").strip()
             tvg_name = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
             logo_url = str(cfg_canal.get("logo") or tvg_logo_item or "").strip()
@@ -555,8 +574,7 @@ def fase_2_crear_listas_2000_y_unificada(
         f_md.write(f"- **Fase 1 (JSON originales guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_2000}/<id>_<nombre>/<nombre>_{timestamp_str}.json`\n")
         f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
         f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
-        f_md.write("- **Nombre de canal:** Se conserva `canal_raw` completo sin añadir los 4 últimos dígitos del acestream.\n")
-        f_md.write("- **Atributos en `#EXTINF`:** Incluye toda la información disponible del canal y `group-title` con el nombre del grupo.\n")
+        f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
 
     return len(logos_actualizados)
 
