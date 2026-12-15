@@ -617,7 +617,8 @@ def fase_2_crear_listas_2000_y_unificada(
             # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = str(grupo_lista or "").strip()
             tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
-            nombre_base_canal = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
+            # No arrastrar tvg_name antiguos de logos.json que pudieran tener sufijos hex acumulados; usar siempre el nombre original de la fuente
+            nombre_base_canal = str(tvg_name_item or raw).strip()
             tvg_name = nombre_base_canal
             ace_k = str(ace_id or "").strip().lower()
             base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
