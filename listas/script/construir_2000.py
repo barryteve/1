@@ -524,23 +524,37 @@ def fase_1_guardar_json_originales(
             json.dump(documento_json, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
-        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/ con metadatos normalizados
         dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
         os.makedirs(dir_m3u, exist_ok=True)
         ruta_fichero_m3u = os.path.join(dir_m3u, base_fichero)
 
         lineas_m3u_snap = ["#EXTM3U", ""]
         for e in entradas:
+            raw_s = str(e.get("canal_raw") or "").strip()
             grp_s = str(e.get("group_title_lista") or "").strip()
-            nom_s = str(e.get("tvg_name") or e.get("canal_raw") or "Canal").strip()
+            nom_base_s = limpiar_sufijos_hex_finales(
+                normalizar_nombre_canal(str(e.get("tvg_name") or raw_s or "Canal").strip())
+            )
             ace_s = str(e.get("acestream_id") or "").strip()
+            nom_4dig_s = formatear_nombre_con_sufijo_ace(nom_base_s, ace_s)
             url_s = str(e.get("url") or f"acestream://{ace_s}").strip()
-            partes_nom_s = [p for p in (grp_s, nom_s) if p]
-            nom_mostrado_s = " - ".join(partes_nom_s)
-            attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
-            attr_logo_s = f' tvg-logo="{_escapar_atributo_m3u(e.get("tvg_logo") or "")}"'
-            attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
-            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_grp_s},{nom_mostrado_s}")
+            raw_entry_s = e.get("raw_entry") if isinstance(e.get("raw_entry"), dict) else {}
+
+            extinf_snap = _construir_extinf_con_info_completa(
+                raw=raw_s,
+                canal_normalizado=nom_base_s,
+                canal_norm_4dig=nom_4dig_s,
+                grupo_nombre=grp_s,
+                tvg_id=str(e.get("tvg_id") or "").strip(),
+                tvg_name=nom_4dig_s,
+                logo_url=str(e.get("tvg_logo") or "").strip(),
+                ace_id=ace_s,
+                lista_origen=etiqueta_lista,
+                code_lista=code,
+                info_extra=raw_entry_s,
+            )
+            lineas_m3u_snap.append(extinf_snap)
             lineas_m3u_snap.append(url_s)
 
         with open(ruta_fichero_m3u, "w", encoding="utf-8") as f_m3u:
