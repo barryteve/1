@@ -30,9 +30,11 @@ LOGOS_MANUALES_CANAL: dict[str, str] = {}
 LOGOS_MANUALES_GRUPO: dict[str, str] = {}
 
 RAIZ_REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-RUTA_LOGOS_JSON = os.path.join(RAIZ_REPO, "logos.json")
-RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
 CARPETA_LISTAS_DESTINO = os.path.join(RAIZ_REPO, "listas")
+CARPETA_LOGOS_DESTINO = os.path.join(CARPETA_LISTAS_DESTINO, "logos")
+RUTA_LOGOS_JSON = os.path.join(CARPETA_LOGOS_DESTINO, "logos.json")
+URL_LOGOS_JSON = f"{URL_RAW_BASE_2000}/listas/logos/logos.json"
+RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
 CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "snapshots")
 CARPETA_SNAPSHOTS_JSON = os.path.join(CARPETA_SNAPSHOTS_2000, "json")
 CARPETA_SNAPSHOTS_M3U = os.path.join(CARPETA_SNAPSHOTS_2000, "m3u")
@@ -313,12 +315,36 @@ def parsear_contenido_a_entradas(contenido_util: str) -> list[dict]:
     return entradas
 
 
-def cargar_logos_json(ruta: str = RUTA_LOGOS_JSON) -> list[dict]:
-    if not os.path.isfile(ruta):
-        return []
-    with open(ruta, "r", encoding="utf-8-sig") as f:
-        data = json.load(f)
-    return data if isinstance(data, list) else []
+def cargar_logos_json(ruta: str = RUTA_LOGOS_JSON, url_fallback: str = URL_LOGOS_JSON) -> list[dict]:
+    if os.path.isfile(ruta):
+        with open(ruta, "r", encoding="utf-8-sig") as f:
+            data = json.load(f)
+        if isinstance(data, list) and data:
+            return data
+        if isinstance(data, dict) and isinstance(data.get("logos"), list) and data.get("logos"):
+            return data["logos"]
+
+    if url_fallback:
+        req = urllib.request.Request(
+            url_fallback,
+            headers={
+                "User-Agent": "Mozilla/5.0 (compatible; 2000UnificadaBot/1.0)",
+                "Accept": "application/json, */*",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                raw_json = resp.read().decode("utf-8", errors="replace").strip()
+            if raw_json:
+                obj = json.loads(raw_json)
+                if isinstance(obj, list):
+                    return obj
+                if isinstance(obj, dict) and isinstance(obj.get("logos"), list):
+                    return obj["logos"]
+        except Exception:
+            pass
+
+    return []
 
 
 def fase_1_guardar_json_originales(
@@ -657,6 +683,7 @@ def fase_2_crear_listas_2000_y_unificada(
         f_snap_unif.write(contenido_nuevo_unif)
     print(f"[SNAPSHOT M3U 2000_UNIFICADA] Creado en: {ruta_snap_m3u_unif}")
 
+    os.makedirs(os.path.dirname(RUTA_LOGOS_JSON), exist_ok=True)
     with open(RUTA_LOGOS_JSON, "w", encoding="utf-8") as f_logos:
         json.dump(logos_actualizados, f_logos, ensure_ascii=False, indent=2)
         f_logos.write("\n")
