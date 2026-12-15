@@ -1,0 +1,59 @@
+{
+  "id": "2012",
+  "nombre": "Euphorbia MotoGP",
+  "code": "6aa3b0eefa2693a3a8f5de10",
+  "url_origen": "https://test.bytokyo.dpdns.org/6aa3b0eefa2693a3a8f5de10",
+  "capturado_en": "2026-12-15_02-02-40",
+  "total_canales": 7,
+  "canales": [
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "group_title_original": "",
+      "acestream_id": "aaf8f939186264a31449c5e31ebf424965b0369f",
+      "url": "acestream://aaf8f939186264a31449c5e31ebf424965b0369f",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "group_title_original": "",
+      "acestream_id": "002ebb242685b729fd1235fc24c93110593343a6",
+      "url": "acestream://002ebb242685b729fd1235fc24c93110593343a6",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "group_title_original": "",
+      "acestream_id": "9ad6aa4ed4683e7ea58bf1de241516e1fcd886ef",
+      "url": "acestream://9ad6aa4ed4683e7ea58bf1de241516e1fcd886ef",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "group_title_original": "",
+      "acestream_id": "4c5edd25e0b77512172aa1b06c55773ff0d8ceb1",
+      "url": "acestream://4c5edd25e0b77512172aa1b06c55773ff0d8ceb1",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "group_title_original": "",
+      "acestream_id": "3104d58909f284e949844fb6a39e0baf1a6fc3e4",
+      "url": "acestream://3104d58909f284e949844fb6a39e0baf1a6fc3e4",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "group_title_original": "",
+      "acestream_id": "27fdc342ae5fae5012eaf9502415107d94eb1f11",
+      "url": "acestream://27fdc342ae5fae5012eaf9502415107d94eb1f11",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "group_title_original": "",
+      "acestream_id": "2a05a020dfe97aaa0665bb7551022868b2a88b36",
+      "url": "acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36",
+      "extinf": ""
+    }
+  ]
+}
