@@ -586,6 +586,7 @@ def fase_2_crear_listas_2000_y_unificada(
     ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}.m3u")
     with open(ruta_snap_m3u_unif, "w", encoding="utf-8") as f_snap_unif:
         f_snap_unif.write(contenido_nuevo_unif)
+    print(f"[SNAPSHOT M3U 2000_UNIFICADA] Creado en: {ruta_snap_m3u_unif}")
 
     with open(RUTA_LOGOS_JSON, "w", encoding="utf-8") as f_logos:
         json.dump(logos_actualizados, f_logos, ensure_ascii=False, indent=2)
