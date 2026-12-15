@@ -398,6 +398,8 @@ def _extraer_logo_de_dict(datos: dict) -> str:
 
 def _construir_extinf_con_info_completa(
     raw: str,
+    canal_normalizado: str,
+    canal_norm_4dig: str,
     grupo_nombre: str,
     tvg_id: str,
     tvg_name: str,
@@ -410,8 +412,8 @@ def _construir_extinf_con_info_completa(
     atributos: list[str] = []
     if tvg_id:
         atributos.append(f'tvg-id="{_escapar_atributo_m3u(tvg_id)}"')
-    if tvg_name or raw:
-        atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
+    if tvg_name or canal_norm_4dig or canal_normalizado or raw:
+        atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or canal_norm_4dig or canal_normalizado or raw)}"')
     logo_limpio = _escapar_atributo_m3u(logo_url)
     atributos.append(f'tvg-logo="{logo_limpio}"')
     if grupo_nombre:
@@ -424,10 +426,15 @@ def _construir_extinf_con_info_completa(
         atributos.append(f'paste-code="{_escapar_atributo_m3u(code_lista)}"')
     if raw:
         atributos.append(f'canal-raw="{_escapar_atributo_m3u(raw)}"')
+    if canal_normalizado:
+        atributos.append(f'canal-normalizado="{_escapar_atributo_m3u(canal_normalizado)}"')
+    if canal_norm_4dig:
+        atributos.append(f'canal-norm-4dig="{_escapar_atributo_m3u(canal_norm_4dig)}"')
 
     for k, v in sorted((info_extra or {}).items()):
         if k in {
-            "canal_raw", "canal_estandarizado", "name", "title", "canal",
+            "canal_raw", "canal_estandarizado", "canal_normalizado", "canal_norm_4dig",
+            "name", "title", "canal",
             "group_title", "group_title_original", "group", "categoria",
             "tvg_id", "tvg-id", "tvg_name", "tvg-name",
             "tvg_logo", "tvg-logo", "tv_logo", "tv-logo", "logo",
@@ -440,8 +447,7 @@ def _construir_extinf_con_info_completa(
                 atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
 
     attrs_str = (" " + " ".join(atributos)) if atributos else ""
-    nombre_base = str(tvg_name or raw or "Canal").strip()
-    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
+    nombre_mostrado = canal_norm_4dig or formatear_nombre_con_sufijo_ace(canal_normalizado or raw or "Canal", ace_id)
     return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
 
 
@@ -680,11 +686,12 @@ def fase_2_crear_listas_2000_y_unificada(
             nombre_fuente_limpio = limpiar_sufijos_hex_finales(
                 normalizar_nombre_canal(str(tvg_name_item or raw).strip())
             )
-            nombre_base_canal = nombre_estandar_json or nombre_fuente_limpio
-            tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
+            canal_normalizado = nombre_estandar_json or nombre_fuente_limpio
+            canal_norm_4dig = formatear_nombre_con_sufijo_ace(canal_normalizado, ace_id)
+            tvg_name = canal_norm_4dig
 
             ace_k = ace_id.lower()
-            base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
+            base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(canal_normalizado))
             grupo_norm_k = limpiar_nombre_clave(grupo_nombre)
 
             logo_url = (
@@ -702,22 +709,25 @@ def fase_2_crear_listas_2000_y_unificada(
                     "lista_origen": etiqueta_lista,
                     "code": code_lista,
                     "canal_raw": raw,
+                    "canal_normalizado": canal_normalizado,
+                    "canal_norm_4dig": canal_norm_4dig,
                     "group_title_raw": grupo_lista,
                     "acestream_id": ace_id,
                     "logo_detectado": logo_url,
                     "sugerencia_entrada_logos": {
                         "canal_raw": raw,
-                        "canal_estandarizado": nombre_base_canal,
+                        "canal_estandarizado": canal_normalizado,
                         "group_title": grupo_lista or "SIN ASIGNAR",
                         "logo": logo_url,
                         "acestream_id": ace_id,
                     },
                 })
-            elif (nombre_base_canal and nombre_base_canal != raw) or (grupo_mapeado and grupo_mapeado != grupo_lista):
+            elif (canal_normalizado and canal_normalizado != raw) or (grupo_mapeado and grupo_mapeado != grupo_lista):
                 cambios_buffer.append({
                     "lista_origen": etiqueta_lista,
                     "canal_raw": raw,
-                    "canal_estandarizado": nombre_base_canal,
+                    "canal_normalizado": canal_normalizado,
+                    "canal_norm_4dig": canal_norm_4dig,
                     "group_title_anterior": grupo_lista,
                     "group_title_nuevo": grupo_nombre,
                     "acestream_id": ace_id,
@@ -725,6 +735,8 @@ def fase_2_crear_listas_2000_y_unificada(
 
             extinf_linea = _construir_extinf_con_info_completa(
                 raw=raw,
+                canal_normalizado=canal_normalizado,
+                canal_norm_4dig=canal_norm_4dig,
                 grupo_nombre=grupo_nombre,
                 tvg_id=tvg_id,
                 tvg_name=tvg_name,
