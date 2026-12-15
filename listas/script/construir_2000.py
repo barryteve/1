@@ -519,7 +519,8 @@ def _extraer_resolucion_limpia(texto: str) -> str:
     m = RES_REGEX.search(str(texto or ""))
     if not m:
         return ""
-    return RES_CANON_MAP.get(m.group(1).upper(), m.group(1))
+    matched_txt = m.group(0)
+    return RES_CANON_MAP.get(matched_txt.upper(), matched_txt)
 
 
 def normalizar_nombre_canal(texto: str, conservar_resolucion: bool = True) -> str:
