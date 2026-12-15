@@ -451,6 +451,19 @@ def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str) -> str:
     return base
 
 
+def _extraer_logo_de_dict(datos: dict) -> str:
+    if not isinstance(datos, dict):
+        return ""
+    for clave in (
+        "logo", "tvg_logo", "tvg-logo", "logo_url", "image", "img",
+        "icon", "thumbnail", "thumb", "poster", "pic", "picture", "avatar",
+    ):
+        val = datos.get(clave)
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    return ""
+
+
 def _construir_extinf_con_info_completa(
     raw: str,
     grupo_nombre: str,
@@ -508,6 +521,8 @@ def fase_2_crear_listas_2000_y_unificada(
 
     por_raw: dict[str, dict] = {}
     por_norm: dict[str, dict] = {}
+    por_ace_logo: dict[str, str] = {}
+    por_nombre_logo: dict[str, str] = {}
     for entry in logos_previos:
         if not isinstance(entry, dict):
             continue
@@ -517,8 +532,17 @@ def fase_2_crear_listas_2000_y_unificada(
             por_raw[raw_k] = entry
         if est_k and est_k not in por_norm:
             por_norm[est_k] = entry
+        logo_prev = _extraer_logo_de_dict(entry)
+        ace_prev = str(entry.get("acestream_id") or "").strip().lower()
+        if logo_prev:
+            if ace_prev and ace_prev not in por_ace_logo:
+                por_ace_logo[ace_prev] = logo_prev
+            base_prev_k = limpiar_nombre_clave(normalizar_nombre_canal(entry.get("tvg_name") or entry.get("canal_raw") or ""))
+            if base_prev_k and base_prev_k not in por_nombre_logo:
+                por_nombre_logo[base_prev_k] = logo_prev
 
     lineas_unificada = ["#EXTM3U", ""]
+    vistos_ace_unificada: set[str] = set()
     logos_actualizados: list[dict] = []
     vistos_en_logos: set[tuple[str, str]] = set()
     listas_2000_creadas: list[str] = []
@@ -548,10 +572,18 @@ def fase_2_crear_listas_2000_y_unificada(
 
             # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = str(grupo_lista or "").strip()
-            tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or "").strip()
+            tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
             nombre_base_canal = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
             tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
-            logo_url = str(cfg_canal.get("logo") or tvg_logo_item or "").strip()
+            ace_k = str(ace_id or "").strip().lower()
+            base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
+            logo_url = (
+                _extraer_logo_de_dict(cfg_canal)
+                or str(tvg_logo_item or "").strip()
+                or _extraer_logo_de_dict(raw_entry_item)
+                or por_ace_logo.get(ace_k, "")
+                or por_nombre_logo.get(base_norm_k, "")
+            )
 
             extinf_linea = _construir_extinf_con_info_completa(
                 raw=raw,
@@ -569,8 +601,11 @@ def fase_2_crear_listas_2000_y_unificada(
             lineas_lista_individual.append(extinf_linea)
             lineas_lista_individual.append(url_linea)
 
-            lineas_unificada.append(extinf_linea)
-            lineas_unificada.append(url_linea)
+            ace_clave = str(ace_id or "").strip().lower()
+            if ace_clave and ace_clave not in vistos_ace_unificada:
+                vistos_ace_unificada.add(ace_clave)
+                lineas_unificada.append(extinf_linea)
+                lineas_unificada.append(url_linea)
 
             clave_dedup_logos = (raw.lower(), ace_id.lower())
             if clave_dedup_logos not in vistos_en_logos:
