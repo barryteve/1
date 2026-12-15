@@ -30,15 +30,17 @@ LOGOS_MANUALES_CANAL: dict[str, str] = {}
 LOGOS_MANUALES_GRUPO: dict[str, str] = {}
 
 RAIZ_REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-CARPETA_LISTAS_DESTINO = os.path.join(RAIZ_REPO, "listas")
-CARPETA_LOGOS_DESTINO = os.path.join(CARPETA_LISTAS_DESTINO, "logos")
+CARPETA_LISTAS_BASE = os.path.join(RAIZ_REPO, "listas")
+CARPETA_LISTAS_VIGENTES = os.path.join(CARPETA_LISTAS_BASE, "vigentes")
+CARPETA_LOGOS_DESTINO = os.path.join(CARPETA_LISTAS_BASE, "logos")
 RUTA_LOGOS_JSON = os.path.join(CARPETA_LOGOS_DESTINO, "logos.json")
 URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 URL_LOGOS_JSON = f"{URL_RAW_BASE_2000}/listas/logos/logos.json"
 RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
-CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "snapshots")
+CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_BASE, "snapshots")
 CARPETA_SNAPSHOTS_JSON = os.path.join(CARPETA_SNAPSHOTS_2000, "json")
 CARPETA_SNAPSHOTS_M3U = os.path.join(CARPETA_SNAPSHOTS_2000, "m3u")
+IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
 
 
 def construir_urls_paste(base_url: str, code: str) -> list[str]:
@@ -178,7 +180,6 @@ def _extraer_de_lista_json(obj_lista: list, grupo_heredado: str = "") -> list[di
             or ""
         ).strip()
 
-        # Si el nodo tiene subLinks o ref_resolved, su "name" suele representar el nombre del grupo/categoría
         es_contenedor = isinstance(entry.get("subLinks"), list) or isinstance(entry.get("ref_resolved"), list)
         grupo_para_hijos = grupo_actual or (nombre_nodo if es_contenedor and nombre_nodo else grupo_heredado)
 
@@ -369,7 +370,7 @@ def parsear_nombre_backup_fecha_nombre_codigo(
     if sin_ext.endswith(".m3u"):
         sin_ext = sin_ext[:-4]
 
-    m_ts = re.match(r"^(\d{4}-\d{2}-\d{2}_\d{2}-\d{2}(?:-\d{2})?)(?:_(.*))?$", sin_ext)
+    m_ts = re.match(r"^(\d{8}_\d{6}|\d{4}-\d{2}-\d{2}_\d{2}-\d{2}(?:-\d{2})?)(?:_(.*))?$", sin_ext)
     if m_ts:
         ts = m_ts.group(1)
         resto = (m_ts.group(2) or "").strip("_")
@@ -386,6 +387,20 @@ def parsear_nombre_backup_fecha_nombre_codigo(
             return m_pref.group(1), patron_prefijo, ""
 
     return sin_ext, "", ""
+
+
+def _extraer_timestamp_iso_y_hm(ts_parte: str) -> tuple[str, str] | None:
+    m_compact = re.match(r"^(\d{4})(\d{2})(\d{2})_(\d{2})(\d{2})(\d{2})$", ts_parte)
+    if m_compact:
+        fecha_iso = f"{m_compact.group(1)}-{m_compact.group(2)}-{m_compact.group(3)}"
+        hm = f"{m_compact.group(4)}:{m_compact.group(5)}"
+        return fecha_iso, hm
+
+    m_guiones = re.match(r"^(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})(?:-(\d{2}))?$", ts_parte)
+    if m_guiones:
+        return m_guiones.group(1), f"{m_guiones.group(2)}:{m_guiones.group(3)}"
+
+    return None
 
 
 def fase_1_guardar_json_originales(
@@ -450,7 +465,7 @@ def fase_1_guardar_json_originales(
         )
 
         # 1) Snapshot JSON dentro de listas/snapshots/json/<id>_<nombre>/
-        dir_json = os.path.join(CARPETA_SNAPSHOTS_JSON, subcarpeta)
+        dir_json = os.path.join(carpeta_base, "json", subcarpeta)
         os.makedirs(dir_json, exist_ok=True)
         ruta_fichero_json = os.path.join(dir_json, f"{base_fichero}.json")
 
@@ -481,8 +496,8 @@ def fase_1_guardar_json_originales(
             json.dump(documento_json, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
-        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/ (incluyendo tvg-logo / tv-logo)
-        dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
+        dir_m3u = os.path.join(carpeta_base, "m3u", subcarpeta)
         os.makedirs(dir_m3u, exist_ok=True)
         ruta_fichero_m3u = os.path.join(dir_m3u, base_fichero)
 
@@ -803,6 +818,8 @@ def fase_2_crear_listas_2000_y_unificada(
     timestamp_str: str,
     fecha_now: str,
     snapshots_creados: list[str],
+    carpeta_vigentes: str = CARPETA_LISTAS_VIGENTES,
+    carpeta_snapshots: str = CARPETA_SNAPSHOTS_2000,
 ) -> int:
     logos_previos = cargar_logos_json(RUTA_LOGOS_JSON)
 
@@ -834,7 +851,9 @@ def fase_2_crear_listas_2000_y_unificada(
     vistos_en_logos: set[tuple[str, str]] = set()
     listas_2000_creadas: list[str] = []
 
-    os.makedirs(CARPETA_LISTAS_DESTINO, exist_ok=True)
+    os.makedirs(carpeta_vigentes, exist_ok=True)
+    snap_json_base = os.path.join(carpeta_snapshots, "json")
+    snap_m3u_base = os.path.join(carpeta_snapshots, "m3u")
 
     for res in resultados_consulta:
         etiqueta_lista = res["etiqueta"]
@@ -851,11 +870,9 @@ def fase_2_crear_listas_2000_y_unificada(
             tvg_logo_item = item.get("tvg_logo") or ""
             raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
 
-            # Normalizar siempre desde el nombre original de la fuente (sin arrastrar sufijos hex previos de logos.json)
             nombre_base_canal = limpiar_sufijos_hex_finales(
                 normalizar_nombre_canal(str(tvg_name_item or raw).strip(), grupo=grupo_lista)
             )
-            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = normalizar_grupo_canal(grupo_lista, nombre_base_canal)
             logo_url, cfg_canal = _resolver_logo_entrada_2000(
                 raw=raw,
@@ -920,19 +937,19 @@ def fase_2_crear_listas_2000_y_unificada(
                 })
 
         if nombre_fichero_lista:
-            ruta_ind = os.path.join(CARPETA_LISTAS_DESTINO, nombre_fichero_lista)
+            ruta_ind = os.path.join(carpeta_vigentes, nombre_fichero_lista)
             contenido_nuevo_ind = "\n".join(lineas_lista_individual) + "\n"
             with open(ruta_ind, "w", encoding="utf-8") as f_ind:
                 f_ind.write(contenido_nuevo_ind)
             listas_2000_creadas.append(ruta_ind.replace("\\", "/"))
 
-    ruta_unif = os.path.join(CARPETA_LISTAS_DESTINO, "2000_UNIFICADA")
+    ruta_unif = os.path.join(carpeta_vigentes, "2000_UNIFICADA")
     contenido_nuevo_unif = "\n".join(lineas_unificada) + "\n"
     with open(ruta_unif, "w", encoding="utf-8") as f_unif:
         f_unif.write(contenido_nuevo_unif)
 
-    # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
-    dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
+    # Snapshot M3U y JSON de 2000_UNIFICADA
+    dir_snap_m3u_unif = os.path.join(snap_m3u_base, "2000_UNIFICADA")
     os.makedirs(dir_snap_m3u_unif, exist_ok=True)
     nombre_snap_unif = construir_nombre_backup_fecha_nombre_codigo(
         timestamp_str=timestamp_str,
@@ -941,8 +958,7 @@ def fase_2_crear_listas_2000_y_unificada(
     )
     ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, nombre_snap_unif)
 
-    # Snapshot JSON de 2000_UNIFICADA dentro de listas/snapshots/json/2000_UNIFICADA/
-    dir_snap_json_unif = os.path.join(CARPETA_SNAPSHOTS_JSON, "2000_UNIFICADA")
+    dir_snap_json_unif = os.path.join(snap_json_base, "2000_UNIFICADA")
     os.makedirs(dir_snap_json_unif, exist_ok=True)
     ruta_snap_json_unif = os.path.join(dir_snap_json_unif, f"{nombre_snap_unif}.json")
     documento_snap_unif = {
@@ -967,30 +983,31 @@ def fase_2_crear_listas_2000_y_unificada(
     with open(RUTA_CHANGELOG_2000, "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
-        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/{timestamp_str}_<nombre>_<code>.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/{timestamp_str}_<nombre>_<code>`\n")
-        f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
-        f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
+        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{snap_json_base}/<id>_<nombre>/{timestamp_str}_<nombre>_<code>.json` y `{snap_m3u_base}/<id>_<nombre>/{timestamp_str}_<nombre>_<code>`\n")
+        f_md.write(f"- **Fase 2 (Listas vigentes en `listas/vigentes/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
+        f_md.write(f"- **Entradas publicadas en `listas/vigentes/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
         f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
 
-    actualizar_index_2000_en_listas(timestamp_str=timestamp_str, ahora_utc=datetime.datetime.now(datetime.timezone.utc))
+    actualizar_index_2000_en_listas(
+        timestamp_str=timestamp_str,
+        ahora_utc=datetime.datetime.now(datetime.timezone.utc),
+        carpeta_vigentes=carpeta_vigentes,
+        carpeta_snapshots_m3u=snap_m3u_base,
+    )
 
     return len(logos_actualizados)
-
-
-IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
-URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 
 
 def _formatear_etiqueta_snapshot(prefijo: str, nombre_base_backup: str, fecha_hoy_iso: str) -> str:
     limpio = str(nombre_base_backup or "").strip()
     ts_parte, nom_parte, cod_parte = parsear_nombre_backup_fecha_nombre_codigo(limpio)
-    m_ts = re.match(r"^(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})(?:-(\d{2}))?$", ts_parte)
-    if m_ts:
-        fecha_parte, hh, mm = m_ts.group(1), m_ts.group(2), m_ts.group(3)
+    extraido = _extraer_timestamp_iso_y_hm(ts_parte)
+    if extraido:
+        fecha_parte, hm = extraido
         sufijo_hoy = " (hoy)" if fecha_parte == fecha_hoy_iso else ""
         partes_nombre = [p for p in (ts_parte, nom_parte or prefijo, cod_parte) if p]
         nombre_fichero_fmt = "_".join(partes_nombre)
-        return f"{prefijo} · {nombre_fichero_fmt} ({fecha_parte} {hh}:{mm}{sufijo_hoy})"
+        return f"{prefijo} · {nombre_fichero_fmt} ({fecha_parte} {hm}{sufijo_hoy})"
     return f"{prefijo} · {limpio}"
 
 
@@ -1044,9 +1061,14 @@ def _recolectar_antiguas_de_carpeta(
     )
 
 
-def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.datetime) -> str:
-    os.makedirs(CARPETA_LISTAS_DESTINO, exist_ok=True)
-    ruta_index_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "2000")
+def actualizar_index_2000_en_listas(
+    timestamp_str: str,
+    ahora_utc: datetime.datetime,
+    carpeta_vigentes: str = CARPETA_LISTAS_VIGENTES,
+    carpeta_snapshots_m3u: str = CARPETA_SNAPSHOTS_M3U,
+) -> str:
+    os.makedirs(carpeta_vigentes, exist_ok=True)
+    ruta_index_2000 = os.path.join(carpeta_vigentes, "2000")
 
     fecha_corta = ahora_utc.strftime("%d/%m/%y")
     fecha_hoy_iso = ahora_utc.strftime("%Y-%m-%d")
@@ -1076,8 +1098,7 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         except Exception as e:
             print(f"[AVISO] No se pudo leer historial previo de {ruta_index_2000}: {e}")
 
-    # 1. Grupo principal: 2000 Unificada Global
-    dir_snap_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
+    dir_snap_unif = os.path.join(carpeta_snapshots_m3u, "2000_UNIFICADA")
     os.makedirs(dir_snap_unif, exist_ok=True)
     antiguas_unif = _recolectar_antiguas_de_carpeta(
         dir_snap_m3u=dir_snap_unif,
@@ -1097,7 +1118,7 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
                 {
                     "name": "Lista Unificada Global",
                     "image": IMAGEN_INDEX_2000,
-                    "url": f"{URL_RAW_BASE_2000}/listas/2000_UNIFICADA",
+                    "url": f"{URL_RAW_BASE_2000}/listas/vigentes/2000_UNIFICADA",
                     "import": True,
                 },
                 {
@@ -1109,7 +1130,6 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         }
     ]
 
-    # 2. Resto de listas M3U individuales (2001 .. 2012)
     grupos_listas_individuales: list[dict] = []
     for lista_cfg in LISTAS_CONFIG:
         lid = str(lista_cfg.get("id") or "").strip()
@@ -1119,7 +1139,7 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         subcarpeta_snap = nombre_carpeta_lista(lista_cfg)
 
         antiguas_lista = _recolectar_antiguas_de_carpeta(
-            dir_snap_m3u=os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta_snap),
+            dir_snap_m3u=os.path.join(carpeta_snapshots_m3u, subcarpeta_snap),
             subcarpeta_url=subcarpeta_snap,
             patron_prefijo="",
             etiqueta_base=f"{lid}_{nom}".strip("_"),
@@ -1131,7 +1151,7 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
             {
                 "name": titulo_lista,
                 "image": IMAGEN_INDEX_2000,
-                "url": f"{URL_RAW_BASE_2000}/listas/{nombre_fichero_lista}",
+                "url": f"{URL_RAW_BASE_2000}/listas/vigentes/{nombre_fichero_lista}",
                 "import": True,
             }
         ]
@@ -1171,7 +1191,7 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
 
 def main() -> None:
     ahora_utc = datetime.datetime.now(datetime.timezone.utc)
-    timestamp_archivo = ahora_utc.strftime("%Y-%m-%d_%H-%M-%S")
+    timestamp_archivo = ahora_utc.strftime("%Y%m%d_%H%M%S")
     fecha_now = ahora_utc.strftime("%Y-%m-%d %H:%M:%S UTC")
 
     resultados_consulta, snapshots_creados = fase_1_guardar_json_originales(
@@ -1184,6 +1204,8 @@ def main() -> None:
         timestamp_str=timestamp_archivo,
         fecha_now=fecha_now,
         snapshots_creados=snapshots_creados,
+        carpeta_vigentes=CARPETA_LISTAS_VIGENTES,
+        carpeta_snapshots=CARPETA_SNAPSHOTS_2000,
     )
 
     sincronizar_git_remoto()
