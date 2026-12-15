@@ -23,13 +23,9 @@ LISTAS_CONFIG = [
     {"id": "2012", "nombre": "Euphorbia MotoGP", "code": "6aa3b0eefa2693a3a8f5de10"},
 ]
 
-CARPETA_LISTAS_DESTINO = os.path.join("listas", "unificada list", "ordoñez")
-CARPETA_ANTIGUAS_DESTINO = os.path.join("listas", "antiguas", "ordoñez")
-
-CARPETA_SNAPSHOTS_2000 = (
-    os.environ.get("CARPETA_SNAPSHOTS_2000", "snapshots_2000").strip().strip("/")
-    or "snapshots_2000"
-)
+CARPETA_LISTAS_DESTINO = "listas"
+CARPETA_SNAPSHOTS_2000 = os.path.join("listas", "snapshots")
+CARPETA_BACKUP_M3U = os.path.join("listas", "backupm3u")
 
 
 def construir_urls_paste(base_url: str, code: str) -> list[str]:
@@ -421,7 +417,7 @@ def fase_2_crear_listas_2000_y_unificada(
                 with open(ruta_ind, "r", encoding="utf-8") as f_prev:
                     contenido_prev_ind = f_prev.read()
                 if contenido_prev_ind != contenido_nuevo_ind:
-                    dir_backup_snap = os.path.join(CARPETA_ANTIGUAS_DESTINO, timestamp_str)
+                    dir_backup_snap = os.path.join(CARPETA_BACKUP_M3U, timestamp_str)
                     os.makedirs(dir_backup_snap, exist_ok=True)
                     with open(os.path.join(dir_backup_snap, lid), "w", encoding="utf-8") as f_bak:
                         f_bak.write(contenido_prev_ind)
@@ -435,7 +431,7 @@ def fase_2_crear_listas_2000_y_unificada(
         with open(ruta_unif, "r", encoding="utf-8") as f_prev_u:
             contenido_prev_unif = f_prev_u.read()
         if contenido_prev_unif != contenido_nuevo_unif:
-            dir_backup_snap = os.path.join(CARPETA_ANTIGUAS_DESTINO, timestamp_str)
+            dir_backup_snap = os.path.join(CARPETA_BACKUP_M3U, timestamp_str)
             os.makedirs(dir_backup_snap, exist_ok=True)
             with open(os.path.join(dir_backup_snap, "2000_UNIFICADA"), "w", encoding="utf-8") as f_bak_u:
                 f_bak_u.write(contenido_prev_unif)
@@ -449,8 +445,8 @@ def fase_2_crear_listas_2000_y_unificada(
     with open("CHANGELOG_2000.md", "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
-        f_md.write(f"- **Fase 1 (JSON originales guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_2000}/<id>_<nombre>/<nombre>_{timestamp_str}.json`\n")
-        f_md.write(f"- **Fase 2 (Listas unitarias y unificada en `listas/unificada list/ordoñez/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
+        f_md.write(f"- **Fase 1 (JSON originales guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_2000}/<nombre>_{timestamp_str}.json`\n")
+        f_md.write(f"- **Fase 2 (Listas unitarias y unificada en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
         f_md.write(f"- **Entradas publicadas en 2000_UNIFICADA:** {len(logos_actualizados)}\n")
         f_md.write("- **Regla de publicación:** Excluye desactivados en `logos.json`; mantiene hashes duplicados.\n")
         f_md.write("- **Formato de nombre:** `<nombre_normalizado> <4_ultimas_cifras_acestream_id>`\n")
