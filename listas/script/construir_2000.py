@@ -391,7 +391,7 @@ def fase_1_guardar_json_originales(
         # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
         dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
         os.makedirs(dir_m3u, exist_ok=True)
-        ruta_fichero_m3u = os.path.join(dir_m3u, f"{base_fichero}.m3u")
+        ruta_fichero_m3u = os.path.join(dir_m3u, base_fichero)
 
         lineas_m3u_snap = ["#EXTM3U", ""]
         for e in entradas:
@@ -427,6 +427,28 @@ def fase_1_guardar_json_originales(
 
 def _escapar_atributo_m3u(val: str) -> str:
     return str(val or "").replace('"', "'").strip()
+
+
+def normalizar_nombre_canal(texto: str) -> str:
+    s = unicodedata.normalize("NFKD", str(texto or ""))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    # Quita asteriscos y caracteres decorativos/simbólicos extraños, conservando letras, números, espacios y guiones/puntos simples
+    s = re.sub(r"[*_~`]+", " ", s)
+    s = re.sub(r"[^\w\s.-]+", " ", s, flags=re.UNICODE)
+    s = re.sub(r"\s+", " ", s).strip(" -.")
+    return s
+
+
+def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str) -> str:
+    # Si viene con "GRUPO - Nombre", limpiamos prefijos decorativos manteniendo el nombre del canal normalizado
+    limpio_raw = str(nombre or "").strip()
+    base = normalizar_nombre_canal(limpio_raw)
+    sufijo = str(ace_id or "").strip()[-4:].lower()
+    if not base:
+        return sufijo
+    if sufijo and not base.lower().endswith(f" {sufijo}"):
+        return f"{base} {sufijo}"
+    return base
 
 
 def _construir_extinf_con_info_completa(
@@ -471,10 +493,8 @@ def _construir_extinf_con_info_completa(
                 atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
 
     attrs_str = (" " + " ".join(atributos)) if atributos else ""
-    grupo_limpio = str(grupo_nombre or "").strip()
-    nombre_canal = str(tvg_name or raw or "Canal").strip()
-    partes_nombre = [p for p in (grupo_limpio, nombre_canal) if p]
-    nombre_mostrado = " - ".join(partes_nombre)
+    nombre_base = str(tvg_name or raw or "Canal").strip()
+    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
     return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
 
 
@@ -520,7 +540,7 @@ def fase_2_crear_listas_2000_y_unificada(
             tvg_logo_item = item.get("tvg_logo") or ""
             raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
 
-            cfg_canal = por_raw.get(raw.lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
+            cfg_canal = por_raw.get(str(raw or "").strip().lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
 
             activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
             if not activo:
@@ -529,7 +549,8 @@ def fase_2_crear_listas_2000_y_unificada(
             # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = str(grupo_lista or "").strip()
             tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or "").strip()
-            tvg_name = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
+            nombre_base_canal = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
+            tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
             logo_url = str(cfg_canal.get("logo") or tvg_logo_item or "").strip()
 
             extinf_linea = _construir_extinf_con_info_completa(
@@ -583,7 +604,7 @@ def fase_2_crear_listas_2000_y_unificada(
     # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
     dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_m3u_unif, exist_ok=True)
-    ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}.m3u")
+    ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}")
     with open(ruta_snap_m3u_unif, "w", encoding="utf-8") as f_snap_unif:
         f_snap_unif.write(contenido_nuevo_unif)
     print(f"[SNAPSHOT M3U 2000_UNIFICADA] Creado en: {ruta_snap_m3u_unif}")
@@ -595,7 +616,7 @@ def fase_2_crear_listas_2000_y_unificada(
     with open(RUTA_CHANGELOG_2000, "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
-        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.m3u`\n")
+        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}`\n")
         f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
         f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
         f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
@@ -628,12 +649,13 @@ def _recolectar_antiguas_de_carpeta(dir_snap_m3u: str, subcarpeta_url: str, patr
 
     if os.path.isdir(dir_snap_m3u):
         archivos_m3u = sorted(
-            [fn for fn in os.listdir(dir_snap_m3u) if fn.endswith(".m3u")],
+            [fn for fn in os.listdir(dir_snap_m3u) if os.path.isfile(os.path.join(dir_snap_m3u, fn))],
             reverse=True,
         )
         for fn in archivos_m3u:
-            m_ts = re.match(rf"^{re.escape(patron_prefijo)}_(.+)\.m3u$", fn)
-            ts_item = m_ts.group(1) if m_ts else fn[:-4]
+            fn_sin_ext = fn[:-4] if fn.endswith(".m3u") else fn
+            m_ts = re.match(rf"^{re.escape(patron_prefijo)}_(.+)$", fn_sin_ext)
+            ts_item = m_ts.group(1) if m_ts else fn_sin_ext
             url_raw_snap = f"{URL_RAW_BASE_2000}/listas/snapshots/m3u/{subcarpeta_url}/{fn}"
             entradas_por_url[url_raw_snap] = {
                 "name": _formatear_etiqueta_snapshot(etiqueta_base, ts_item, fecha_hoy_iso),
