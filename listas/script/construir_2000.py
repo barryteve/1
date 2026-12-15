@@ -597,6 +597,13 @@ def fase_2_crear_listas_2000_y_unificada(
     with open(ruta_unif, "w", encoding="utf-8") as f_unif:
         f_unif.write(contenido_nuevo_unif)
 
+    # Backup dedicado de 2000_UNIFICADA en listas/backupm3u/2000_UNIFICADA/
+    dir_backup_2000_unif = os.path.join(CARPETA_BACKUP_M3U, "2000_UNIFICADA")
+    os.makedirs(dir_backup_2000_unif, exist_ok=True)
+    ruta_backup_2000_unif = os.path.join(dir_backup_2000_unif, f"2000_UNIFICADA_{timestamp_str}.m3u")
+    with open(ruta_backup_2000_unif, "w", encoding="utf-8") as f_bak_2000:
+        f_bak_2000.write(contenido_nuevo_unif)
+
     # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
     dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_m3u_unif, exist_ok=True)
