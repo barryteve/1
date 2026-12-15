@@ -2,11 +2,11 @@
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 1080
 acestream://82944c36d42846ff234dc03c256219f2eefe59b8
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 1080
-acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
+acestream://6164f5fed6b14e5a6509f259d72dee7570090021
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 1080
 acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 1080" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 1080
-acestream://6164f5fed6b14e5a6509f259d72dee7570090021
+acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 2 1080" tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA_LIGA",DAZN LaLiga 2 1080
 acestream://173578a13c94732e3ab2860cb1d4d31fef357882
 #EXTINF:-1 tvg-id="" tvg-name="DAZN LaLiga 720" tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA_LIGA",DAZN LaLiga 720
@@ -39,8 +39,6 @@ acestream://ff162bf69c1579edf953bf76933c80b1c7e893d0
 acestream://909856c82facbcf43f3526c1b209183dd5dd91de
 #EXTINF:-1 tvg-id="" tvg-name="La 1" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images" group-title="TDT",La 1
 acestream://6f41a6b0d844cbba61aa75df5da7d80568d222c5
-#EXTINF:-1 tvg-id="" tvg-name="La 1 TVE 4K *" tvg-logo="" group-title="TDT",La 1 TVE 4K *
-acestream://df1f7f9c8b82c681c93ce71aa9ad69c6c89f01d8
 #EXTINF:-1 tvg-id="" tvg-name="La 1 TVE 4K *" tvg-logo="" group-title="TDT",La 1 TVE 4K *
 acestream://5e8f5d5f2a252c2a6c3b36e454d79652f3c18937
 #EXTINF:-1 tvg-id="" tvg-name="La 1 TVE 720p *" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images" group-title="TDT",La 1 TVE 720p *
@@ -76,11 +74,11 @@ acestream://a790943bc14f8fea8ebb89d2b932895e7c200f34
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 1080
 acestream://8447a80157b7127bac855d6da9ba67e6477b2efd
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 1080
-acestream://6b6deddb4cefe778f9246610765f089b7b691591
-#EXTINF:-1 tvg-id="" tvg-name="MLaLiga 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 1080
 acestream://cd101f9de15832fe55317a092fc3d1644e4ff291
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 1080
 acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a
+#EXTINF:-1 tvg-id="" tvg-name="MLaLiga 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 1080
+acestream://6b6deddb4cefe778f9246610765f089b7b691591
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 2 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 2 1080
 acestream://242980457bacfb9ac430557c7d7a21dbf492aa74
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 3 1080" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 3 1080
@@ -89,8 +87,6 @@ acestream://469d921f4452a279b76dc4df1d3146dfba900a35
 acestream://2480f58444c930657635c2303ca48afc14ee82a1
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 4 720" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 4 720
 acestream://03ca98771e5977e4e2336a446755b78bc758fd95
-#EXTINF:-1 tvg-id="" tvg-name="MLaLiga 720" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 720
-acestream://a813d64c9d87f01a6760974af9059c2a07ee5958
 #EXTINF:-1 tvg-id="" tvg-name="MLaLiga 720" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA_LIGA",MLaLiga 720
 acestream://534ee35c8ffe884019803794315312bc6dbb6984
 #EXTINF:-1 tvg-id="" tvg-name="Primera Federación RFEF" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="ELCANO",Primera Federación RFEF
@@ -174,15 +170,15 @@ acestream://6a6160ff35cd140e7cb56eca5e7a806b4f9e4351
 #EXTINF:-1 tvg-id="" tvg-name="LCampeones 3 1080" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 3 1080
 acestream://67723a23285909ddac305872c43590ec208c2765
 #EXTINF:-1 tvg-id="" tvg-name="LCampeones 3 1080" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 3 1080
-acestream://d708a83bda096c0a0fa24b00f9912d41dbb6fe9f
-#EXTINF:-1 tvg-id="" tvg-name="LCampeones 3 1080" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 3 1080
 acestream://49d827e41bc40d946b7cec2a4325f9bb6dee7fbb
+#EXTINF:-1 tvg-id="" tvg-name="LCampeones 3 1080" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 3 1080
+acestream://d708a83bda096c0a0fa24b00f9912d41dbb6fe9f
 #EXTINF:-1 tvg-id="" tvg-name="LCampeones 3 720" tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 3 720
 acestream://1605d5d347dc52667ba31f9fd9b2b27acbd24963
 #EXTINF:-1 tvg-id="" tvg-name="LCampeones 4 1080" tvg-logo="https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 4 1080
-acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd
-#EXTINF:-1 tvg-id="" tvg-name="LCampeones 4 1080" tvg-logo="https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 4 1080
 acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e
+#EXTINF:-1 tvg-id="" tvg-name="LCampeones 4 1080" tvg-logo="https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 4 1080
+acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd
 #EXTINF:-1 tvg-id="" tvg-name="LCampeones 5 1080" tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 5 1080
 acestream://e4dba39302cc1deed27678e94e0eaf36978a08ce
 #EXTINF:-1 tvg-id="" tvg-name="LCampeones 5 1080" tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" group-title="LIGA_DE_CAMPEONES",LCampeones 5 1080
