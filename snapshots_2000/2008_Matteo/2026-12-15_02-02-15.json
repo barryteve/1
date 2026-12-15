@@ -1,0 +1,52 @@
+{
+  "id": "2008",
+  "nombre": "Matteo",
+  "code": "68b1dfe33451b27a40bca11d",
+  "url_origen": "https://test.bytokyo.dpdns.org/68b1dfe33451b27a40bca11d",
+  "capturado_en": "2026-12-15_02-02-15",
+  "total_canales": 6,
+  "canales": [
+    {
+      "canal_raw": "M. LALIGA HDR",
+      "group_title_original": "",
+      "acestream_id": "cc9b7f5fe416069a2110da0909b0f915043c468b",
+      "url": "acestream://cc9b7f5fe416069a2110da0909b0f915043c468b",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "DAZN F1",
+      "group_title_original": "",
+      "acestream_id": "d65257bb934b73647374224fd62d836815804be2",
+      "url": "acestream://d65257bb934b73647374224fd62d836815804be2",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "DAZN 1",
+      "group_title_original": "",
+      "acestream_id": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+      "url": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "DAZN 2",
+      "group_title_original": "",
+      "acestream_id": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+      "url": "acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "DAZN 3",
+      "group_title_original": "",
+      "acestream_id": "d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+      "url": "acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+      "extinf": ""
+    },
+    {
+      "canal_raw": "DAZN 4",
+      "group_title_original": "",
+      "acestream_id": "7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+      "url": "acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+      "extinf": ""
+    }
+  ]
+}
