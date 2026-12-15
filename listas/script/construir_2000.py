@@ -33,6 +33,7 @@ RAIZ_REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 CARPETA_LISTAS_DESTINO = os.path.join(RAIZ_REPO, "listas")
 CARPETA_LOGOS_DESTINO = os.path.join(CARPETA_LISTAS_DESTINO, "logos")
 RUTA_LOGOS_JSON = os.path.join(CARPETA_LOGOS_DESTINO, "logos.json")
+URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 URL_LOGOS_JSON = f"{URL_RAW_BASE_2000}/listas/logos/logos.json"
 RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
 CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "snapshots")
