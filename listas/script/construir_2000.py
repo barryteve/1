@@ -408,7 +408,7 @@ def fase_1_guardar_json_originales(
             partes_nom_s = [p for p in (grp_s, nom_s) if p]
             nom_mostrado_s = " - ".join(partes_nom_s)
             attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
-            attr_logo_s = f' tvg-logo="{_escapar_atributo_m3u(e.get("tvg_logo") or "")}"' if e.get("tvg_logo") else ""
+            attr_logo_s = f' tvg-logo="{_escapar_atributo_m3u(e.get("tvg_logo") or "")}"'
             attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
             lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_grp_s},{nom_mostrado_s}")
             lineas_m3u_snap.append(url_s)
@@ -488,9 +488,9 @@ def _construir_extinf_con_info_completa(
         atributos.append(f'tvg-id="{_escapar_atributo_m3u(tvg_id)}"')
     if tvg_name or raw:
         atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
-    if logo_url:
-        logo_limpio = _escapar_atributo_m3u(logo_url)
-        atributos.append(f'tvg-logo="{logo_limpio}"')
+    logo_limpio = _escapar_atributo_m3u(logo_url)
+    atributos.append(f'tvg-logo="{logo_limpio}"')
+    if logo_limpio:
         atributos.append(f'tv-logo="{logo_limpio}"')
     if grupo_nombre:
         atributos.append(f'group-title="{_escapar_atributo_m3u(grupo_nombre)}"')
