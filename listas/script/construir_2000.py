@@ -551,7 +551,8 @@ def _construir_extinf_con_info_completa(
                 atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
 
     attrs_str = (" " + " ".join(atributos)) if atributos else ""
-    nombre_mostrado = str(tvg_name or raw or "Canal").strip()
+    nombre_base = str(tvg_name or raw or "Canal").strip()
+    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
     return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
 
 
@@ -617,9 +618,11 @@ def fase_2_crear_listas_2000_y_unificada(
             # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = str(grupo_lista or "").strip()
             tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
-            # No arrastrar tvg_name antiguos de logos.json que pudieran tener sufijos hex acumulados; usar siempre el nombre original de la fuente
-            nombre_base_canal = str(tvg_name_item or raw).strip()
-            tvg_name = nombre_base_canal
+            # Normalizar siempre desde el nombre original de la fuente (sin arrastrar sufijos hex previos de logos.json)
+            nombre_base_canal = limpiar_sufijos_hex_finales(
+                normalizar_nombre_canal(str(tvg_name_item or raw).strip())
+            )
+            tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
             ace_k = str(ace_id or "").strip().lower()
             base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
             grupo_norm_k = limpiar_nombre_clave(grupo_nombre)
@@ -660,9 +663,10 @@ def fase_2_crear_listas_2000_y_unificada(
                 vistos_en_logos.add(clave_dedup_logos)
                 logos_actualizados.append({
                     "canal_raw": raw,
+                    "canal_estandarizado": nombre_base_canal,
                     "group_title": grupo_nombre,
                     "tvg_id": tvg_id,
-                    "tvg_name": tvg_name,
+                    "tvg_name": nombre_base_canal,
                     "logo": logo_url,
                     "acestream_id": ace_id,
                     "url": url_linea,
