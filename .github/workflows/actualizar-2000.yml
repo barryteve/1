@@ -44,13 +44,15 @@ jobs:
       - name: Commit y push de cambios
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add listas/ logos.json CHANGELOG_2000.md
-          if ! git diff --cached --quiet; then
-            git commit -m "Actualizar 2000_UNIFICADA, snapshots y logos.json"
-            git pull --rebase origin main || (
-              git rebase --abort
-              git pull --no-rebase origin main -X ours
-            )
-            git push origin main
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          
+          if [ -f "listas/logos/logos.json" ]; then
+            git add "listas/logos/logos.json"
+          fi
+          
+          if ! git diff --staged --quiet; then
+            git commit -m "Actualizar logos.json desde workflow"
+            git push
+          else
+            echo "No hay cambios en listas/logos/logos.json para commitear."
           fi
