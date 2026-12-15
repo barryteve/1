@@ -308,7 +308,12 @@ def fase_1_guardar_json_originales(
             "json_original": json_original_parseado if json_original_parseado is not None else contenido_util,
             "canales_parseados": [
                 {
-                    "canal_raw": e["canal_raw"],
+                    "canal_raw": (
+                        e["canal_raw"]
+                        if not nom_lista
+                        or e["canal_raw"].lower().startswith(nom_lista.lower())
+                        else f"{nom_lista} - {e['canal_raw']}"
+                    ),
                     "group_title_original": e["group_title_lista"],
                     "acestream_id": e["acestream_id"],
                     "url": e["url"],
