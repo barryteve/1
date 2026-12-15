@@ -21,7 +21,7 @@ on:
       - "2010"
       - "2011"
       - "2012"
-      - "scripts/construir_2000.py"
+      - "listas/script/construir_2000.py"
 
 permissions:
   contents: write
