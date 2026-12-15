@@ -443,7 +443,7 @@ def fase_1_guardar_json_originales(
             json.dump(documento_json, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
-        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/ (incluyendo tvg-logo / tv-logo)
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/ (incluyendo tvg-logo)
         dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
         os.makedirs(dir_m3u, exist_ok=True)
         ruta_fichero_m3u = os.path.join(dir_m3u, base_fichero)
@@ -477,7 +477,7 @@ def fase_1_guardar_json_originales(
             attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
             logo_esc_s = _escapar_atributo_m3u(logo_res_s)
             attr_logo_s = f' tvg-logo="{logo_esc_s}"'
-            attr_tvlogo_s = f' tv-logo="{logo_esc_s}"' if logo_esc_s else ""
+            attr_tvlogo_s = ""
             attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
             attr_raw_s = f' canal-raw="{_escapar_atributo_m3u(raw_s)}"' if raw_s else ""
             lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_tvlogo_s}{attr_grp_s}{attr_raw_s},{nom_mostrado_s}")
@@ -722,8 +722,6 @@ def _construir_extinf_con_info_completa(
         atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
     logo_limpio = _escapar_atributo_m3u(logo_url)
     atributos.append(f'tvg-logo="{logo_limpio}"')
-    if logo_limpio:
-        atributos.append(f'tv-logo="{logo_limpio}"')
     if grupo_nombre:
         atributos.append(f'group-title="{_escapar_atributo_m3u(grupo_nombre)}"')
     if ace_id:
