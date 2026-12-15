@@ -178,7 +178,6 @@ def _extraer_de_lista_json(obj_lista: list, grupo_heredado: str = "") -> list[di
             or ""
         ).strip()
 
-        # Si el nodo tiene subLinks o ref_resolved, su "name" suele representar el nombre del grupo/categoría
         es_contenedor = isinstance(entry.get("subLinks"), list) or isinstance(entry.get("ref_resolved"), list)
         grupo_para_hijos = grupo_actual or (nombre_nodo if es_contenedor and nombre_nodo else grupo_heredado)
 
@@ -443,7 +442,7 @@ def fase_1_guardar_json_originales(
             json.dump(documento_json, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
-        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/ (incluyendo tvg-logo)
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
         dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
         os.makedirs(dir_m3u, exist_ok=True)
         ruta_fichero_m3u = os.path.join(dir_m3u, base_fichero)
@@ -472,8 +471,7 @@ def fase_1_guardar_json_originales(
             )
             if logo_res_s and not e.get("tvg_logo"):
                 e["tvg_logo"] = logo_res_s
-            partes_nom_s = [p for p in (grp_s, nom_s) if p]
-            nom_mostrado_s = " - ".join(partes_nom_s)
+            nom_mostrado_s = formatear_nombre_con_sufijo_ace(nom_s or raw_s, ace_s, grupo=grp_norm_s)
             attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
             logo_esc_s = _escapar_atributo_m3u(logo_res_s)
             attr_logo_s = f' tvg-logo="{logo_esc_s}"'
@@ -807,11 +805,9 @@ def fase_2_crear_listas_2000_y_unificada(
             tvg_logo_item = item.get("tvg_logo") or ""
             raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
 
-            # Normalizar siempre desde el nombre original de la fuente (sin arrastrar sufijos hex previos de logos.json)
             nombre_base_canal = limpiar_sufijos_hex_finales(
                 normalizar_nombre_canal(str(tvg_name_item or raw).strip(), grupo=grupo_lista)
             )
-            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = normalizar_grupo_canal(grupo_lista, nombre_base_canal)
             logo_url, cfg_canal = _resolver_logo_entrada_2000(
                 raw=raw,
@@ -834,8 +830,6 @@ def fase_2_crear_listas_2000_y_unificada(
             tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id, grupo=grupo_nombre)
 
             info_extra_con_raw = dict(raw_entry_item)
-            if raw and "raw_name" not in info_extra_con_raw:
-                info_extra_con_raw["raw_name"] = raw
             extinf_linea = _construir_extinf_con_info_completa(
                 raw=raw,
                 grupo_nombre=grupo_nombre,
@@ -888,7 +882,6 @@ def fase_2_crear_listas_2000_y_unificada(
     with open(ruta_unif, "w", encoding="utf-8") as f_unif:
         f_unif.write(contenido_nuevo_unif)
 
-    # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
     dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_m3u_unif, exist_ok=True)
     ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}")
@@ -988,7 +981,6 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         except Exception as e:
             print(f"[AVISO] No se pudo leer historial previo de {ruta_index_2000}: {e}")
 
-    # 1. Grupo principal: 2000 Unificada Global
     dir_snap_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_unif, exist_ok=True)
     antiguas_unif = _recolectar_antiguas_de_carpeta(
@@ -1021,7 +1013,6 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         }
     ]
 
-    # 2. Resto de listas M3U individuales (2001 .. 2012)
     grupos_listas_individuales: list[dict] = []
     for lista_cfg in LISTAS_CONFIG:
         lid = str(lista_cfg.get("id") or "").strip()
