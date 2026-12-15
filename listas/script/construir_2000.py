@@ -348,6 +348,46 @@ def cargar_logos_json(ruta: str = RUTA_LOGOS_JSON, url_fallback: str = URL_LOGOS
     return []
 
 
+def construir_nombre_backup_fecha_nombre_codigo(
+    timestamp_str: str,
+    nombre: str,
+    codigo: str = "",
+) -> str:
+    ts = str(timestamp_str or "").strip()
+    nom_limpio = re.sub(r'[<>:"/\\|?*]+', "_", str(nombre or "").strip())
+    nom_limpio = re.sub(r"\s+", "_", nom_limpio).strip("_") or "lista"
+    cod_limpio = re.sub(r'[<>:"/\\|?*\s]+', "_", str(codigo or "").strip()).strip("_")
+    partes = [p for p in (ts, nom_limpio, cod_limpio) if p]
+    return "_".join(partes) or ts
+
+
+def parsear_nombre_backup_fecha_nombre_codigo(
+    nombre_archivo: str,
+    patron_prefijo: str = "",
+) -> tuple[str, str, str]:
+    sin_ext = re.sub(r"\.json$", "", str(nombre_archivo or "").strip(), flags=re.IGNORECASE)
+    if sin_ext.endswith(".m3u"):
+        sin_ext = sin_ext[:-4]
+
+    m_ts = re.match(r"^(\d{4}-\d{2}-\d{2}_\d{2}-\d{2}(?:-\d{2})?)(?:_(.*))?$", sin_ext)
+    if m_ts:
+        ts = m_ts.group(1)
+        resto = (m_ts.group(2) or "").strip("_")
+        if not resto:
+            return ts, "", ""
+        partes_resto = resto.rsplit("_", 1)
+        if len(partes_resto) == 2 and re.fullmatch(r"[A-Za-z0-9-]+", partes_resto[1]) and len(partes_resto[1]) >= 12:
+            return ts, partes_resto[0], partes_resto[1]
+        return ts, resto, ""
+
+    if patron_prefijo:
+        m_pref = re.match(rf"^{re.escape(patron_prefijo)}_(.+)$", sin_ext)
+        if m_pref:
+            return m_pref.group(1), patron_prefijo, ""
+
+    return sin_ext, "", ""
+
+
 def fase_1_guardar_json_originales(
     timestamp_str: str,
     carpeta_base: str = CARPETA_SNAPSHOTS_2000,
@@ -402,11 +442,12 @@ def fase_1_guardar_json_originales(
                     pass
 
         subcarpeta = nombre_carpeta_lista(lista_cfg)
-        nombre_lista_archivo = re.sub(r'[<>:"/\\|?*]+', "_", nom_lista or lid or "lista")
-        nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
-        codigo_limpio = re.sub(r'[<>:"/\\|?*\s]+', "_", code or "").strip("_")
-        partes_fichero = [p for p in (timestamp_str, nombre_lista_archivo, codigo_limpio) if p]
-        base_fichero = "_".join(partes_fichero) or timestamp_str
+        etiqueta_lista_backup = f"{lid}_{nom_lista}".strip("_") if lid and nom_lista else (nom_lista or lid or "lista")
+        base_fichero = construir_nombre_backup_fecha_nombre_codigo(
+            timestamp_str=timestamp_str,
+            nombre=etiqueta_lista_backup,
+            codigo=code,
+        )
 
         # 1) Snapshot JSON dentro de listas/snapshots/json/<id>_<nombre>/
         dir_json = os.path.join(CARPETA_SNAPSHOTS_JSON, subcarpeta)
@@ -893,7 +934,27 @@ def fase_2_crear_listas_2000_y_unificada(
     # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
     dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_m3u_unif, exist_ok=True)
-    ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}")
+    nombre_snap_unif = construir_nombre_backup_fecha_nombre_codigo(
+        timestamp_str=timestamp_str,
+        nombre="2000_UNIFICADA",
+        codigo="",
+    )
+    ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, nombre_snap_unif)
+
+    # Snapshot JSON de 2000_UNIFICADA dentro de listas/snapshots/json/2000_UNIFICADA/
+    dir_snap_json_unif = os.path.join(CARPETA_SNAPSHOTS_JSON, "2000_UNIFICADA")
+    os.makedirs(dir_snap_json_unif, exist_ok=True)
+    ruta_snap_json_unif = os.path.join(dir_snap_json_unif, f"{nombre_snap_unif}.json")
+    documento_snap_unif = {
+        "nombre": "2000_UNIFICADA",
+        "fecha_hora_consulta": timestamp_str,
+        "total_entradas": len(logos_actualizados),
+        "m3u": contenido_nuevo_unif,
+        "entradas": logos_actualizados,
+    }
+    with open(ruta_snap_json_unif, "w", encoding="utf-8") as f_snap_json_unif:
+        json.dump(documento_snap_unif, f_snap_json_unif, ensure_ascii=False, indent=2)
+        f_snap_json_unif.write("\n")
     with open(ruta_snap_m3u_unif, "w", encoding="utf-8") as f_snap_unif:
         f_snap_unif.write(contenido_nuevo_unif)
     print(f"[SNAPSHOT M3U 2000_UNIFICADA] Creado en: {ruta_snap_m3u_unif}")
@@ -920,16 +981,27 @@ IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace
 URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 
 
-def _formatear_etiqueta_snapshot(prefijo: str, timestamp_str: str, fecha_hoy_iso: str) -> str:
-    m = re.match(r"^(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})(?:-(\d{2}))?$", str(timestamp_str or "").strip())
-    if not m:
-        return f"{prefijo} · {timestamp_str}"
-    fecha_parte, hh, mm = m.group(1), m.group(2), m.group(3)
-    sufijo_hoy = " (hoy)" if fecha_parte == fecha_hoy_iso else ""
-    return f"{prefijo} · {fecha_parte} {hh}:{mm}{sufijo_hoy}"
+def _formatear_etiqueta_snapshot(prefijo: str, nombre_base_backup: str, fecha_hoy_iso: str) -> str:
+    limpio = str(nombre_base_backup or "").strip()
+    ts_parte, nom_parte, cod_parte = parsear_nombre_backup_fecha_nombre_codigo(limpio)
+    m_ts = re.match(r"^(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})(?:-(\d{2}))?$", ts_parte)
+    if m_ts:
+        fecha_parte, hh, mm = m_ts.group(1), m_ts.group(2), m_ts.group(3)
+        sufijo_hoy = " (hoy)" if fecha_parte == fecha_hoy_iso else ""
+        partes_nombre = [p for p in (ts_parte, nom_parte or prefijo, cod_parte) if p]
+        nombre_fichero_fmt = "_".join(partes_nombre)
+        return f"{prefijo} · {nombre_fichero_fmt} ({fecha_parte} {hh}:{mm}{sufijo_hoy})"
+    return f"{prefijo} · {limpio}"
 
 
-def _recolectar_antiguas_de_carpeta(dir_snap_m3u: str, subcarpeta_url: str, patron_prefijo: str, etiqueta_base: str, fecha_hoy_iso: str, previas_por_url: dict[str, dict]) -> list[dict]:
+def _recolectar_antiguas_de_carpeta(
+    dir_snap_m3u: str,
+    subcarpeta_url: str,
+    patron_prefijo: str,
+    etiqueta_base: str,
+    fecha_hoy_iso: str,
+    previas_por_url: dict[str, dict],
+) -> list[dict]:
     entradas_por_url: dict[str, dict] = {}
     for u, item in previas_por_url.items():
         if f"/listas/snapshots/m3u/{subcarpeta_url}/" in u:
@@ -942,17 +1014,24 @@ def _recolectar_antiguas_de_carpeta(dir_snap_m3u: str, subcarpeta_url: str, patr
         )
         for fn in archivos_m3u:
             fn_sin_ext = fn[:-4] if fn.endswith(".m3u") else fn
-            m_ts_inicio = re.match(r"^(\d{4}-\d{2}-\d{2}_\d{2}-\d{2}(?:-\d{2})?)", fn_sin_ext)
-            if m_ts_inicio:
-                ts_item = m_ts_inicio.group(1)
-            elif patron_prefijo:
-                m_ts = re.match(rf"^{re.escape(patron_prefijo)}_(.+)$", fn_sin_ext)
-                ts_item = m_ts.group(1) if m_ts else fn_sin_ext
+            ts_p, nom_p, cod_p = parsear_nombre_backup_fecha_nombre_codigo(fn_sin_ext, patron_prefijo=patron_prefijo)
+            if ts_p and (nom_p or cod_p):
+                nombre_backup_canon = construir_nombre_backup_fecha_nombre_codigo(
+                    timestamp_str=ts_p,
+                    nombre=nom_p or etiqueta_base,
+                    codigo=cod_p,
+                )
+            elif ts_p:
+                nombre_backup_canon = construir_nombre_backup_fecha_nombre_codigo(
+                    timestamp_str=ts_p,
+                    nombre=etiqueta_base,
+                    codigo="",
+                )
             else:
-                ts_item = fn_sin_ext
+                nombre_backup_canon = fn_sin_ext
             url_raw_snap = f"{URL_RAW_BASE_2000}/listas/snapshots/m3u/{subcarpeta_url}/{fn}"
             entradas_por_url[url_raw_snap] = {
-                "name": _formatear_etiqueta_snapshot(etiqueta_base, ts_item, fecha_hoy_iso),
+                "name": _formatear_etiqueta_snapshot(etiqueta_base, nombre_backup_canon, fecha_hoy_iso),
                 "image": IMAGEN_INDEX_2000,
                 "url": url_raw_snap,
                 "import": True,
