@@ -606,18 +606,47 @@ def fase_2_crear_listas_2000_y_unificada(
 
 
 
+
 IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
 URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 
 
-def _formatear_etiqueta_snapshot_2000(timestamp_str: str, fecha_hoy_iso: str) -> str:
-    # timestamp_str esperado: YYYY-MM-DD_HH-MM-SS
+def _formatear_etiqueta_snapshot(prefijo: str, timestamp_str: str, fecha_hoy_iso: str) -> str:
     m = re.match(r"^(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})(?:-(\d{2}))?$", str(timestamp_str or "").strip())
     if not m:
-        return f"2000_UNIFICADA · {timestamp_str}"
+        return f"{prefijo} · {timestamp_str}"
     fecha_parte, hh, mm = m.group(1), m.group(2), m.group(3)
     sufijo_hoy = " (hoy)" if fecha_parte == fecha_hoy_iso else ""
-    return f"2000_UNIFICADA · {fecha_parte} {hh}:{mm}{sufijo_hoy}"
+    return f"{prefijo} · {fecha_parte} {hh}:{mm}{sufijo_hoy}"
+
+
+def _recolectar_antiguas_de_carpeta(dir_snap_m3u: str, subcarpeta_url: str, patron_prefijo: str, etiqueta_base: str, fecha_hoy_iso: str, previas_por_url: dict[str, dict]) -> list[dict]:
+    entradas_por_url: dict[str, dict] = {}
+    for u, item in previas_por_url.items():
+        if f"/listas/snapshots/m3u/{subcarpeta_url}/" in u:
+            entradas_por_url[u] = dict(item)
+
+    if os.path.isdir(dir_snap_m3u):
+        archivos_m3u = sorted(
+            [fn for fn in os.listdir(dir_snap_m3u) if fn.endswith(".m3u")],
+            reverse=True,
+        )
+        for fn in archivos_m3u:
+            m_ts = re.match(rf"^{re.escape(patron_prefijo)}_(.+)\.m3u$", fn)
+            ts_item = m_ts.group(1) if m_ts else fn[:-4]
+            url_raw_snap = f"{URL_RAW_BASE_2000}/listas/snapshots/m3u/{subcarpeta_url}/{fn}"
+            entradas_por_url[url_raw_snap] = {
+                "name": _formatear_etiqueta_snapshot(etiqueta_base, ts_item, fecha_hoy_iso),
+                "image": IMAGEN_INDEX_2000,
+                "url": url_raw_snap,
+                "import": True,
+            }
+
+    return sorted(
+        entradas_por_url.values(),
+        key=lambda x: x.get("name") or "",
+        reverse=True,
+    )
 
 
 def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.datetime) -> str:
@@ -627,90 +656,124 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
     fecha_corta = ahora_utc.strftime("%d/%m/%y")
     fecha_hoy_iso = ahora_utc.strftime("%Y-%m-%d")
 
-    # Recolectar snapshots M3U existentes en listas/snapshots/m3u/2000_UNIFICADA/
-    dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
-    os.makedirs(dir_snap_m3u_unif, exist_ok=True)
-
-    entradas_antiguas_por_url: dict[str, dict] = {}
-
-    # 1. Leer entradas previas del fichero listas/2000 si existe para conservar historial
+    previas_por_url: dict[str, dict] = {}
     if os.path.isfile(ruta_index_2000):
         try:
             with open(ruta_index_2000, "r", encoding="utf-8") as f_prev:
                 data_prev = json.load(f_prev)
             if isinstance(data_prev, dict):
-                for grp in data_prev.get("groups") or []:
-                    if not isinstance(grp, dict):
-                        continue
-                    for sub in grp.get("groups") or []:
-                        if isinstance(sub, dict) and str(sub.get("name") or "").startswith("Antiguas"):
-                            for item in sub.get("groups") or []:
-                                if isinstance(item, dict) and item.get("url"):
-                                    u = str(item["url"]).strip()
-                                    entradas_antiguas_por_url[u] = {
-                                        "name": str(item.get("name") or "").strip(),
-                                        "image": str(item.get("image") or IMAGEN_INDEX_2000).strip(),
-                                        "url": u,
-                                        "import": bool(item.get("import", True)),
-                                    }
+                def _extraer_prev(nodos: list) -> None:
+                    for nodo in nodos:
+                        if not isinstance(nodo, dict):
+                            continue
+                        u = str(nodo.get("url") or "").strip()
+                        if u and "/snapshots/m3u/" in u:
+                            previas_por_url[u] = {
+                                "name": str(nodo.get("name") or "").strip(),
+                                "image": str(nodo.get("image") or IMAGEN_INDEX_2000).strip(),
+                                "url": u,
+                                "import": bool(nodo.get("import", True)),
+                            }
+                        if isinstance(nodo.get("groups"), list):
+                            _extraer_prev(nodo["groups"])
+                if isinstance(data_prev.get("groups"), list):
+                    _extraer_prev(data_prev["groups"])
         except Exception as e:
             print(f"[AVISO] No se pudo leer historial previo de {ruta_index_2000}: {e}")
 
-    # 2. Añadir/actualizar desde los archivos .m3u presentes en listas/snapshots/m3u/2000_UNIFICADA/
-    archivos_m3u = sorted(
-        [fn for fn in os.listdir(dir_snap_m3u_unif) if fn.endswith(".m3u")],
-        reverse=True,
-    )
-    for fn in archivos_m3u:
-        m_ts = re.match(r"^2000_UNIFICADA_(.+)\.m3u$", fn)
-        ts_item = m_ts.group(1) if m_ts else fn[:-4]
-        url_raw_snap = f"{URL_RAW_BASE_2000}/listas/snapshots/m3u/2000_UNIFICADA/{fn}"
-        entradas_antiguas_por_url[url_raw_snap] = {
-            "name": _formatear_etiqueta_snapshot_2000(ts_item, fecha_hoy_iso),
-            "image": IMAGEN_INDEX_2000,
-            "url": url_raw_snap,
-            "import": True,
-        }
-
-    lista_antiguas = sorted(
-        entradas_antiguas_por_url.values(),
-        key=lambda x: x.get("name") or "",
-        reverse=True,
+    # 1. Grupo principal: 2000 Unificada Global
+    dir_snap_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
+    os.makedirs(dir_snap_unif, exist_ok=True)
+    antiguas_unif = _recolectar_antiguas_de_carpeta(
+        dir_snap_m3u=dir_snap_unif,
+        subcarpeta_url="2000_UNIFICADA",
+        patron_prefijo="2000_UNIFICADA",
+        etiqueta_base="2000_UNIFICADA",
+        fecha_hoy_iso=fecha_hoy_iso,
+        previas_por_url=previas_por_url,
     )
 
     num_listas = len(LISTAS_CONFIG)
-    num_antiguas = len(lista_antiguas)
+    grupos_raiz: list[dict] = [
+        {
+            "name": f"2000 Unificada Global ({num_listas} Listas)",
+            "image": IMAGEN_INDEX_2000,
+            "groups": [
+                {
+                    "name": "Lista Unificada Global",
+                    "image": IMAGEN_INDEX_2000,
+                    "url": f"{URL_RAW_BASE_2000}/listas/2000_UNIFICADA",
+                    "import": True,
+                },
+                {
+                    "name": f"Antiguas ({len(antiguas_unif)})",
+                    "image": IMAGEN_INDEX_2000,
+                    "groups": antiguas_unif,
+                },
+            ],
+        }
+    ]
+
+    # 2. Resto de listas M3U individuales (2001 .. 2012)
+    grupos_listas_individuales: list[dict] = []
+    for lista_cfg in LISTAS_CONFIG:
+        lid = str(lista_cfg.get("id") or "").strip()
+        nom = str(lista_cfg.get("nombre") or "").strip()
+        titulo_lista = f"{lid} · {nom}".strip(" ·")
+        nombre_fichero_lista = nombre_archivo_lista_2000(lista_cfg)
+        subcarpeta_snap = nombre_carpeta_lista(lista_cfg)
+
+        nombre_lista_archivo = re.sub(r'[<>:"/\|?*]+', "_", nom or lid or "lista")
+        nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
+
+        antiguas_lista = _recolectar_antiguas_de_carpeta(
+            dir_snap_m3u=os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta_snap),
+            subcarpeta_url=subcarpeta_snap,
+            patron_prefijo=f"{nombre_lista_archivo}_{str(lista_cfg.get('code') or '').strip()}",
+            etiqueta_base=f"{lid}_{nom}".strip("_"),
+            fecha_hoy_iso=fecha_hoy_iso,
+            previas_por_url=previas_por_url,
+        )
+
+        sub_items: list[dict] = [
+            {
+                "name": titulo_lista,
+                "image": IMAGEN_INDEX_2000,
+                "url": f"{URL_RAW_BASE_2000}/listas/{nombre_fichero_lista}",
+                "import": True,
+            }
+        ]
+        if antiguas_lista:
+            sub_items.append({
+                "name": f"Antiguas ({len(antiguas_lista)})",
+                "image": IMAGEN_INDEX_2000,
+                "groups": antiguas_lista,
+            })
+
+        grupos_listas_individuales.append({
+            "name": titulo_lista,
+            "image": IMAGEN_INDEX_2000,
+            "groups": sub_items,
+        })
+
+    grupos_raiz.append({
+        "name": f"Listas M3U Individuales ({num_listas})",
+        "image": IMAGEN_INDEX_2000,
+        "groups": grupos_listas_individuales,
+    })
 
     index_obj = {
         "name": "2000 · Mylinkpaste Index",
         "author": f"Actualizada {fecha_corta}",
         "image": IMAGEN_INDEX_2000,
-        "groups": [
-            {
-                "name": f"2000 Unificada Global ({num_listas} Listas)",
-                "image": IMAGEN_INDEX_2000,
-                "groups": [
-                    {
-                        "name": "Lista Unificada Global",
-                        "image": IMAGEN_INDEX_2000,
-                        "url": f"{URL_RAW_BASE_2000}/listas/2000_UNIFICADA",
-                        "import": True,
-                    },
-                    {
-                        "name": f"Antiguas ({num_antiguas})",
-                        "image": IMAGEN_INDEX_2000,
-                        "groups": lista_antiguas,
-                    },
-                ],
-            }
-        ],
+        "groups": grupos_raiz,
     }
 
     with open(ruta_index_2000, "w", encoding="utf-8") as f_idx:
         json.dump(index_obj, f_idx, ensure_ascii=False, indent=2)
         f_idx.write("\n")
 
-    print(f"[INDEX 2000] Actualizado en: {ruta_index_2000} (antiguas: {num_antiguas})")
+    print(f"[INDEX 2000] Actualizado en: {ruta_index_2000} con {num_listas} listas M3U y {len(antiguas_unif)} antiguas de 2000_UNIFICADA.")
     return ruta_index_2000
 
 
