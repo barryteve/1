@@ -25,6 +25,8 @@ LISTAS_CONFIG = [
 
 CARPETA_LISTAS_DESTINO = "listas"
 CARPETA_SNAPSHOTS_2000 = os.path.join("listas", "snapshots")
+CARPETA_SNAPSHOTS_JSON = os.path.join(CARPETA_SNAPSHOTS_2000, "json")
+CARPETA_SNAPSHOTS_M3U = os.path.join(CARPETA_SNAPSHOTS_2000, "m3u")
 CARPETA_BACKUP_M3U = os.path.join("listas", "backupm3u")
 
 
@@ -343,16 +345,19 @@ def fase_1_guardar_json_originales(
                     pass
 
         subcarpeta = nombre_carpeta_lista(lista_cfg)
-        dir_destino = os.path.join(carpeta_base, subcarpeta)
-        os.makedirs(dir_destino, exist_ok=True)
         nombre_lista_archivo = re.sub(r'[<>:"/\\|?*]+', "_", nom_lista or lid or "lista")
         nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
         codigo_limpio = re.sub(r'[<>:"/\\|?*\s]+', "_", code or "").strip("_")
-        if codigo_limpio:
-            nombre_fichero = f"{nombre_lista_archivo}_{codigo_limpio}_{timestamp_str}.json"
-        else:
-            nombre_fichero = f"{nombre_lista_archivo}_{timestamp_str}.json"
-        ruta_fichero = os.path.join(dir_destino, nombre_fichero)
+        base_fichero = (
+            f"{nombre_lista_archivo}_{codigo_limpio}_{timestamp_str}"
+            if codigo_limpio
+            else f"{nombre_lista_archivo}_{timestamp_str}"
+        )
+
+        # 1) Snapshot JSON dentro de listas/snapshots/json/<id>_<nombre>/
+        dir_json = os.path.join(CARPETA_SNAPSHOTS_JSON, subcarpeta)
+        os.makedirs(dir_json, exist_ok=True)
+        ruta_fichero_json = os.path.join(dir_json, f"{base_fichero}.json")
 
         documento_json = {
             "id": lid,
@@ -377,11 +382,33 @@ def fase_1_guardar_json_originales(
             ],
         }
 
-        with open(ruta_fichero, "w", encoding="utf-8") as f:
+        with open(ruta_fichero_json, "w", encoding="utf-8") as f:
             json.dump(documento_json, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
-        ruta_norm = ruta_fichero.replace("\\", "/")
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
+        dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
+        os.makedirs(dir_m3u, exist_ok=True)
+        ruta_fichero_m3u = os.path.join(dir_m3u, f"{base_fichero}.m3u")
+
+        lineas_m3u_snap = ["#EXTM3U", ""]
+        for e in entradas:
+            grp_s = str(e.get("group_title_lista") or "").strip()
+            nom_s = str(e.get("tvg_name") or e.get("canal_raw") or "Canal").strip()
+            ace_s = str(e.get("acestream_id") or "").strip()
+            url_s = str(e.get("url") or f"acestream://{ace_s}").strip()
+            partes_nom_s = [p for p in (grp_s, nom_s, url_s) if p]
+            nom_mostrado_s = " - ".join(partes_nom_s)
+            attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
+            attr_logo_s = f' tvg-logo="{_escapar_atributo_m3u(e.get("tvg_logo") or "")}"' if e.get("tvg_logo") else ""
+            attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
+            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_grp_s},{nom_mostrado_s}")
+            lineas_m3u_snap.append(url_s)
+
+        with open(ruta_fichero_m3u, "w", encoding="utf-8") as f_m3u:
+            f_m3u.write("\n".join(lineas_m3u_snap) + "\n")
+
+        ruta_norm = ruta_fichero_json.replace("\\", "/")
         rutas_guardadas.append(ruta_norm)
         resultados_consulta.append({
             "id": lid,
@@ -575,7 +602,7 @@ def fase_2_crear_listas_2000_y_unificada(
     with open("CHANGELOG_2000.md", "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
-        f_md.write(f"- **Fase 1 (JSON originales guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_2000}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json`\n")
+        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.m3u`\n")
         f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
         f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
         f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
