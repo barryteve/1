@@ -23,9 +23,7 @@ LISTAS_CONFIG = [
     {"id": "2012", "nombre": "Euphorbia MotoGP", "code": "6aa3b0eefa2693a3a8f5de10"},
 ]
 
-
 # Diccionario opcional para asignar logos manualmente por nombre normalizado de canal o por grupo
-# Ejemplo: {"dazn baloncesto": "https://...", "movistar plus": "https://..."}
 LOGOS_MANUALES_CANAL: dict[str, str] = {}
 LOGOS_MANUALES_GRUPO: dict[str, str] = {}
 
@@ -33,12 +31,18 @@ RAIZ_REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 CARPETA_LISTAS_DESTINO = os.path.join(RAIZ_REPO, "listas")
 CARPETA_LOGOS_DESTINO = os.path.join(CARPETA_LISTAS_DESTINO, "logos")
 RUTA_LOGOS_JSON = os.path.join(CARPETA_LOGOS_DESTINO, "logos.json")
+CARPETA_BUFFER_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "buffer")
+RUTA_BUFFER_SIN_MAPEAR = os.path.join(CARPETA_BUFFER_2000, "sin_mapear_2000.json")
+RUTA_BUFFER_RESUMEN = os.path.join(CARPETA_BUFFER_2000, "resumen_cambios_2000.json")
+
 URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 URL_LOGOS_JSON = f"{URL_RAW_BASE_2000}/listas/logos/logos.json"
 RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
 CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "snapshots")
 CARPETA_SNAPSHOTS_JSON = os.path.join(CARPETA_SNAPSHOTS_2000, "json")
 CARPETA_SNAPSHOTS_M3U = os.path.join(CARPETA_SNAPSHOTS_2000, "m3u")
+
+IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
 
 
 def construir_urls_paste(base_url: str, code: str) -> list[str]:
@@ -178,7 +182,6 @@ def _extraer_de_lista_json(obj_lista: list, grupo_heredado: str = "") -> list[di
             or ""
         ).strip()
 
-        # Si el nodo tiene subLinks o ref_resolved, su "name" suele representar el nombre del grupo/categoría
         es_contenedor = isinstance(entry.get("subLinks"), list) or isinstance(entry.get("ref_resolved"), list)
         grupo_para_hijos = grupo_actual or (nombre_nodo if es_contenedor and nombre_nodo else grupo_heredado)
 
@@ -348,6 +351,102 @@ def cargar_logos_json(ruta: str = RUTA_LOGOS_JSON, url_fallback: str = URL_LOGOS
     return []
 
 
+def _escapar_atributo_m3u(val: str) -> str:
+    return str(val or "").replace('"', "'").strip()
+
+
+def normalizar_nombre_canal(texto: str) -> str:
+    s = unicodedata.normalize("NFKD", str(texto or ""))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = re.sub(r"[*_~`]+", " ", s)
+    s = re.sub(r"[^\w\s.-]+", " ", s, flags=re.UNICODE)
+    s = re.sub(r"\s+", " ", s).strip(" -.")
+    return s
+
+
+def limpiar_sufijos_hex_finales(texto: str) -> str:
+    s = str(texto or "").strip()
+    s = re.sub(r"(?:[\s_-]+[0-9a-fA-F]{4})+$", "", s).strip(" -.")
+    return s
+
+
+def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str) -> str:
+    limpio_raw = str(nombre or "").strip()
+    base = limpiar_sufijos_hex_finales(normalizar_nombre_canal(limpio_raw))
+    sufijo = str(ace_id or "").strip()[-4:].lower()
+    if not base:
+        return sufijo
+    if sufijo:
+        return f"{base} {sufijo}"
+    return base
+
+
+def _extraer_logo_de_dict(datos: dict) -> str:
+    if not isinstance(datos, dict):
+        return ""
+    for clave in (
+        "logo", "tvg_logo", "tvg-logo", "tv_logo", "tv-logo",
+        "logo_url", "logoUrl", "image", "image_url", "imageUrl",
+        "img", "img_url", "imgUrl", "icon", "icon_url", "iconUrl",
+        "thumbnail", "thumb", "thumb_url", "poster", "pic", "picture", "avatar", "banner",
+    ):
+        val = datos.get(clave)
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    return ""
+
+
+def _construir_extinf_con_info_completa(
+    raw: str,
+    grupo_nombre: str,
+    tvg_id: str,
+    tvg_name: str,
+    logo_url: str,
+    ace_id: str,
+    lista_origen: str,
+    code_lista: str,
+    info_extra: dict,
+) -> str:
+    atributos: list[str] = []
+    if tvg_id:
+        atributos.append(f'tvg-id="{_escapar_atributo_m3u(tvg_id)}"')
+    if tvg_name or raw:
+        atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
+    logo_limpio = _escapar_atributo_m3u(logo_url)
+    atributos.append(f'tvg-logo="{logo_limpio}"')
+    if logo_limpio:
+        atributos.append(f'tv-logo="{logo_limpio}"')
+    if grupo_nombre:
+        atributos.append(f'group-title="{_escapar_atributo_m3u(grupo_nombre)}"')
+    if ace_id:
+        atributos.append(f'acestream-id="{_escapar_atributo_m3u(ace_id)}"')
+    if lista_origen:
+        atributos.append(f'lista-origen="{_escapar_atributo_m3u(lista_origen)}"')
+    if code_lista:
+        atributos.append(f'paste-code="{_escapar_atributo_m3u(code_lista)}"')
+    if raw:
+        atributos.append(f'canal-raw="{_escapar_atributo_m3u(raw)}"')
+
+    for k, v in sorted((info_extra or {}).items()):
+        if k in {
+            "canal_raw", "canal_estandarizado", "name", "title", "canal",
+            "group_title", "group_title_original", "group", "categoria",
+            "tvg_id", "tvg-id", "tvg_name", "tvg-name",
+            "tvg_logo", "tvg-logo", "logo",
+            "acestream_id", "acestream", "id", "url", "link", "stream", "extinf",
+        }:
+            continue
+        if isinstance(v, (str, int, float, bool)) and str(v).strip() != "":
+            clave_attr = re.sub(r"[^a-zA-Z0-9_-]+", "-", str(k).strip()).strip("-")
+            if clave_attr:
+                atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
+
+    attrs_str = (" " + " ".join(atributos)) if atributos else ""
+    nombre_base = str(tvg_name or raw or "Canal").strip()
+    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
+    return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
+
+
 def fase_1_guardar_json_originales(
     timestamp_str: str,
     carpeta_base: str = CARPETA_SNAPSHOTS_2000,
@@ -458,102 +557,32 @@ def fase_1_guardar_json_originales(
     return resultados_consulta, rutas_guardadas
 
 
-def _escapar_atributo_m3u(val: str) -> str:
-    return str(val or "").replace('"', "'").strip()
+def _guardar_buffer_cambios(
+    timestamp_str: str,
+    fecha_now: str,
+    sin_mapear_buffer: list[dict],
+    cambios_buffer: list[dict],
+    total_entradas: int,
+    total_mapeados: int,
+) -> None:
+    os.makedirs(CARPETA_BUFFER_2000, exist_ok=True)
 
+    with open(RUTA_BUFFER_SIN_MAPEAR, "w", encoding="utf-8") as f_buf:
+        json.dump(sin_mapear_buffer, f_buf, ensure_ascii=False, indent=2)
+        f_buf.write("\n")
 
-def normalizar_nombre_canal(texto: str) -> str:
-    s = unicodedata.normalize("NFKD", str(texto or ""))
-    s = "".join(ch for ch in s if not unicodedata.combining(ch))
-    # Quita asteriscos y caracteres decorativos/simbólicos extraños, conservando letras, números, espacios y guiones/puntos simples
-    s = re.sub(r"[*_~`]+", " ", s)
-    s = re.sub(r"[^\w\s.-]+", " ", s, flags=re.UNICODE)
-    s = re.sub(r"\s+", " ", s).strip(" -.")
-    return s
-
-
-def limpiar_sufijos_hex_finales(texto: str) -> str:
-    # Elimina uno o varios sufijos de 4 caracteres hexadecimales acumulados al final (ej. "Canal a1b2 c3d4")
-    s = str(texto or "").strip()
-    s = re.sub(r"(?:[\s_-]+[0-9a-fA-F]{4})+$", "", s).strip(" -.")
-    return s
-
-
-def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str) -> str:
-    limpio_raw = str(nombre or "").strip()
-    base = limpiar_sufijos_hex_finales(normalizar_nombre_canal(limpio_raw))
-    sufijo = str(ace_id or "").strip()[-4:].lower()
-    if not base:
-        return sufijo
-    if sufijo:
-        return f"{base} {sufijo}"
-    return base
-
-
-def _extraer_logo_de_dict(datos: dict) -> str:
-    if not isinstance(datos, dict):
-        return ""
-    for clave in (
-        "logo", "tvg_logo", "tvg-logo", "tv_logo", "tv-logo",
-        "logo_url", "logoUrl", "image", "image_url", "imageUrl",
-        "img", "img_url", "imgUrl", "icon", "icon_url", "iconUrl",
-        "thumbnail", "thumb", "thumb_url", "poster", "pic", "picture", "avatar", "banner",
-    ):
-        val = datos.get(clave)
-        if isinstance(val, str) and val.strip():
-            return val.strip()
-    return ""
-
-
-def _construir_extinf_con_info_completa(
-    raw: str,
-    grupo_nombre: str,
-    tvg_id: str,
-    tvg_name: str,
-    logo_url: str,
-    ace_id: str,
-    lista_origen: str,
-    code_lista: str,
-    info_extra: dict,
-) -> str:
-    atributos: list[str] = []
-    if tvg_id:
-        atributos.append(f'tvg-id="{_escapar_atributo_m3u(tvg_id)}"')
-    if tvg_name or raw:
-        atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
-    logo_limpio = _escapar_atributo_m3u(logo_url)
-    atributos.append(f'tvg-logo="{logo_limpio}"')
-    if logo_limpio:
-        atributos.append(f'tv-logo="{logo_limpio}"')
-    if grupo_nombre:
-        atributos.append(f'group-title="{_escapar_atributo_m3u(grupo_nombre)}"')
-    if ace_id:
-        atributos.append(f'acestream-id="{_escapar_atributo_m3u(ace_id)}"')
-    if lista_origen:
-        atributos.append(f'lista-origen="{_escapar_atributo_m3u(lista_origen)}"')
-    if code_lista:
-        atributos.append(f'paste-code="{_escapar_atributo_m3u(code_lista)}"')
-    if raw:
-        atributos.append(f'canal-raw="{_escapar_atributo_m3u(raw)}"')
-
-    for k, v in sorted((info_extra or {}).items()):
-        if k in {
-            "canal_raw", "canal_estandarizado", "name", "title", "canal",
-            "group_title", "group_title_original", "group", "categoria",
-            "tvg_id", "tvg-id", "tvg_name", "tvg-name",
-            "tvg_logo", "tvg-logo", "logo",
-            "acestream_id", "acestream", "id", "url", "link", "stream", "extinf",
-        }:
-            continue
-        if isinstance(v, (str, int, float, bool)) and str(v).strip() != "":
-            clave_attr = re.sub(r"[^a-zA-Z0-9_-]+", "-", str(k).strip()).strip("-")
-            if clave_attr:
-                atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
-
-    attrs_str = (" " + " ".join(atributos)) if atributos else ""
-    nombre_base = str(tvg_name or raw or "Canal").strip()
-    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
-    return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
+    resumen = {
+        "actualizado": fecha_now,
+        "timestamp": timestamp_str,
+        "total_entradas_procesadas": total_entradas,
+        "total_mapeados_logos_json": total_mapeados,
+        "total_sin_mapear_en_logos_json": len(sin_mapear_buffer),
+        "total_cambios_aplicados": len(cambios_buffer),
+        "cambios": cambios_buffer,
+    }
+    with open(RUTA_BUFFER_RESUMEN, "w", encoding="utf-8") as f_res:
+        json.dump(resumen, f_res, ensure_ascii=False, indent=2)
+        f_res.write("\n")
 
 
 def fase_2_crear_listas_2000_y_unificada(
@@ -564,33 +593,45 @@ def fase_2_crear_listas_2000_y_unificada(
 ) -> int:
     logos_previos = cargar_logos_json(RUTA_LOGOS_JSON)
 
-    por_raw: dict[str, dict] = {}
+    por_raw_exacto: dict[str, dict] = {}
+    por_raw_lower: dict[str, dict] = {}
     por_norm: dict[str, dict] = {}
     por_ace_logo: dict[str, str] = {}
     por_nombre_logo: dict[str, str] = {}
+
     for entry in logos_previos:
         if not isinstance(entry, dict):
             continue
-        raw_k = str(entry.get("canal_raw") or "").strip().lower()
+        raw_orig = str(entry.get("canal_raw") or "")
+        raw_k = raw_orig.strip().lower()
         est_k = limpiar_nombre_clave(entry.get("canal_estandarizado") or entry.get("canal_raw") or "")
-        if raw_k and raw_k not in por_raw:
-            por_raw[raw_k] = entry
+        if raw_orig and raw_orig not in por_raw_exacto:
+            por_raw_exacto[raw_orig] = entry
+        if raw_k and raw_k not in por_raw_lower:
+            por_raw_lower[raw_k] = entry
         if est_k and est_k not in por_norm:
             por_norm[est_k] = entry
+
         logo_prev = _extraer_logo_de_dict(entry)
         ace_prev = str(entry.get("acestream_id") or "").strip().lower()
         if logo_prev:
             if ace_prev and ace_prev not in por_ace_logo:
                 por_ace_logo[ace_prev] = logo_prev
-            base_prev_k = limpiar_nombre_clave(normalizar_nombre_canal(entry.get("tvg_name") or entry.get("canal_raw") or ""))
+            base_prev_k = limpiar_nombre_clave(
+                normalizar_nombre_canal(entry.get("tvg_name") or entry.get("canal_estandarizado") or entry.get("canal_raw") or "")
+            )
             if base_prev_k and base_prev_k not in por_nombre_logo:
                 por_nombre_logo[base_prev_k] = logo_prev
 
     lineas_unificada = ["#EXTM3U", ""]
     vistos_ace_unificada: set[str] = set()
-    logos_actualizados: list[dict] = []
-    vistos_en_logos: set[tuple[str, str]] = set()
     listas_2000_creadas: list[str] = []
+
+    sin_mapear_buffer: list[dict] = []
+    cambios_buffer: list[dict] = []
+    total_entradas = 0
+    total_mapeados = 0
+    total_publicadas = 0
 
     os.makedirs(CARPETA_LISTAS_DESTINO, exist_ok=True)
 
@@ -601,31 +642,54 @@ def fase_2_crear_listas_2000_y_unificada(
         lineas_lista_individual = ["#EXTM3U", ""]
 
         for item in res["entradas"]:
-            raw = item["canal_raw"]
-            ace_id = item["acestream_id"]
-            grupo_lista = item["group_title_lista"]
+            total_entradas += 1
+            raw = str(item.get("canal_raw") or "").strip()
+            ace_id = str(item.get("acestream_id") or "").strip()
+            grupo_lista = str(item.get("group_title_lista") or "").strip()
             tvg_id_item = item.get("tvg_id") or ""
             tvg_name_item = item.get("tvg_name") or ""
             tvg_logo_item = item.get("tvg_logo") or ""
             raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
 
-            cfg_canal = por_raw.get(str(raw or "").strip().lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
+            cfg_canal = (
+                por_raw_exacto.get(raw)
+                or por_raw_lower.get(raw.lower())
+                or por_norm.get(limpiar_nombre_clave(raw))
+            )
+
+            es_mapeado = cfg_canal is not None
+            if es_mapeado:
+                total_mapeados += 1
+            else:
+                cfg_canal = {}
 
             activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
             if not activo:
                 continue
 
-            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
-            grupo_nombre = str(grupo_lista or "").strip()
-            tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
-            # Normalizar siempre desde el nombre original de la fuente (sin arrastrar sufijos hex previos de logos.json)
-            nombre_base_canal = limpiar_sufijos_hex_finales(
+            # Prioriza group_title de logos.json si existe, y si no usa el grupo real del canal en la fuente
+            grupo_mapeado = str(cfg_canal.get("group_title") or "").strip()
+            grupo_nombre = grupo_mapeado or grupo_lista
+
+            tvg_id = str(
+                cfg_canal.get("tvg_id")
+                or tvg_id_item
+                or raw_entry_item.get("tvg_id")
+                or raw_entry_item.get("tvg-id")
+                or ""
+            ).strip()
+
+            nombre_estandar_json = str(cfg_canal.get("canal_estandarizado") or "").strip()
+            nombre_fuente_limpio = limpiar_sufijos_hex_finales(
                 normalizar_nombre_canal(str(tvg_name_item or raw).strip())
             )
+            nombre_base_canal = nombre_estandar_json or nombre_fuente_limpio
             tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
-            ace_k = str(ace_id or "").strip().lower()
+
+            ace_k = ace_id.lower()
             base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
             grupo_norm_k = limpiar_nombre_clave(grupo_nombre)
+
             logo_url = (
                 LOGOS_MANUALES_CANAL.get(base_norm_k, "").strip()
                 or _extraer_logo_de_dict(cfg_canal)
@@ -635,6 +699,32 @@ def fase_2_crear_listas_2000_y_unificada(
                 or por_nombre_logo.get(base_norm_k, "")
                 or LOGOS_MANUALES_GRUPO.get(grupo_norm_k, "").strip()
             )
+
+            if not es_mapeado:
+                sin_mapear_buffer.append({
+                    "lista_origen": etiqueta_lista,
+                    "code": code_lista,
+                    "canal_raw": raw,
+                    "group_title_raw": grupo_lista,
+                    "acestream_id": ace_id,
+                    "logo_detectado": logo_url,
+                    "sugerencia_entrada_logos": {
+                        "canal_raw": raw,
+                        "canal_estandarizado": nombre_base_canal,
+                        "group_title": grupo_lista or "SIN ASIGNAR",
+                        "logo": logo_url,
+                        "acestream_id": ace_id,
+                    },
+                })
+            elif (nombre_base_canal and nombre_base_canal != raw) or (grupo_mapeado and grupo_mapeado != grupo_lista):
+                cambios_buffer.append({
+                    "lista_origen": etiqueta_lista,
+                    "canal_raw": raw,
+                    "canal_estandarizado": nombre_base_canal,
+                    "group_title_anterior": grupo_lista,
+                    "group_title_nuevo": grupo_nombre,
+                    "acestream_id": ace_id,
+                })
 
             extinf_linea = _construir_extinf_con_info_completa(
                 raw=raw,
@@ -651,30 +741,12 @@ def fase_2_crear_listas_2000_y_unificada(
 
             lineas_lista_individual.append(extinf_linea)
             lineas_lista_individual.append(url_linea)
+            total_publicadas += 1
 
-            ace_clave = str(ace_id or "").strip().lower()
-            if ace_clave and ace_clave not in vistos_ace_unificada:
-                vistos_ace_unificada.add(ace_clave)
+            if ace_k and ace_k not in vistos_ace_unificada:
+                vistos_ace_unificada.add(ace_k)
                 lineas_unificada.append(extinf_linea)
                 lineas_unificada.append(url_linea)
-
-            clave_dedup_logos = (raw.lower(), ace_id.lower())
-            if clave_dedup_logos not in vistos_en_logos:
-                vistos_en_logos.add(clave_dedup_logos)
-                logos_actualizados.append({
-                    "canal_raw": raw,
-                    "canal_estandarizado": nombre_base_canal,
-                    "group_title": grupo_nombre,
-                    "tvg_id": tvg_id,
-                    "tvg_name": nombre_base_canal,
-                    "logo": logo_url,
-                    "acestream_id": ace_id,
-                    "url": url_linea,
-                    "lista_origen": etiqueta_lista,
-                    "code": code_lista,
-                    "info_completa": raw_entry_item,
-                    "activo": True,
-                })
 
         if nombre_fichero_lista:
             ruta_ind = os.path.join(CARPETA_LISTAS_DESTINO, nombre_fichero_lista)
@@ -696,28 +768,27 @@ def fase_2_crear_listas_2000_y_unificada(
         f_snap_unif.write(contenido_nuevo_unif)
     print(f"[SNAPSHOT M3U 2000_UNIFICADA] Creado en: {ruta_snap_m3u_unif}")
 
-    os.makedirs(os.path.dirname(RUTA_LOGOS_JSON), exist_ok=True)
-    with open(RUTA_LOGOS_JSON, "w", encoding="utf-8") as f_logos:
-        json.dump(logos_actualizados, f_logos, ensure_ascii=False, indent=2)
-        f_logos.write("\n")
+    # Guardar buffer de cambios y canales no mapeados sin machacar logos.json
+    _guardar_buffer_cambios(
+        timestamp_str=timestamp_str,
+        fecha_now=fecha_now,
+        sin_mapear_buffer=sin_mapear_buffer,
+        cambios_buffer=cambios_buffer,
+        total_entradas=total_entradas,
+        total_mapeados=total_mapeados,
+    )
 
     with open(RUTA_CHANGELOG_2000, "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
         f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}`\n")
         f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
-        f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
-        f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
+        f_md.write(f"- **Entradas publicadas en listas:** {total_publicadas} (Mapeadas en `logos.json`: {total_mapeados} | Sin mapear en buffer: {len(sin_mapear_buffer)})\n")
+        f_md.write(f"- **Buffer de cambios:** `{RUTA_BUFFER_SIN_MAPEAR.replace(chr(92), '/')}` y `{RUTA_BUFFER_RESUMEN.replace(chr(92), '/')}`\n")
 
     actualizar_index_2000_en_listas(timestamp_str=timestamp_str, ahora_utc=datetime.datetime.now(datetime.timezone.utc))
 
-    return len(logos_actualizados)
-
-
-
-
-IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
-URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
+    return total_publicadas
 
 
 def _formatear_etiqueta_snapshot(prefijo: str, timestamp_str: str, fecha_hoy_iso: str) -> str:
@@ -729,7 +800,14 @@ def _formatear_etiqueta_snapshot(prefijo: str, timestamp_str: str, fecha_hoy_iso
     return f"{prefijo} · {fecha_parte} {hh}:{mm}{sufijo_hoy}"
 
 
-def _recolectar_antiguas_de_carpeta(dir_snap_m3u: str, subcarpeta_url: str, patron_prefijo: str, etiqueta_base: str, fecha_hoy_iso: str, previas_por_url: dict[str, dict]) -> list[dict]:
+def _recolectar_antiguas_de_carpeta(
+    dir_snap_m3u: str,
+    subcarpeta_url: str,
+    patron_prefijo: str,
+    etiqueta_base: str,
+    fecha_hoy_iso: str,
+    previas_por_url: dict[str, dict],
+) -> list[dict]:
     entradas_por_url: dict[str, dict] = {}
     for u, item in previas_por_url.items():
         if f"/listas/snapshots/m3u/{subcarpeta_url}/" in u:
@@ -791,7 +869,6 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         except Exception as e:
             print(f"[AVISO] No se pudo leer historial previo de {ruta_index_2000}: {e}")
 
-    # 1. Grupo principal: 2000 Unificada Global
     dir_snap_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_unif, exist_ok=True)
     antiguas_unif = _recolectar_antiguas_de_carpeta(
@@ -824,7 +901,6 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         }
     ]
 
-    # 2. Resto de listas M3U individuales (2001 .. 2012)
     grupos_listas_individuales: list[dict] = []
     for lista_cfg in LISTAS_CONFIG:
         lid = str(lista_cfg.get("id") or "").strip()
