@@ -23,11 +23,13 @@ LISTAS_CONFIG = [
     {"id": "2012", "nombre": "Euphorbia MotoGP", "code": "6aa3b0eefa2693a3a8f5de10"},
 ]
 
-CARPETA_LISTAS_DESTINO = "listas"
-CARPETA_SNAPSHOTS_2000 = os.path.join("listas", "snapshots")
+RAIZ_REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+RUTA_LOGOS_JSON = os.path.join(RAIZ_REPO, "logos.json")
+RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
+CARPETA_LISTAS_DESTINO = os.path.join(RAIZ_REPO, "listas")
+CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "snapshots")
 CARPETA_SNAPSHOTS_JSON = os.path.join(CARPETA_SNAPSHOTS_2000, "json")
 CARPETA_SNAPSHOTS_M3U = os.path.join(CARPETA_SNAPSHOTS_2000, "m3u")
-CARPETA_BACKUP_M3U = os.path.join("listas", "backupm3u")
 
 
 def construir_urls_paste(base_url: str, code: str) -> list[str]:
@@ -305,7 +307,7 @@ def parsear_contenido_a_entradas(contenido_util: str) -> list[dict]:
     return entradas
 
 
-def cargar_logos_json(ruta: str = "logos.json") -> list[dict]:
+def cargar_logos_json(ruta: str = RUTA_LOGOS_JSON) -> list[dict]:
     if not os.path.isfile(ruta):
         return []
     with open(ruta, "r", encoding="utf-8-sig") as f:
@@ -397,7 +399,7 @@ def fase_1_guardar_json_originales(
             nom_s = str(e.get("tvg_name") or e.get("canal_raw") or "Canal").strip()
             ace_s = str(e.get("acestream_id") or "").strip()
             url_s = str(e.get("url") or f"acestream://{ace_s}").strip()
-            partes_nom_s = [p for p in (grp_s, nom_s, url_s) if p]
+            partes_nom_s = [p for p in (grp_s, nom_s) if p]
             nom_mostrado_s = " - ".join(partes_nom_s)
             attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
             attr_logo_s = f' tvg-logo="{_escapar_atributo_m3u(e.get("tvg_logo") or "")}"' if e.get("tvg_logo") else ""
@@ -425,6 +427,24 @@ def fase_1_guardar_json_originales(
 
 def _escapar_atributo_m3u(val: str) -> str:
     return str(val or "").replace('"', "'").strip()
+
+
+def normalizar_nombre_canal(texto: str) -> str:
+    s = unicodedata.normalize("NFKD", str(texto or ""))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = re.sub(r"[^\w\s.-]+", " ", s, flags=re.UNICODE)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str) -> str:
+    base = normalizar_nombre_canal(nombre) or str(nombre or "").strip()
+    sufijo = str(ace_id or "").strip()[-4:].lower()
+    if not base:
+        return sufijo
+    if sufijo and not base.lower().endswith(f" {sufijo}"):
+        return f"{base} {sufijo}"
+    return base
 
 
 def _construir_extinf_con_info_completa(
@@ -470,9 +490,9 @@ def _construir_extinf_con_info_completa(
 
     attrs_str = (" " + " ".join(atributos)) if atributos else ""
     grupo_limpio = str(grupo_nombre or "").strip()
-    nombre_canal = str(tvg_name or raw or "Canal").strip()
-    url_canal = f"acestream://{ace_id}" if ace_id else ""
-    partes_nombre = [p for p in (grupo_limpio, nombre_canal, url_canal) if p]
+    nombre_base = str(tvg_name or raw or "Canal").strip()
+    nombre_canal = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
+    partes_nombre = [p for p in (grupo_limpio, nombre_canal) if p]
     nombre_mostrado = " - ".join(partes_nombre)
     return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
 
@@ -483,7 +503,7 @@ def fase_2_crear_listas_2000_y_unificada(
     fecha_now: str,
     snapshots_creados: list[str],
 ) -> int:
-    logos_previos = cargar_logos_json("logos.json")
+    logos_previos = cargar_logos_json(RUTA_LOGOS_JSON)
 
     por_raw: dict[str, dict] = {}
     por_norm: dict[str, dict] = {}
@@ -519,7 +539,7 @@ def fase_2_crear_listas_2000_y_unificada(
             tvg_logo_item = item.get("tvg_logo") or ""
             raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
 
-            cfg_canal = por_raw.get(raw.lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
+            cfg_canal = por_raw.get(str(raw or "").strip().lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
 
             activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
             if not activo:
@@ -528,7 +548,8 @@ def fase_2_crear_listas_2000_y_unificada(
             # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = str(grupo_lista or "").strip()
             tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or "").strip()
-            tvg_name = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
+            nombre_base_canal = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
+            tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
             logo_url = str(cfg_canal.get("logo") or tvg_logo_item or "").strip()
 
             extinf_linea = _construir_extinf_con_info_completa(
@@ -570,36 +591,28 @@ def fase_2_crear_listas_2000_y_unificada(
         if nombre_fichero_lista:
             ruta_ind = os.path.join(CARPETA_LISTAS_DESTINO, nombre_fichero_lista)
             contenido_nuevo_ind = "\n".join(lineas_lista_individual) + "\n"
-            if os.path.isfile(ruta_ind):
-                with open(ruta_ind, "r", encoding="utf-8") as f_prev:
-                    contenido_prev_ind = f_prev.read()
-                if contenido_prev_ind != contenido_nuevo_ind:
-                    dir_backup_snap = os.path.join(CARPETA_BACKUP_M3U, timestamp_str)
-                    os.makedirs(dir_backup_snap, exist_ok=True)
-                    with open(os.path.join(dir_backup_snap, nombre_fichero_lista), "w", encoding="utf-8") as f_bak:
-                        f_bak.write(contenido_prev_ind)
             with open(ruta_ind, "w", encoding="utf-8") as f_ind:
                 f_ind.write(contenido_nuevo_ind)
             listas_2000_creadas.append(ruta_ind.replace("\\", "/"))
 
     ruta_unif = os.path.join(CARPETA_LISTAS_DESTINO, "2000_UNIFICADA")
     contenido_nuevo_unif = "\n".join(lineas_unificada) + "\n"
-    if os.path.isfile(ruta_unif):
-        with open(ruta_unif, "r", encoding="utf-8") as f_prev_u:
-            contenido_prev_unif = f_prev_u.read()
-        if contenido_prev_unif != contenido_nuevo_unif:
-            dir_backup_snap = os.path.join(CARPETA_BACKUP_M3U, timestamp_str)
-            os.makedirs(dir_backup_snap, exist_ok=True)
-            with open(os.path.join(dir_backup_snap, "2000_UNIFICADA"), "w", encoding="utf-8") as f_bak_u:
-                f_bak_u.write(contenido_prev_unif)
     with open(ruta_unif, "w", encoding="utf-8") as f_unif:
         f_unif.write(contenido_nuevo_unif)
 
-    with open("logos.json", "w", encoding="utf-8") as f_logos:
+    # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
+    dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
+    os.makedirs(dir_snap_m3u_unif, exist_ok=True)
+    ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}.m3u")
+    with open(ruta_snap_m3u_unif, "w", encoding="utf-8") as f_snap_unif:
+        f_snap_unif.write(contenido_nuevo_unif)
+    print(f"[SNAPSHOT M3U 2000_UNIFICADA] Creado en: {ruta_snap_m3u_unif}")
+
+    with open(RUTA_LOGOS_JSON, "w", encoding="utf-8") as f_logos:
         json.dump(logos_actualizados, f_logos, ensure_ascii=False, indent=2)
         f_logos.write("\n")
 
-    with open("CHANGELOG_2000.md", "w", encoding="utf-8") as f_md:
+    with open(RUTA_CHANGELOG_2000, "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
         f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.m3u`\n")
@@ -607,7 +620,181 @@ def fase_2_crear_listas_2000_y_unificada(
         f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
         f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
 
+    actualizar_index_2000_en_listas(timestamp_str=timestamp_str, ahora_utc=datetime.datetime.now(datetime.timezone.utc))
+
     return len(logos_actualizados)
+
+
+
+
+IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
+URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
+
+
+def _formatear_etiqueta_snapshot(prefijo: str, timestamp_str: str, fecha_hoy_iso: str) -> str:
+    m = re.match(r"^(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})(?:-(\d{2}))?$", str(timestamp_str or "").strip())
+    if not m:
+        return f"{prefijo} · {timestamp_str}"
+    fecha_parte, hh, mm = m.group(1), m.group(2), m.group(3)
+    sufijo_hoy = " (hoy)" if fecha_parte == fecha_hoy_iso else ""
+    return f"{prefijo} · {fecha_parte} {hh}:{mm}{sufijo_hoy}"
+
+
+def _recolectar_antiguas_de_carpeta(dir_snap_m3u: str, subcarpeta_url: str, patron_prefijo: str, etiqueta_base: str, fecha_hoy_iso: str, previas_por_url: dict[str, dict]) -> list[dict]:
+    entradas_por_url: dict[str, dict] = {}
+    for u, item in previas_por_url.items():
+        if f"/listas/snapshots/m3u/{subcarpeta_url}/" in u:
+            entradas_por_url[u] = dict(item)
+
+    if os.path.isdir(dir_snap_m3u):
+        archivos_m3u = sorted(
+            [fn for fn in os.listdir(dir_snap_m3u) if fn.endswith(".m3u")],
+            reverse=True,
+        )
+        for fn in archivos_m3u:
+            m_ts = re.match(rf"^{re.escape(patron_prefijo)}_(.+)\.m3u$", fn)
+            ts_item = m_ts.group(1) if m_ts else fn[:-4]
+            url_raw_snap = f"{URL_RAW_BASE_2000}/listas/snapshots/m3u/{subcarpeta_url}/{fn}"
+            entradas_por_url[url_raw_snap] = {
+                "name": _formatear_etiqueta_snapshot(etiqueta_base, ts_item, fecha_hoy_iso),
+                "image": IMAGEN_INDEX_2000,
+                "url": url_raw_snap,
+                "import": True,
+            }
+
+    return sorted(
+        entradas_por_url.values(),
+        key=lambda x: x.get("name") or "",
+        reverse=True,
+    )
+
+
+def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.datetime) -> str:
+    os.makedirs(CARPETA_LISTAS_DESTINO, exist_ok=True)
+    ruta_index_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "2000")
+
+    fecha_corta = ahora_utc.strftime("%d/%m/%y")
+    fecha_hoy_iso = ahora_utc.strftime("%Y-%m-%d")
+
+    previas_por_url: dict[str, dict] = {}
+    if os.path.isfile(ruta_index_2000):
+        try:
+            with open(ruta_index_2000, "r", encoding="utf-8") as f_prev:
+                data_prev = json.load(f_prev)
+            if isinstance(data_prev, dict):
+                def _extraer_prev(nodos: list) -> None:
+                    for nodo in nodos:
+                        if not isinstance(nodo, dict):
+                            continue
+                        u = str(nodo.get("url") or "").strip()
+                        if u and "/snapshots/m3u/" in u:
+                            previas_por_url[u] = {
+                                "name": str(nodo.get("name") or "").strip(),
+                                "image": str(nodo.get("image") or IMAGEN_INDEX_2000).strip(),
+                                "url": u,
+                                "import": bool(nodo.get("import", True)),
+                            }
+                        if isinstance(nodo.get("groups"), list):
+                            _extraer_prev(nodo["groups"])
+                if isinstance(data_prev.get("groups"), list):
+                    _extraer_prev(data_prev["groups"])
+        except Exception as e:
+            print(f"[AVISO] No se pudo leer historial previo de {ruta_index_2000}: {e}")
+
+    # 1. Grupo principal: 2000 Unificada Global
+    dir_snap_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
+    os.makedirs(dir_snap_unif, exist_ok=True)
+    antiguas_unif = _recolectar_antiguas_de_carpeta(
+        dir_snap_m3u=dir_snap_unif,
+        subcarpeta_url="2000_UNIFICADA",
+        patron_prefijo="2000_UNIFICADA",
+        etiqueta_base="2000_UNIFICADA",
+        fecha_hoy_iso=fecha_hoy_iso,
+        previas_por_url=previas_por_url,
+    )
+
+    num_listas = len(LISTAS_CONFIG)
+    grupos_raiz: list[dict] = [
+        {
+            "name": f"2000 Unificada Global ({num_listas} Listas)",
+            "image": IMAGEN_INDEX_2000,
+            "groups": [
+                {
+                    "name": "Lista Unificada Global",
+                    "image": IMAGEN_INDEX_2000,
+                    "url": f"{URL_RAW_BASE_2000}/listas/2000_UNIFICADA",
+                    "import": True,
+                },
+                {
+                    "name": f"Antiguas ({len(antiguas_unif)})",
+                    "image": IMAGEN_INDEX_2000,
+                    "groups": antiguas_unif,
+                },
+            ],
+        }
+    ]
+
+    # 2. Resto de listas M3U individuales (2001 .. 2012)
+    grupos_listas_individuales: list[dict] = []
+    for lista_cfg in LISTAS_CONFIG:
+        lid = str(lista_cfg.get("id") or "").strip()
+        nom = str(lista_cfg.get("nombre") or "").strip()
+        titulo_lista = f"{lid} · {nom}".strip(" ·")
+        nombre_fichero_lista = nombre_archivo_lista_2000(lista_cfg)
+        subcarpeta_snap = nombre_carpeta_lista(lista_cfg)
+
+        nombre_lista_archivo = re.sub(r'[<>:"/\|?*]+', "_", nom or lid or "lista")
+        nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
+
+        antiguas_lista = _recolectar_antiguas_de_carpeta(
+            dir_snap_m3u=os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta_snap),
+            subcarpeta_url=subcarpeta_snap,
+            patron_prefijo=f"{nombre_lista_archivo}_{str(lista_cfg.get('code') or '').strip()}",
+            etiqueta_base=f"{lid}_{nom}".strip("_"),
+            fecha_hoy_iso=fecha_hoy_iso,
+            previas_por_url=previas_por_url,
+        )
+
+        sub_items: list[dict] = [
+            {
+                "name": titulo_lista,
+                "image": IMAGEN_INDEX_2000,
+                "url": f"{URL_RAW_BASE_2000}/listas/{nombre_fichero_lista}",
+                "import": True,
+            }
+        ]
+        if antiguas_lista:
+            sub_items.append({
+                "name": f"Antiguas ({len(antiguas_lista)})",
+                "image": IMAGEN_INDEX_2000,
+                "groups": antiguas_lista,
+            })
+
+        grupos_listas_individuales.append({
+            "name": titulo_lista,
+            "image": IMAGEN_INDEX_2000,
+            "groups": sub_items,
+        })
+
+    grupos_raiz.append({
+        "name": f"Listas M3U Individuales ({num_listas})",
+        "image": IMAGEN_INDEX_2000,
+        "groups": grupos_listas_individuales,
+    })
+
+    index_obj = {
+        "name": "2000 · Mylinkpaste Index",
+        "author": f"Actualizada {fecha_corta}",
+        "image": IMAGEN_INDEX_2000,
+        "groups": grupos_raiz,
+    }
+
+    with open(ruta_index_2000, "w", encoding="utf-8") as f_idx:
+        json.dump(index_obj, f_idx, ensure_ascii=False, indent=2)
+        f_idx.write("\n")
+
+    print(f"[INDEX 2000] Actualizado en: {ruta_index_2000} con {num_listas} listas M3U y {len(antiguas_unif)} antiguas de 2000_UNIFICADA.")
+    return ruta_index_2000
 
 
 def main() -> None:
@@ -626,6 +813,24 @@ def main() -> None:
         fecha_now=fecha_now,
         snapshots_creados=snapshots_creados,
     )
+
+    sincronizar_git_remoto()
+
+
+def sincronizar_git_remoto() -> None:
+    import subprocess
+    import sys
+
+    activar = ("--git-sync" in sys.argv) or (os.environ.get("GIT_SYNC", "").strip() in ("1", "true", "yes"))
+    if not activar:
+        return
+
+    try:
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=RAIZ_REPO, check=True)
+        subprocess.run(["git", "push", "origin", "main"], cwd=RAIZ_REPO, check=True)
+        print("[GIT] Sincronización con origin/main completada.")
+    except subprocess.CalledProcessError as e:
+        print(f"[GIT][AVISO] Error al sincronizar con origin/main (código {e.returncode}): {e}")
 
 
 if __name__ == "__main__":
