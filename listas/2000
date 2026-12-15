@@ -1,1 +1,37 @@
-
+{
+  "name": "2000 · Mylinkpaste Index",
+  "author": "Actualizada 15/12/26",
+  "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+  "groups": [
+    {
+      "name": "2000 Unificada Global (11 Listas)",
+      "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+      "groups": [
+        {
+          "name": "Lista Unificada Global",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/2000_UNIFICADA",
+          "import": true
+        },
+        {
+          "name": "Antiguas (2)",
+          "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+          "groups": [
+            {
+              "name": "2000_UNIFICADA · 2026-12-15 03:22 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2000_UNIFICADA/2000_UNIFICADA_2026-12-15_03-22-21.m3u",
+              "import": true
+            },
+            {
+              "name": "2000_UNIFICADA · 2026-12-15 03:14 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2000_UNIFICADA/2000_UNIFICADA_2026-12-15_03-14-58.m3u",
+              "import": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
