@@ -619,6 +619,24 @@ def main() -> None:
         snapshots_creados=snapshots_creados,
     )
 
+    sincronizar_git_remoto()
+
+
+def sincronizar_git_remoto() -> None:
+    import subprocess
+    import sys
+
+    activar = ("--git-sync" in sys.argv) or (os.environ.get("GIT_SYNC", "").strip() in ("1", "true", "yes"))
+    if not activar:
+        return
+
+    try:
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=RAIZ_REPO, check=True)
+        subprocess.run(["git", "push", "origin", "main"], cwd=RAIZ_REPO, check=True)
+        print("[GIT] Sincronización con origin/main completada.")
+    except subprocess.CalledProcessError as e:
+        print(f"[GIT][AVISO] Error al sincronizar con origin/main (código {e.returncode}): {e}")
+
 
 if __name__ == "__main__":
     main()
