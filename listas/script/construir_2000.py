@@ -30,7 +30,6 @@ CARPETA_LISTAS_DESTINO = os.path.join(RAIZ_REPO, "listas")
 CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "snapshots")
 CARPETA_SNAPSHOTS_JSON = os.path.join(CARPETA_SNAPSHOTS_2000, "json")
 CARPETA_SNAPSHOTS_M3U = os.path.join(CARPETA_SNAPSHOTS_2000, "m3u")
-CARPETA_BACKUP_M3U = os.path.join(CARPETA_LISTAS_DESTINO, "backupm3u")
 
 
 def construir_urls_paste(base_url: str, code: str) -> list[str]:
@@ -572,37 +571,14 @@ def fase_2_crear_listas_2000_y_unificada(
         if nombre_fichero_lista:
             ruta_ind = os.path.join(CARPETA_LISTAS_DESTINO, nombre_fichero_lista)
             contenido_nuevo_ind = "\n".join(lineas_lista_individual) + "\n"
-            if os.path.isfile(ruta_ind):
-                with open(ruta_ind, "r", encoding="utf-8") as f_prev:
-                    contenido_prev_ind = f_prev.read()
-                if contenido_prev_ind != contenido_nuevo_ind:
-                    dir_backup_snap = os.path.join(CARPETA_BACKUP_M3U, timestamp_str)
-                    os.makedirs(dir_backup_snap, exist_ok=True)
-                    with open(os.path.join(dir_backup_snap, nombre_fichero_lista), "w", encoding="utf-8") as f_bak:
-                        f_bak.write(contenido_prev_ind)
             with open(ruta_ind, "w", encoding="utf-8") as f_ind:
                 f_ind.write(contenido_nuevo_ind)
             listas_2000_creadas.append(ruta_ind.replace("\\", "/"))
 
     ruta_unif = os.path.join(CARPETA_LISTAS_DESTINO, "2000_UNIFICADA")
     contenido_nuevo_unif = "\n".join(lineas_unificada) + "\n"
-    if os.path.isfile(ruta_unif):
-        with open(ruta_unif, "r", encoding="utf-8") as f_prev_u:
-            contenido_prev_unif = f_prev_u.read()
-        if contenido_prev_unif != contenido_nuevo_unif:
-            dir_backup_snap = os.path.join(CARPETA_BACKUP_M3U, timestamp_str)
-            os.makedirs(dir_backup_snap, exist_ok=True)
-            with open(os.path.join(dir_backup_snap, "2000_UNIFICADA"), "w", encoding="utf-8") as f_bak_u:
-                f_bak_u.write(contenido_prev_unif)
     with open(ruta_unif, "w", encoding="utf-8") as f_unif:
         f_unif.write(contenido_nuevo_unif)
-
-    # Backup dedicado de 2000_UNIFICADA en listas/backupm3u/2000_UNIFICADA/
-    dir_backup_2000_unif = os.path.join(CARPETA_BACKUP_M3U, "2000_UNIFICADA")
-    os.makedirs(dir_backup_2000_unif, exist_ok=True)
-    ruta_backup_2000_unif = os.path.join(dir_backup_2000_unif, f"2000_UNIFICADA_{timestamp_str}.m3u")
-    with open(ruta_backup_2000_unif, "w", encoding="utf-8") as f_bak_2000:
-        f_bak_2000.write(contenido_nuevo_unif)
 
     # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
     dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
