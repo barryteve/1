@@ -1440,6 +1440,22 @@
     "activo": true
   },
   {
+    "canal_raw": "Sky Sport Golf **",
+    "group_title": "GOLF",
+    "tvg_id": "",
+    "tvg_name": "Sky Sport Golf 37e7",
+    "logo": "",
+    "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7",
+    "url": "acestream://263eb5021d5dcb362cdbdb55fc15a8d853a737e7",
+    "lista_origen": "2001 Elcano",
+    "code": "681fc74c1833d17ffd9a9c59",
+    "info_completa": {
+      "name": "Sky Sport Golf **",
+      "url": "acestream://263eb5021d5dcb362cdbdb55fc15a8d853a737e7"
+    },
+    "activo": true
+  },
+  {
     "canal_raw": "Dazn MotoGP 1080p **",
     "group_title": "MOTOGP",
     "tvg_id": "",
