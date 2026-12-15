@@ -533,6 +533,8 @@ def _construir_extinf_con_info_completa(
         atributos.append(f'lista-origen="{_escapar_atributo_m3u(lista_origen)}"')
     if code_lista:
         atributos.append(f'paste-code="{_escapar_atributo_m3u(code_lista)}"')
+    if raw:
+        atributos.append(f'canal-raw="{_escapar_atributo_m3u(raw)}"')
 
     for k, v in sorted((info_extra or {}).items()):
         if k in {
