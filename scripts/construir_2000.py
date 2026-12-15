@@ -296,7 +296,9 @@ def fase_1_guardar_json_originales(
         subcarpeta = nombre_carpeta_lista(lista_cfg)
         dir_destino = os.path.join(carpeta_base, subcarpeta)
         os.makedirs(dir_destino, exist_ok=True)
-        nombre_fichero = f"{timestamp_str}.json"
+        nombre_lista_archivo = re.sub(r'[<>:"/\\|?*]+', "_", nom_lista or lid or "lista")
+        nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
+        nombre_fichero = f"{nombre_lista_archivo}_{timestamp_str}.json"
         ruta_fichero = os.path.join(dir_destino, nombre_fichero)
 
         documento_json = {
@@ -308,12 +310,7 @@ def fase_1_guardar_json_originales(
             "json_original": json_original_parseado if json_original_parseado is not None else contenido_util,
             "canales_parseados": [
                 {
-                    "canal_raw": (
-                        e["canal_raw"]
-                        if not nom_lista
-                        or e["canal_raw"].lower().startswith(nom_lista.lower())
-                        else f"{nom_lista} - {e['canal_raw']}"
-                    ),
+                    "canal_raw": e["canal_raw"],
                     "group_title_original": e["group_title_lista"],
                     "acestream_id": e["acestream_id"],
                     "url": e["url"],
@@ -428,7 +425,7 @@ def fase_2_crear_listas_2000_y_unificada(
     with open("CHANGELOG_2000.md", "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
-        f_md.write(f"- **Fase 1 (JSON originales guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_2000}/<id>_<nombre>/{timestamp_str}.json`\n")
+        f_md.write(f"- **Fase 1 (JSON originales guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_2000}/<id>_<nombre>/<nombre>_{timestamp_str}.json`\n")
         f_md.write(f"- **Fase 2 (Listas 2000 individuales generadas):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
         f_md.write(f"- **Entradas publicadas en 2000_UNIFICADA:** {len(logos_actualizados)}\n")
         f_md.write("- **Regla de publicación:** Excluye desactivados en `logos.json`; mantiene hashes duplicados.\n")
