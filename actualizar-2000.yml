@@ -1,0 +1,56 @@
+name: Actualizar Lista 2000 Unificada
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Rama de trabajo"
+        required: false
+        default: "main"
+  push:
+    paths:
+      - "logos.json"
+      - "2001"
+      - "2002"
+      - "2003"
+      - "2004"
+      - "2005"
+      - "2006"
+      - "2008"
+      - "2009"
+      - "2010"
+      - "2011"
+      - "2012"
+      - "scripts/construir_2000.py"
+
+permissions:
+  contents: write
+
+jobs:
+  build-2000:
+    runs-on: ubuntu-latest
+    env:
+      CARPETA_SNAPSHOTS_2000: snapshots_2000
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Construir 2000_UNIFICADA y guardar JSON originales por lista y fecha/hora
+        run: python scripts/construir_2000.py
+
+      - name: Commit y push de resultados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "Sin cambios en los archivos generados."
+          else
+            git commit -m "Actualizar 2000_UNIFICADA, snapshots JSON por lista y logos.json"
+            git push
+          fi
