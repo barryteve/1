@@ -1,1133 +1,922 @@
-from pathlib import Path
-from datetime import datetime
-import urllib.parse
-import unicodedata
+import datetime
+import html
 import json
+import os
 import re
-from patchright.sync_api import sync_playwright
+import unicodedata
+import urllib.error
+import urllib.request
 
-BASE_DIR = Path(__file__).resolve().parent
-ARCHIVO_1000 = BASE_DIR / "1000"
-ARCHIVO_UNIFICADA = BASE_DIR / "1000_UNIFICADA"
-ARCHIVO_CANALES_UNICOS = BASE_DIR / "CANALES_UNICOS"
-ARCHIVO_LOGOS = BASE_DIR / "logos.json"
-CARPETA_ANTIGUAS_BASE = BASE_DIR / "antiguas"
-CARPETA_ANTIGUAS_UNIFICADA = CARPETA_ANTIGUAS_BASE / "1000_UNIFICADA"
-CHANGELOG_FILE = BASE_DIR / "CHANGELOG_1000.md"
-GRUPO_POR_DEFECTO = "GENERAL"
-
-IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
-RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
 BASE_MYLINKPASTE = "https://test.bytokyo.dpdns.org"
 
 LISTAS_CONFIG = [
-    {"id": "1001", "nombre": "Elcano", "code": "681fc74c1833d17ffd9a9c59"},
-    {"id": "1002", "nombre": "Mamandurrias", "code": "682cb7103451b27a40bc9aa2"},
-    {"id": "1003", "nombre": "Shickat", "code": "68769ab93451b27a40bc9f6b"},
-    {"id": "1004", "nombre": "Ordóñez", "code": "694a9cd6d05ee80b5cd7eb19"},
-    {"id": "1005", "nombre": "Nanostreams", "code": "68a975d43451b27a40bca0b3"},
-    {"id": "1006", "nombre": "Euphorbia", "code": "6983264cd05ee80b5cd83776"},
-    {"id": "1008", "nombre": "Matteo", "code": "68b1dfe33451b27a40bca11d"},
-    {"id": "1009", "nombre": "LucasTokyo Unificado", "code": "695d5309d05ee80b5cd7efad"},
-    {"id": "1010", "nombre": "Euphorbia Champion", "code": "6a9fd362fa2693a3a8f5dcfd"},
-    {"id": "1011", "nombre": "Euphorbia F1", "code": "6aa3c781fa2693a3a8f5de17"},
-    {"id": "1012", "nombre": "Euphorbia MotoGP", "code": "6aa3b0eefa2693a3a8f5de10"},
+    {"id": "2001", "nombre": "Elcano", "code": "681fc74c1833d17ffd9a9c59"},
+    {"id": "2002", "nombre": "Mamandurrias", "code": "682cb7103451b27a40bc9aa2"},
+    {"id": "2003", "nombre": "Shickat", "code": "68769ab93451b27a40bc9f6b"},
+    {"id": "2004", "nombre": "Ordóñez", "code": "694a9cd6d05ee80b5cd7eb19"},
+    {"id": "2005", "nombre": "Nanostreams", "code": "68a975d43451b27a40bca0b3"},
+    {"id": "2006", "nombre": "Euphorbia", "code": "6983264cd05ee80b5cd83776"},
+    {"id": "2008", "nombre": "Matteo", "code": "68b1dfe33451b27a40bca11d"},
+    {"id": "2009", "nombre": "LucasTokyo Unificado", "code": "695d5309d05ee80b5cd7efad"},
+    {"id": "2010", "nombre": "Euphorbia Champion", "code": "6a9fd362fa2693a3a8f5dcfd"},
+    {"id": "2011", "nombre": "Euphorbia F1", "code": "6aa3c781fa2693a3a8f5de17"},
+    {"id": "2012", "nombre": "Euphorbia MotoGP", "code": "6aa3b0eefa2693a3a8f5de10"},
 ]
 
-PAISES_EUROPA = {
-    "AL", "AD", "AT", "BE", "BA", "BG", "HR", "CY", "CZ", "DK", "EE", "FI",
-    "FR", "DE", "GR", "HU", "IS", "IE", "IT", "XK", "LV", "LI", "LT", "LU",
-    "MT", "MD", "MC", "ME", "NL", "MK", "NO", "PL", "PT", "RO", "SM", "RS",
-    "SK", "SI", "SE", "CH", "UA", "GB", "UK", "VA",
-}
 
-CLAVES_NOMBRE_CANAL = (
-    "name", "title", "canal", "channel", "channel_name", "channelName",
-    "nombre", "label", "text", "display_name", "displayName", "tvg_name", "tvg-name"
-)
+# Diccionario opcional para asignar logos manualmente por nombre normalizado de canal o por grupo
+# Ejemplo: {"dazn baloncesto": "https://...", "movistar plus": "https://..."}
+LOGOS_MANUALES_CANAL: dict[str, str] = {}
+LOGOS_MANUALES_GRUPO: dict[str, str] = {}
 
-CLAVES_URL_HASH = (
-    "url", "hash", "acestream", "acestream_id", "acestreamId",
-    "link", "href", "src", "stream", "stream_url", "streamUrl", "value", "id"
-)
-
-CLAVES_CATEGORIA = (
-    "category", "categoria", "group", "group_title", "group-title",
-    "groupTitle", "section", "seccion", "folder", "carpeta"
-)
-
-CLAVES_SUBLISTAS = (
-    "channels", "items", "streams", "links", "sublinks", "sub_links",
-    "entries", "categories", "subcategories", "groups", "children", "nodes", "list"
-)
-
-CLAVES_CONTENEDOR = {
-    "data", "result", "results", "paste", "content", "payload", "body",
-    "versions", "items", "channels", "groups", "categories", "subcategories",
-    "subcategorias", "streams", "list", "links", "sublinks", "sub_links",
-    "entries", "records", "children", "nodes", "meta", "info"
-}
+RAIZ_REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+CARPETA_LISTAS_DESTINO = os.path.join(RAIZ_REPO, "listas")
+CARPETA_LOGOS_DESTINO = os.path.join(CARPETA_LISTAS_DESTINO, "logos")
+RUTA_LOGOS_JSON = os.path.join(CARPETA_LOGOS_DESTINO, "logos.json")
+URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
+URL_LOGOS_JSON = f"{URL_RAW_BASE_2000}/listas/logos/logos.json"
+RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
+CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "snapshots")
+CARPETA_SNAPSHOTS_JSON = os.path.join(CARPETA_SNAPSHOTS_2000, "json")
+CARPETA_SNAPSHOTS_M3U = os.path.join(CARPETA_SNAPSHOTS_2000, "m3u")
 
 
-def limpiar_hash(valor: str) -> str:
-    s = str(valor or "").strip()
-    if s.lower().startswith("acestream://"):
-        s = s[len("acestream://"):].strip()
-    m = re.search(r"\b([a-fA-F0-9]{40})\b", s)
-    return m.group(1).lower() if m else ""
+def construir_urls_paste(base_url: str, code: str) -> list[str]:
+    base = str(base_url or "").rstrip("/")
+    c = str(code or "").strip().strip("/")
+    if not base or not c:
+        return []
+    return [
+        f"{base}/raw/{c}",
+        f"{base}/api/paste/{c}",
+        f"{base}/{c}",
+    ]
 
 
-def _es_hash(valor: str) -> bool:
-    s = str(valor or "").strip()
-    if s.lower().startswith("acestream://"):
-        s = s[len("acestream://"):].strip()
-    return bool(re.fullmatch(r"[a-fA-F0-9]{40}", s))
-
-
-def _a_texto_plano_unicode(texto: str) -> str:
-    s = str(texto or "")
-    s = unicodedata.normalize("NFKD", s)
-    s = "".join(ch for ch in s if not unicodedata.combining(ch))
-    reemplazos = {
-        "Δ": "A",
-        "Λ": "A",
-        "Γ": "R",
-        "Ξ": "E",
-        "Σ": "S",
-        "Φ": "O",
-        "Ψ": "PS",
-        "Ω": "O",
-        "Ŋ": "N",
-        "Ѳ": "O",
-        "⟆": "S",
-        "—>": " ",
-        "->": " ",
+def consultar_url_cruda(base_url: str, code: str, timeout: int = 20) -> tuple[str, str]:
+    headers = {
+        "User-Agent": "Mozilla/5.0 (compatible; 2000UnificadaBot/1.0)",
+        "Accept": "*/*",
     }
-    for k, v in reemplazos.items():
-        s = s.replace(k, v)
+    mejor_crudo = ""
+    mejor_url = ""
+
+    for url in construir_urls_paste(base_url, code):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                crudo = resp.read().decode("utf-8", errors="replace").strip()
+            if not crudo:
+                continue
+            if re.search(r"[0-9a-fA-F]{40}", crudo) or "#EXTINF" in crudo or crudo.lstrip().startswith("["):
+                return crudo, url
+            if not mejor_crudo:
+                mejor_crudo = crudo
+                mejor_url = url
+        except urllib.error.HTTPError as e:
+            print(f"[AVISO] HTTP {e.code} en {url}")
+        except urllib.error.URLError as e:
+            print(f"[AVISO] Error de red en {url}: {e}")
+        except Exception as e:
+            print(f"[AVISO] Error consultando {url}: {e}")
+
+    return mejor_crudo, mejor_url
+
+
+def desempaquetar_contenido_util(crudo: str) -> str:
+    s = str(crudo or "").strip()
+    if not s:
+        return ""
+    if s.startswith("{"):
+        try:
+            obj = json.loads(s)
+            if isinstance(obj, dict):
+                for clave in ("content", "data", "text", "paste", "raw", "body"):
+                    val = obj.get(clave)
+                    if isinstance(val, str) and val.strip():
+                        return val.strip()
+        except Exception:
+            pass
+    if "<html" in s.lower() or "<!doctype" in s.lower() or "<pre" in s.lower() or "<textarea" in s.lower():
+        for tag in ("textarea", "pre", "code"):
+            m = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", s, flags=re.IGNORECASE | re.DOTALL)
+            if m:
+                interno = html.unescape(m.group(1)).strip()
+                if interno:
+                    return interno
     return s
 
 
-def limpiar_emoticonos(texto: str) -> str:
-    s = _a_texto_plano_unicode(texto)
-    s = re.sub(r"[\u200d\ufe0e\ufe0f]", "", s)
-    s = re.sub(
-        r"[\U0001f1e6-\U0001f1ff\U0001f300-\U0001f9ff\U0001fa00-\U0001faff\u2600-\u27bf\u2b00-\u2bff\u25a0-\u25ff]",
-        " ",
-        s,
-    )
-    return re.sub(r"\s+", " ", s).strip()
+def nombre_carpeta_lista(lista_cfg: dict) -> str:
+    lid = str(lista_cfg.get("id") or "").strip()
+    nom = str(lista_cfg.get("nombre") or "").strip()
+    etiqueta = f"{lid}_{nom}" if lid and nom else (nom or lid or "lista")
+    limpio = re.sub(r'[<>:"/\\|?*]+', "_", etiqueta)
+    limpio = re.sub(r"\s+", "_", limpio).strip("_")
+    return limpio or "lista"
 
 
-def _clave_logo(texto: str) -> str:
-    limpio = limpiar_emoticonos(str(texto or "")).lower()
-    limpio = re.sub(r"[^\w\s+]", " ", limpio, flags=re.UNICODE)
-    return re.sub(r"\s+", " ", limpio).strip()
+def nombre_archivo_lista_2000(lista_cfg: dict) -> str:
+    lid = str(lista_cfg.get("id") or "").strip()
+    nom = str(lista_cfg.get("nombre") or "").strip()
+    code = str(lista_cfg.get("code") or "").strip()
+    partes = [p for p in (lid, nom, code) if p]
+    base = "_".join(partes) if partes else "lista"
+    limpio = re.sub(r'[<>:"/\\|?*]+', "_", base)
+    limpio = re.sub(r"\s+", "_", limpio).strip("_")
+    return limpio or "lista"
 
 
-def normalizar_grupo(grupo: str) -> str:
-    limpio = limpiar_emoticonos(grupo)
-    limpio = re.sub(r"[^\w\s-]", "", limpio, flags=re.UNICODE)
-    limpio = re.sub(r"\s+", " ", limpio).strip()
-    if not limpio:
-        return GRUPO_POR_DEFECTO
-    return limpio.upper().replace(" ", "_")
+def limpiar_nombre_clave(texto: str) -> str:
+    s = unicodedata.normalize("NFKD", str(texto or ""))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = re.sub(r"\s+", " ", s).strip().lower()
+    return s
 
 
-def _extraer_grupo_de_entrada_logo(elem: dict) -> str:
-    for clave in ("group", "group-title", "group_title", "groupTitle", "grupo", "category", "categoria", "seccion", "section"):
-        val = elem.get(clave)
-        if val is not None and str(val).strip():
-            return normalizar_grupo(str(val))
-    return ""
-
-
-def cargar_mapa_logos(ruta_logos: Path = ARCHIVO_LOGOS) -> tuple[dict[str, dict], dict[str, dict]]:
-    por_exacto: dict[str, dict] = {}
-    por_normalizado: dict[str, dict] = {}
-
-    if not ruta_logos.exists():
-        print(f"AVISO: No se encontró '{ruta_logos.name}'. Se creará con los nuevos canales.")
-        return por_exacto, por_normalizado
-
-    try:
-        datos = json.loads(ruta_logos.read_text(encoding="utf-8"))
-    except Exception as e:
-        print(f"AVISO: No se pudo leer '{ruta_logos.name}': {e}")
-        return por_exacto, por_normalizado
-
-    if isinstance(datos, dict):
-        lista_plana: list[dict] = []
-        for k, v in datos.items():
-            if isinstance(v, list):
-                grupo_clave = "" if str(k).lower() in CLAVES_CONTENEDOR else normalizar_grupo(str(k))
-                for item in v:
-                    if isinstance(item, dict):
-                        copia = dict(item)
-                        if grupo_clave and not _extraer_grupo_de_entrada_logo(copia):
-                            copia["group"] = grupo_clave
-                        lista_plana.append(copia)
-        datos = lista_plana
-
-    if not isinstance(datos, list):
-        return por_exacto, por_normalizado
-
-    grupo_heredado = ""
-    orden_grupos: list[str] = []
-    por_grupo_items: dict[str, list[dict]] = {}
-
-    for elem in datos:
-        if not isinstance(elem, dict):
-            continue
-        raw = str(elem.get("canal_raw") or elem.get("name") or elem.get("title") or "").strip()
-        std = str(elem.get("canal_estandarizado") or raw).strip()
-        logo = str(elem.get("logo") or "").strip()
-        grupo_elem = _extraer_grupo_de_entrada_logo(elem)
-        if grupo_elem:
-            grupo_heredado = grupo_elem
-        grupo_final = grupo_elem or grupo_heredado or "SIN_ASIGNAR"
-
-        if not raw and not std:
-            continue
-
-        if grupo_final not in por_grupo_items:
-            orden_grupos.append(grupo_final)
-            por_grupo_items[grupo_final] = []
-
-        por_grupo_items[grupo_final].append({
-            "raw": raw,
-            "std": std or raw,
-            "logo": logo,
-            "grupo": grupo_final,
-        })
-
-    # Reconstruir respetando estrictamente el orden de grupos y canales del JSON
-    orden_global = 0
-    for grp in orden_grupos:
-        for entry in por_grupo_items[grp]:
-            info = {
-                "nombre": entry["std"],
-                "logo": entry["logo"],
-                "grupo": entry["grupo"],
-                "orden": orden_global,
-            }
-            orden_global += 1
-
-            if entry["raw"] and entry["raw"] not in por_exacto:
-                por_exacto[entry["raw"]] = info
-            if entry["std"] and entry["std"] not in por_exacto:
-                por_exacto[entry["std"]] = info
-
-            for texto_clave in (entry["raw"], entry["std"]):
-                clave = _clave_logo(texto_clave)
-                if clave and clave not in por_normalizado:
-                    por_normalizado[clave] = info
-
-    return por_exacto, por_normalizado
-
-
-def registrar_nuevos_canales_en_logos_json(
-    canales_globales: list[dict],
-    mapa_logos: tuple[dict[str, dict], dict[str, dict]],
-    ruta_logos: Path = ARCHIVO_LOGOS,
-) -> int:
-    por_exacto, por_normalizado = mapa_logos
-
-    datos_actuales: list[dict] = []
-    if ruta_logos.exists():
-        try:
-            contenido = json.loads(ruta_logos.read_text(encoding="utf-8"))
-            if isinstance(contenido, list):
-                datos_actuales = contenido
-        except Exception as e:
-            print(f"AVISO: No se pudo leer '{ruta_logos.name}' para añadir nuevos canales: {e}")
-            return 0
-
-    claves_vistas_en_json: set[str] = set()
-    raws_vistos_en_json: set[str] = set()
-    for elem in datos_actuales:
-        if not isinstance(elem, dict):
-            continue
-        r = str(elem.get("canal_raw") or elem.get("name") or elem.get("title") or "").strip()
-        s = str(elem.get("canal_estandarizado") or r).strip()
-        if r:
-            raws_vistos_en_json.add(r)
-            claves_vistas_en_json.add(_clave_logo(r))
-        if s:
-            raws_vistos_en_json.add(s)
-            claves_vistas_en_json.add(_clave_logo(s))
-
-    nuevos_agregados = 0
-    for item in canales_globales:
-        raw = str(item.get("title_raw") or item.get("title") or "").strip()
-        if not raw or _es_hash(raw):
-            continue
-
-        clave = _clave_logo(raw)
-        ya_existe = (
-            raw in por_exacto
-            or raw in raws_vistos_en_json
-            or (clave and (clave in por_normalizado or clave in claves_vistas_en_json))
-        )
-        if ya_existe:
-            continue
-
-        datos_actuales.append({
-            "canal_raw": raw,
-            "canal_estandarizado": raw,
-            "group_title": "SIN ASIGNAR",
-            "logo": "",
-        })
-        raws_vistos_en_json.add(raw)
-        if clave:
-            claves_vistas_en_json.add(clave)
-        nuevos_agregados += 1
-
-    if nuevos_agregados > 0:
-        ruta_logos.write_text(
-            json.dumps(datos_actuales, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
-        print(f"Se añadieron {nuevos_agregados} canales nuevos a '{ruta_logos.name}' con grupo 'SIN ASIGNAR'.")
-
-    return nuevos_agregados
-
-
-def resolver_info_logo(
-    titulo_actual: str,
-    titulo_raw: str,
-    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None,
-) -> dict:
-    nombre_base = str(titulo_actual or titulo_raw or "").strip()
-    if not mapa_logos:
-        return {"nombre": nombre_base, "logo": "", "grupo": "", "orden": None}
-
-    por_exacto, por_normalizado = mapa_logos
-    for candidato in (titulo_raw, titulo_actual):
-        cand = str(candidato or "").strip()
-        if cand in por_exacto:
-            entry = por_exacto[cand]
-            return {
-                "nombre": entry["nombre"] or nombre_base,
-                "logo": entry["logo"],
-                "grupo": entry.get("grupo", ""),
-                "orden": entry.get("orden"),
-            }
-
-    for candidato in (titulo_raw, titulo_actual):
-        clave = _clave_logo(candidato)
-        if clave and clave in por_normalizado:
-            entry = por_normalizado[clave]
-            return {
-                "nombre": entry["nombre"] or nombre_base,
-                "logo": entry["logo"],
-                "grupo": entry.get("grupo", ""),
-                "orden": entry.get("orden"),
-            }
-
-    return {"nombre": nombre_base, "logo": "", "grupo": "", "orden": None}
-
-
-def resolver_nombre_y_logo(
-    titulo_actual: str,
-    titulo_raw: str,
-    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None,
-) -> tuple[str, str]:
-    info = resolver_info_logo(titulo_actual, titulo_raw, mapa_logos)
-    return info["nombre"], info["logo"]
-
-
-def clasificar_grupo_unificado(item: dict) -> str:
-    titulo = str(item.get("title_raw") or item.get("title") or item.get("name") or "").upper()
-    grupo_orig = normalizar_grupo(item.get("group") or "")
-
-    if any(k in titulo for k in ("HYPERMOTION", "PRIMERA FEDERACIÓN", "PRIMERA FEDERACION", "RFEF")):
-        return "HYPERMOTION"
-    if any(k in titulo for k in ("CAMPEONES", "CHAMPIONS")):
-        return "LIGA_DE_CAMPEONES"
-    if any(k in titulo for k in ("LALIGA", "LA LIGA")):
-        return "LA_LIGA"
-
-    if any(k in titulo for k in ("F1", "FORMULA 1", "FÓRMULA 1", "MOTOGP", "MOTO GP")):
-        return "F1_Y_MOTOR"
-    if "DAZN" in titulo:
-        return "DAZN"
-
-    if any(k in titulo for k in ("BALONCESTO", "NBA", "EUROLIGA", "ACB")):
-        return "BALONCESTO"
-    if "GOLF" in titulo:
-        return "GOLF"
-    if any(k in titulo for k in (
-        "DEPORTES", "VAMOS", "EUROSPORT", "TELEDEPORTE", "TDP",
-        "REAL MADRID TV", "ESPORT3", "BARÇA", "BETIS TV", "SEVILLA FC"
-    )):
-        if "DAZN" in grupo_orig and ("BALONCESTO" in grupo_orig or "NBA" in grupo_orig or "ACB" in grupo_orig):
-            return "BALONCESTO"
-        return "MOVISTAR_DEPORTES"
-
-    if any(k in titulo for k in ("DOCUMENTAL", "CAZA Y PESCA", "NAT GEO", "DISCOVERY", "HISTORIA")):
-        return "DOCUMENTALES"
-    if any(k in titulo for k in (
-        "CINE", "ESTRENOS", "ACCIÓN", "ACCION", "COMEDIA", "DRAMA", "CLÁSICOS", "CLASICOS",
-        "INDIE", "HITS", "THRILLER", "ORIGINALES", "NAVIDAD", "TEMÁTICO", "TEMATICO",
-        "AXN", "CALLE 13", "HBO", "WARNER", "STAR CHANNEL", "SYFY", "COSMO", "AMC"
-    )):
-        return "CINE_Y_SERIES"
-
-    if any(k in titulo for k in (
-        "LA 1", "LA 2", "ANTENA 3", "CUATRO", "TELECINCO", "LA SEXTA", "LASEXTA",
-        "24 HORAS", "24H", "A PUNT", "TV3", "TELEMADRID", "CANAL SUR", "ETB",
-        "MOVISTAR PLUS", "M+ PLUS", "M+ 0", "MOVISTAR 0"
-    )):
-        return "TDT_Y_GENERALISTAS"
-
-    grupos_ignorar = {
-        "GENERAL", "SUBLINKS", "ELCANO", "MAMANDURRIAS", "SHICKAT", "ORDÓÑEZ", "ORDONEZ",
-        "NANOSTREAMS", "EUPHORBIA", "MATTEO", "LUCASTOKYO", "LUCASTOKYO_UNIFICADO",
-        "EUPHORBIA_CHAMPION", "EUPHORBIA_F1", "EUPHORBIA_MOTOGP", "AYUDANOS"
-    }
-    if grupo_orig and grupo_orig not in grupos_ignorar:
-        return grupo_orig
-
-    return "GENERAL"
-
-
-def homogeneizar_grupo_lista(item: dict, es_unificada: bool = False, grupo_logo: str = "") -> str:
-    if es_unificada:
-        if grupo_logo:
-            return normalizar_grupo(grupo_logo)
-        return normalizar_grupo(clasificar_grupo_unificado(item))
-    return normalizar_grupo(item.get("group") or GRUPO_POR_DEFECTO)
-
-
-def _normalizar_nombre_orden(titulo: str) -> str:
-    limpio = limpiar_emoticonos(str(titulo or ""))
-    limpio = re.sub(r"[^\w\s+]", " ", limpio, flags=re.UNICODE)
-    limpio = re.sub(r"\s+", " ", limpio).strip().lower()
-    return limpio
-
-
-def prioridad_canal(item: dict) -> tuple[int, str, str]:
-    titulo = str(item.get("title") or item.get("name") or "").strip()
-    grupo = str(item.get("group") or item.get("group-title") or item.get("group_title") or "").strip()
-    texto_busqueda = f"{titulo} {grupo}".upper()
-    nombre_ord = _normalizar_nombre_orden(titulo)
-
-    codigos = re.findall(r"\[([A-Z]{2,3})\]", texto_busqueda)
-    if "ES" in codigos or "ESP" in codigos or any(
-        k in texto_busqueda for k in (
-            "ESPAÑA", "SPAIN", "MOVISTAR", "DAZN LALIGA", "LALIGA",
-            "HYPERMOTION", "M+ ", "TDT", "RFEF", "TELEDEPORTE", "REAL MADRID TV", "ESPORT3"
-        )
-    ):
-        return (0, nombre_ord, titulo.lower())
-    if any(c in PAISES_EUROPA for c in codigos):
-        return (1, nombre_ord, titulo.lower())
-    if "RU" in codigos or "RUS" in codigos or re.search(r"[\u0400-\u04FF]", titulo):
-        return (3, nombre_ord, titulo.lower())
-    return (2, nombre_ord, titulo.lower())
-
-
-def _obtener_valor_por_claves(diccionario: dict, claves: tuple[str, ...]) -> str:
-    for k in claves:
-        if k in diccionario and diccionario[k] is not None:
-            val = str(diccionario[k]).strip()
-            if val:
-                return val
-    mapa_lower = {str(k).lower(): v for k, v in diccionario.items()}
-    for k in claves:
-        kl = k.lower()
-        if kl in mapa_lower and mapa_lower[kl] is not None:
-            val = str(mapa_lower[kl]).strip()
-            if val:
-                return val
-    return ""
-
-
-def _es_texto_fecha_o_estado(texto: str) -> bool:
-    t = re.sub(r"[^\w\s:/.-]", "", str(texto or ""), flags=re.UNICODE).strip().upper()
+def _es_ruido_json_o_clave(texto: str) -> bool:
+    t = str(texto or "").strip()
     if not t:
         return True
-    if re.search(r"\bACTUALIZADO\b", t) or re.search(r"\bUTC\b", t) or re.search(r"\bGMT\b", t):
+    if re.match(
+        r'^["\']?(?:url|acestream|acestream_id|id|link|stream|extinf|group|group_title)["\']?\s*[:=]?\s*["\']?$',
+        t,
+        flags=re.IGNORECASE,
+    ):
         return True
-    if re.fullmatch(r"[\d\s:/.-]+", t):
+    if t in ("{", "}", "[", "]", '"', "'", ",", ":"):
         return True
     return False
 
 
-def _extraer_nombre_de_dict(elem: dict) -> str:
-    candidato = _obtener_valor_por_claves(elem, CLAVES_NOMBRE_CANAL)
-    if candidato and not _es_hash(candidato):
-        return candidato
-    for k, v in elem.items():
-        if str(k).lower() in {
-            "url", "hash", "acestream", "link", "href", "logo", "image",
-            "tvg_id", "updated", "date", "created_at", "updated_at", "type", "tipo"
-        }:
+def _extraer_atributo_extinf(linea: str, attr: str) -> str:
+    m = re.search(rf'{re.escape(attr)}="([^"]*)"', linea, flags=re.IGNORECASE)
+    return m.group(1).strip() if m else ""
+
+
+def _extraer_de_lista_json(obj_lista: list, grupo_heredado: str = "") -> list[dict]:
+    entradas: list[dict] = []
+    for entry in obj_lista:
+        if not isinstance(entry, dict):
             continue
-        if isinstance(v, str):
-            s = v.strip()
-            if s and not _es_hash(s) and not s.startswith(("http://", "https://", "acestream://")):
-                return s
-    return ""
+
+        nombre_nodo = str(
+            entry.get("canal_raw")
+            or entry.get("name")
+            or entry.get("title")
+            or entry.get("canal")
+            or entry.get("tvg_name")
+            or entry.get("canal_estandarizado")
+            or ""
+        ).strip()
+
+        grupo_actual = str(
+            entry.get("group_title_original")
+            or entry.get("group_title")
+            or entry.get("group")
+            or entry.get("categoria")
+            or ""
+        ).strip()
+
+        # Si el nodo tiene subLinks o ref_resolved, su "name" suele representar el nombre del grupo/categoría
+        es_contenedor = isinstance(entry.get("subLinks"), list) or isinstance(entry.get("ref_resolved"), list)
+        grupo_para_hijos = grupo_actual or (nombre_nodo if es_contenedor and nombre_nodo else grupo_heredado)
+
+        if isinstance(entry.get("ref_resolved"), list):
+            entradas.extend(_extraer_de_lista_json(entry["ref_resolved"], grupo_heredado=grupo_para_hijos))
+
+        if isinstance(entry.get("subLinks"), list):
+            entradas.extend(_extraer_de_lista_json(entry["subLinks"], grupo_heredado=grupo_para_hijos))
+
+        ace_raw = " ".join(
+            str(entry.get(k) or "")
+            for k in ("acestream_id", "acestream", "id", "url", "link", "stream")
+        )
+        m_ace = re.search(r"([0-9a-fA-F]{40})", ace_raw)
+        if not m_ace:
+            continue
+
+        h = m_ace.group(1).lower()
+        grp_final = grupo_actual or grupo_heredado
+        tvg_id = str(entry.get("tvg_id") or entry.get("tvg-id") or "").strip()
+        tvg_name = str(entry.get("tvg_name") or entry.get("tvg-name") or "").strip()
+        tvg_logo = str(entry.get("tvg_logo") or entry.get("tvg-logo") or entry.get("logo") or "").strip()
+        extinf = str(entry.get("extinf") or "").strip()
+
+        nom = nombre_nodo
+        if _es_ruido_json_o_clave(nom):
+            nom = h
+
+        entradas.append({
+            "canal_raw": nom,
+            "group_title_lista": grp_final,
+            "tvg_id": tvg_id,
+            "tvg_name": nombre_base_canal,
+            "tvg_logo": tvg_logo,
+            "acestream_id": h,
+            "url": f"acestream://{h}",
+            "extinf": extinf,
+            "raw_entry": entry,
+        })
+    return entradas
 
 
-def _extraer_hash_de_dict(elem: dict) -> str:
-    for k in CLAVES_URL_HASH:
-        val = _obtener_valor_por_claves(elem, (k,))
-        h = limpiar_hash(val)
-        if h:
-            return h
-    for v in elem.values():
-        if isinstance(v, str):
-            h = limpiar_hash(v)
-            if h:
-                return h
-    return ""
+def parsear_contenido_a_entradas(contenido_util: str) -> list[dict]:
+    entradas: list[dict] = []
+    texto_strip = str(contenido_util or "").strip()
+    if not texto_strip:
+        return entradas
 
+    if texto_strip.startswith("[") or texto_strip.startswith("{"):
+        try:
+            obj = json.loads(texto_strip)
+            if isinstance(obj, list):
+                entradas = _extraer_de_lista_json(obj)
+                if entradas:
+                    return entradas
+            elif isinstance(obj, dict):
+                for clave in ("canales", "channels", "items", "list", "data", "streams", "entries", "ref_resolved", "subLinks"):
+                    sub = obj.get(clave)
+                    if isinstance(sub, list):
+                        entradas = _extraer_de_lista_json(sub)
+                        if entradas:
+                            return entradas
+        except Exception:
+            pass
 
-def _parsear_texto_m3u(texto: str, grupo_default: str = GRUPO_POR_DEFECTO) -> list[dict]:
-    canales: list[dict] = []
-    vistos: set[str] = set()
-    titulo_pendiente = ""
-    grupo_pendiente = grupo_default
-    tvg_id_pendiente = ""
+    nombre_raw = ""
+    grupo_raw = ""
+    tvg_id = ""
+    tvg_name = ""
+    tvg_logo = ""
+    extinf_line = ""
 
-    for linea_raw in str(texto or "").splitlines():
+    for linea_raw in texto_strip.splitlines():
         linea = linea_raw.strip()
         if not linea:
             continue
+
         if linea.startswith("#EXTINF"):
-            m_grupo = re.search(r'group-title="([^"]*)"', linea, flags=re.IGNORECASE)
-            if m_grupo and m_grupo.group(1).strip():
-                grupo_pendiente = normalizar_grupo(m_grupo.group(1))
-            m_tvg = re.search(r'tvg-id="([^"]*)"', linea, flags=re.IGNORECASE)
-            tvg_id_pendiente = m_tvg.group(1).strip() if m_tvg else ""
-            if "," in linea:
-                titulo_pendiente = linea.split(",", 1)[1].strip()
-        elif not linea.startswith("#"):
-            if ":" in linea and not linea.lower().startswith(("acestream://", "http://", "https://")):
-                posible_nombre, resto = linea.split(":", 1)
-                h = limpiar_hash(resto)
-                if h and h not in vistos:
-                    vistos.add(h)
-                    raw_t = posible_nombre.strip() or titulo_pendiente or h
-                    canales.append({
-                        "title_raw": raw_t,
-                        "title": raw_t,
-                        "hash": h,
-                        "group": grupo_pendiente,
-                        "logo": "",
-                        "tvg_id": tvg_id_pendiente,
-                    })
-                    titulo_pendiente = ""
-                    continue
-
-            h = limpiar_hash(linea)
-            if h and h not in vistos:
-                vistos.add(h)
-                raw_t = titulo_pendiente or h
-                canales.append({
-                    "title_raw": raw_t,
-                    "title": raw_t,
-                    "hash": h,
-                    "group": grupo_pendiente,
-                    "logo": "",
-                    "tvg_id": tvg_id_pendiente,
-                })
-            titulo_pendiente = ""
-            grupo_pendiente = grupo_default
-            tvg_id_pendiente = ""
-    return canales
-
-
-def _extraer_desde_estructura_json(obj, grupo_actual: str = GRUPO_POR_DEFECTO) -> list[dict]:
-    canales: list[dict] = []
-    if isinstance(obj, str):
-        if "#EXTM3U" in obj or "#EXTINF" in obj or "acestream://" in obj:
-            return _parsear_texto_m3u(obj, grupo_actual)
-        return canales
-
-    if isinstance(obj, list):
-        for elem in obj:
-            if isinstance(elem, dict):
-                cat_elem = _obtener_valor_por_claves(elem, CLAVES_CATEGORIA)
-
-                sublistas = [
-                    k for k in elem.keys()
-                    if str(k).lower() in {c.lower() for c in CLAVES_SUBLISTAS}
-                    and isinstance(elem.get(k), list)
-                ]
-                if sublistas:
-                    nombre_candidato = (
-                        cat_elem
-                        or _obtener_valor_por_claves(elem, CLAVES_NOMBRE_CANAL)
-                    )
-                    if nombre_candidato and not _es_texto_fecha_o_estado(nombre_candidato):
-                        nombre_grupo_cont = nombre_candidato
-                    else:
-                        nombre_grupo_cont = grupo_actual
-
-                    for k_sub in sublistas:
-                        canales.extend(_extraer_desde_estructura_json(elem[k_sub], nombre_grupo_cont))
-                    continue
-
-                h = _extraer_hash_de_dict(elem)
-                if h:
-                    nombre_cat = cat_elem or grupo_actual
-                    titulo_crudo = _extraer_nombre_de_dict(elem) or h
-                    canales.append({
-                        "title_raw": titulo_crudo,
-                        "title": titulo_crudo,
-                        "hash": h,
-                        "group": normalizar_grupo(nombre_cat),
-                        "logo": "",
-                        "tvg_id": str(elem.get("tvg_id") or ""),
-                    })
-                    continue
-
-                nombre_cat_dict = (
-                    cat_elem
-                    or _obtener_valor_por_claves(elem, CLAVES_NOMBRE_CANAL)
-                    or grupo_actual
-                )
-                for k, v in elem.items():
-                    k_str = str(k).strip()
-                    if isinstance(v, str) and limpiar_hash(v) and k_str.lower() not in CLAVES_URL_HASH:
-                        h_kv = limpiar_hash(v)
-                        canales.append({
-                            "title_raw": k_str,
-                            "title": k_str,
-                            "hash": h_kv,
-                            "group": normalizar_grupo(nombre_cat_dict),
-                            "logo": "",
-                            "tvg_id": "",
-                        })
-                    elif isinstance(v, (dict, list)):
-                        cat_next = (
-                            k_str
-                            if k_str.lower() not in CLAVES_CONTENEDOR
-                            else nombre_cat_dict
-                        )
-                        canales.extend(_extraer_desde_estructura_json(v, cat_next))
-
-            elif isinstance(elem, str):
-                canales.extend(_extraer_desde_estructura_json(elem, grupo_actual))
-
-    elif isinstance(obj, dict):
-        cat_propia = (
-            _obtener_valor_por_claves(obj, CLAVES_CATEGORIA)
-            or _obtener_valor_por_claves(obj, CLAVES_NOMBRE_CANAL)
-        )
-        grupo_para_hijos = (
-            cat_propia
-            if (cat_propia and not _es_hash(cat_propia) and not _es_texto_fecha_o_estado(cat_propia))
-            else grupo_actual
-        )
-
-        tiene_sublistas = any(
-            str(k).lower() in {c.lower() for c in CLAVES_SUBLISTAS} and isinstance(v, list)
-            for k, v in obj.items()
-        )
-        if not tiene_sublistas:
-            h_directo = _extraer_hash_de_dict(obj)
-            nombre_directo = _extraer_nombre_de_dict(obj)
-            if h_directo and nombre_directo:
-                cat_dir = _obtener_valor_por_claves(obj, CLAVES_CATEGORIA) or grupo_actual
-                canales.append({
-                    "title_raw": nombre_directo,
-                    "title": nombre_directo,
-                    "hash": h_directo,
-                    "group": normalizar_grupo(cat_dir),
-                    "logo": "",
-                    "tvg_id": str(obj.get("tvg_id") or ""),
-                })
-                return canales
-
-        for clave, valor in obj.items():
-            clave_str = str(clave).strip()
-            if isinstance(valor, str):
-                if "#EXTM3U" in valor or "#EXTINF" in valor:
-                    canales.extend(_parsear_texto_m3u(valor, grupo_para_hijos))
-                elif limpiar_hash(valor) and clave_str.lower() not in CLAVES_URL_HASH:
-                    h_kv = limpiar_hash(valor)
-                    canales.append({
-                        "title_raw": clave_str,
-                        "title": clave_str,
-                        "hash": h_kv,
-                        "group": normalizar_grupo(grupo_para_hijos),
-                        "logo": "",
-                        "tvg_id": "",
-                    })
-            elif isinstance(valor, (list, dict)):
-                cat_hint = (
-                    clave_str
-                    if clave_str.lower() not in CLAVES_CONTENEDOR
-                    else grupo_para_hijos
-                )
-                canales.extend(_extraer_desde_estructura_json(valor, cat_hint))
-
-    return canales
-
-
-def _deduplicar_canales(canales: list[dict]) -> list[dict]:
-    unicos: list[dict] = []
-    vistos: set[str] = set()
-    for c in canales:
-        h = limpiar_hash(c.get("hash") or "")
-        if not h or h in vistos:
+            extinf_line = linea
+            grupo_raw = _extraer_atributo_extinf(linea, "group-title")
+            tvg_id = _extraer_atributo_extinf(linea, "tvg-id")
+            tvg_name = _extraer_atributo_extinf(linea, "tvg-name")
+            tvg_logo = _extraer_atributo_extinf(linea, "tvg-logo")
+            partes = linea.split(",", 1)
+            nombre_raw = partes[1].strip() if len(partes) > 1 else ""
+            if not nombre_raw and tvg_name:
+                nombre_raw = tvg_name
             continue
-        vistos.add(h)
-        unicos.append({**c, "hash": h})
-    return unicos
+
+        if linea in ("{", "}", "[", "]", "},", "],"):
+            continue
+
+        m_ace = re.search(r"(?:acestream://|[?&]id=)?([0-9a-fA-F]{40})", linea)
+        if m_ace:
+            h = m_ace.group(1).lower()
+            candidato_prefijo = linea[: m_ace.start()].strip()
+            if _es_ruido_json_o_clave(candidato_prefijo):
+                candidato_prefijo = ""
+            else:
+                candidato_prefijo = candidato_prefijo.strip(" :-|\t\"',")
+                if _es_ruido_json_o_clave(candidato_prefijo):
+                    candidato_prefijo = ""
+
+            nom = nombre_raw or candidato_prefijo or h
+            if _es_ruido_json_o_clave(nom):
+                nom = h
+
+            entradas.append({
+                "canal_raw": nom,
+                "group_title_lista": grupo_raw,
+                "tvg_id": tvg_id,
+                "tvg_name": tvg_name,
+                "tvg_logo": tvg_logo,
+                "acestream_id": h,
+                "url": f"acestream://{h}",
+                "extinf": extinf_line,
+                "raw_entry": {
+                    "canal_raw": nom,
+                    "group_title": grupo_raw,
+                    "tvg_id": tvg_id,
+                    "tvg_name": tvg_name,
+                    "tvg_logo": tvg_logo,
+                    "acestream_id": h,
+                    "url": f"acestream://{h}",
+                    "extinf": extinf_line,
+                },
+            })
+            nombre_raw = ""
+            grupo_raw = ""
+            tvg_id = ""
+            tvg_name = ""
+            tvg_logo = ""
+            extinf_line = ""
+
+    return entradas
 
 
-def _parsear_cuerpo_respuesta(cuerpo: str, codigo_debug: str = "") -> list[dict]:
-    texto = str(cuerpo or "").strip()
-    if not texto:
-        return []
-    try:
-        parsed = json.loads(texto)
-        extraidos = _extraer_desde_estructura_json(parsed, GRUPO_POR_DEFECTO)
-        if extraidos:
-            dedup = _deduplicar_canales(extraidos)
-            if codigo_debug and all(_es_hash(c.get("title_raw", "")) for c in dedup):
-                print(f"  [DEBUG JSON {codigo_debug}] Muestra sin nombres: {texto[:300]}")
-            return dedup
-    except Exception:
-        pass
+def cargar_logos_json(ruta: str = RUTA_LOGOS_JSON, url_fallback: str = URL_LOGOS_JSON) -> list[dict]:
+    if os.path.isfile(ruta):
+        with open(ruta, "r", encoding="utf-8-sig") as f:
+            data = json.load(f)
+        if isinstance(data, list) and data:
+            return data
+        if isinstance(data, dict) and isinstance(data.get("logos"), list) and data.get("logos"):
+            return data["logos"]
 
-    if "#EXTM3U" in texto or "#EXTINF" in texto or "acestream://" in texto:
-        return _parsear_texto_m3u(texto, GRUPO_POR_DEFECTO)
+    if url_fallback:
+        req = urllib.request.Request(
+            url_fallback,
+            headers={
+                "User-Agent": "Mozilla/5.0 (compatible; 2000UnificadaBot/1.0)",
+                "Accept": "application/json, */*",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                raw_json = resp.read().decode("utf-8", errors="replace").strip()
+            if raw_json:
+                obj = json.loads(raw_json)
+                if isinstance(obj, list):
+                    return obj
+                if isinstance(obj, dict) and isinstance(obj.get("logos"), list):
+                    return obj["logos"]
+        except Exception:
+            pass
+
     return []
 
 
-def obtener_canales_codigo(page, codigo: str) -> list[dict]:
-    codigo = str(codigo or "").strip()
-    url_api = f"{BASE_MYLINKPASTE}/resolve/{codigo}"
-    url_query = f"{BASE_MYLINKPASTE}/?code={codigo}"
-    canales_red: list[dict] = []
+def fase_1_guardar_json_originales(
+    timestamp_str: str,
+    carpeta_base: str = CARPETA_SNAPSHOTS_2000,
+) -> tuple[list[dict], list[str]]:
+    resultados_consulta: list[dict] = []
+    rutas_guardadas: list[str] = []
 
-    def al_recibir_respuesta(resp):
-        try:
-            url_resp = resp.url or ""
-            if codigo not in url_resp and "resolve" not in url_resp:
-                return
-            ct = (resp.headers.get("content-type") or "").lower()
-            if "json" in ct or "text/plain" in ct:
-                cuerpo = resp.text()
-                extraidos = _parsear_cuerpo_respuesta(cuerpo, codigo)
-                if extraidos:
-                    canales_red.clear()
-                    canales_red.extend(extraidos)
-        except Exception:
-            pass
+    for lista_cfg in LISTAS_CONFIG:
+        lid = str(lista_cfg.get("id") or "").strip()
+        nom_lista = str(lista_cfg.get("nombre") or "").strip()
+        code = str(lista_cfg.get("code") or "").strip()
+        etiqueta_lista = f"{lid} {nom_lista}".strip()
 
-    page.on("response", al_recibir_respuesta)
-    try:
-        try:
-            resp_api = page.context.request.get(
-                url_api,
-                headers={"Accept": "application/json"},
-                timeout=20000,
-            )
-            if resp_api.ok:
-                ct_api = (resp_api.headers.get("content-type") or "").lower()
-                if "json" in ct_api:
-                    extraidos_api = _parsear_cuerpo_respuesta(resp_api.text(), codigo)
-                    if extraidos_api:
-                        return extraidos_api
-        except Exception:
-            pass
+        crudo, url_usada = consultar_url_cruda(BASE_MYLINKPASTE, code)
+        if not crudo.strip():
+            continue
 
-        page.goto(url_api, wait_until="domcontentloaded", timeout=45000)
-        try:
-            page.wait_for_load_state("networkidle", timeout=15000)
-        except Exception:
-            pass
+        contenido_util = desempaquetar_contenido_util(crudo)
+        entradas = parsear_contenido_a_entradas(contenido_util)
+        if not entradas:
+            continue
 
-        if canales_red:
-            return canales_red
-
-        try:
-            texto_body = page.locator("body").inner_text(timeout=3000)
-            extraidos_body = _parsear_cuerpo_respuesta(texto_body, codigo)
-            if extraidos_body:
-                return extraidos_body
-        except Exception:
-            texto_body = ""
-
-        if page.locator("input[name='code']").count() > 0 or "Just a moment" in texto_body:
-            if "Just a moment" in texto_body:
-                page.wait_for_timeout(5000)
-
-            inp = page.locator("input[name='code']").first
-            if inp.count() > 0:
+        json_original_parseado = None
+        for candidato_json in (contenido_util.strip(), crudo.strip()):
+            if candidato_json.startswith("[") or candidato_json.startswith("{"):
                 try:
-                    inp.fill(codigo)
-                    btn = page.locator("button[type='submit'], button:has-text('Resolver')").first
-                    if btn.count() > 0:
-                        btn.click()
-                    else:
-                        inp.press("Enter")
-                    page.wait_for_load_state("domcontentloaded", timeout=20000)
-                    page.wait_for_timeout(2500)
+                    json_original_parseado = json.loads(candidato_json)
+                    break
                 except Exception:
                     pass
 
-            if canales_red:
-                return canales_red
-
-            try:
-                texto_tras_submit = page.locator("body").inner_text(timeout=3000)
-                extraidos_submit = _parsear_cuerpo_respuesta(texto_tras_submit, codigo)
-                if extraidos_submit:
-                    return extraidos_submit
-            except Exception:
-                pass
-
-        try:
-            resp_q = page.context.request.get(
-                url_query,
-                headers={"Accept": "application/json"},
-                timeout=20000,
-            )
-            if resp_q.ok:
-                extraidos_q = _parsear_cuerpo_respuesta(resp_q.text(), codigo)
-                if extraidos_q:
-                    return extraidos_q
-        except Exception:
-            pass
-
-        titulo_pag = ""
-        try:
-            titulo_pag = page.title()
-            texto_body = page.locator("body").inner_text(timeout=2000)
-        except Exception:
-            pass
-        snippet = re.sub(r"\s+", " ", texto_body)[:220]
-        print(f"  [DEBUG {codigo}] Título: '{titulo_pag}' | Respuesta: '{snippet}'")
-        return []
-    finally:
-        page.remove_listener("response", al_recibir_respuesta)
-
-
-def construir_m3u(
-    canales: list[dict],
-    es_unificada: bool = False,
-    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None = None,
-) -> list[str]:
-    canales_procesados = []
-    for idx_entrada, item in enumerate(canales):
-        h = limpiar_hash(item.get("hash") or item.get("url") or "")
-        titulo_raw = str(item.get("title_raw") or item.get("title") or item.get("name") or "").strip()
-        if not titulo_raw or _es_hash(titulo_raw):
-            titulo_raw = str(item.get("title") or "").strip() or h
-
-        item_con_raw = {**item, "title_raw": titulo_raw, "hash": h}
-        info_logo = resolver_info_logo(titulo_raw, titulo_raw, mapa_logos)
-        nombre_final = info_logo["nombre"]
-        logo_final = info_logo["logo"]
-        grupo_logo = info_logo["grupo"] if es_unificada else ""
-        orden_logo = info_logo["orden"]
-
-        grupo_resuelto = homogeneizar_grupo_lista(
-            item_con_raw,
-            es_unificada=es_unificada,
-            grupo_logo=grupo_logo,
+        subcarpeta = nombre_carpeta_lista(lista_cfg)
+        nombre_lista_archivo = re.sub(r'[<>:"/\\|?*]+', "_", nom_lista or lid or "lista")
+        nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
+        codigo_limpio = re.sub(r'[<>:"/\\|?*\s]+', "_", code or "").strip("_")
+        base_fichero = (
+            f"{nombre_lista_archivo}_{codigo_limpio}_{timestamp_str}"
+            if codigo_limpio
+            else f"{nombre_lista_archivo}_{timestamp_str}"
         )
 
-        if es_unificada:
-            if orden_logo is not None:
-                orden_resuelto = (0, orden_logo, _normalizar_nombre_orden(nombre_final), idx_entrada)
-            else:
-                prio_base = prioridad_canal({**item_con_raw, "title": nombre_final, "group": grupo_resuelto})
-                orden_resuelto = (1, prio_base[0], prio_base[1], idx_entrada)
-        else:
-            orden_resuelto = prioridad_canal({**item_con_raw, "title": nombre_final, "group": grupo_resuelto})
+        # 1) Snapshot JSON dentro de listas/snapshots/json/<id>_<nombre>/
+        dir_json = os.path.join(CARPETA_SNAPSHOTS_JSON, subcarpeta)
+        os.makedirs(dir_json, exist_ok=True)
+        ruta_fichero_json = os.path.join(dir_json, f"{base_fichero}.json")
 
-        canales_procesados.append({
-            **item_con_raw,
-            "title": nombre_final,
-            "group": grupo_resuelto,
-            "logo": logo_final,
-            "_orden": orden_resuelto,
+        documento_json = {
+            "id": lid,
+            "nombre": nom_lista,
+            "code": code,
+            "url_consulta": url_usada,
+            "fecha_hora_consulta": timestamp_str,
+            "json_original": json_original_parseado if json_original_parseado is not None else contenido_util,
+            "canales_parseados": [
+                {
+                    "canal_raw": e["canal_raw"],
+                    "group_title_original": e["group_title_lista"],
+                    "tvg_id": e["tvg_id"],
+                    "tvg_name": e["tvg_name"],
+                    "tvg_logo": e["tvg_logo"],
+                    "acestream_id": e["acestream_id"],
+                    "url": e["url"],
+                    "extinf": e["extinf"],
+                    "info_completa": e["raw_entry"],
+                }
+                for e in entradas
+            ],
+        }
+
+        with open(ruta_fichero_json, "w", encoding="utf-8") as f:
+            json.dump(documento_json, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
+        dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
+        os.makedirs(dir_m3u, exist_ok=True)
+        ruta_fichero_m3u = os.path.join(dir_m3u, base_fichero)
+
+        lineas_m3u_snap = ["#EXTM3U", ""]
+        for e in entradas:
+            grp_s = str(e.get("group_title_lista") or "").strip()
+            nom_s = str(e.get("tvg_name") or e.get("canal_raw") or "Canal").strip()
+            ace_s = str(e.get("acestream_id") or "").strip()
+            url_s = str(e.get("url") or f"acestream://{ace_s}").strip()
+            partes_nom_s = [p for p in (grp_s, nom_s) if p]
+            nom_mostrado_s = " - ".join(partes_nom_s)
+            attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
+            attr_logo_s = f' tvg-logo="{_escapar_atributo_m3u(e.get("tvg_logo") or "")}"'
+            attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
+            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_grp_s},{nom_mostrado_s}")
+            lineas_m3u_snap.append(url_s)
+
+        with open(ruta_fichero_m3u, "w", encoding="utf-8") as f_m3u:
+            f_m3u.write("\n".join(lineas_m3u_snap) + "\n")
+
+        ruta_norm = ruta_fichero_json.replace("\\", "/")
+        rutas_guardadas.append(ruta_norm)
+        resultados_consulta.append({
+            "id": lid,
+            "nombre": nom_lista,
+            "etiqueta": etiqueta_lista,
+            "code": code,
+            "url_consulta": url_usada,
+            "ruta_snapshot": ruta_norm,
+            "entradas": entradas,
         })
 
-    canales_ordenados = sorted(canales_procesados, key=lambda x: x["_orden"])
-    lineas: list[str] = ["#EXTM3U"]
-    vistos_hash: set[str] = set()
+    return resultados_consulta, rutas_guardadas
 
-    for item in canales_ordenados:
-        titulo = str(item.get("title") or "").strip()
-        if not titulo:
+
+def _escapar_atributo_m3u(val: str) -> str:
+    return str(val or "").replace('"', "'").strip()
+
+
+def normalizar_nombre_canal(texto: str) -> str:
+    s = unicodedata.normalize("NFKD", str(texto or ""))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    # Quita asteriscos y caracteres decorativos/simbólicos extraños, conservando letras, números, espacios y guiones/puntos simples
+    s = re.sub(r"[*_~`]+", " ", s)
+    s = re.sub(r"[^\w\s.-]+", " ", s, flags=re.UNICODE)
+    s = re.sub(r"\s+", " ", s).strip(" -.")
+    return s
+
+
+def limpiar_sufijos_hex_finales(texto: str) -> str:
+    # Elimina uno o varios sufijos de 4 caracteres hexadecimales acumulados al final (ej. "Canal a1b2 c3d4")
+    s = str(texto or "").strip()
+    s = re.sub(r"(?:[\s_-]+[0-9a-fA-F]{4})+$", "", s).strip(" -.")
+    return s
+
+
+def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str) -> str:
+    limpio_raw = str(nombre or "").strip()
+    base = limpiar_sufijos_hex_finales(normalizar_nombre_canal(limpio_raw))
+    sufijo = str(ace_id or "").strip()[-4:].lower()
+    if not base:
+        return sufijo
+    if sufijo:
+        return f"{base} {sufijo}"
+    return base
+
+
+def _extraer_logo_de_dict(datos: dict) -> str:
+    if not isinstance(datos, dict):
+        return ""
+    for clave in (
+        "logo", "tvg_logo", "tvg-logo", "tv_logo", "tv-logo",
+        "logo_url", "logoUrl", "image", "image_url", "imageUrl",
+        "img", "img_url", "imgUrl", "icon", "icon_url", "iconUrl",
+        "thumbnail", "thumb", "thumb_url", "poster", "pic", "picture", "avatar", "banner",
+    ):
+        val = datos.get(clave)
+        if isinstance(val, str) and val.strip():
+            return val.strip()
+    return ""
+
+
+def _construir_extinf_con_info_completa(
+    raw: str,
+    grupo_nombre: str,
+    tvg_id: str,
+    tvg_name: str,
+    logo_url: str,
+    ace_id: str,
+    lista_origen: str,
+    code_lista: str,
+    info_extra: dict,
+) -> str:
+    atributos: list[str] = []
+    if tvg_id:
+        atributos.append(f'tvg-id="{_escapar_atributo_m3u(tvg_id)}"')
+    if tvg_name or raw:
+        atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
+    logo_limpio = _escapar_atributo_m3u(logo_url)
+    atributos.append(f'tvg-logo="{logo_limpio}"')
+    if logo_limpio:
+        atributos.append(f'tv-logo="{logo_limpio}"')
+    if grupo_nombre:
+        atributos.append(f'group-title="{_escapar_atributo_m3u(grupo_nombre)}"')
+    if ace_id:
+        atributos.append(f'acestream-id="{_escapar_atributo_m3u(ace_id)}"')
+    if lista_origen:
+        atributos.append(f'lista-origen="{_escapar_atributo_m3u(lista_origen)}"')
+    if code_lista:
+        atributos.append(f'paste-code="{_escapar_atributo_m3u(code_lista)}"')
+
+    for k, v in sorted((info_extra or {}).items()):
+        if k in {
+            "canal_raw", "canal_estandarizado", "name", "title", "canal",
+            "group_title", "group_title_original", "group", "categoria",
+            "tvg_id", "tvg-id", "tvg_name", "tvg-name",
+            "tvg_logo", "tvg-logo", "logo",
+            "acestream_id", "acestream", "id", "url", "link", "stream", "extinf",
+        }:
             continue
-        tvg_id = str(item.get("tvg_id") or "").strip()
-        grupo = str(item.get("group") or GRUPO_POR_DEFECTO).strip() or GRUPO_POR_DEFECTO
-        logo = str(item.get("logo") or "").strip()
-        h = limpiar_hash(item.get("hash") or item.get("url") or "")
-        if not h or h in vistos_hash:
-            continue
-        vistos_hash.add(h)
+        if isinstance(v, (str, int, float, bool)) and str(v).strip() != "":
+            clave_attr = re.sub(r"[^a-zA-Z0-9_-]+", "-", str(k).strip()).strip("-")
+            if clave_attr:
+                atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
 
-        tvg_name_seguro = titulo.replace('"', "'")
-        tvg_logo_seguro = logo.replace('"', "%22")
-        lineas.append(
-            f'#EXTINF:-1 tvg-id="{tvg_id}" '
-            f'tvg-name="{tvg_name_seguro}" '
-            f'tvg-logo="{tvg_logo_seguro}" '
-            f'group-title="{grupo}",{titulo}'
-        )
-        lineas.append(f"acestream://{h}")
-    return lineas
+    attrs_str = (" " + " ".join(atributos)) if atributos else ""
+    nombre_base = str(tvg_name or raw or "Canal").strip()
+    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
+    return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
 
 
-def guardar_lista_canales_unicos(
-    canales_globales: list[dict],
-    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None = None,
+def fase_2_crear_listas_2000_y_unificada(
+    resultados_consulta: list[dict],
+    timestamp_str: str,
+    fecha_now: str,
+    snapshots_creados: list[str],
 ) -> int:
-    nombres_unicos: set[str] = set()
-    for item in canales_globales:
-        raw = str(item.get("title_raw") or item.get("title") or "").strip()
-        nombre, _ = resolver_nombre_y_logo(raw, raw, mapa_logos)
-        nombre_final = (nombre or raw).strip()
-        if nombre_final and not _es_hash(nombre_final):
-            nombres_unicos.add(nombre_final)
+    logos_previos = cargar_logos_json(RUTA_LOGOS_JSON)
 
-    ordenados = sorted(
-        nombres_unicos,
-        key=lambda n: (_normalizar_nombre_orden(n), n.lower()),
-    )
-    ARCHIVO_CANALES_UNICOS.write_text(
-        "\n".join(ordenados) + ("\n" if ordenados else ""),
-        encoding="utf-8",
-    )
-    return len(ordenados)
+    por_raw: dict[str, dict] = {}
+    por_norm: dict[str, dict] = {}
+    por_ace_logo: dict[str, str] = {}
+    por_nombre_logo: dict[str, str] = {}
+    for entry in logos_previos:
+        if not isinstance(entry, dict):
+            continue
+        raw_k = str(entry.get("canal_raw") or "").strip().lower()
+        est_k = limpiar_nombre_clave(entry.get("canal_estandarizado") or entry.get("canal_raw") or "")
+        if raw_k and raw_k not in por_raw:
+            por_raw[raw_k] = entry
+        if est_k and est_k not in por_norm:
+            por_norm[est_k] = entry
+        logo_prev = _extraer_logo_de_dict(entry)
+        ace_prev = str(entry.get("acestream_id") or "").strip().lower()
+        if logo_prev:
+            if ace_prev and ace_prev not in por_ace_logo:
+                por_ace_logo[ace_prev] = logo_prev
+            base_prev_k = limpiar_nombre_clave(normalizar_nombre_canal(entry.get("tvg_name") or entry.get("canal_raw") or ""))
+            if base_prev_k and base_prev_k not in por_nombre_logo:
+                por_nombre_logo[base_prev_k] = logo_prev
+
+    lineas_unificada = ["#EXTM3U", ""]
+    vistos_ace_unificada: set[str] = set()
+    logos_actualizados: list[dict] = []
+    vistos_en_logos: set[tuple[str, str]] = set()
+    listas_2000_creadas: list[str] = []
+
+    os.makedirs(CARPETA_LISTAS_DESTINO, exist_ok=True)
+
+    for res in resultados_consulta:
+        etiqueta_lista = res["etiqueta"]
+        code_lista = res["code"]
+        nombre_fichero_lista = nombre_archivo_lista_2000(res)
+        lineas_lista_individual = ["#EXTM3U", ""]
+
+        for item in res["entradas"]:
+            raw = item["canal_raw"]
+            ace_id = item["acestream_id"]
+            grupo_lista = item["group_title_lista"]
+            tvg_id_item = item.get("tvg_id") or ""
+            tvg_name_item = item.get("tvg_name") or ""
+            tvg_logo_item = item.get("tvg_logo") or ""
+            raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
+
+            cfg_canal = por_raw.get(str(raw or "").strip().lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
+
+            activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
+            if not activo:
+                continue
+
+            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
+            grupo_nombre = str(grupo_lista or "").strip()
+            tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
+            nombre_base_canal = limpiar_sufijos_hex_finales(
+                normalizar_nombre_canal(str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip())
+            )
+            tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
+            ace_k = str(ace_id or "").strip().lower()
+            base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
+            grupo_norm_k = limpiar_nombre_clave(grupo_nombre)
+            logo_url = (
+                LOGOS_MANUALES_CANAL.get(base_norm_k, "").strip()
+                or _extraer_logo_de_dict(cfg_canal)
+                or str(tvg_logo_item or "").strip()
+                or _extraer_logo_de_dict(raw_entry_item)
+                or por_ace_logo.get(ace_k, "")
+                or por_nombre_logo.get(base_norm_k, "")
+                or LOGOS_MANUALES_GRUPO.get(grupo_norm_k, "").strip()
+            )
+
+            extinf_linea = _construir_extinf_con_info_completa(
+                raw=raw,
+                grupo_nombre=grupo_nombre,
+                tvg_id=tvg_id,
+                tvg_name=tvg_name,
+                logo_url=logo_url,
+                ace_id=ace_id,
+                lista_origen=etiqueta_lista,
+                code_lista=code_lista,
+                info_extra=raw_entry_item,
+            )
+            url_linea = f"acestream://{ace_id}"
+
+            lineas_lista_individual.append(extinf_linea)
+            lineas_lista_individual.append(url_linea)
+
+            ace_clave = str(ace_id or "").strip().lower()
+            if ace_clave and ace_clave not in vistos_ace_unificada:
+                vistos_ace_unificada.add(ace_clave)
+                lineas_unificada.append(extinf_linea)
+                lineas_unificada.append(url_linea)
+
+            clave_dedup_logos = (raw.lower(), ace_id.lower())
+            if clave_dedup_logos not in vistos_en_logos:
+                vistos_en_logos.add(clave_dedup_logos)
+                logos_actualizados.append({
+                    "canal_raw": raw,
+                    "group_title": grupo_nombre,
+                    "tvg_id": tvg_id,
+                    "tvg_name": tvg_name,
+                    "logo": logo_url,
+                    "acestream_id": ace_id,
+                    "url": url_linea,
+                    "lista_origen": etiqueta_lista,
+                    "code": code_lista,
+                    "info_completa": raw_entry_item,
+                    "activo": True,
+                })
+
+        if nombre_fichero_lista:
+            ruta_ind = os.path.join(CARPETA_LISTAS_DESTINO, nombre_fichero_lista)
+            contenido_nuevo_ind = "\n".join(lineas_lista_individual) + "\n"
+            with open(ruta_ind, "w", encoding="utf-8") as f_ind:
+                f_ind.write(contenido_nuevo_ind)
+            listas_2000_creadas.append(ruta_ind.replace("\\", "/"))
+
+    ruta_unif = os.path.join(CARPETA_LISTAS_DESTINO, "2000_UNIFICADA")
+    contenido_nuevo_unif = "\n".join(lineas_unificada) + "\n"
+    with open(ruta_unif, "w", encoding="utf-8") as f_unif:
+        f_unif.write(contenido_nuevo_unif)
+
+    # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
+    dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
+    os.makedirs(dir_snap_m3u_unif, exist_ok=True)
+    ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}")
+    with open(ruta_snap_m3u_unif, "w", encoding="utf-8") as f_snap_unif:
+        f_snap_unif.write(contenido_nuevo_unif)
+    print(f"[SNAPSHOT M3U 2000_UNIFICADA] Creado en: {ruta_snap_m3u_unif}")
+
+    os.makedirs(os.path.dirname(RUTA_LOGOS_JSON), exist_ok=True)
+    with open(RUTA_LOGOS_JSON, "w", encoding="utf-8") as f_logos:
+        json.dump(logos_actualizados, f_logos, ensure_ascii=False, indent=2)
+        f_logos.write("\n")
+
+    with open(RUTA_CHANGELOG_2000, "w", encoding="utf-8") as f_md:
+        f_md.write("# Registro 2000_UNIFICADA\n\n")
+        f_md.write(f"- **Actualizado:** {fecha_now}\n")
+        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}`\n")
+        f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
+        f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
+        f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
+
+    actualizar_index_2000_en_listas(timestamp_str=timestamp_str, ahora_utc=datetime.datetime.now(datetime.timezone.utc))
+
+    return len(logos_actualizados)
 
 
-def archivar_si_cambia(archivo_salida: Path, nuevo_contenido: str, carpeta_destino: Path, prefijo: str, marca_tiempo: str) -> None:
-    if archivo_salida.exists():
-        anterior = archivo_salida.read_text(encoding="utf-8", errors="replace")
-        if anterior != nuevo_contenido:
-            carpeta_destino.mkdir(parents=True, exist_ok=True)
-            destino_backup = carpeta_destino / f"{prefijo}_{marca_tiempo}"
-            contador = 1
-            while destino_backup.exists():
-                destino_backup = carpeta_destino / f"{prefijo}_{marca_tiempo}_{contador}"
-                contador += 1
-            archivo_salida.rename(destino_backup)
-            print(f"Archivo anterior movido a '{destino_backup.relative_to(BASE_DIR)}'.")
-    archivo_salida.write_text(nuevo_contenido, encoding="utf-8")
 
 
-def guardar_lista_individual(
-    ruta_lista: Path,
-    canales: list[dict],
-    marca_tiempo: str,
-    mapa_logos: tuple[dict[str, dict], dict[str, dict]] | None = None,
-) -> None:
-    lineas = construir_m3u(canales, es_unificada=False, mapa_logos=mapa_logos)
-    if len(lineas) > 1:
-        contenido = "\n".join(lineas) + "\n"
-        carpeta_antiguas = CARPETA_ANTIGUAS_BASE / ruta_lista.name
-        archivar_si_cambia(ruta_lista, contenido, carpeta_antiguas, ruta_lista.name, marca_tiempo)
+IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
+URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 
 
-def _parsear_fecha_backup(nombre_archivo: str, prefijo: str) -> datetime | None:
-    marca = f"{prefijo}_"
-    sin_prefijo = nombre_archivo[len(marca):] if nombre_archivo.startswith(marca) else nombre_archivo
-    m = re.match(r"^(\d{4})-?(\d{2})-?(\d{2})[_-](\d{2})-?(\d{2})(?:-?(\d{2}))?", sin_prefijo)
+def _formatear_etiqueta_snapshot(prefijo: str, timestamp_str: str, fecha_hoy_iso: str) -> str:
+    m = re.match(r"^(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})(?:-(\d{2}))?$", str(timestamp_str or "").strip())
     if not m:
-        return None
-    anio, mes, dia, hora, minuto = int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4)), int(m.group(5))
-    segundo = int(m.group(6)) if m.group(6) else 0
-    try:
-        return datetime(anio, mes, dia, hora, minuto, segundo)
-    except ValueError:
-        return None
+        return f"{prefijo} · {timestamp_str}"
+    fecha_parte, hh, mm = m.group(1), m.group(2), m.group(3)
+    sufijo_hoy = " (hoy)" if fecha_parte == fecha_hoy_iso else ""
+    return f"{prefijo} · {fecha_parte} {hh}:{mm}{sufijo_hoy}"
 
 
-def _construir_items_antiguas(carpeta: Path, prefijo: str, ruta_web_rel: str, ahora: datetime) -> list[dict]:
-    if not carpeta.exists():
-        return []
+def _recolectar_antiguas_de_carpeta(dir_snap_m3u: str, subcarpeta_url: str, patron_prefijo: str, etiqueta_base: str, fecha_hoy_iso: str, previas_por_url: dict[str, dict]) -> list[dict]:
+    entradas_por_url: dict[str, dict] = {}
+    for u, item in previas_por_url.items():
+        if f"/listas/snapshots/m3u/{subcarpeta_url}/" in u:
+            entradas_por_url[u] = dict(item)
 
-    entradas: list[tuple[datetime, str, str]] = []
-    for ruta in carpeta.iterdir():
-        if not ruta.is_file():
-            continue
-        dt = _parsear_fecha_backup(ruta.name, prefijo)
-        if dt is None:
-            continue
-        dias = max(0, (ahora.date() - dt.date()).days)
-        etiqueta_dias = "hoy" if dias == 0 else ("hace 1 día" if dias == 1 else f"hace {dias} días")
-        titulo = f"{prefijo} · {dt.strftime('%Y-%m-%d %H:%M')} ({etiqueta_dias})"
-        url_raw = f"{RAW_BASE_REPO}/{ruta_web_rel}/{urllib.parse.quote(ruta.name)}"
-        entradas.append((dt, titulo, url_raw))
+    if os.path.isdir(dir_snap_m3u):
+        archivos_m3u = sorted(
+            [fn for fn in os.listdir(dir_snap_m3u) if os.path.isfile(os.path.join(dir_snap_m3u, fn))],
+            reverse=True,
+        )
+        for fn in archivos_m3u:
+            fn_sin_ext = fn[:-4] if fn.endswith(".m3u") else fn
+            m_ts = re.match(rf"^{re.escape(patron_prefijo)}_(.+)$", fn_sin_ext)
+            ts_item = m_ts.group(1) if m_ts else fn_sin_ext
+            url_raw_snap = f"{URL_RAW_BASE_2000}/listas/snapshots/m3u/{subcarpeta_url}/{fn}"
+            entradas_por_url[url_raw_snap] = {
+                "name": _formatear_etiqueta_snapshot(etiqueta_base, ts_item, fecha_hoy_iso),
+                "image": IMAGEN_INDEX_2000,
+                "url": url_raw_snap,
+                "import": True,
+            }
 
-    entradas.sort(key=lambda x: x[0], reverse=True)
+    return sorted(
+        entradas_por_url.values(),
+        key=lambda x: x.get("name") or "",
+        reverse=True,
+    )
 
-    return [
+
+def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.datetime) -> str:
+    os.makedirs(CARPETA_LISTAS_DESTINO, exist_ok=True)
+    ruta_index_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "2000")
+
+    fecha_corta = ahora_utc.strftime("%d/%m/%y")
+    fecha_hoy_iso = ahora_utc.strftime("%Y-%m-%d")
+
+    previas_por_url: dict[str, dict] = {}
+    if os.path.isfile(ruta_index_2000):
+        try:
+            with open(ruta_index_2000, "r", encoding="utf-8") as f_prev:
+                data_prev = json.load(f_prev)
+            if isinstance(data_prev, dict):
+                def _extraer_prev(nodos: list) -> None:
+                    for nodo in nodos:
+                        if not isinstance(nodo, dict):
+                            continue
+                        u = str(nodo.get("url") or "").strip()
+                        if u and "/snapshots/m3u/" in u:
+                            previas_por_url[u] = {
+                                "name": str(nodo.get("name") or "").strip(),
+                                "image": str(nodo.get("image") or IMAGEN_INDEX_2000).strip(),
+                                "url": u,
+                                "import": bool(nodo.get("import", True)),
+                            }
+                        if isinstance(nodo.get("groups"), list):
+                            _extraer_prev(nodo["groups"])
+                if isinstance(data_prev.get("groups"), list):
+                    _extraer_prev(data_prev["groups"])
+        except Exception as e:
+            print(f"[AVISO] No se pudo leer historial previo de {ruta_index_2000}: {e}")
+
+    # 1. Grupo principal: 2000 Unificada Global
+    dir_snap_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
+    os.makedirs(dir_snap_unif, exist_ok=True)
+    antiguas_unif = _recolectar_antiguas_de_carpeta(
+        dir_snap_m3u=dir_snap_unif,
+        subcarpeta_url="2000_UNIFICADA",
+        patron_prefijo="2000_UNIFICADA",
+        etiqueta_base="2000_UNIFICADA",
+        fecha_hoy_iso=fecha_hoy_iso,
+        previas_por_url=previas_por_url,
+    )
+
+    num_listas = len(LISTAS_CONFIG)
+    grupos_raiz: list[dict] = [
         {
-            "name": titulo,
-            "image": IMAGEN_CARPETA,
-            "url": url_raw,
-            "import": True,
+            "name": f"2000 Unificada Global ({num_listas} Listas)",
+            "image": IMAGEN_INDEX_2000,
+            "groups": [
+                {
+                    "name": "Lista Unificada Global",
+                    "image": IMAGEN_INDEX_2000,
+                    "url": f"{URL_RAW_BASE_2000}/listas/2000_UNIFICADA",
+                    "import": True,
+                },
+                {
+                    "name": f"Antiguas ({len(antiguas_unif)})",
+                    "image": IMAGEN_INDEX_2000,
+                    "groups": antiguas_unif,
+                },
+            ],
         }
-        for _, titulo, url_raw in entradas
     ]
 
+    # 2. Resto de listas M3U individuales (2001 .. 2012)
+    grupos_listas_individuales: list[dict] = []
+    for lista_cfg in LISTAS_CONFIG:
+        lid = str(lista_cfg.get("id") or "").strip()
+        nom = str(lista_cfg.get("nombre") or "").strip()
+        titulo_lista = f"{lid} · {nom}".strip(" ·")
+        nombre_fichero_lista = nombre_archivo_lista_2000(lista_cfg)
+        subcarpeta_snap = nombre_carpeta_lista(lista_cfg)
 
-def _construir_bloque_lista(
-    titulo_grupo: str,
-    nombre_actual: str,
-    archivo_rel: str,
-    carpeta_antiguas: Path,
-    prefijo_antiguas: str,
-    ruta_web_antiguas: str,
-    ahora: datetime,
-) -> dict:
-    items_antiguas = _construir_items_antiguas(carpeta_antiguas, prefijo_antiguas, ruta_web_antiguas, ahora)
-    subgrupos: list[dict] = [
-        {
-            "name": nombre_actual,
-            "image": IMAGEN_CARPETA,
-            "url": f"{RAW_BASE_REPO}/{archivo_rel}",
-            "import": True,
-        }
-    ]
-    if items_antiguas:
-        subgrupos.append({
-            "name": f"Antiguas ({len(items_antiguas)})",
-            "image": IMAGEN_CARPETA,
-            "groups": items_antiguas,
+        nombre_lista_archivo = re.sub(r'[<>:"/\|?*]+', "_", nom or lid or "lista")
+        nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
+
+        antiguas_lista = _recolectar_antiguas_de_carpeta(
+            dir_snap_m3u=os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta_snap),
+            subcarpeta_url=subcarpeta_snap,
+            patron_prefijo=f"{nombre_lista_archivo}_{str(lista_cfg.get('code') or '').strip()}",
+            etiqueta_base=f"{lid}_{nom}".strip("_"),
+            fecha_hoy_iso=fecha_hoy_iso,
+            previas_por_url=previas_por_url,
+        )
+
+        sub_items: list[dict] = [
+            {
+                "name": titulo_lista,
+                "image": IMAGEN_INDEX_2000,
+                "url": f"{URL_RAW_BASE_2000}/listas/{nombre_fichero_lista}",
+                "import": True,
+            }
+        ]
+        if antiguas_lista:
+            sub_items.append({
+                "name": f"Antiguas ({len(antiguas_lista)})",
+                "image": IMAGEN_INDEX_2000,
+                "groups": antiguas_lista,
+            })
+
+        grupos_listas_individuales.append({
+            "name": titulo_lista,
+            "image": IMAGEN_INDEX_2000,
+            "groups": sub_items,
         })
 
-    return {
-        "name": titulo_grupo,
-        "image": IMAGEN_CARPETA,
-        "groups": subgrupos,
+    grupos_raiz.append({
+        "name": f"Listas M3U Individuales ({num_listas})",
+        "image": IMAGEN_INDEX_2000,
+        "groups": grupos_listas_individuales,
+    })
+
+    index_obj = {
+        "name": "2000 · Mylinkpaste Index",
+        "author": f"Actualizada {fecha_corta}",
+        "image": IMAGEN_INDEX_2000,
+        "groups": grupos_raiz,
     }
 
+    with open(ruta_index_2000, "w", encoding="utf-8") as f_idx:
+        json.dump(index_obj, f_idx, ensure_ascii=False, indent=2)
+        f_idx.write("\n")
 
-def construir_json_1000(ahora: datetime) -> dict:
-    groups = [
-        _construir_bloque_lista(
-            titulo_grupo="1000 Unificada Global (11 Listas)",
-            nombre_actual="Lista Unificada Global",
-            archivo_rel="1000_UNIFICADA",
-            carpeta_antiguas=CARPETA_ANTIGUAS_UNIFICADA,
-            prefijo_antiguas="1000_UNIFICADA",
-            ruta_web_antiguas="antiguas/1000_UNIFICADA",
-            ahora=ahora,
-        )
-    ]
-
-    for cfg in LISTAS_CONFIG:
-        lid = cfg["id"]
-        nombre = cfg["nombre"]
-        groups.append(
-            _construir_bloque_lista(
-                titulo_grupo=f"{lid} {nombre}",
-                nombre_actual=f"Lista {lid} ({nombre})",
-                archivo_rel=lid,
-                carpeta_antiguas=CARPETA_ANTIGUAS_BASE / lid,
-                prefijo_antiguas=lid,
-                ruta_web_antiguas=f"antiguas/{lid}",
-                ahora=ahora,
-            )
-        )
-
-    return {
-        "name": "1000 · Mylinkpaste Index",
-        "author": f"Actualizada {ahora.strftime('%d/%m/%y')}",
-        "image": IMAGEN_CARPETA,
-        "groups": groups,
-    }
+    print(f"[INDEX 2000] Actualizado en: {ruta_index_2000} con {num_listas} listas M3U y {len(antiguas_unif)} antiguas de 2000_UNIFICADA.")
+    return ruta_index_2000
 
 
 def main() -> None:
-    ahora = datetime.now()
-    marca_tiempo = ahora.strftime("%Y-%m-%d_%H-%M")
-    mapa_logos = cargar_mapa_logos()
-    canales_globales: list[dict] = []
-    resumen_listas: list[str] = []
+    ahora_utc = datetime.datetime.now(datetime.timezone.utc)
+    timestamp_archivo = ahora_utc.strftime("%Y-%m-%d_%H-%M-%S")
+    fecha_now = ahora_utc.strftime("%Y-%m-%d %H:%M:%S UTC")
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=False,
-            args=[
-                "--no-sandbox",
-                "--disable-dev-shm-usage",
-                "--window-size=1920,1080",
-            ],
-        )
-        context = browser.new_context(
-            locale="es-ES",
-            viewport={"width": 1920, "height": 1080},
-            extra_http_headers={"Accept": "application/json, text/html;q=0.9, */*;q=0.8"},
-        )
-        page = context.new_page()
+    resultados_consulta, snapshots_creados = fase_1_guardar_json_originales(
+        timestamp_str=timestamp_archivo,
+        carpeta_base=CARPETA_SNAPSHOTS_2000,
+    )
 
-        try:
-            page.goto(BASE_MYLINKPASTE, wait_until="domcontentloaded", timeout=30000)
-            page.wait_for_timeout(3000)
-        except Exception:
-            pass
+    fase_2_crear_listas_2000_y_unificada(
+        resultados_consulta=resultados_consulta,
+        timestamp_str=timestamp_archivo,
+        fecha_now=fecha_now,
+        snapshots_creados=snapshots_creados,
+    )
 
-        for cfg in LISTAS_CONFIG:
-            lid = cfg["id"]
-            nombre = cfg["nombre"]
-            codigo = cfg["code"]
+    sincronizar_git_remoto()
 
-            canales_lista = obtener_canales_codigo(page, codigo)
-            print(f"[{lid} {nombre}] -> {len(canales_lista)} canales")
-            resumen_listas.append(f"- **{lid} {nombre}** (`{codigo}`): **{len(canales_lista)}** canales")
-            if canales_lista:
-                guardar_lista_individual(BASE_DIR / lid, canales_lista, marca_tiempo, mapa_logos=mapa_logos)
-                canales_globales.extend(canales_lista)
 
-        browser.close()
+def sincronizar_git_remoto() -> None:
+    import subprocess
+    import sys
 
-    if not canales_globales:
-        print("AVISO: No se obtuvieron canales en esta ejecución (posible bloqueo temporal o caída de la fuente). Se mantienen las listas actuales.")
+    activar = ("--git-sync" in sys.argv) or (os.environ.get("GIT_SYNC", "").strip() in ("1", "true", "yes"))
+    if not activar:
         return
 
-    nuevos_en_logos = registrar_nuevos_canales_en_logos_json(canales_globales, mapa_logos)
-    if nuevos_en_logos > 0:
-        mapa_logos = cargar_mapa_logos()
-
-    lineas_unificadas = construir_m3u(
-        canales_globales,
-        es_unificada=True,
-        mapa_logos=mapa_logos,
-    )
-    contenido_unificado = "\n".join(lineas_unificadas) + "\n"
-    total_unificados = (len(lineas_unificadas) - 1) // 2
-
-    archivar_si_cambia(
-        ARCHIVO_UNIFICADA,
-        contenido_unificado,
-        CARPETA_ANTIGUAS_UNIFICADA,
-        "1000_UNIFICADA",
-        marca_tiempo,
-    )
-
-    total_nombres_unicos = guardar_lista_canales_unicos(canales_globales, mapa_logos=mapa_logos)
-
-    nuevo_json = json.dumps(construir_json_1000(ahora), indent=2, ensure_ascii=False) + "\n"
-    ARCHIVO_1000.write_text(nuevo_json, encoding="utf-8")
-
-    fecha_legible = ahora.strftime("%Y-%m-%d %H:%M:%S")
-    entrada_log = [
-        f"## {fecha_legible} — Actualización global Index `1000`",
-        f"- Canales únicos en `1000_UNIFICADA`: **{total_unificados}** (de {len(canales_globales)} totales)",
-        f"- Nombres únicos de canal en `CANALES_UNICOS`: **{total_nombres_unicos}**",
-        f"- Canales nuevos añadidos a `logos.json` (`SIN ASIGNAR`): **{nuevos_en_logos}**",
-        *resumen_listas,
-        "",
-    ]
-    CHANGELOG_FILE.write_text("\n".join(entrada_log) + "\n", encoding="utf-8")
-    print(f"Index '1000', '1000_UNIFICADA' ({total_unificados} enlaces) y 'CANALES_UNICOS' ({total_nombres_unicos} nombres) actualizados.")
+    try:
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=RAIZ_REPO, check=True)
+        subprocess.run(["git", "push", "origin", "main"], cwd=RAIZ_REPO, check=True)
+        print("[GIT] Sincronización con origin/main completada.")
+    except subprocess.CalledProcessError as e:
+        print(f"[GIT][AVISO] Error al sincronizar con origin/main (código {e.returncode}): {e}")
 
 
 if __name__ == "__main__":
