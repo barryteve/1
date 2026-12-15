@@ -719,13 +719,13 @@ def fase_2_crear_listas_2000_y_unificada(
             if not activo:
                 continue
 
-            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
-            grupo_nombre = normalizar_grupo_canal(grupo_lista, nombre_base_canal)
-            tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
             # Normalizar siempre desde el nombre original de la fuente (sin arrastrar sufijos hex previos de logos.json)
             nombre_base_canal = limpiar_sufijos_hex_finales(
                 normalizar_nombre_canal(str(tvg_name_item or raw).strip())
             )
+            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
+            grupo_nombre = normalizar_grupo_canal(grupo_lista, nombre_base_canal)
+            tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
             tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
             ace_k = str(ace_id or "").strip().lower()
             base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
@@ -816,6 +816,8 @@ def fase_2_crear_listas_2000_y_unificada(
     actualizar_index_2000_en_listas(timestamp_str=timestamp_str, ahora_utc=datetime.datetime.now(datetime.timezone.utc))
 
     return len(logos_actualizados)
+
+
 
 
 IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
