@@ -12,7 +12,12 @@
       "url": "https://raw.githubusercontent.com/barryteve/1/main/1000",
       "import": true
     },
-
+    {
+      "name": "🏴‍☠️ AceSport2",
+      "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
+      "url": "https://raw.githubusercontent.com/barryteve/1/main/2000",
+      "import": true
+    },
     {
       "name": "🏴‍☠️ TDT",
       "image": "https://t3.ftcdn.net/jpg/07/14/25/68/360_F_714256825_TrkwFJPhnoW0e0Lhk1fcGtso154dnDbj.jpg",
