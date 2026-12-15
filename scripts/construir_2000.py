@@ -347,7 +347,11 @@ def fase_1_guardar_json_originales(
         os.makedirs(dir_destino, exist_ok=True)
         nombre_lista_archivo = re.sub(r'[<>:"/\\|?*]+', "_", nom_lista or lid or "lista")
         nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
-        nombre_fichero = f"{nombre_lista_archivo}_{timestamp_str}.json"
+        codigo_limpio = re.sub(r'[<>:"/\\|?*\s]+', "_", code or "").strip("_")
+        if codigo_limpio:
+            nombre_fichero = f"{nombre_lista_archivo}_{codigo_limpio}_{timestamp_str}.json"
+        else:
+            nombre_fichero = f"{nombre_lista_archivo}_{timestamp_str}.json"
         ruta_fichero = os.path.join(dir_destino, nombre_fichero)
 
         documento_json = {
@@ -571,7 +575,7 @@ def fase_2_crear_listas_2000_y_unificada(
     with open("CHANGELOG_2000.md", "w", encoding="utf-8") as f_md:
         f_md.write("# Registro 2000_UNIFICADA\n\n")
         f_md.write(f"- **Actualizado:** {fecha_now}\n")
-        f_md.write(f"- **Fase 1 (JSON originales guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_2000}/<id>_<nombre>/<nombre>_{timestamp_str}.json`\n")
+        f_md.write(f"- **Fase 1 (JSON originales guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_2000}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json`\n")
         f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
         f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
         f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
