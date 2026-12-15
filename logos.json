@@ -16,22 +16,6 @@
     "activo": true
   },
   {
-    "canal_raw": "DAZN Baloncesto 720p **",
-    "group_title": "BALONCESTO",
-    "tvg_id": "",
-    "tvg_name": "DAZN Baloncesto 720p **",
-    "logo": "",
-    "acestream_id": "7c999fd33e827ed6fae156a732f7ab632c9eee21",
-    "url": "acestream://7c999fd33e827ed6fae156a732f7ab632c9eee21",
-    "lista_origen": "2001 Elcano",
-    "code": "681fc74c1833d17ffd9a9c59",
-    "info_completa": {
-      "name": "DAZN Baloncesto 720p **",
-      "url": "acestream://7c999fd33e827ed6fae156a732f7ab632c9eee21"
-    },
-    "activo": true
-  },
-  {
     "canal_raw": "DAZN Baloncesto 1080p *",
     "group_title": "BALONCESTO",
     "tvg_id": "",
@@ -53,13 +37,13 @@
     "tvg_id": "",
     "tvg_name": "DAZN Baloncesto 1080p **",
     "logo": "",
-    "acestream_id": "9c081f3fa177232d4eb6e53ed3b5b41c58146549",
-    "url": "acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549",
+    "acestream_id": "9c20fb0be1246be3fc9db8d76a7b5b150737454e",
+    "url": "acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
       "name": "DAZN Baloncesto 1080p **",
-      "url": "acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549"
+      "url": "acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e"
     },
     "activo": true
   },
@@ -69,13 +53,13 @@
     "tvg_id": "",
     "tvg_name": "DAZN Baloncesto 1080p **",
     "logo": "",
-    "acestream_id": "9c20fb0be1246be3fc9db8d76a7b5b150737454e",
-    "url": "acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e",
+    "acestream_id": "9c081f3fa177232d4eb6e53ed3b5b41c58146549",
+    "url": "acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
       "name": "DAZN Baloncesto 1080p **",
-      "url": "acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e"
+      "url": "acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549"
     },
     "activo": true
   },
@@ -309,13 +293,13 @@
     "tvg_id": "",
     "tvg_name": "M+ LaLiga 1080p **",
     "logo": "",
-    "acestream_id": "cd101f9de15832fe55317a092fc3d1644e4ff291",
-    "url": "acestream://cd101f9de15832fe55317a092fc3d1644e4ff291",
+    "acestream_id": "a9c1c281f7968ad258de289ab2e26ef76f16991a",
+    "url": "acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
       "name": "M+ LaLiga 1080p **",
-      "url": "acestream://cd101f9de15832fe55317a092fc3d1644e4ff291"
+      "url": "acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a"
     },
     "activo": true
   },
@@ -341,13 +325,13 @@
     "tvg_id": "",
     "tvg_name": "M+ LaLiga 1080p **",
     "logo": "",
-    "acestream_id": "a9c1c281f7968ad258de289ab2e26ef76f16991a",
-    "url": "acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a",
+    "acestream_id": "cd101f9de15832fe55317a092fc3d1644e4ff291",
+    "url": "acestream://cd101f9de15832fe55317a092fc3d1644e4ff291",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
       "name": "M+ LaLiga 1080p **",
-      "url": "acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a"
+      "url": "acestream://cd101f9de15832fe55317a092fc3d1644e4ff291"
     },
     "activo": true
   },
@@ -565,13 +549,13 @@
     "tvg_id": "",
     "tvg_name": "M+ Liga de Campeones 4 1080p **",
     "logo": "",
-    "acestream_id": "5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd",
-    "url": "acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd",
+    "acestream_id": "cd8799ca63120a6c4e5559fd214b0163a451df2e",
+    "url": "acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
       "name": "M+ Liga de Campeones 4 1080p **",
-      "url": "acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd"
+      "url": "acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e"
     },
     "activo": true
   },
@@ -581,13 +565,13 @@
     "tvg_id": "",
     "tvg_name": "M+ Liga de Campeones 4 1080p **",
     "logo": "",
-    "acestream_id": "cd8799ca63120a6c4e5559fd214b0163a451df2e",
-    "url": "acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e",
+    "acestream_id": "5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd",
+    "url": "acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd",
     "lista_origen": "2001 Elcano",
     "code": "681fc74c1833d17ffd9a9c59",
     "info_completa": {
       "name": "M+ Liga de Campeones 4 1080p **",
-      "url": "acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e"
+      "url": "acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd"
     },
     "activo": true
   },
