@@ -1,14 +1,14 @@
 {
-  "name": "2000 · Mylinkpaste Index",
+  "name": "TEBASTV",
   "author": "Actualizada 15/12/26",
   "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
   "groups": [
     {
-      "name": "2000 Unificada Global (11 Listas)",
+      "name": "Lista Global",
       "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
       "groups": [
         {
-          "name": "Lista Unificada Global",
+          "name": "Lista Global",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000_UNIFICADA",
           "import": true
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "name": "Listas M3U Individuales (11)",
+      "name": "Listas Individuales (11)",
       "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
       "groups": [
         {
