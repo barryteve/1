@@ -1,0 +1,641 @@
+import datetime
+import html
+import json
+import os
+import re
+import unicodedata
+import urllib.error
+import urllib.request
+
+BASE_MYLINKPASTE = "https://test.bytokyo.dpdns.org"
+
+LISTAS_CONFIG = [
+    {"id": "2001", "nombre": "Elcano", "code": "681fc74c1833d17ffd9a9c59"},
+    {"id": "2002", "nombre": "Mamandurrias", "code": "682cb7103451b27a40bc9aa2"},
+    {"id": "2003", "nombre": "Shickat", "code": "68769ab93451b27a40bc9f6b"},
+    {"id": "2004", "nombre": "Ordóñez", "code": "694a9cd6d05ee80b5cd7eb19"},
+    {"id": "2005", "nombre": "Nanostreams", "code": "68a975d43451b27a40bca0b3"},
+    {"id": "2006", "nombre": "Euphorbia", "code": "6983264cd05ee80b5cd83776"},
+    {"id": "2008", "nombre": "Matteo", "code": "68b1dfe33451b27a40bca11d"},
+    {"id": "2009", "nombre": "LucasTokyo Unificado", "code": "695d5309d05ee80b5cd7efad"},
+    {"id": "2010", "nombre": "Euphorbia Champion", "code": "6a9fd362fa2693a3a8f5dcfd"},
+    {"id": "2011", "nombre": "Euphorbia F1", "code": "6aa3c781fa2693a3a8f5de17"},
+    {"id": "2012", "nombre": "Euphorbia MotoGP", "code": "6aa3b0eefa2693a3a8f5de10"},
+]
+
+RAIZ_REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+RUTA_LOGOS_JSON = os.path.join(RAIZ_REPO, "logos.json")
+RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
+CARPETA_LISTAS_DESTINO = os.path.join(RAIZ_REPO, "listas")
+CARPETA_SNAPSHOTS_2000 = os.path.join(CARPETA_LISTAS_DESTINO, "snapshots")
+CARPETA_SNAPSHOTS_JSON = os.path.join(CARPETA_SNAPSHOTS_2000, "json")
+CARPETA_SNAPSHOTS_M3U = os.path.join(CARPETA_SNAPSHOTS_2000, "m3u")
+CARPETA_BACKUP_M3U = os.path.join(CARPETA_LISTAS_DESTINO, "backupm3u")
+
+
+def construir_urls_paste(base_url: str, code: str) -> list[str]:
+    base = str(base_url or "").rstrip("/")
+    c = str(code or "").strip().strip("/")
+    if not base or not c:
+        return []
+    return [
+        f"{base}/raw/{c}",
+        f"{base}/api/paste/{c}",
+        f"{base}/{c}",
+    ]
+
+
+def consultar_url_cruda(base_url: str, code: str, timeout: int = 20) -> tuple[str, str]:
+    headers = {
+        "User-Agent": "Mozilla/5.0 (compatible; 2000UnificadaBot/1.0)",
+        "Accept": "*/*",
+    }
+    mejor_crudo = ""
+    mejor_url = ""
+
+    for url in construir_urls_paste(base_url, code):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                crudo = resp.read().decode("utf-8", errors="replace").strip()
+            if not crudo:
+                continue
+            if re.search(r"[0-9a-fA-F]{40}", crudo) or "#EXTINF" in crudo or crudo.lstrip().startswith("["):
+                return crudo, url
+            if not mejor_crudo:
+                mejor_crudo = crudo
+                mejor_url = url
+        except urllib.error.HTTPError as e:
+            print(f"[AVISO] HTTP {e.code} en {url}")
+        except urllib.error.URLError as e:
+            print(f"[AVISO] Error de red en {url}: {e}")
+        except Exception as e:
+            print(f"[AVISO] Error consultando {url}: {e}")
+
+    return mejor_crudo, mejor_url
+
+
+def desempaquetar_contenido_util(crudo: str) -> str:
+    s = str(crudo or "").strip()
+    if not s:
+        return ""
+    if s.startswith("{"):
+        try:
+            obj = json.loads(s)
+            if isinstance(obj, dict):
+                for clave in ("content", "data", "text", "paste", "raw", "body"):
+                    val = obj.get(clave)
+                    if isinstance(val, str) and val.strip():
+                        return val.strip()
+        except Exception:
+            pass
+    if "<html" in s.lower() or "<!doctype" in s.lower() or "<pre" in s.lower() or "<textarea" in s.lower():
+        for tag in ("textarea", "pre", "code"):
+            m = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", s, flags=re.IGNORECASE | re.DOTALL)
+            if m:
+                interno = html.unescape(m.group(1)).strip()
+                if interno:
+                    return interno
+    return s
+
+
+def nombre_carpeta_lista(lista_cfg: dict) -> str:
+    lid = str(lista_cfg.get("id") or "").strip()
+    nom = str(lista_cfg.get("nombre") or "").strip()
+    etiqueta = f"{lid}_{nom}" if lid and nom else (nom or lid or "lista")
+    limpio = re.sub(r'[<>:"/\\|?*]+', "_", etiqueta)
+    limpio = re.sub(r"\s+", "_", limpio).strip("_")
+    return limpio or "lista"
+
+
+def nombre_archivo_lista_2000(lista_cfg: dict) -> str:
+    lid = str(lista_cfg.get("id") or "").strip()
+    nom = str(lista_cfg.get("nombre") or "").strip()
+    code = str(lista_cfg.get("code") or "").strip()
+    partes = [p for p in (lid, nom, code) if p]
+    base = "_".join(partes) if partes else "lista"
+    limpio = re.sub(r'[<>:"/\\|?*]+', "_", base)
+    limpio = re.sub(r"\s+", "_", limpio).strip("_")
+    return limpio or "lista"
+
+
+def limpiar_nombre_clave(texto: str) -> str:
+    s = unicodedata.normalize("NFKD", str(texto or ""))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = re.sub(r"\s+", " ", s).strip().lower()
+    return s
+
+
+def _es_ruido_json_o_clave(texto: str) -> bool:
+    t = str(texto or "").strip()
+    if not t:
+        return True
+    if re.match(
+        r'^["\']?(?:url|acestream|acestream_id|id|link|stream|extinf|group|group_title)["\']?\s*[:=]?\s*["\']?$',
+        t,
+        flags=re.IGNORECASE,
+    ):
+        return True
+    if t in ("{", "}", "[", "]", '"', "'", ",", ":"):
+        return True
+    return False
+
+
+def _extraer_atributo_extinf(linea: str, attr: str) -> str:
+    m = re.search(rf'{re.escape(attr)}="([^"]*)"', linea, flags=re.IGNORECASE)
+    return m.group(1).strip() if m else ""
+
+
+def _extraer_de_lista_json(obj_lista: list, grupo_heredado: str = "") -> list[dict]:
+    entradas: list[dict] = []
+    for entry in obj_lista:
+        if not isinstance(entry, dict):
+            continue
+
+        nombre_nodo = str(
+            entry.get("canal_raw")
+            or entry.get("name")
+            or entry.get("title")
+            or entry.get("canal")
+            or entry.get("tvg_name")
+            or entry.get("canal_estandarizado")
+            or ""
+        ).strip()
+
+        grupo_actual = str(
+            entry.get("group_title_original")
+            or entry.get("group_title")
+            or entry.get("group")
+            or entry.get("categoria")
+            or ""
+        ).strip()
+
+        # Si el nodo tiene subLinks o ref_resolved, su "name" suele representar el nombre del grupo/categoría
+        es_contenedor = isinstance(entry.get("subLinks"), list) or isinstance(entry.get("ref_resolved"), list)
+        grupo_para_hijos = grupo_actual or (nombre_nodo if es_contenedor and nombre_nodo else grupo_heredado)
+
+        if isinstance(entry.get("ref_resolved"), list):
+            entradas.extend(_extraer_de_lista_json(entry["ref_resolved"], grupo_heredado=grupo_para_hijos))
+
+        if isinstance(entry.get("subLinks"), list):
+            entradas.extend(_extraer_de_lista_json(entry["subLinks"], grupo_heredado=grupo_para_hijos))
+
+        ace_raw = " ".join(
+            str(entry.get(k) or "")
+            for k in ("acestream_id", "acestream", "id", "url", "link", "stream")
+        )
+        m_ace = re.search(r"([0-9a-fA-F]{40})", ace_raw)
+        if not m_ace:
+            continue
+
+        h = m_ace.group(1).lower()
+        grp_final = grupo_actual or grupo_heredado
+        tvg_id = str(entry.get("tvg_id") or entry.get("tvg-id") or "").strip()
+        tvg_name = str(entry.get("tvg_name") or entry.get("tvg-name") or "").strip()
+        tvg_logo = str(entry.get("tvg_logo") or entry.get("tvg-logo") or entry.get("logo") or "").strip()
+        extinf = str(entry.get("extinf") or "").strip()
+
+        nom = nombre_nodo
+        if _es_ruido_json_o_clave(nom):
+            nom = h
+
+        entradas.append({
+            "canal_raw": nom,
+            "group_title_lista": grp_final,
+            "tvg_id": tvg_id,
+            "tvg_name": tvg_name,
+            "tvg_logo": tvg_logo,
+            "acestream_id": h,
+            "url": f"acestream://{h}",
+            "extinf": extinf,
+            "raw_entry": entry,
+        })
+    return entradas
+
+
+def parsear_contenido_a_entradas(contenido_util: str) -> list[dict]:
+    entradas: list[dict] = []
+    texto_strip = str(contenido_util or "").strip()
+    if not texto_strip:
+        return entradas
+
+    if texto_strip.startswith("[") or texto_strip.startswith("{"):
+        try:
+            obj = json.loads(texto_strip)
+            if isinstance(obj, list):
+                entradas = _extraer_de_lista_json(obj)
+                if entradas:
+                    return entradas
+            elif isinstance(obj, dict):
+                for clave in ("canales", "channels", "items", "list", "data", "streams", "entries", "ref_resolved", "subLinks"):
+                    sub = obj.get(clave)
+                    if isinstance(sub, list):
+                        entradas = _extraer_de_lista_json(sub)
+                        if entradas:
+                            return entradas
+        except Exception:
+            pass
+
+    nombre_raw = ""
+    grupo_raw = ""
+    tvg_id = ""
+    tvg_name = ""
+    tvg_logo = ""
+    extinf_line = ""
+
+    for linea_raw in texto_strip.splitlines():
+        linea = linea_raw.strip()
+        if not linea:
+            continue
+
+        if linea.startswith("#EXTINF"):
+            extinf_line = linea
+            grupo_raw = _extraer_atributo_extinf(linea, "group-title")
+            tvg_id = _extraer_atributo_extinf(linea, "tvg-id")
+            tvg_name = _extraer_atributo_extinf(linea, "tvg-name")
+            tvg_logo = _extraer_atributo_extinf(linea, "tvg-logo")
+            partes = linea.split(",", 1)
+            nombre_raw = partes[1].strip() if len(partes) > 1 else ""
+            if not nombre_raw and tvg_name:
+                nombre_raw = tvg_name
+            continue
+
+        if linea in ("{", "}", "[", "]", "},", "],"):
+            continue
+
+        m_ace = re.search(r"(?:acestream://|[?&]id=)?([0-9a-fA-F]{40})", linea)
+        if m_ace:
+            h = m_ace.group(1).lower()
+            candidato_prefijo = linea[: m_ace.start()].strip()
+            if _es_ruido_json_o_clave(candidato_prefijo):
+                candidato_prefijo = ""
+            else:
+                candidato_prefijo = candidato_prefijo.strip(" :-|\t\"',")
+                if _es_ruido_json_o_clave(candidato_prefijo):
+                    candidato_prefijo = ""
+
+            nom = nombre_raw or candidato_prefijo or h
+            if _es_ruido_json_o_clave(nom):
+                nom = h
+
+            entradas.append({
+                "canal_raw": nom,
+                "group_title_lista": grupo_raw,
+                "tvg_id": tvg_id,
+                "tvg_name": tvg_name,
+                "tvg_logo": tvg_logo,
+                "acestream_id": h,
+                "url": f"acestream://{h}",
+                "extinf": extinf_line,
+                "raw_entry": {
+                    "canal_raw": nom,
+                    "group_title": grupo_raw,
+                    "tvg_id": tvg_id,
+                    "tvg_name": tvg_name,
+                    "tvg_logo": tvg_logo,
+                    "acestream_id": h,
+                    "url": f"acestream://{h}",
+                    "extinf": extinf_line,
+                },
+            })
+            nombre_raw = ""
+            grupo_raw = ""
+            tvg_id = ""
+            tvg_name = ""
+            tvg_logo = ""
+            extinf_line = ""
+
+    return entradas
+
+
+def cargar_logos_json(ruta: str = RUTA_LOGOS_JSON) -> list[dict]:
+    if not os.path.isfile(ruta):
+        return []
+    with open(ruta, "r", encoding="utf-8-sig") as f:
+        data = json.load(f)
+    return data if isinstance(data, list) else []
+
+
+def fase_1_guardar_json_originales(
+    timestamp_str: str,
+    carpeta_base: str = CARPETA_SNAPSHOTS_2000,
+) -> tuple[list[dict], list[str]]:
+    resultados_consulta: list[dict] = []
+    rutas_guardadas: list[str] = []
+
+    for lista_cfg in LISTAS_CONFIG:
+        lid = str(lista_cfg.get("id") or "").strip()
+        nom_lista = str(lista_cfg.get("nombre") or "").strip()
+        code = str(lista_cfg.get("code") or "").strip()
+        etiqueta_lista = f"{lid} {nom_lista}".strip()
+
+        crudo, url_usada = consultar_url_cruda(BASE_MYLINKPASTE, code)
+        if not crudo.strip():
+            continue
+
+        contenido_util = desempaquetar_contenido_util(crudo)
+        entradas = parsear_contenido_a_entradas(contenido_util)
+        if not entradas:
+            continue
+
+        json_original_parseado = None
+        for candidato_json in (contenido_util.strip(), crudo.strip()):
+            if candidato_json.startswith("[") or candidato_json.startswith("{"):
+                try:
+                    json_original_parseado = json.loads(candidato_json)
+                    break
+                except Exception:
+                    pass
+
+        subcarpeta = nombre_carpeta_lista(lista_cfg)
+        nombre_lista_archivo = re.sub(r'[<>:"/\\|?*]+', "_", nom_lista or lid or "lista")
+        nombre_lista_archivo = re.sub(r"\s+", "_", nombre_lista_archivo).strip("_") or "lista"
+        codigo_limpio = re.sub(r'[<>:"/\\|?*\s]+', "_", code or "").strip("_")
+        base_fichero = (
+            f"{nombre_lista_archivo}_{codigo_limpio}_{timestamp_str}"
+            if codigo_limpio
+            else f"{nombre_lista_archivo}_{timestamp_str}"
+        )
+
+        # 1) Snapshot JSON dentro de listas/snapshots/json/<id>_<nombre>/
+        dir_json = os.path.join(CARPETA_SNAPSHOTS_JSON, subcarpeta)
+        os.makedirs(dir_json, exist_ok=True)
+        ruta_fichero_json = os.path.join(dir_json, f"{base_fichero}.json")
+
+        documento_json = {
+            "id": lid,
+            "nombre": nom_lista,
+            "code": code,
+            "url_consulta": url_usada,
+            "fecha_hora_consulta": timestamp_str,
+            "json_original": json_original_parseado if json_original_parseado is not None else contenido_util,
+            "canales_parseados": [
+                {
+                    "canal_raw": e["canal_raw"],
+                    "group_title_original": e["group_title_lista"],
+                    "tvg_id": e["tvg_id"],
+                    "tvg_name": e["tvg_name"],
+                    "tvg_logo": e["tvg_logo"],
+                    "acestream_id": e["acestream_id"],
+                    "url": e["url"],
+                    "extinf": e["extinf"],
+                    "info_completa": e["raw_entry"],
+                }
+                for e in entradas
+            ],
+        }
+
+        with open(ruta_fichero_json, "w", encoding="utf-8") as f:
+            json.dump(documento_json, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
+        dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
+        os.makedirs(dir_m3u, exist_ok=True)
+        ruta_fichero_m3u = os.path.join(dir_m3u, f"{base_fichero}.m3u")
+
+        lineas_m3u_snap = ["#EXTM3U", ""]
+        for e in entradas:
+            grp_s = str(e.get("group_title_lista") or "").strip()
+            nom_s = str(e.get("tvg_name") or e.get("canal_raw") or "Canal").strip()
+            ace_s = str(e.get("acestream_id") or "").strip()
+            url_s = str(e.get("url") or f"acestream://{ace_s}").strip()
+            partes_nom_s = [p for p in (grp_s, nom_s) if p]
+            nom_mostrado_s = " - ".join(partes_nom_s)
+            attr_grp_s = f' group-title="{_escapar_atributo_m3u(grp_s)}"' if grp_s else ""
+            attr_logo_s = f' tvg-logo="{_escapar_atributo_m3u(e.get("tvg_logo") or "")}"' if e.get("tvg_logo") else ""
+            attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
+            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_grp_s},{nom_mostrado_s}")
+            lineas_m3u_snap.append(url_s)
+
+        with open(ruta_fichero_m3u, "w", encoding="utf-8") as f_m3u:
+            f_m3u.write("\n".join(lineas_m3u_snap) + "\n")
+
+        ruta_norm = ruta_fichero_json.replace("\\", "/")
+        rutas_guardadas.append(ruta_norm)
+        resultados_consulta.append({
+            "id": lid,
+            "nombre": nom_lista,
+            "etiqueta": etiqueta_lista,
+            "code": code,
+            "url_consulta": url_usada,
+            "ruta_snapshot": ruta_norm,
+            "entradas": entradas,
+        })
+
+    return resultados_consulta, rutas_guardadas
+
+
+def _escapar_atributo_m3u(val: str) -> str:
+    return str(val or "").replace('"', "'").strip()
+
+
+def _construir_extinf_con_info_completa(
+    raw: str,
+    grupo_nombre: str,
+    tvg_id: str,
+    tvg_name: str,
+    logo_url: str,
+    ace_id: str,
+    lista_origen: str,
+    code_lista: str,
+    info_extra: dict,
+) -> str:
+    atributos: list[str] = []
+    if tvg_id:
+        atributos.append(f'tvg-id="{_escapar_atributo_m3u(tvg_id)}"')
+    if tvg_name or raw:
+        atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
+    if logo_url:
+        atributos.append(f'tvg-logo="{_escapar_atributo_m3u(logo_url)}"')
+    if grupo_nombre:
+        atributos.append(f'group-title="{_escapar_atributo_m3u(grupo_nombre)}"')
+    if ace_id:
+        atributos.append(f'acestream-id="{_escapar_atributo_m3u(ace_id)}"')
+    if lista_origen:
+        atributos.append(f'lista-origen="{_escapar_atributo_m3u(lista_origen)}"')
+    if code_lista:
+        atributos.append(f'paste-code="{_escapar_atributo_m3u(code_lista)}"')
+
+    for k, v in sorted((info_extra or {}).items()):
+        if k in {
+            "canal_raw", "canal_estandarizado", "name", "title", "canal",
+            "group_title", "group_title_original", "group", "categoria",
+            "tvg_id", "tvg-id", "tvg_name", "tvg-name",
+            "tvg_logo", "tvg-logo", "logo",
+            "acestream_id", "acestream", "id", "url", "link", "stream", "extinf",
+        }:
+            continue
+        if isinstance(v, (str, int, float, bool)) and str(v).strip() != "":
+            clave_attr = re.sub(r"[^a-zA-Z0-9_-]+", "-", str(k).strip()).strip("-")
+            if clave_attr:
+                atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
+
+    attrs_str = (" " + " ".join(atributos)) if atributos else ""
+    grupo_limpio = str(grupo_nombre or "").strip()
+    nombre_canal = str(tvg_name or raw or "Canal").strip()
+    partes_nombre = [p for p in (grupo_limpio, nombre_canal) if p]
+    nombre_mostrado = " - ".join(partes_nombre)
+    return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
+
+
+def fase_2_crear_listas_2000_y_unificada(
+    resultados_consulta: list[dict],
+    timestamp_str: str,
+    fecha_now: str,
+    snapshots_creados: list[str],
+) -> int:
+    logos_previos = cargar_logos_json(RUTA_LOGOS_JSON)
+
+    por_raw: dict[str, dict] = {}
+    por_norm: dict[str, dict] = {}
+    for entry in logos_previos:
+        if not isinstance(entry, dict):
+            continue
+        raw_k = str(entry.get("canal_raw") or "").strip().lower()
+        est_k = limpiar_nombre_clave(entry.get("canal_estandarizado") or entry.get("canal_raw") or "")
+        if raw_k and raw_k not in por_raw:
+            por_raw[raw_k] = entry
+        if est_k and est_k not in por_norm:
+            por_norm[est_k] = entry
+
+    lineas_unificada = ["#EXTM3U", ""]
+    logos_actualizados: list[dict] = []
+    vistos_en_logos: set[tuple[str, str]] = set()
+    listas_2000_creadas: list[str] = []
+
+    os.makedirs(CARPETA_LISTAS_DESTINO, exist_ok=True)
+
+    for res in resultados_consulta:
+        etiqueta_lista = res["etiqueta"]
+        code_lista = res["code"]
+        nombre_fichero_lista = nombre_archivo_lista_2000(res)
+        lineas_lista_individual = ["#EXTM3U", ""]
+
+        for item in res["entradas"]:
+            raw = item["canal_raw"]
+            ace_id = item["acestream_id"]
+            grupo_lista = item["group_title_lista"]
+            tvg_id_item = item.get("tvg_id") or ""
+            tvg_name_item = item.get("tvg_name") or ""
+            tvg_logo_item = item.get("tvg_logo") or ""
+            raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
+
+            cfg_canal = por_raw.get(raw.lower()) or por_norm.get(limpiar_nombre_clave(raw)) or {}
+
+            activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
+            if not activo:
+                continue
+
+            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
+            grupo_nombre = str(grupo_lista or "").strip()
+            tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or "").strip()
+            tvg_name = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
+            logo_url = str(cfg_canal.get("logo") or tvg_logo_item or "").strip()
+
+            extinf_linea = _construir_extinf_con_info_completa(
+                raw=raw,
+                grupo_nombre=grupo_nombre,
+                tvg_id=tvg_id,
+                tvg_name=tvg_name,
+                logo_url=logo_url,
+                ace_id=ace_id,
+                lista_origen=etiqueta_lista,
+                code_lista=code_lista,
+                info_extra=raw_entry_item,
+            )
+            url_linea = f"acestream://{ace_id}"
+
+            lineas_lista_individual.append(extinf_linea)
+            lineas_lista_individual.append(url_linea)
+
+            lineas_unificada.append(extinf_linea)
+            lineas_unificada.append(url_linea)
+
+            clave_dedup_logos = (raw.lower(), ace_id.lower())
+            if clave_dedup_logos not in vistos_en_logos:
+                vistos_en_logos.add(clave_dedup_logos)
+                logos_actualizados.append({
+                    "canal_raw": raw,
+                    "group_title": grupo_nombre,
+                    "tvg_id": tvg_id,
+                    "tvg_name": tvg_name,
+                    "logo": logo_url,
+                    "acestream_id": ace_id,
+                    "url": url_linea,
+                    "lista_origen": etiqueta_lista,
+                    "code": code_lista,
+                    "info_completa": raw_entry_item,
+                    "activo": True,
+                })
+
+        if nombre_fichero_lista:
+            ruta_ind = os.path.join(CARPETA_LISTAS_DESTINO, nombre_fichero_lista)
+            contenido_nuevo_ind = "\n".join(lineas_lista_individual) + "\n"
+            if os.path.isfile(ruta_ind):
+                with open(ruta_ind, "r", encoding="utf-8") as f_prev:
+                    contenido_prev_ind = f_prev.read()
+                if contenido_prev_ind != contenido_nuevo_ind:
+                    dir_backup_snap = os.path.join(CARPETA_BACKUP_M3U, timestamp_str)
+                    os.makedirs(dir_backup_snap, exist_ok=True)
+                    with open(os.path.join(dir_backup_snap, nombre_fichero_lista), "w", encoding="utf-8") as f_bak:
+                        f_bak.write(contenido_prev_ind)
+            with open(ruta_ind, "w", encoding="utf-8") as f_ind:
+                f_ind.write(contenido_nuevo_ind)
+            listas_2000_creadas.append(ruta_ind.replace("\\", "/"))
+
+    ruta_unif = os.path.join(CARPETA_LISTAS_DESTINO, "2000_UNIFICADA")
+    contenido_nuevo_unif = "\n".join(lineas_unificada) + "\n"
+    if os.path.isfile(ruta_unif):
+        with open(ruta_unif, "r", encoding="utf-8") as f_prev_u:
+            contenido_prev_unif = f_prev_u.read()
+        if contenido_prev_unif != contenido_nuevo_unif:
+            dir_backup_snap = os.path.join(CARPETA_BACKUP_M3U, timestamp_str)
+            os.makedirs(dir_backup_snap, exist_ok=True)
+            with open(os.path.join(dir_backup_snap, "2000_UNIFICADA"), "w", encoding="utf-8") as f_bak_u:
+                f_bak_u.write(contenido_prev_unif)
+    with open(ruta_unif, "w", encoding="utf-8") as f_unif:
+        f_unif.write(contenido_nuevo_unif)
+
+    # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
+    dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
+    os.makedirs(dir_snap_m3u_unif, exist_ok=True)
+    ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}.m3u")
+    with open(ruta_snap_m3u_unif, "w", encoding="utf-8") as f_snap_unif:
+        f_snap_unif.write(contenido_nuevo_unif)
+
+    with open(RUTA_LOGOS_JSON, "w", encoding="utf-8") as f_logos:
+        json.dump(logos_actualizados, f_logos, ensure_ascii=False, indent=2)
+        f_logos.write("\n")
+
+    with open(RUTA_CHANGELOG_2000, "w", encoding="utf-8") as f_md:
+        f_md.write("# Registro 2000_UNIFICADA\n\n")
+        f_md.write(f"- **Actualizado:** {fecha_now}\n")
+        f_md.write(f"- **Fase 1 (Snapshots guardados):** {len(snapshots_creados)} en `{CARPETA_SNAPSHOTS_JSON}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.json` y `{CARPETA_SNAPSHOTS_M3U}/<id>_<nombre>/<nombre>_<code>_{timestamp_str}.m3u`\n")
+        f_md.write(f"- **Fase 2 (Listas en `listas/`):** {', '.join(listas_2000_creadas) if listas_2000_creadas else 'ninguna'}\n")
+        f_md.write(f"- **Entradas publicadas en `listas/2000_UNIFICADA`:** {len(logos_actualizados)}\n")
+        f_md.write("- **Grupo por canal:** Se extrae directamente de cada categoría/`ref_resolved` y `subLinks` del JSON sin aplicarlo a todos.\n")
+
+    return len(logos_actualizados)
+
+
+def main() -> None:
+    ahora_utc = datetime.datetime.now(datetime.timezone.utc)
+    timestamp_archivo = ahora_utc.strftime("%Y-%m-%d_%H-%M-%S")
+    fecha_now = ahora_utc.strftime("%Y-%m-%d %H:%M:%S UTC")
+
+    resultados_consulta, snapshots_creados = fase_1_guardar_json_originales(
+        timestamp_str=timestamp_archivo,
+        carpeta_base=CARPETA_SNAPSHOTS_2000,
+    )
+
+    fase_2_crear_listas_2000_y_unificada(
+        resultados_consulta=resultados_consulta,
+        timestamp_str=timestamp_archivo,
+        fecha_now=fecha_now,
+        snapshots_creados=snapshots_creados,
+    )
+
+
+if __name__ == "__main__":
+    main()
