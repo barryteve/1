@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15 11:26:33 UTC",
-  "timestamp": "2026-12-15_11-26-33",
+  "actualizado": "2026-12-15 11:33:39 UTC",
+  "timestamp": "2026-12-15_11-33-39",
   "total_entradas_procesadas": 640,
   "total_mapeados_logos_json": 571,
   "total_sin_mapear_en_logos_json": 69,
@@ -154,10 +154,10 @@
       "lista_origen": "2001 Elcano",
       "canal_raw": "DAZN F1 1080p **",
       "canal_normalizado": "DAZN F1 1080",
-      "canal_norm_4dig": "DAZN F1 34da",
+      "canal_norm_4dig": "DAZN F1 b9c8",
       "group_title_anterior": "FORMULA 1",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "a7cd1708631b7a3f8ed689a27cd460a93aaa34da"
+      "acestream_id": "34c9911d444359cb399bef96e3eadc7224bcb9c8"
     },
     {
       "lista_origen": "2001 Elcano",
@@ -172,10 +172,10 @@
       "lista_origen": "2001 Elcano",
       "canal_raw": "DAZN F1 1080p **",
       "canal_normalizado": "DAZN F1 1080",
-      "canal_norm_4dig": "DAZN F1 b9c8",
+      "canal_norm_4dig": "DAZN F1 34da",
       "group_title_anterior": "FORMULA 1",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "34c9911d444359cb399bef96e3eadc7224bcb9c8"
+      "acestream_id": "a7cd1708631b7a3f8ed689a27cd460a93aaa34da"
     },
     {
       "lista_origen": "2001 Elcano",
@@ -631,19 +631,19 @@
       "lista_origen": "2001 Elcano",
       "canal_raw": "Sky Sport Golf **",
       "canal_normalizado": "Sky Sports Golf",
-      "canal_norm_4dig": "Sky Sports Golf f6d2",
+      "canal_norm_4dig": "Sky Sports Golf 37e7",
       "group_title_anterior": "GOLF",
       "group_title_nuevo": "GOLF",
-      "acestream_id": "45329accbadc9d1c7986c2beed97733be8acf6d2"
+      "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7"
     },
     {
       "lista_origen": "2001 Elcano",
       "canal_raw": "Sky Sport Golf **",
       "canal_normalizado": "Sky Sports Golf",
-      "canal_norm_4dig": "Sky Sports Golf 37e7",
+      "canal_norm_4dig": "Sky Sports Golf f6d2",
       "group_title_anterior": "GOLF",
       "group_title_nuevo": "GOLF",
-      "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7"
+      "acestream_id": "45329accbadc9d1c7986c2beed97733be8acf6d2"
     },
     {
       "lista_origen": "2001 Elcano",
@@ -658,19 +658,19 @@
       "lista_origen": "2001 Elcano",
       "canal_raw": "Dazn MotoGP 1080p **",
       "canal_normalizado": "DAZN MotoGP 1080",
-      "canal_norm_4dig": "DAZN MotoGP 87bf",
+      "canal_norm_4dig": "DAZN MotoGP 0db5",
       "group_title_anterior": "MOTOGP",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf"
+      "acestream_id": "07f8e78a1a3caf3b0af7f53bf421f974483c0db5"
     },
     {
       "lista_origen": "2001 Elcano",
       "canal_raw": "Dazn MotoGP 1080p **",
       "canal_normalizado": "DAZN MotoGP 1080",
-      "canal_norm_4dig": "DAZN MotoGP 0db5",
+      "canal_norm_4dig": "DAZN MotoGP 87bf",
       "group_title_anterior": "MOTOGP",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "07f8e78a1a3caf3b0af7f53bf421f974483c0db5"
+      "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf"
     },
     {
       "lista_origen": "2001 Elcano",
@@ -847,10 +847,10 @@
       "lista_origen": "2002 Mamandurrias",
       "canal_raw": "DAZN F1 1080p **",
       "canal_normalizado": "DAZN F1 1080",
-      "canal_norm_4dig": "DAZN F1 34da",
+      "canal_norm_4dig": "DAZN F1 b9c8",
       "group_title_anterior": "FORMULA 1",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "a7cd1708631b7a3f8ed689a27cd460a93aaa34da"
+      "acestream_id": "34c9911d444359cb399bef96e3eadc7224bcb9c8"
     },
     {
       "lista_origen": "2002 Mamandurrias",
@@ -865,10 +865,10 @@
       "lista_origen": "2002 Mamandurrias",
       "canal_raw": "DAZN F1 1080p **",
       "canal_normalizado": "DAZN F1 1080",
-      "canal_norm_4dig": "DAZN F1 b9c8",
+      "canal_norm_4dig": "DAZN F1 34da",
       "group_title_anterior": "FORMULA 1",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "34c9911d444359cb399bef96e3eadc7224bcb9c8"
+      "acestream_id": "a7cd1708631b7a3f8ed689a27cd460a93aaa34da"
     },
     {
       "lista_origen": "2002 Mamandurrias",
@@ -1324,19 +1324,19 @@
       "lista_origen": "2002 Mamandurrias",
       "canal_raw": "Sky Sport Golf **",
       "canal_normalizado": "Sky Sports Golf",
-      "canal_norm_4dig": "Sky Sports Golf f6d2",
+      "canal_norm_4dig": "Sky Sports Golf 37e7",
       "group_title_anterior": "GOLF",
       "group_title_nuevo": "GOLF",
-      "acestream_id": "45329accbadc9d1c7986c2beed97733be8acf6d2"
+      "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7"
     },
     {
       "lista_origen": "2002 Mamandurrias",
       "canal_raw": "Sky Sport Golf **",
       "canal_normalizado": "Sky Sports Golf",
-      "canal_norm_4dig": "Sky Sports Golf 37e7",
+      "canal_norm_4dig": "Sky Sports Golf f6d2",
       "group_title_anterior": "GOLF",
       "group_title_nuevo": "GOLF",
-      "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7"
+      "acestream_id": "45329accbadc9d1c7986c2beed97733be8acf6d2"
     },
     {
       "lista_origen": "2002 Mamandurrias",
@@ -1351,19 +1351,19 @@
       "lista_origen": "2002 Mamandurrias",
       "canal_raw": "Dazn MotoGP 1080p **",
       "canal_normalizado": "DAZN MotoGP 1080",
-      "canal_norm_4dig": "DAZN MotoGP 87bf",
+      "canal_norm_4dig": "DAZN MotoGP 0db5",
       "group_title_anterior": "MOTOGP",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf"
+      "acestream_id": "07f8e78a1a3caf3b0af7f53bf421f974483c0db5"
     },
     {
       "lista_origen": "2002 Mamandurrias",
       "canal_raw": "Dazn MotoGP 1080p **",
       "canal_normalizado": "DAZN MotoGP 1080",
-      "canal_norm_4dig": "DAZN MotoGP 0db5",
+      "canal_norm_4dig": "DAZN MotoGP 87bf",
       "group_title_anterior": "MOTOGP",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "07f8e78a1a3caf3b0af7f53bf421f974483c0db5"
+      "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf"
     },
     {
       "lista_origen": "2002 Mamandurrias",
@@ -4249,10 +4249,10 @@
       "lista_origen": "2009 LucasTokyo Unificado",
       "canal_raw": "DAZN F1 1080p **",
       "canal_normalizado": "DAZN F1 1080",
-      "canal_norm_4dig": "DAZN F1 34da",
+      "canal_norm_4dig": "DAZN F1 b9c8",
       "group_title_anterior": "FORMULA 1",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "a7cd1708631b7a3f8ed689a27cd460a93aaa34da"
+      "acestream_id": "34c9911d444359cb399bef96e3eadc7224bcb9c8"
     },
     {
       "lista_origen": "2009 LucasTokyo Unificado",
@@ -4267,10 +4267,10 @@
       "lista_origen": "2009 LucasTokyo Unificado",
       "canal_raw": "DAZN F1 1080p **",
       "canal_normalizado": "DAZN F1 1080",
-      "canal_norm_4dig": "DAZN F1 b9c8",
+      "canal_norm_4dig": "DAZN F1 34da",
       "group_title_anterior": "FORMULA 1",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "34c9911d444359cb399bef96e3eadc7224bcb9c8"
+      "acestream_id": "a7cd1708631b7a3f8ed689a27cd460a93aaa34da"
     },
     {
       "lista_origen": "2009 LucasTokyo Unificado",
@@ -4726,19 +4726,19 @@
       "lista_origen": "2009 LucasTokyo Unificado",
       "canal_raw": "Sky Sport Golf **",
       "canal_normalizado": "Sky Sports Golf",
-      "canal_norm_4dig": "Sky Sports Golf f6d2",
+      "canal_norm_4dig": "Sky Sports Golf 37e7",
       "group_title_anterior": "GOLF",
       "group_title_nuevo": "GOLF",
-      "acestream_id": "45329accbadc9d1c7986c2beed97733be8acf6d2"
+      "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7"
     },
     {
       "lista_origen": "2009 LucasTokyo Unificado",
       "canal_raw": "Sky Sport Golf **",
       "canal_normalizado": "Sky Sports Golf",
-      "canal_norm_4dig": "Sky Sports Golf 37e7",
+      "canal_norm_4dig": "Sky Sports Golf f6d2",
       "group_title_anterior": "GOLF",
       "group_title_nuevo": "GOLF",
-      "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7"
+      "acestream_id": "45329accbadc9d1c7986c2beed97733be8acf6d2"
     },
     {
       "lista_origen": "2009 LucasTokyo Unificado",
@@ -4753,19 +4753,19 @@
       "lista_origen": "2009 LucasTokyo Unificado",
       "canal_raw": "Dazn MotoGP 1080p **",
       "canal_normalizado": "DAZN MotoGP 1080",
-      "canal_norm_4dig": "DAZN MotoGP 87bf",
+      "canal_norm_4dig": "DAZN MotoGP 0db5",
       "group_title_anterior": "MOTOGP",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf"
+      "acestream_id": "07f8e78a1a3caf3b0af7f53bf421f974483c0db5"
     },
     {
       "lista_origen": "2009 LucasTokyo Unificado",
       "canal_raw": "Dazn MotoGP 1080p **",
       "canal_normalizado": "DAZN MotoGP 1080",
-      "canal_norm_4dig": "DAZN MotoGP 0db5",
+      "canal_norm_4dig": "DAZN MotoGP 87bf",
       "group_title_anterior": "MOTOGP",
       "group_title_nuevo": "F1 Y MOTO GP",
-      "acestream_id": "07f8e78a1a3caf3b0af7f53bf421f974483c0db5"
+      "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf"
     },
     {
       "lista_origen": "2009 LucasTokyo Unificado",
