@@ -1,0 +1,224 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="" group-title="BALONCESTO",BALONCESTO - DAZN Baloncesto 720p *
+acestream://184baa1b17d648f72af397ac9752b26aa9f7d378
+#EXTINF:-1 tvg-logo="" group-title="BALONCESTO",BALONCESTO - DAZN Baloncesto 1080p *
+acestream://83dde4c7d29af84142dcd0ab99d8b64d6712bfd4
+#EXTINF:-1 tvg-logo="" group-title="BALONCESTO",BALONCESTO - DAZN Baloncesto 1080p **
+acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e
+#EXTINF:-1 tvg-logo="" group-title="BALONCESTO",BALONCESTO - DAZN Baloncesto 1080p **
+acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549
+#EXTINF:-1 tvg-logo="" group-title="BALONCESTO",BALONCESTO - DAZN Baloncesto 2 1080p **
+acestream://8706a7531516285f1379173ba9eb8776712d9e19
+#EXTINF:-1 tvg-logo="" group-title="BALONCESTO",BALONCESTO - M+ Baloncesto 1080p **
+acestream://97c78b66136c3db93d9e7f330f4aeba0134015b1
+#EXTINF:-1 tvg-logo="" group-title="BALONCESTO",BALONCESTO - M+ Baloncesto 2 1080p *
+acestream://1703783cabf9deb881d770f480bd401c8364afe9
+#EXTINF:-1 tvg-logo="" group-title="DAZN",DAZN - DAZN 1 720p *
+acestream://8c237ce3b2aa70bbb5edfc81dfe75dead7428dc7
+#EXTINF:-1 tvg-logo="" group-title="DAZN",DAZN - DAZN 1 720p **
+acestream://c10a32fbd87df5ca5f4d9409156797eab96c1de7
+#EXTINF:-1 tvg-logo="" group-title="DAZN",DAZN - DAZN 2 1080p **
+acestream://4c39f7ca19dd7300ec8b2d8594897a672064c421
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - DAZN LaLiga 720p **
+acestream://5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - DAZN LaLiga 1080p *
+acestream://82944c36d42846ff234dc03c256219f2eefe59b8
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - DAZN LaLiga 1080p **
+acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - DAZN LaLiga 1080p **
+acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - DAZN LaLiga 1080p **
+acestream://6164f5fed6b14e5a6509f259d72dee7570090021
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - DAZN LaLiga 2 1080p *
+acestream://173578a13c94732e3ab2860cb1d4d31fef357882
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 720p **
+acestream://534ee35c8ffe884019803794315312bc6dbb6984
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 1080p *
+acestream://8447a80157b7127bac855d6da9ba67e6477b2efd
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 1080p **
+acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 1080p **
+acestream://cd101f9de15832fe55317a092fc3d1644e4ff291
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 1080p **
+acestream://6b6deddb4cefe778f9246610765f089b7b691591
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 2 1080p **
+acestream://242980457bacfb9ac430557c7d7a21dbf492aa74
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 3 720p **
+acestream://2480f58444c930657635c2303ca48afc14ee82a1
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 3 1080p **
+acestream://469d921f4452a279b76dc4df1d3146dfba900a35
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga 4 720p **
+acestream://03ca98771e5977e4e2336a446755b78bc758fd95
+#EXTINF:-1 tvg-logo="" group-title="LA LIGA",LA LIGA - M+ LaLiga Bar 1080p **
+acestream://f5b418381a11f4d960430d7527a43de02cf8dbc9
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 1080p *
+acestream://3f52451253294e42588a410d70b513faad1feb2d
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 1080p **
+acestream://fabc9eb481d7a02acceb967b8242d2158aec153f
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 2 1080p *
+acestream://9df1a3bf49f2f4dd2d25a1e3628d438a5fadbca7
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 2 1080p **
+acestream://6a6160ff35cd140e7cb56eca5e7a806b4f9e4351
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 3 1080p *
+acestream://67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 3 1080p **
+acestream://d708a83bda096c0a0fa24b00f9912d41dbb6fe9f
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 3 1080p **
+acestream://49d827e41bc40d946b7cec2a4325f9bb6dee7fbb
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 4 1080p **
+acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 4 1080p **
+acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 5 1080p *
+acestream://e4dba39302cc1deed27678e94e0eaf36978a08ce
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 5 1080p **
+acestream://7461a2312849421e9a34e87a54a311830e6813d5
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 6 1080p *
+acestream://5f8758ed866124bb83252c42b0d450659fbbb3e5
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 6 1080p **
+acestream://8f628eb9dbef9a06890f11301b900b173a9f25b0
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 6 1080p **
+acestream://e708f56202d72ee22e29ce5bd36c56092365dd80
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 7 1080p *
+acestream://682e97dd0215d6f9410beb6042f4a4d8ef430fa0
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 7 1080p **
+acestream://cebe79d6baed7ead5ba209c1a74dfdced60a2d15
+#EXTINF:-1 tvg-logo="" group-title="LIGA DE CAMPEONES",LIGA DE CAMPEONES - M+ Liga de Campeones 8 1080p **
+acestream://61bea9de9a186c2a9bf35c5ab18c323dfc30c10a
+#EXTINF:-1 tvg-logo="" group-title="MOVISTAR DEPORTES",MOVISTAR DEPORTES - M+ Vamos 720p *
+acestream://0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
+#EXTINF:-1 tvg-logo="" group-title="MOVISTAR DEPORTES",MOVISTAR DEPORTES - M+ Vamos 1080p *
+acestream://067cb27a186f2d8807e9628de72eef18c7fcfdab
+#EXTINF:-1 tvg-logo="" group-title="MOVISTAR DEPORTES",MOVISTAR DEPORTES - M+ Vamos 1080p **
+acestream://e8cb140fd464e9c981526eb9bf914b930368203d
+#EXTINF:-1 tvg-logo="" group-title="MOVISTAR DEPORTES",MOVISTAR DEPORTES - M+ VAMOS 2 1080p **
+acestream://21f0cc260f8bf89b0070ac0fbb1be8c3f39d80a6
+#EXTINF:-1 tvg-logo="" group-title="MOVISTAR DEPORTES",MOVISTAR DEPORTES - M+ VAMOS 3 720p **
+acestream://a790943bc14f8fea8ebb89d2b932895e7c200f34
+#EXTINF:-1 tvg-logo="" group-title="MOVISTAR DEPORTES",MOVISTAR DEPORTES - M+ VAMOS 3 1080p *
+acestream://1aa635da41d4ee65e2bb5ef839d5764cf52eca37
+#EXTINF:-1 tvg-logo="" group-title="TDT",TDT - La 1 TVE 4K **
+acestream://5e8f5d5f2a252c2a6c3b36e454d79652f3c18937
+#EXTINF:-1 tvg-logo="" group-title="TDT",TDT - La 1 TVE 720p *
+acestream://8e71870b80abdc37cc39b757f00f6ff5826d905c
+#EXTINF:-1 tvg-logo="" group-title="TDT",TDT - La 1 TVE 1080p **
+acestream://6f41a6b0d844cbba61aa75df5da7d80568d222c5
+#EXTINF:-1 tvg-logo="" group-title="DEPORTES",DEPORTES - Esport3 720p *
+acestream://50403627a4a5dfc3e13447ac29612cbbdfbd5b50
+#EXTINF:-1 tvg-logo="" group-title="DEPORTES",DEPORTES - Esport3 1080p *
+acestream://0da3c66021482f05ccd5d03c3ce8ce3928e3e6b6
+#EXTINF:-1 tvg-logo="" group-title="DEPORTES",DEPORTES - Esport3 1080p **
+acestream://761e7f978a36dff56a37a78003356e41c2202c75
+#EXTINF:-1 tvg-logo="" group-title="DEPORTES",DEPORTES - Teledeporte 720p **
+acestream://7871eb2e71066203f9b6fa7301c1b82f5b839734
+#EXTINF:-1 tvg-logo="" group-title="DEPORTES",DEPORTES - Teledeporte 1080p *
+acestream://c9003f80224a0595e6e5d9745c4843ae357aad68
+#EXTINF:-1 tvg-logo="" group-title="DEPORTES",DEPORTES - Teledeporte 1080p **
+acestream://c963fb897fb22007f20452bdf741430ebd46a83d
+#EXTINF:-1 tvg-logo="" group-title="NBA",NBA - NBA ESPN 720p *
+acestream://b7de665a1961424dd92c1079252b1840cdd6999c
+#EXTINF:-1 tvg-logo="" group-title="NBA",NBA - NBA League Pass 720p *
+acestream://39f79353c15a6291f0d136a0ddcbe6c731bff7e1
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - A Punt FHDp **
+acestream://89b7355df8e8a8f78c9d6e849b012c608d53a19c
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - À Punt FHDp *
+acestream://a372ae717311073dde725c16f7faf38f04880fbd
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Azteca 7 SDp **
+acestream://e7e9364228f5a79cfdd1de105fc494abebab5861
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - AZTECA DEPORTES FHDp **
+acestream://a60f5da7afa6c1dfad3320f04e5170532b0dcdd4
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - CUATRO
+acestream://98ca3466e722d21487635e3b73b791edd348e67f
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - DAZN Baloncesto 2 SDp *
+acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - DAZN Baloncesto FHDp **
+acestream://e5b57c3919b1714f01cb6e5f1812d22aa87bae2b
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - DAZN Baloncesto SDp *
+acestream://788891525283f541893b809c54d1b9cbe2344dc5
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Dazn MotoGP FHDp *
+acestream://002ebb242685b729fd1235fc24c93110593343a6
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Dazn MotoGP FHDp *
+acestream://aaf8f939186264a31449c5e31ebf424965b0369f
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Dazn MotoGP FHDp **
+acestream://27fdc342ae5fae5012eaf9502415107d94eb1f11
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Esport3 FHDp *
+acestream://720111bc8ab44e425e24b93785f06ba3184ef3a4
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Esport3 FHDp **
+acestream://1aacd162a6e6fcd06216da5a39ebe335ad2a97b4
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Esport3 SDp *
+acestream://1c2b17f41b46cabbc60c64d500fd4a07b1089b7b
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Esport3 SDp **
+acestream://ff162bf69c1579edf953bf76933c80b1c7e893d0
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Fox Sports 2 *
+acestream://59dd9b2b117440550340921aa6bc98b1bb08f4d6
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - LA 1
+acestream://4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - LA 1 4K
+acestream://fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - LA 2
+acestream://303502c689c33f8ff8539a036225c029e42e2bf8
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - LA 2
+acestream://fd4e2f0d5cd849a9f2f64f33c05aea5278031542
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Baloncesto 3 FHDp *
+acestream://e675aecf437124d37f7f2daf31669f1af532a50c
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Baloncesto 3 FHDp **
+acestream://70f7638f664442f1a1d4c2389bed5346e4b72dfb
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Baloncesto FHDp *
+acestream://be93edb36056187656714f66c84026662f483e2f
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Baloncesto FHDp *
+acestream://5ba57eae303be35f8b551d2ba27b27ef0dd649b0
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Baloncesto FHDp *
+acestream://7afd36951b7c47b2d784ad1282f0d8fa532d0fe0
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Golf 2 FHDp *
+acestream://8c22182e8ebe7320c97d87d030a6b5741c84f782
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Golf FHDp *
+acestream://f96a97afa44dd515c09eb6e7863f6cd465c8a90e
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Golf FHDp **
+acestream://c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - M+ Golf SDp *
+acestream://c50eeeff75b016cc115842cd2db4e80c5615e89a
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - MOVISTAR DEPORTES 8
+acestream://29b1e1f1009f52d5adf95e4d6089154d8ec0365b
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - MOVISTAR VAMOS
+acestream://9311a4590f5966acbb77e4c2d13e1be17fd258b4
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - MOVISTAR VAMOS
+acestream://9e5da99bac88a4a3ed200d3bdf260b683145ca57
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - MOVISTAR VAMOS
+acestream://1b0374aae74e9792034b21298d6b3dfa25bc60c1
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - MOVISTAR VAMOS
+acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - MOVISTAR VAMOS
+acestream://acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - NBA League Pass FHDp *
+acestream://2eedcbcc7173d3622804609460687d3e5a19e1ff
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - NBC Sports FHDp *
+acestream://9e3925c9bef352725ea7226a29662b8fa29485df
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - RFEF TV FHDp *
+acestream://0664b139ecacfe236cab92ebbb26f2d5a6816455
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - RFEF TV FHDp *
+acestream://af565d3fa5193d629eaf01b4fe080b734170d14e
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - RFEF TV FHDp **
+acestream://eb1a92754ca21883e4473646eed3a5d69202e629
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Sky Sport Tennis FHDp *
+acestream://1694a82acf03948111efa7b30765eee5c7091d78
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - Sky Sport Tennis FHDp **
+acestream://9074d0586cce4f2be3d8966555fc3bf3f3795c1a
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - SPORT TV3 FHDp *
+acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - SPORT TV3 FHDp *
+acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - SPORT TV3 FHDp *
+acestream://9379b31e3ef03dd8062723fb4f3e1874b1b3910d
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - SPORT TV3 FHDp **
+acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - SPORT TV3 SDp **
+acestream://909856c82facbcf43f3526c1b209183dd5dd91de
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - TELECINCO
+acestream://14b1f7bf6e42f9b7dbb3213cedc6086f7908ac28
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - TENNIS CHANNEL
+acestream://6945bf402126a38905b2645d61f9915a3b5a8b09
+#EXTINF:-1 tvg-logo="" group-title="ELCANO",ELCANO - TENNIS CHANNEL
+acestream://c1e3479282920d097550ce68edbfb17888ea9474
+#EXTINF:-1 tvg-logo="" group-title="NEW_ERA (OTROS)",NEW_ERA (OTROS) - LUZ —> New Era
+acestream://41a051a26256fc31000166d642bf0c407221bcc5
