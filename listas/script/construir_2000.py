@@ -178,6 +178,7 @@ def _extraer_de_lista_json(obj_lista: list, grupo_heredado: str = "") -> list[di
             or ""
         ).strip()
 
+        # Si el nodo tiene subLinks o ref_resolved, su "name" suele representar el nombre del grupo/categoría
         es_contenedor = isinstance(entry.get("subLinks"), list) or isinstance(entry.get("ref_resolved"), list)
         grupo_para_hijos = grupo_actual or (nombre_nodo if es_contenedor and nombre_nodo else grupo_heredado)
 
@@ -442,7 +443,7 @@ def fase_1_guardar_json_originales(
             json.dump(documento_json, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
-        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/
+        # 2) Snapshot M3U dentro de listas/snapshots/m3u/<id>_<nombre>/ (incluyendo tvg-logo / tv-logo)
         dir_m3u = os.path.join(CARPETA_SNAPSHOTS_M3U, subcarpeta)
         os.makedirs(dir_m3u, exist_ok=True)
         ruta_fichero_m3u = os.path.join(dir_m3u, base_fichero)
@@ -478,7 +479,8 @@ def fase_1_guardar_json_originales(
             attr_tvlogo_s = ""
             attr_tvgid_s = f' tvg-id="{_escapar_atributo_m3u(e.get("tvg_id") or "")}"' if e.get("tvg_id") else ""
             attr_raw_s = f' canal-raw="{_escapar_atributo_m3u(raw_s)}"' if raw_s else ""
-            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_tvlogo_s}{attr_grp_s}{attr_raw_s},{nom_mostrado_s}")
+            attr_norm_s = f' canal-norm="{_escapar_atributo_m3u(nom_base_s)}"' if nom_base_s else ""
+            lineas_m3u_snap.append(f"#EXTINF:-1{attr_tvgid_s}{attr_logo_s}{attr_tvlogo_s}{attr_grp_s}{attr_raw_s}{attr_norm_s},{nom_mostrado_s}")
             lineas_m3u_snap.append(url_s)
 
         with open(ruta_fichero_m3u, "w", encoding="utf-8") as f_m3u:
@@ -712,6 +714,7 @@ def _construir_extinf_con_info_completa(
     lista_origen: str,
     code_lista: str,
     info_extra: dict,
+    canal_norm: str = "",
 ) -> str:
     atributos: list[str] = []
     if tvg_id:
@@ -731,6 +734,11 @@ def _construir_extinf_con_info_completa(
     if raw:
         raw_esc = _escapar_atributo_m3u(raw)
         atributos.append(f'canal-raw="{raw_esc}"')
+    canal_norm_limpio = _escapar_atributo_m3u(
+        canal_norm or limpiar_sufijos_hex_finales(normalizar_nombre_canal(str(tvg_name or raw).strip(), grupo=grupo_nombre))
+    )
+    if canal_norm_limpio:
+        atributos.append(f'canal-norm="{canal_norm_limpio}"')
 
     for k, v in sorted((info_extra or {}).items()):
         if k in {
@@ -805,9 +813,11 @@ def fase_2_crear_listas_2000_y_unificada(
             tvg_logo_item = item.get("tvg_logo") or ""
             raw_entry_item = item.get("raw_entry") if isinstance(item.get("raw_entry"), dict) else {}
 
+            # Normalizar siempre desde el nombre original de la fuente (sin arrastrar sufijos hex previos de logos.json)
             nombre_base_canal = limpiar_sufijos_hex_finales(
                 normalizar_nombre_canal(str(tvg_name_item or raw).strip(), grupo=grupo_lista)
             )
+            # Usa el grupo real del canal en el JSON (ej. BALONCESTO para los subLinks de esa categoría)
             grupo_nombre = normalizar_grupo_canal(grupo_lista, nombre_base_canal)
             logo_url, cfg_canal = _resolver_logo_entrada_2000(
                 raw=raw,
@@ -840,6 +850,7 @@ def fase_2_crear_listas_2000_y_unificada(
                 lista_origen=etiqueta_lista,
                 code_lista=code_lista,
                 info_extra=info_extra_con_raw,
+                canal_norm=nombre_base_canal,
             )
             url_linea = f"acestream://{ace_id}"
 
@@ -882,6 +893,7 @@ def fase_2_crear_listas_2000_y_unificada(
     with open(ruta_unif, "w", encoding="utf-8") as f_unif:
         f_unif.write(contenido_nuevo_unif)
 
+    # Snapshot M3U de 2000_UNIFICADA dentro de listas/snapshots/m3u/2000_UNIFICADA/
     dir_snap_m3u_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_m3u_unif, exist_ok=True)
     ruta_snap_m3u_unif = os.path.join(dir_snap_m3u_unif, f"2000_UNIFICADA_{timestamp_str}")
@@ -908,6 +920,7 @@ def fase_2_crear_listas_2000_y_unificada(
 
 
 IMAGEN_INDEX_2000 = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
+URL_RAW_BASE_2000 = "https://raw.githubusercontent.com/barryteve/1/main"
 
 
 def _formatear_etiqueta_snapshot(prefijo: str, timestamp_str: str, fecha_hoy_iso: str) -> str:
@@ -981,6 +994,7 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         except Exception as e:
             print(f"[AVISO] No se pudo leer historial previo de {ruta_index_2000}: {e}")
 
+    # 1. Grupo principal: 2000 Unificada Global
     dir_snap_unif = os.path.join(CARPETA_SNAPSHOTS_M3U, "2000_UNIFICADA")
     os.makedirs(dir_snap_unif, exist_ok=True)
     antiguas_unif = _recolectar_antiguas_de_carpeta(
@@ -1013,6 +1027,7 @@ def actualizar_index_2000_en_listas(timestamp_str: str, ahora_utc: datetime.date
         }
     ]
 
+    # 2. Resto de listas M3U individuales (2001 .. 2012)
     grupos_listas_individuales: list[dict] = []
     for lista_cfg in LISTAS_CONFIG:
         lid = str(lista_cfg.get("id") or "").strip()
