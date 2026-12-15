@@ -23,6 +23,12 @@ LISTAS_CONFIG = [
     {"id": "2012", "nombre": "Euphorbia MotoGP", "code": "6aa3b0eefa2693a3a8f5de10"},
 ]
 
+
+# Diccionario opcional para asignar logos manualmente por nombre normalizado de canal o por grupo
+# Ejemplo: {"dazn baloncesto": "https://...", "movistar plus": "https://..."}
+LOGOS_MANUALES_CANAL: dict[str, str] = {}
+LOGOS_MANUALES_GRUPO: dict[str, str] = {}
+
 RAIZ_REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 RUTA_LOGOS_JSON = os.path.join(RAIZ_REPO, "logos.json")
 RUTA_CHANGELOG_2000 = os.path.join(RAIZ_REPO, "CHANGELOG_2000.md")
@@ -455,8 +461,10 @@ def _extraer_logo_de_dict(datos: dict) -> str:
     if not isinstance(datos, dict):
         return ""
     for clave in (
-        "logo", "tvg_logo", "tvg-logo", "logo_url", "image", "img",
-        "icon", "thumbnail", "thumb", "poster", "pic", "picture", "avatar",
+        "logo", "tvg_logo", "tvg-logo", "tv_logo", "tv-logo",
+        "logo_url", "logoUrl", "image", "image_url", "imageUrl",
+        "img", "img_url", "imgUrl", "icon", "icon_url", "iconUrl",
+        "thumbnail", "thumb", "thumb_url", "poster", "pic", "picture", "avatar", "banner",
     ):
         val = datos.get(clave)
         if isinstance(val, str) and val.strip():
@@ -481,7 +489,9 @@ def _construir_extinf_con_info_completa(
     if tvg_name or raw:
         atributos.append(f'tvg-name="{_escapar_atributo_m3u(tvg_name or raw)}"')
     if logo_url:
-        atributos.append(f'tvg-logo="{_escapar_atributo_m3u(logo_url)}"')
+        logo_limpio = _escapar_atributo_m3u(logo_url)
+        atributos.append(f'tvg-logo="{logo_limpio}"')
+        atributos.append(f'tv-logo="{logo_limpio}"')
     if grupo_nombre:
         atributos.append(f'group-title="{_escapar_atributo_m3u(grupo_nombre)}"')
     if ace_id:
@@ -577,12 +587,15 @@ def fase_2_crear_listas_2000_y_unificada(
             tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
             ace_k = str(ace_id or "").strip().lower()
             base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
+            grupo_norm_k = limpiar_nombre_clave(grupo_nombre)
             logo_url = (
-                _extraer_logo_de_dict(cfg_canal)
+                LOGOS_MANUALES_CANAL.get(base_norm_k, "").strip()
+                or _extraer_logo_de_dict(cfg_canal)
                 or str(tvg_logo_item or "").strip()
                 or _extraer_logo_de_dict(raw_entry_item)
                 or por_ace_logo.get(ace_k, "")
                 or por_nombre_logo.get(base_norm_k, "")
+                or LOGOS_MANUALES_GRUPO.get(grupo_norm_k, "").strip()
             )
 
             extinf_linea = _construir_extinf_con_info_completa(
