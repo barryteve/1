@@ -1,0 +1,989 @@
+{
+  "id": "2006",
+  "nombre": "Euphorbia",
+  "code": "6983264cd05ee80b5cd83776",
+  "url_consulta": "https://test.bytokyo.dpdns.org/6983264cd05ee80b5cd83776",
+  "fecha_hora_consulta": "2026-12-15_02-41-15",
+  "json_original": [
+    {
+      "name": "AYÚDANOS · TELEGRAM",
+      "url": "https://t.me/+E1xsyCXIFmg5NDdk",
+      "linknova_support": "telegram"
+    },
+    {
+      "name": "AYÚDANOS · TWITTER (X)",
+      "url": "https://x.com/ace_stream_",
+      "linknova_support": "twitter"
+    },
+    {
+      "name": "🄴🅄🄿🄷🄾🅁🄱🄸🄰🟥🟨🟨🟥🄶🄴🄽🄴🅁🄰🄻",
+      "url": ""
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧  ",
+      "url": ""
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
+      "url": "acestream://67121cbb722b88ce4489717e9a87a26f60184ec9"
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
+      "url": "acestream://23b457d4c63c686f1b30589487e47343a1ed9225"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧 ",
+      "url": ""
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰",
+      "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7"
+    },
+    {
+      "name": " 🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰",
+      "url": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38"
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰 2",
+      "url": "acestream://b8eb9c9868d487402569bba2d97a8af113d033fe"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰",
+      "url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a"
+    },
+    {
+      "name": " 🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰",
+      "url": "acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65"
+    },
+    {
+      "name": " 🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰 2",
+      "url": "acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽 ",
+      "url": "acestream://135c420f704d717b8913b2a66b2722fd6b2c127c"
+    },
+    {
+      "name": "🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽 ",
+      "url": "acestream://a19cada553b895e719796741d9d86785c986fce0"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
+      "url": "acestream://e880ab7163b092526a6c85c578d04a5a66658b9e"
+    },
+    {
+      "name": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 2",
+      "url": "acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea"
+    },
+    {
+      "name": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 3",
+      "url": "acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7"
+    },
+    {
+      "name": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 4 ",
+      "url": "acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": "acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920"
+    },
+    {
+      "name": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
+      "url": "acestream://d65257bb934b73647374224fd62d836815804be2"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "url": "acestream://aaf8f939186264a31449c5e31ebf424965b0369f"
+    },
+    {
+      "name": " 🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🄳🄰🅉🄽 1 ",
+      "url": "acestream://626f30abf7243049bbb9035218784265976d3108"
+    },
+    {
+      "name": "🄳🄰🅉🄽 2 ",
+      "url": "acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516"
+    },
+    {
+      "name": "🄳🄰🅉🄽 3",
+      "url": "acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9"
+    },
+    {
+      "name": " 🄳🄰🅉🄽 3 ",
+      "url": "acestream://85fd2f5f6a38fead496a8e8697c874f459f92bab"
+    },
+    {
+      "name": "🄳🄰🅉🄽 4",
+      "url": "acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂",
+      "url": "acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3"
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 2",
+      "url": "acestream://3afe1af18f8ff78e9946856911b00c67477052b5"
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 3",
+      "url": "acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0"
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 4",
+      "url": "acestream://8b5f9d967384afab226dd759e6e9dfaee9993869"
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 5",
+      "url": "acestream://3230cdca852a10325222e3c546e499e31d547a90"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂",
+      "url": "acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38"
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 2",
+      "url": "acestream://8fd3ab88c95744e502aca1cdb369e07941914344"
+    },
+    {
+      "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 3",
+      "url": "acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🄴🅄🅁🄾🅂🄿🄾🅁🅃 1",
+      "url": "acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a"
+    },
+    {
+      "name": "🄴🅄🅁🄾🅂🄿🄾🅁🅃 2",
+      "url": "acestream://12a4595f177744ff0d7312c411db81893bc78727"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": ""
+    },
+    {
+      "name": "🅃🄴🄽🄽🄸🅂 🄲🄷🄰🄽🄽🄴🄻 ",
+      "url": "acestream://039fae21c9e7e5214d3d898cba80863e37e623ac"
+    },
+    {
+      "name": "🅂🅄🄿🄴🅁 🅃🄴🄽🄽🄸🅂",
+      "url": "acestream://12a4595f177744ff0d7312c411db81893bc78727"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧 ",
+      "url": ""
+    },
+    {
+      "name": "🄰🄶🄴🄽🄳🄰 🄳🄴🄿🄾🅁🅃🄸🅅🄰 ",
+      "url": "https://ciriaco.netlify.app/"
+    },
+    {
+      "name": "🟧🟧🟧🟧🟧🟧🟧",
+      "url": " "
+    },
+    {
+      "name": "GOL TV",
+      "url": "acestream://6605130035de561a705c8e68bf3b765922f9637b"
+    },
+    {
+      "name": "M+ THRILLER ",
+      "url": "acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a"
+    },
+    {
+      "name": "M+ COMEDIA",
+      "url": "acestream://e8cd9088fee41413df360e4539c9e7184a63ffcb"
+    },
+    {
+      "name": "M+ HITS",
+      "url": "acestream://0bb012ac0e815b413831687a4a9b61777b3338f4"
+    },
+    {
+      "name": "M+ ORIGINALES",
+      "url": "acestream://0364449064d322a1bc0f97d568452053810ef8bc"
+    },
+    {
+      "name": "M+ DOCUMENTALES",
+      "url": "acestream://6317bdcbe852dce829e5c647cce4da04a7dcb7f5"
+    },
+    {
+      "name": "M+ NAVIDAD ",
+      "url": "acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed"
+    },
+    {
+      "name": "M+ Estrenos ",
+      "url": "acestream://984053fd86da52b0085947109f54a882d3177da0"
+    },
+    {
+      "name": "AXN MOVIES",
+      "url": "acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c"
+    },
+    {
+      "name": "M+ CINE ESPAÑOL ",
+      "url": "acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72"
+    },
+    {
+      "name": "HBO MAX AVANCES ",
+      "url": "acestream://039719b35e6987a9b5888a8f4b903b3d31d2552d"
+    },
+    {
+      "name": "CAZA Y PESCA",
+      "url": "acestream://bf81155a02b00125b1b96d026f9808cc9acee93a"
+    },
+    {
+      "name": "RTVE 70 ANIVERSARIO ",
+      "url": "acestream://3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181"
+    },
+    {
+      "name": "CALLE 13",
+      "url": "acestream://91d38e143c3495dabf3ddf0497af98a227aeb613"
+    },
+    {
+      "name": "SYFY ",
+      "url": "acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463"
+    },
+    {
+      "name": "SKYSHOWTIME 1",
+      "url": "acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf"
+    },
+    {
+      "name": "",
+      "url": ""
+    },
+    {
+      "name": "",
+      "url": ""
+    }
+  ],
+  "canales_parseados": [
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
+      "url": "acestream://67121cbb722b88ce4489717e9a87a26f60184ec9",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
+        "url": "acestream://67121cbb722b88ce4489717e9a87a26f60184ec9"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "23b457d4c63c686f1b30589487e47343a1ed9225",
+      "url": "acestream://23b457d4c63c686f1b30589487e47343a1ed9225",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
+        "url": "acestream://23b457d4c63c686f1b30589487e47343a1ed9225"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
+      "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰",
+        "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+      "url": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+      "extinf": "",
+      "info_completa": {
+        "name": " 🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰",
+        "url": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰 2",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
+      "url": "acestream://b8eb9c9868d487402569bba2d97a8af113d033fe",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰 2",
+        "url": "acestream://b8eb9c9868d487402569bba2d97a8af113d033fe"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+      "url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰",
+        "url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "0080e1c0dace8dac0567f0e0bbc62ff54d851f65",
+      "url": "acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65",
+      "extinf": "",
+      "info_completa": {
+        "name": " 🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰",
+        "url": "acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰 2",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c",
+      "url": "acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c",
+      "extinf": "",
+      "info_completa": {
+        "name": " 🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰 2",
+        "url": "acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c"
+      }
+    },
+    {
+      "canal_raw": "🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "135c420f704d717b8913b2a66b2722fd6b2c127c",
+      "url": "acestream://135c420f704d717b8913b2a66b2722fd6b2c127c",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽 ",
+        "url": "acestream://135c420f704d717b8913b2a66b2722fd6b2c127c"
+      }
+    },
+    {
+      "canal_raw": "🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "a19cada553b895e719796741d9d86785c986fce0",
+      "url": "acestream://a19cada553b895e719796741d9d86785c986fce0",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽 ",
+        "url": "acestream://a19cada553b895e719796741d9d86785c986fce0"
+      }
+    },
+    {
+      "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "e880ab7163b092526a6c85c578d04a5a66658b9e",
+      "url": "acestream://e880ab7163b092526a6c85c578d04a5a66658b9e",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
+        "url": "acestream://e880ab7163b092526a6c85c578d04a5a66658b9e"
+      }
+    },
+    {
+      "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 2",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
+      "url": "acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 2",
+        "url": "acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea"
+      }
+    },
+    {
+      "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 3",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "0463c6bb51aba60f56ac2d1e5ae73da08874ffd7",
+      "url": "acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 3",
+        "url": "acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7"
+      }
+    },
+    {
+      "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 4",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
+      "url": "acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 4 ",
+        "url": "acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661"
+      }
+    },
+    {
+      "canal_raw": "🟧🟧🟧🟧🟧🟧🟧",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920",
+      "url": "acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920",
+      "extinf": "",
+      "info_completa": {
+        "name": "🟧🟧🟧🟧🟧🟧🟧",
+        "url": "acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "d65257bb934b73647374224fd62d836815804be2",
+      "url": "acestream://d65257bb934b73647374224fd62d836815804be2",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
+        "url": "acestream://d65257bb934b73647374224fd62d836815804be2"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "aaf8f939186264a31449c5e31ebf424965b0369f",
+      "url": "acestream://aaf8f939186264a31449c5e31ebf424965b0369f",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+        "url": "acestream://aaf8f939186264a31449c5e31ebf424965b0369f"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 1",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "626f30abf7243049bbb9035218784265976d3108",
+      "url": "acestream://626f30abf7243049bbb9035218784265976d3108",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄳🄰🅉🄽 1 ",
+        "url": "acestream://626f30abf7243049bbb9035218784265976d3108"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 2",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+      "url": "acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄳🄰🅉🄽 2 ",
+        "url": "acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 3",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+      "url": "acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄳🄰🅉🄽 3",
+        "url": "acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 3",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "85fd2f5f6a38fead496a8e8697c874f459f92bab",
+      "url": "acestream://85fd2f5f6a38fead496a8e8697c874f459f92bab",
+      "extinf": "",
+      "info_completa": {
+        "name": " 🄳🄰🅉🄽 3 ",
+        "url": "acestream://85fd2f5f6a38fead496a8e8697c874f459f92bab"
+      }
+    },
+    {
+      "canal_raw": "🄳🄰🅉🄽 4",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+      "url": "acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄳🄰🅉🄽 4",
+        "url": "acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "acb510858f34c3c6fd5f79395b031abd6885c2b3",
+      "url": "acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂",
+        "url": "acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 2",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "3afe1af18f8ff78e9946856911b00c67477052b5",
+      "url": "acestream://3afe1af18f8ff78e9946856911b00c67477052b5",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 2",
+        "url": "acestream://3afe1af18f8ff78e9946856911b00c67477052b5"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 3",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "39fefdecfc953dcf6e7c589739bf486c2e605ed0",
+      "url": "acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 3",
+        "url": "acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 4",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "8b5f9d967384afab226dd759e6e9dfaee9993869",
+      "url": "acestream://8b5f9d967384afab226dd759e6e9dfaee9993869",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 4",
+        "url": "acestream://8b5f9d967384afab226dd759e6e9dfaee9993869"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 5",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "3230cdca852a10325222e3c546e499e31d547a90",
+      "url": "acestream://3230cdca852a10325222e3c546e499e31d547a90",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🄳🄴🄿🄾🅁🅃🄴🅂 5",
+        "url": "acestream://3230cdca852a10325222e3c546e499e31d547a90"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+      "url": "acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂",
+        "url": "acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 2",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "8fd3ab88c95744e502aca1cdb369e07941914344",
+      "url": "acestream://8fd3ab88c95744e502aca1cdb369e07941914344",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 2",
+        "url": "acestream://8fd3ab88c95744e502aca1cdb369e07941914344"
+      }
+    },
+    {
+      "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 3",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "8d752ceceaa26b063d8edfa9c70352ada62c424d",
+      "url": "acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 3",
+        "url": "acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d"
+      }
+    },
+    {
+      "canal_raw": "🄴🅄🅁🄾🅂🄿🄾🅁🅃 1",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+      "url": "acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄴🅄🅁🄾🅂🄿🄾🅁🅃 1",
+        "url": "acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a"
+      }
+    },
+    {
+      "canal_raw": "🄴🅄🅁🄾🅂🄿🄾🅁🅃 2",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "12a4595f177744ff0d7312c411db81893bc78727",
+      "url": "acestream://12a4595f177744ff0d7312c411db81893bc78727",
+      "extinf": "",
+      "info_completa": {
+        "name": "🄴🅄🅁🄾🅂🄿🄾🅁🅃 2",
+        "url": "acestream://12a4595f177744ff0d7312c411db81893bc78727"
+      }
+    },
+    {
+      "canal_raw": "🅃🄴🄽🄽🄸🅂 🄲🄷🄰🄽🄽🄴🄻",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "039fae21c9e7e5214d3d898cba80863e37e623ac",
+      "url": "acestream://039fae21c9e7e5214d3d898cba80863e37e623ac",
+      "extinf": "",
+      "info_completa": {
+        "name": "🅃🄴🄽🄽🄸🅂 🄲🄷🄰🄽🄽🄴🄻 ",
+        "url": "acestream://039fae21c9e7e5214d3d898cba80863e37e623ac"
+      }
+    },
+    {
+      "canal_raw": "🅂🅄🄿🄴🅁 🅃🄴🄽🄽🄸🅂",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "12a4595f177744ff0d7312c411db81893bc78727",
+      "url": "acestream://12a4595f177744ff0d7312c411db81893bc78727",
+      "extinf": "",
+      "info_completa": {
+        "name": "🅂🅄🄿🄴🅁 🅃🄴🄽🄽🄸🅂",
+        "url": "acestream://12a4595f177744ff0d7312c411db81893bc78727"
+      }
+    },
+    {
+      "canal_raw": "GOL TV",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "6605130035de561a705c8e68bf3b765922f9637b",
+      "url": "acestream://6605130035de561a705c8e68bf3b765922f9637b",
+      "extinf": "",
+      "info_completa": {
+        "name": "GOL TV",
+        "url": "acestream://6605130035de561a705c8e68bf3b765922f9637b"
+      }
+    },
+    {
+      "canal_raw": "M+ THRILLER",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "c8a8710788e86761c4c702ee5cb7164e2a0e2d7a",
+      "url": "acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a",
+      "extinf": "",
+      "info_completa": {
+        "name": "M+ THRILLER ",
+        "url": "acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a"
+      }
+    },
+    {
+      "canal_raw": "M+ COMEDIA",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "e8cd9088fee41413df360e4539c9e7184a63ffcb",
+      "url": "acestream://e8cd9088fee41413df360e4539c9e7184a63ffcb",
+      "extinf": "",
+      "info_completa": {
+        "name": "M+ COMEDIA",
+        "url": "acestream://e8cd9088fee41413df360e4539c9e7184a63ffcb"
+      }
+    },
+    {
+      "canal_raw": "M+ HITS",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "0bb012ac0e815b413831687a4a9b61777b3338f4",
+      "url": "acestream://0bb012ac0e815b413831687a4a9b61777b3338f4",
+      "extinf": "",
+      "info_completa": {
+        "name": "M+ HITS",
+        "url": "acestream://0bb012ac0e815b413831687a4a9b61777b3338f4"
+      }
+    },
+    {
+      "canal_raw": "M+ ORIGINALES",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "0364449064d322a1bc0f97d568452053810ef8bc",
+      "url": "acestream://0364449064d322a1bc0f97d568452053810ef8bc",
+      "extinf": "",
+      "info_completa": {
+        "name": "M+ ORIGINALES",
+        "url": "acestream://0364449064d322a1bc0f97d568452053810ef8bc"
+      }
+    },
+    {
+      "canal_raw": "M+ DOCUMENTALES",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "6317bdcbe852dce829e5c647cce4da04a7dcb7f5",
+      "url": "acestream://6317bdcbe852dce829e5c647cce4da04a7dcb7f5",
+      "extinf": "",
+      "info_completa": {
+        "name": "M+ DOCUMENTALES",
+        "url": "acestream://6317bdcbe852dce829e5c647cce4da04a7dcb7f5"
+      }
+    },
+    {
+      "canal_raw": "M+ NAVIDAD",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "b331dcd389eaf6d4af356245cc0a02a3c478d3ed",
+      "url": "acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed",
+      "extinf": "",
+      "info_completa": {
+        "name": "M+ NAVIDAD ",
+        "url": "acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed"
+      }
+    },
+    {
+      "canal_raw": "M+ Estrenos",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "984053fd86da52b0085947109f54a882d3177da0",
+      "url": "acestream://984053fd86da52b0085947109f54a882d3177da0",
+      "extinf": "",
+      "info_completa": {
+        "name": "M+ Estrenos ",
+        "url": "acestream://984053fd86da52b0085947109f54a882d3177da0"
+      }
+    },
+    {
+      "canal_raw": "AXN MOVIES",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "6b4acf7cab48967eccea5c3e89b1e945ceab457c",
+      "url": "acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c",
+      "extinf": "",
+      "info_completa": {
+        "name": "AXN MOVIES",
+        "url": "acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c"
+      }
+    },
+    {
+      "canal_raw": "M+ CINE ESPAÑOL",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "dc044c79fcde8ed69ed4c878643b09f09e7ccb72",
+      "url": "acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72",
+      "extinf": "",
+      "info_completa": {
+        "name": "M+ CINE ESPAÑOL ",
+        "url": "acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72"
+      }
+    },
+    {
+      "canal_raw": "HBO MAX AVANCES",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "039719b35e6987a9b5888a8f4b903b3d31d2552d",
+      "url": "acestream://039719b35e6987a9b5888a8f4b903b3d31d2552d",
+      "extinf": "",
+      "info_completa": {
+        "name": "HBO MAX AVANCES ",
+        "url": "acestream://039719b35e6987a9b5888a8f4b903b3d31d2552d"
+      }
+    },
+    {
+      "canal_raw": "CAZA Y PESCA",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "bf81155a02b00125b1b96d026f9808cc9acee93a",
+      "url": "acestream://bf81155a02b00125b1b96d026f9808cc9acee93a",
+      "extinf": "",
+      "info_completa": {
+        "name": "CAZA Y PESCA",
+        "url": "acestream://bf81155a02b00125b1b96d026f9808cc9acee93a"
+      }
+    },
+    {
+      "canal_raw": "RTVE 70 ANIVERSARIO",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181",
+      "url": "acestream://3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181",
+      "extinf": "",
+      "info_completa": {
+        "name": "RTVE 70 ANIVERSARIO ",
+        "url": "acestream://3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181"
+      }
+    },
+    {
+      "canal_raw": "CALLE 13",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "91d38e143c3495dabf3ddf0497af98a227aeb613",
+      "url": "acestream://91d38e143c3495dabf3ddf0497af98a227aeb613",
+      "extinf": "",
+      "info_completa": {
+        "name": "CALLE 13",
+        "url": "acestream://91d38e143c3495dabf3ddf0497af98a227aeb613"
+      }
+    },
+    {
+      "canal_raw": "SYFY",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "0abff11099cfe1bb45fac7fd29e996a68a9f1463",
+      "url": "acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463",
+      "extinf": "",
+      "info_completa": {
+        "name": "SYFY ",
+        "url": "acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463"
+      }
+    },
+    {
+      "canal_raw": "SKYSHOWTIME 1",
+      "group_title_original": "",
+      "tvg_id": "",
+      "tvg_name": "",
+      "tvg_logo": "",
+      "acestream_id": "d98f8926ec3c7c403cec32530f2ab7725cf88bcf",
+      "url": "acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf",
+      "extinf": "",
+      "info_completa": {
+        "name": "SKYSHOWTIME 1",
+        "url": "acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf"
+      }
+    }
+  ]
+}
