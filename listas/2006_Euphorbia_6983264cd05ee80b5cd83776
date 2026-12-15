@@ -1,102 +1,102 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="MOVISTAR PLUS 4ec9" acestream-id="67121cbb722b88ce4489717e9a87a26f60184ec9" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR PLUS 4ec9
+#EXTINF:-1 tvg-name="MOVISTAR PLUS 4ec9" tvg-logo="" acestream-id="67121cbb722b88ce4489717e9a87a26f60184ec9" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR PLUS 4ec9
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
-#EXTINF:-1 tvg-name="MOVISTAR PLUS 4ec9 9225" acestream-id="23b457d4c63c686f1b30589487e47343a1ed9225" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR PLUS 4ec9 9225
+#EXTINF:-1 tvg-name="MOVISTAR PLUS 4ec9 9225" tvg-logo="" acestream-id="23b457d4c63c686f1b30589487e47343a1ed9225" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR PLUS 4ec9 9225
 acestream://23b457d4c63c686f1b30589487e47343a1ed9225
-#EXTINF:-1 tvg-name="MOVISTAR LALIGA 1ed7" acestream-id="0b5f802f2de6488b4023d0f05195486e19d81ed7" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR LALIGA 1ed7
+#EXTINF:-1 tvg-name="MOVISTAR LALIGA 1ed7" tvg-logo="" acestream-id="0b5f802f2de6488b4023d0f05195486e19d81ed7" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR LALIGA 1ed7
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-name="MOVISTAR LALIGA 1ed7 9e38" acestream-id="31c19ffb3472c289c5bbbbc174449c8ed0d19e38" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR LALIGA 1ed7 9e38
+#EXTINF:-1 tvg-name="MOVISTAR LALIGA 1ed7 9e38" tvg-logo="" acestream-id="31c19ffb3472c289c5bbbbc174449c8ed0d19e38" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR LALIGA 1ed7 9e38
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-name="MOVISTAR LALIGA 2 33fe" acestream-id="b8eb9c9868d487402569bba2d97a8af113d033fe" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR LALIGA 2 33fe
+#EXTINF:-1 tvg-name="MOVISTAR LALIGA 2 33fe" tvg-logo="" acestream-id="b8eb9c9868d487402569bba2d97a8af113d033fe" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR LALIGA 2 33fe
 acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-name="DAZN LALIGA 496a" acestream-id="dda5d2cace9bc4cb0918e62bc50d657d4a10496a" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN LALIGA 496a
+#EXTINF:-1 tvg-name="DAZN LALIGA 496a" tvg-logo="" acestream-id="dda5d2cace9bc4cb0918e62bc50d657d4a10496a" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN LALIGA 496a
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 tvg-name="DAZN LALIGA 496a 1f65" acestream-id="0080e1c0dace8dac0567f0e0bbc62ff54d851f65" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN LALIGA 496a 1f65
+#EXTINF:-1 tvg-name="DAZN LALIGA 496a 1f65" tvg-logo="" acestream-id="0080e1c0dace8dac0567f0e0bbc62ff54d851f65" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN LALIGA 496a 1f65
 acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
-#EXTINF:-1 tvg-name="DAZN LALIGA 2 cb0c" acestream-id="4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN LALIGA 2 cb0c
+#EXTINF:-1 tvg-name="DAZN LALIGA 2 cb0c" tvg-logo="" acestream-id="4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN LALIGA 2 cb0c
 acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c
-#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 127c" acestream-id="135c420f704d717b8913b2a66b2722fd6b2c127c" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LALIGA TV HYPERMOTION 127c
+#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 127c" tvg-logo="" acestream-id="135c420f704d717b8913b2a66b2722fd6b2c127c" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LALIGA TV HYPERMOTION 127c
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
-#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 127c fce0" acestream-id="a19cada553b895e719796741d9d86785c986fce0" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LALIGA TV HYPERMOTION 127c fce0
+#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 127c fce0" tvg-logo="" acestream-id="a19cada553b895e719796741d9d86785c986fce0" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LALIGA TV HYPERMOTION 127c fce0
 acestream://a19cada553b895e719796741d9d86785c986fce0
-#EXTINF:-1 tvg-name="LIGA DE CAMPEONES 8b9e" acestream-id="e880ab7163b092526a6c85c578d04a5a66658b9e" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LIGA DE CAMPEONES 8b9e
+#EXTINF:-1 tvg-name="LIGA DE CAMPEONES 8b9e" tvg-logo="" acestream-id="e880ab7163b092526a6c85c578d04a5a66658b9e" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LIGA DE CAMPEONES 8b9e
 acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
-#EXTINF:-1 tvg-name="LIGA DE CAMPEONES 2 ceea" acestream-id="338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LIGA DE CAMPEONES 2 ceea
+#EXTINF:-1 tvg-name="LIGA DE CAMPEONES 2 ceea" tvg-logo="" acestream-id="338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LIGA DE CAMPEONES 2 ceea
 acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-name="LIGA DE CAMPEONES 3 ffd7" acestream-id="0463c6bb51aba60f56ac2d1e5ae73da08874ffd7" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LIGA DE CAMPEONES 3 ffd7
+#EXTINF:-1 tvg-name="LIGA DE CAMPEONES 3 ffd7" tvg-logo="" acestream-id="0463c6bb51aba60f56ac2d1e5ae73da08874ffd7" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LIGA DE CAMPEONES 3 ffd7
 acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7
-#EXTINF:-1 tvg-name="LIGA DE CAMPEONES 4 b661" acestream-id="6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LIGA DE CAMPEONES 4 b661
+#EXTINF:-1 tvg-name="LIGA DE CAMPEONES 4 b661" tvg-logo="" acestream-id="6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",LIGA DE CAMPEONES 4 b661
 acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-name="6920 6920" acestream-id="91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",6920 6920
+#EXTINF:-1 tvg-name="6920 6920" tvg-logo="" acestream-id="91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",6920 6920
 acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
-#EXTINF:-1 tvg-name="DAZN FORMULA 1 4be2" acestream-id="d65257bb934b73647374224fd62d836815804be2" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN FORMULA 1 4be2
+#EXTINF:-1 tvg-name="DAZN FORMULA 1 4be2" tvg-logo="" acestream-id="d65257bb934b73647374224fd62d836815804be2" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN FORMULA 1 4be2
 acestream://d65257bb934b73647374224fd62d836815804be2
-#EXTINF:-1 tvg-name="DAZN MOTOGP 369f" acestream-id="aaf8f939186264a31449c5e31ebf424965b0369f" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN MOTOGP 369f
+#EXTINF:-1 tvg-name="DAZN MOTOGP 369f" tvg-logo="" acestream-id="aaf8f939186264a31449c5e31ebf424965b0369f" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN MOTOGP 369f
 acestream://aaf8f939186264a31449c5e31ebf424965b0369f
-#EXTINF:-1 tvg-name="DAZN 1 3108" acestream-id="626f30abf7243049bbb9035218784265976d3108" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 1 3108
+#EXTINF:-1 tvg-name="DAZN 1 3108" tvg-logo="" acestream-id="626f30abf7243049bbb9035218784265976d3108" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 1 3108
 acestream://626f30abf7243049bbb9035218784265976d3108
-#EXTINF:-1 tvg-name="DAZN 2 f516" acestream-id="b0eabe0fdd02fdd165896236765a9b753a2ff516" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 2 f516
+#EXTINF:-1 tvg-name="DAZN 2 f516" tvg-logo="" acestream-id="b0eabe0fdd02fdd165896236765a9b753a2ff516" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 2 f516
 acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-name="DAZN 3 8df9" acestream-id="d1d9ec2361a6ac8edc0b2841866383768cc28df9" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 3 8df9
+#EXTINF:-1 tvg-name="DAZN 3 8df9" tvg-logo="" acestream-id="d1d9ec2361a6ac8edc0b2841866383768cc28df9" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 3 8df9
 acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
-#EXTINF:-1 tvg-name="DAZN 3 8df9 2bab" acestream-id="85fd2f5f6a38fead496a8e8697c874f459f92bab" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 3 8df9 2bab
+#EXTINF:-1 tvg-name="DAZN 3 8df9 2bab" tvg-logo="" acestream-id="85fd2f5f6a38fead496a8e8697c874f459f92bab" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 3 8df9 2bab
 acestream://85fd2f5f6a38fead496a8e8697c874f459f92bab
-#EXTINF:-1 tvg-name="DAZN 4 a3b8" acestream-id="7e90956539f4e1318a63f3960e4f75c7c7c5a3b8" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 4 a3b8
+#EXTINF:-1 tvg-name="DAZN 4 a3b8" tvg-logo="" acestream-id="7e90956539f4e1318a63f3960e4f75c7c7c5a3b8" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",DAZN 4 a3b8
 acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
-#EXTINF:-1 tvg-name="MOVISTAR DEPORTES c2b3" acestream-id="acb510858f34c3c6fd5f79395b031abd6885c2b3" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES c2b3
+#EXTINF:-1 tvg-name="MOVISTAR DEPORTES c2b3" tvg-logo="" acestream-id="acb510858f34c3c6fd5f79395b031abd6885c2b3" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES c2b3
 acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 2 52b5" acestream-id="3afe1af18f8ff78e9946856911b00c67477052b5" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES 2 52b5
+#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 2 52b5" tvg-logo="" acestream-id="3afe1af18f8ff78e9946856911b00c67477052b5" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES 2 52b5
 acestream://3afe1af18f8ff78e9946856911b00c67477052b5
-#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 3 5ed0" acestream-id="39fefdecfc953dcf6e7c589739bf486c2e605ed0" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES 3 5ed0
+#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 3 5ed0" tvg-logo="" acestream-id="39fefdecfc953dcf6e7c589739bf486c2e605ed0" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES 3 5ed0
 acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0
-#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 4 3869" acestream-id="8b5f9d967384afab226dd759e6e9dfaee9993869" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES 4 3869
+#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 4 3869" tvg-logo="" acestream-id="8b5f9d967384afab226dd759e6e9dfaee9993869" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES 4 3869
 acestream://8b5f9d967384afab226dd759e6e9dfaee9993869
-#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 5 7a90" acestream-id="3230cdca852a10325222e3c546e499e31d547a90" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES 5 7a90
+#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 5 7a90" tvg-logo="" acestream-id="3230cdca852a10325222e3c546e499e31d547a90" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR DEPORTES 5 7a90
 acestream://3230cdca852a10325222e3c546e499e31d547a90
-#EXTINF:-1 tvg-name="MOVISTAR VAMOS cc38" acestream-id="f35418bcdbdf47c2d88adef411e9ed15cb2ccc38" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR VAMOS cc38
+#EXTINF:-1 tvg-name="MOVISTAR VAMOS cc38" tvg-logo="" acestream-id="f35418bcdbdf47c2d88adef411e9ed15cb2ccc38" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR VAMOS cc38
 acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-name="MOVISTAR VAMOS 2 4344" acestream-id="8fd3ab88c95744e502aca1cdb369e07941914344" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR VAMOS 2 4344
+#EXTINF:-1 tvg-name="MOVISTAR VAMOS 2 4344" tvg-logo="" acestream-id="8fd3ab88c95744e502aca1cdb369e07941914344" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR VAMOS 2 4344
 acestream://8fd3ab88c95744e502aca1cdb369e07941914344
-#EXTINF:-1 tvg-name="MOVISTAR VAMOS 3 424d" acestream-id="8d752ceceaa26b063d8edfa9c70352ada62c424d" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR VAMOS 3 424d
+#EXTINF:-1 tvg-name="MOVISTAR VAMOS 3 424d" tvg-logo="" acestream-id="8d752ceceaa26b063d8edfa9c70352ada62c424d" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",MOVISTAR VAMOS 3 424d
 acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d
-#EXTINF:-1 tvg-name="EUROSPORT 1 cb4a" acestream-id="05004eac5955c789c41c4799cfedcf3b4468cb4a" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",EUROSPORT 1 cb4a
+#EXTINF:-1 tvg-name="EUROSPORT 1 cb4a" tvg-logo="" acestream-id="05004eac5955c789c41c4799cfedcf3b4468cb4a" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",EUROSPORT 1 cb4a
 acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
-#EXTINF:-1 tvg-name="EUROSPORT 2 8727" acestream-id="12a4595f177744ff0d7312c411db81893bc78727" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",EUROSPORT 2 8727
+#EXTINF:-1 tvg-name="EUROSPORT 2 8727" tvg-logo="" acestream-id="12a4595f177744ff0d7312c411db81893bc78727" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",EUROSPORT 2 8727
 acestream://12a4595f177744ff0d7312c411db81893bc78727
-#EXTINF:-1 tvg-name="TENNIS CHANNEL 23ac" acestream-id="039fae21c9e7e5214d3d898cba80863e37e623ac" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",TENNIS CHANNEL 23ac
+#EXTINF:-1 tvg-name="TENNIS CHANNEL 23ac" tvg-logo="" acestream-id="039fae21c9e7e5214d3d898cba80863e37e623ac" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",TENNIS CHANNEL 23ac
 acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
-#EXTINF:-1 tvg-name="SUPER TENNIS 8727" acestream-id="12a4595f177744ff0d7312c411db81893bc78727" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",SUPER TENNIS 8727
+#EXTINF:-1 tvg-name="SUPER TENNIS 8727" tvg-logo="" acestream-id="12a4595f177744ff0d7312c411db81893bc78727" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",SUPER TENNIS 8727
 acestream://12a4595f177744ff0d7312c411db81893bc78727
-#EXTINF:-1 tvg-name="GOL TV 637b" acestream-id="6605130035de561a705c8e68bf3b765922f9637b" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",GOL TV 637b
+#EXTINF:-1 tvg-name="GOL TV 637b" tvg-logo="" acestream-id="6605130035de561a705c8e68bf3b765922f9637b" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",GOL TV 637b
 acestream://6605130035de561a705c8e68bf3b765922f9637b
-#EXTINF:-1 tvg-name="M THRILLER 2d7a" acestream-id="c8a8710788e86761c4c702ee5cb7164e2a0e2d7a" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M THRILLER 2d7a
+#EXTINF:-1 tvg-name="M THRILLER 2d7a" tvg-logo="" acestream-id="c8a8710788e86761c4c702ee5cb7164e2a0e2d7a" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M THRILLER 2d7a
 acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
-#EXTINF:-1 tvg-name="M COMEDIA ffcb" acestream-id="e8cd9088fee41413df360e4539c9e7184a63ffcb" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M COMEDIA ffcb
+#EXTINF:-1 tvg-name="M COMEDIA ffcb" tvg-logo="" acestream-id="e8cd9088fee41413df360e4539c9e7184a63ffcb" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M COMEDIA ffcb
 acestream://e8cd9088fee41413df360e4539c9e7184a63ffcb
-#EXTINF:-1 tvg-name="M HITS 38f4" acestream-id="0bb012ac0e815b413831687a4a9b61777b3338f4" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M HITS 38f4
+#EXTINF:-1 tvg-name="M HITS 38f4" tvg-logo="" acestream-id="0bb012ac0e815b413831687a4a9b61777b3338f4" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M HITS 38f4
 acestream://0bb012ac0e815b413831687a4a9b61777b3338f4
-#EXTINF:-1 tvg-name="M ORIGINALES f8bc" acestream-id="0364449064d322a1bc0f97d568452053810ef8bc" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M ORIGINALES f8bc
+#EXTINF:-1 tvg-name="M ORIGINALES f8bc" tvg-logo="" acestream-id="0364449064d322a1bc0f97d568452053810ef8bc" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M ORIGINALES f8bc
 acestream://0364449064d322a1bc0f97d568452053810ef8bc
-#EXTINF:-1 tvg-name="M DOCUMENTALES b7f5" acestream-id="6317bdcbe852dce829e5c647cce4da04a7dcb7f5" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M DOCUMENTALES b7f5
+#EXTINF:-1 tvg-name="M DOCUMENTALES b7f5" tvg-logo="" acestream-id="6317bdcbe852dce829e5c647cce4da04a7dcb7f5" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M DOCUMENTALES b7f5
 acestream://6317bdcbe852dce829e5c647cce4da04a7dcb7f5
-#EXTINF:-1 tvg-name="M NAVIDAD d3ed" acestream-id="b331dcd389eaf6d4af356245cc0a02a3c478d3ed" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M NAVIDAD d3ed
+#EXTINF:-1 tvg-name="M NAVIDAD d3ed" tvg-logo="" acestream-id="b331dcd389eaf6d4af356245cc0a02a3c478d3ed" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M NAVIDAD d3ed
 acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed
-#EXTINF:-1 tvg-name="M Estrenos 7da0" acestream-id="984053fd86da52b0085947109f54a882d3177da0" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M Estrenos 7da0
+#EXTINF:-1 tvg-name="M Estrenos 7da0" tvg-logo="" acestream-id="984053fd86da52b0085947109f54a882d3177da0" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M Estrenos 7da0
 acestream://984053fd86da52b0085947109f54a882d3177da0
-#EXTINF:-1 tvg-name="AXN MOVIES 457c" acestream-id="6b4acf7cab48967eccea5c3e89b1e945ceab457c" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",AXN MOVIES 457c
+#EXTINF:-1 tvg-name="AXN MOVIES 457c" tvg-logo="" acestream-id="6b4acf7cab48967eccea5c3e89b1e945ceab457c" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",AXN MOVIES 457c
 acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c
-#EXTINF:-1 tvg-name="M CINE ESPANOL cb72" acestream-id="dc044c79fcde8ed69ed4c878643b09f09e7ccb72" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M CINE ESPANOL cb72
+#EXTINF:-1 tvg-name="M CINE ESPANOL cb72" tvg-logo="" acestream-id="dc044c79fcde8ed69ed4c878643b09f09e7ccb72" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",M CINE ESPANOL cb72
 acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72
-#EXTINF:-1 tvg-name="HBO MAX AVANCES 552d" acestream-id="039719b35e6987a9b5888a8f4b903b3d31d2552d" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",HBO MAX AVANCES 552d
+#EXTINF:-1 tvg-name="HBO MAX AVANCES 552d" tvg-logo="" acestream-id="039719b35e6987a9b5888a8f4b903b3d31d2552d" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",HBO MAX AVANCES 552d
 acestream://039719b35e6987a9b5888a8f4b903b3d31d2552d
-#EXTINF:-1 tvg-name="CAZA Y PESCA e93a" acestream-id="bf81155a02b00125b1b96d026f9808cc9acee93a" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",CAZA Y PESCA e93a
+#EXTINF:-1 tvg-name="CAZA Y PESCA e93a" tvg-logo="" acestream-id="bf81155a02b00125b1b96d026f9808cc9acee93a" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",CAZA Y PESCA e93a
 acestream://bf81155a02b00125b1b96d026f9808cc9acee93a
-#EXTINF:-1 tvg-name="RTVE 70 ANIVERSARIO 6181" acestream-id="3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",RTVE 70 ANIVERSARIO 6181
+#EXTINF:-1 tvg-name="RTVE 70 ANIVERSARIO 6181" tvg-logo="" acestream-id="3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",RTVE 70 ANIVERSARIO 6181
 acestream://3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181
-#EXTINF:-1 tvg-name="CALLE 13 b613" acestream-id="91d38e143c3495dabf3ddf0497af98a227aeb613" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",CALLE 13 b613
+#EXTINF:-1 tvg-name="CALLE 13 b613" tvg-logo="" acestream-id="91d38e143c3495dabf3ddf0497af98a227aeb613" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",CALLE 13 b613
 acestream://91d38e143c3495dabf3ddf0497af98a227aeb613
-#EXTINF:-1 tvg-name="SYFY 1463" acestream-id="0abff11099cfe1bb45fac7fd29e996a68a9f1463" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",SYFY 1463
+#EXTINF:-1 tvg-name="SYFY 1463" tvg-logo="" acestream-id="0abff11099cfe1bb45fac7fd29e996a68a9f1463" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",SYFY 1463
 acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
-#EXTINF:-1 tvg-name="SKYSHOWTIME 1 8bcf" acestream-id="d98f8926ec3c7c403cec32530f2ab7725cf88bcf" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",SKYSHOWTIME 1 8bcf
+#EXTINF:-1 tvg-name="SKYSHOWTIME 1 8bcf" tvg-logo="" acestream-id="d98f8926ec3c7c403cec32530f2ab7725cf88bcf" lista-origen="2006 Euphorbia" paste-code="6983264cd05ee80b5cd83776",SKYSHOWTIME 1 8bcf
 acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf

@@ -1,224 +1,224 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="DAZN Baloncesto 720p d378" group-title="BALONCESTO" acestream-id="184baa1b17d648f72af397ac9752b26aa9f7d378" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 720p d378
+#EXTINF:-1 tvg-name="DAZN Baloncesto 720p d378" tvg-logo="" group-title="BALONCESTO" acestream-id="184baa1b17d648f72af397ac9752b26aa9f7d378" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 720p d378
 acestream://184baa1b17d648f72af397ac9752b26aa9f7d378
-#EXTINF:-1 tvg-name="DAZN Baloncesto 1080p bfd4" group-title="BALONCESTO" acestream-id="83dde4c7d29af84142dcd0ab99d8b64d6712bfd4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 1080p bfd4
+#EXTINF:-1 tvg-name="DAZN Baloncesto 1080p bfd4" tvg-logo="" group-title="BALONCESTO" acestream-id="83dde4c7d29af84142dcd0ab99d8b64d6712bfd4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 1080p bfd4
 acestream://83dde4c7d29af84142dcd0ab99d8b64d6712bfd4
-#EXTINF:-1 tvg-name="DAZN Baloncesto 1080p 454e" group-title="BALONCESTO" acestream-id="9c20fb0be1246be3fc9db8d76a7b5b150737454e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 1080p 454e
+#EXTINF:-1 tvg-name="DAZN Baloncesto 1080p 454e" tvg-logo="" group-title="BALONCESTO" acestream-id="9c20fb0be1246be3fc9db8d76a7b5b150737454e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 1080p 454e
 acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e
-#EXTINF:-1 tvg-name="DAZN Baloncesto 1080p 454e 6549" group-title="BALONCESTO" acestream-id="9c081f3fa177232d4eb6e53ed3b5b41c58146549" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 1080p 454e 6549
+#EXTINF:-1 tvg-name="DAZN Baloncesto 1080p 454e 6549" tvg-logo="" group-title="BALONCESTO" acestream-id="9c081f3fa177232d4eb6e53ed3b5b41c58146549" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 1080p 454e 6549
 acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549
-#EXTINF:-1 tvg-name="DAZN Baloncesto 2 1080p 9e19" group-title="BALONCESTO" acestream-id="8706a7531516285f1379173ba9eb8776712d9e19" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 2 1080p 9e19
+#EXTINF:-1 tvg-name="DAZN Baloncesto 2 1080p 9e19" tvg-logo="" group-title="BALONCESTO" acestream-id="8706a7531516285f1379173ba9eb8776712d9e19" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 2 1080p 9e19
 acestream://8706a7531516285f1379173ba9eb8776712d9e19
-#EXTINF:-1 tvg-name="M Baloncesto 1080p 15b1" group-title="BALONCESTO" acestream-id="97c78b66136c3db93d9e7f330f4aeba0134015b1" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto 1080p 15b1
+#EXTINF:-1 tvg-name="M Baloncesto 1080p 15b1" tvg-logo="" group-title="BALONCESTO" acestream-id="97c78b66136c3db93d9e7f330f4aeba0134015b1" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto 1080p 15b1
 acestream://97c78b66136c3db93d9e7f330f4aeba0134015b1
-#EXTINF:-1 tvg-name="M Baloncesto 2 1080p afe9" group-title="BALONCESTO" acestream-id="1703783cabf9deb881d770f480bd401c8364afe9" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto 2 1080p afe9
+#EXTINF:-1 tvg-name="M Baloncesto 2 1080p afe9" tvg-logo="" group-title="BALONCESTO" acestream-id="1703783cabf9deb881d770f480bd401c8364afe9" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto 2 1080p afe9
 acestream://1703783cabf9deb881d770f480bd401c8364afe9
-#EXTINF:-1 tvg-name="DAZN 1 720p 8dc7" group-title="DAZN" acestream-id="8c237ce3b2aa70bbb5edfc81dfe75dead7428dc7" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN 1 720p 8dc7
+#EXTINF:-1 tvg-name="DAZN 1 720p 8dc7" tvg-logo="" group-title="DAZN" acestream-id="8c237ce3b2aa70bbb5edfc81dfe75dead7428dc7" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN 1 720p 8dc7
 acestream://8c237ce3b2aa70bbb5edfc81dfe75dead7428dc7
-#EXTINF:-1 tvg-name="DAZN 1 720p 1de7" group-title="DAZN" acestream-id="c10a32fbd87df5ca5f4d9409156797eab96c1de7" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN 1 720p 1de7
+#EXTINF:-1 tvg-name="DAZN 1 720p 1de7" tvg-logo="" group-title="DAZN" acestream-id="c10a32fbd87df5ca5f4d9409156797eab96c1de7" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN 1 720p 1de7
 acestream://c10a32fbd87df5ca5f4d9409156797eab96c1de7
-#EXTINF:-1 tvg-name="DAZN 2 1080p c421" group-title="DAZN" acestream-id="4c39f7ca19dd7300ec8b2d8594897a672064c421" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN 2 1080p c421
+#EXTINF:-1 tvg-name="DAZN 2 1080p c421" tvg-logo="" group-title="DAZN" acestream-id="4c39f7ca19dd7300ec8b2d8594897a672064c421" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN 2 1080p c421
 acestream://4c39f7ca19dd7300ec8b2d8594897a672064c421
-#EXTINF:-1 tvg-name="DAZN LaLiga 720p 2fac" group-title="LA LIGA" acestream-id="5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 720p 2fac
+#EXTINF:-1 tvg-name="DAZN LaLiga 720p 2fac" tvg-logo="" group-title="LA LIGA" acestream-id="5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 720p 2fac
 acestream://5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac
-#EXTINF:-1 tvg-name="DAZN LaLiga 1080p 59b8" group-title="LA LIGA" acestream-id="82944c36d42846ff234dc03c256219f2eefe59b8" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 1080p 59b8
+#EXTINF:-1 tvg-name="DAZN LaLiga 1080p 59b8" tvg-logo="" group-title="LA LIGA" acestream-id="82944c36d42846ff234dc03c256219f2eefe59b8" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 1080p 59b8
 acestream://82944c36d42846ff234dc03c256219f2eefe59b8
-#EXTINF:-1 tvg-name="DAZN LaLiga 1080p 4b43" group-title="LA LIGA" acestream-id="70d2f5c067bc6cd376a47783c66e915922c14b43" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 1080p 4b43
+#EXTINF:-1 tvg-name="DAZN LaLiga 1080p 4b43" tvg-logo="" group-title="LA LIGA" acestream-id="70d2f5c067bc6cd376a47783c66e915922c14b43" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 1080p 4b43
 acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
-#EXTINF:-1 tvg-name="DAZN LaLiga 1080p 4b43 1f65" group-title="LA LIGA" acestream-id="0080e1c0dace8dac0567f0e0bbc62ff54d851f65" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 1080p 4b43 1f65
+#EXTINF:-1 tvg-name="DAZN LaLiga 1080p 4b43 1f65" tvg-logo="" group-title="LA LIGA" acestream-id="0080e1c0dace8dac0567f0e0bbc62ff54d851f65" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 1080p 4b43 1f65
 acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
-#EXTINF:-1 tvg-name="DAZN LaLiga 1080p 4b43 0021" group-title="LA LIGA" acestream-id="6164f5fed6b14e5a6509f259d72dee7570090021" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 1080p 4b43 0021
+#EXTINF:-1 tvg-name="DAZN LaLiga 1080p 4b43 0021" tvg-logo="" group-title="LA LIGA" acestream-id="6164f5fed6b14e5a6509f259d72dee7570090021" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 1080p 4b43 0021
 acestream://6164f5fed6b14e5a6509f259d72dee7570090021
-#EXTINF:-1 tvg-name="DAZN LaLiga 2 1080p 7882" group-title="LA LIGA" acestream-id="173578a13c94732e3ab2860cb1d4d31fef357882" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 2 1080p 7882
+#EXTINF:-1 tvg-name="DAZN LaLiga 2 1080p 7882" tvg-logo="" group-title="LA LIGA" acestream-id="173578a13c94732e3ab2860cb1d4d31fef357882" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN LaLiga 2 1080p 7882
 acestream://173578a13c94732e3ab2860cb1d4d31fef357882
-#EXTINF:-1 tvg-name="M LaLiga 720p 6984" group-title="LA LIGA" acestream-id="534ee35c8ffe884019803794315312bc6dbb6984" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 720p 6984
+#EXTINF:-1 tvg-name="M LaLiga 720p 6984" tvg-logo="" group-title="LA LIGA" acestream-id="534ee35c8ffe884019803794315312bc6dbb6984" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 720p 6984
 acestream://534ee35c8ffe884019803794315312bc6dbb6984
-#EXTINF:-1 tvg-name="M LaLiga 1080p 2efd" group-title="LA LIGA" acestream-id="8447a80157b7127bac855d6da9ba67e6477b2efd" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 1080p 2efd
+#EXTINF:-1 tvg-name="M LaLiga 1080p 2efd" tvg-logo="" group-title="LA LIGA" acestream-id="8447a80157b7127bac855d6da9ba67e6477b2efd" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 1080p 2efd
 acestream://8447a80157b7127bac855d6da9ba67e6477b2efd
-#EXTINF:-1 tvg-name="M LaLiga 1080p 1591 991a" group-title="LA LIGA" acestream-id="a9c1c281f7968ad258de289ab2e26ef76f16991a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 1080p 1591 991a
+#EXTINF:-1 tvg-name="M LaLiga 1080p 1591 991a" tvg-logo="" group-title="LA LIGA" acestream-id="a9c1c281f7968ad258de289ab2e26ef76f16991a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 1080p 1591 991a
 acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a
-#EXTINF:-1 tvg-name="M LaLiga 1080p 1591 991a f291" group-title="LA LIGA" acestream-id="cd101f9de15832fe55317a092fc3d1644e4ff291" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 1080p 1591 991a f291
+#EXTINF:-1 tvg-name="M LaLiga 1080p 1591 991a f291" tvg-logo="" group-title="LA LIGA" acestream-id="cd101f9de15832fe55317a092fc3d1644e4ff291" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 1080p 1591 991a f291
 acestream://cd101f9de15832fe55317a092fc3d1644e4ff291
-#EXTINF:-1 tvg-name="M LaLiga 1080p 1591 991a 1591" group-title="LA LIGA" acestream-id="6b6deddb4cefe778f9246610765f089b7b691591" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 1080p 1591 991a 1591
+#EXTINF:-1 tvg-name="M LaLiga 1080p 1591 991a 1591" tvg-logo="" group-title="LA LIGA" acestream-id="6b6deddb4cefe778f9246610765f089b7b691591" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 1080p 1591 991a 1591
 acestream://6b6deddb4cefe778f9246610765f089b7b691591
-#EXTINF:-1 tvg-name="M LaLiga 2 1080p aa74" group-title="LA LIGA" acestream-id="242980457bacfb9ac430557c7d7a21dbf492aa74" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 2 1080p aa74
+#EXTINF:-1 tvg-name="M LaLiga 2 1080p aa74" tvg-logo="" group-title="LA LIGA" acestream-id="242980457bacfb9ac430557c7d7a21dbf492aa74" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 2 1080p aa74
 acestream://242980457bacfb9ac430557c7d7a21dbf492aa74
-#EXTINF:-1 tvg-name="M LaLiga 3 720p 82a1" group-title="LA LIGA" acestream-id="2480f58444c930657635c2303ca48afc14ee82a1" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 3 720p 82a1
+#EXTINF:-1 tvg-name="M LaLiga 3 720p 82a1" tvg-logo="" group-title="LA LIGA" acestream-id="2480f58444c930657635c2303ca48afc14ee82a1" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 3 720p 82a1
 acestream://2480f58444c930657635c2303ca48afc14ee82a1
-#EXTINF:-1 tvg-name="M LaLiga 3 1080p 0a35" group-title="LA LIGA" acestream-id="469d921f4452a279b76dc4df1d3146dfba900a35" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 3 1080p 0a35
+#EXTINF:-1 tvg-name="M LaLiga 3 1080p 0a35" tvg-logo="" group-title="LA LIGA" acestream-id="469d921f4452a279b76dc4df1d3146dfba900a35" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 3 1080p 0a35
 acestream://469d921f4452a279b76dc4df1d3146dfba900a35
-#EXTINF:-1 tvg-name="M LaLiga 4 720p fd95" group-title="LA LIGA" acestream-id="03ca98771e5977e4e2336a446755b78bc758fd95" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 4 720p fd95
+#EXTINF:-1 tvg-name="M LaLiga 4 720p fd95" tvg-logo="" group-title="LA LIGA" acestream-id="03ca98771e5977e4e2336a446755b78bc758fd95" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga 4 720p fd95
 acestream://03ca98771e5977e4e2336a446755b78bc758fd95
-#EXTINF:-1 tvg-name="M LaLiga Bar 1080p dbc9" group-title="LA LIGA" acestream-id="f5b418381a11f4d960430d7527a43de02cf8dbc9" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga Bar 1080p dbc9
+#EXTINF:-1 tvg-name="M LaLiga Bar 1080p dbc9" tvg-logo="" group-title="LA LIGA" acestream-id="f5b418381a11f4d960430d7527a43de02cf8dbc9" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M LaLiga Bar 1080p dbc9
 acestream://f5b418381a11f4d960430d7527a43de02cf8dbc9
-#EXTINF:-1 tvg-name="M Liga de Campeones 1080p eb2d" group-title="LIGA DE CAMPEONES" acestream-id="3f52451253294e42588a410d70b513faad1feb2d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 1080p eb2d
+#EXTINF:-1 tvg-name="M Liga de Campeones 1080p eb2d" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="3f52451253294e42588a410d70b513faad1feb2d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 1080p eb2d
 acestream://3f52451253294e42588a410d70b513faad1feb2d
-#EXTINF:-1 tvg-name="M Liga de Campeones 1080p 153f" group-title="LIGA DE CAMPEONES" acestream-id="fabc9eb481d7a02acceb967b8242d2158aec153f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 1080p 153f
+#EXTINF:-1 tvg-name="M Liga de Campeones 1080p 153f" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="fabc9eb481d7a02acceb967b8242d2158aec153f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 1080p 153f
 acestream://fabc9eb481d7a02acceb967b8242d2158aec153f
-#EXTINF:-1 tvg-name="M Liga de Campeones 2 1080p bca7" group-title="LIGA DE CAMPEONES" acestream-id="9df1a3bf49f2f4dd2d25a1e3628d438a5fadbca7" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 2 1080p bca7
+#EXTINF:-1 tvg-name="M Liga de Campeones 2 1080p bca7" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="9df1a3bf49f2f4dd2d25a1e3628d438a5fadbca7" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 2 1080p bca7
 acestream://9df1a3bf49f2f4dd2d25a1e3628d438a5fadbca7
-#EXTINF:-1 tvg-name="M Liga de Campeones 2 1080p 4351" group-title="LIGA DE CAMPEONES" acestream-id="6a6160ff35cd140e7cb56eca5e7a806b4f9e4351" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 2 1080p 4351
+#EXTINF:-1 tvg-name="M Liga de Campeones 2 1080p 4351" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="6a6160ff35cd140e7cb56eca5e7a806b4f9e4351" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 2 1080p 4351
 acestream://6a6160ff35cd140e7cb56eca5e7a806b4f9e4351
-#EXTINF:-1 tvg-name="M Liga de Campeones 3 1080p 2765" group-title="LIGA DE CAMPEONES" acestream-id="67723a23285909ddac305872c43590ec208c2765" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 3 1080p 2765
+#EXTINF:-1 tvg-name="M Liga de Campeones 3 1080p 2765" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="67723a23285909ddac305872c43590ec208c2765" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 3 1080p 2765
 acestream://67723a23285909ddac305872c43590ec208c2765
-#EXTINF:-1 tvg-name="M Liga de Campeones 3 1080p fe9f" group-title="LIGA DE CAMPEONES" acestream-id="d708a83bda096c0a0fa24b00f9912d41dbb6fe9f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 3 1080p fe9f
+#EXTINF:-1 tvg-name="M Liga de Campeones 3 1080p fe9f" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="d708a83bda096c0a0fa24b00f9912d41dbb6fe9f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 3 1080p fe9f
 acestream://d708a83bda096c0a0fa24b00f9912d41dbb6fe9f
-#EXTINF:-1 tvg-name="M Liga de Campeones 3 1080p fe9f 7fbb" group-title="LIGA DE CAMPEONES" acestream-id="49d827e41bc40d946b7cec2a4325f9bb6dee7fbb" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 3 1080p fe9f 7fbb
+#EXTINF:-1 tvg-name="M Liga de Campeones 3 1080p fe9f 7fbb" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="49d827e41bc40d946b7cec2a4325f9bb6dee7fbb" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 3 1080p fe9f 7fbb
 acestream://49d827e41bc40d946b7cec2a4325f9bb6dee7fbb
-#EXTINF:-1 tvg-name="M Liga de Campeones 4 1080p df2e b2dd" group-title="LIGA DE CAMPEONES" acestream-id="5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 4 1080p df2e b2dd
+#EXTINF:-1 tvg-name="M Liga de Campeones 4 1080p df2e b2dd" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 4 1080p df2e b2dd
 acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd
-#EXTINF:-1 tvg-name="M Liga de Campeones 4 1080p df2e b2dd df2e" group-title="LIGA DE CAMPEONES" acestream-id="cd8799ca63120a6c4e5559fd214b0163a451df2e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 4 1080p df2e b2dd df2e
+#EXTINF:-1 tvg-name="M Liga de Campeones 4 1080p df2e b2dd df2e" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="cd8799ca63120a6c4e5559fd214b0163a451df2e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 4 1080p df2e b2dd df2e
 acestream://cd8799ca63120a6c4e5559fd214b0163a451df2e
-#EXTINF:-1 tvg-name="M Liga de Campeones 5 1080p 08ce" group-title="LIGA DE CAMPEONES" acestream-id="e4dba39302cc1deed27678e94e0eaf36978a08ce" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 5 1080p 08ce
+#EXTINF:-1 tvg-name="M Liga de Campeones 5 1080p 08ce" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="e4dba39302cc1deed27678e94e0eaf36978a08ce" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 5 1080p 08ce
 acestream://e4dba39302cc1deed27678e94e0eaf36978a08ce
-#EXTINF:-1 tvg-name="M Liga de Campeones 5 1080p 13d5" group-title="LIGA DE CAMPEONES" acestream-id="7461a2312849421e9a34e87a54a311830e6813d5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 5 1080p 13d5
+#EXTINF:-1 tvg-name="M Liga de Campeones 5 1080p 13d5" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="7461a2312849421e9a34e87a54a311830e6813d5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 5 1080p 13d5
 acestream://7461a2312849421e9a34e87a54a311830e6813d5
-#EXTINF:-1 tvg-name="M Liga de Campeones 6 1080p b3e5" group-title="LIGA DE CAMPEONES" acestream-id="5f8758ed866124bb83252c42b0d450659fbbb3e5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 6 1080p b3e5
+#EXTINF:-1 tvg-name="M Liga de Campeones 6 1080p b3e5" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="5f8758ed866124bb83252c42b0d450659fbbb3e5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 6 1080p b3e5
 acestream://5f8758ed866124bb83252c42b0d450659fbbb3e5
-#EXTINF:-1 tvg-name="M Liga de Campeones 6 1080p 25b0" group-title="LIGA DE CAMPEONES" acestream-id="8f628eb9dbef9a06890f11301b900b173a9f25b0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 6 1080p 25b0
+#EXTINF:-1 tvg-name="M Liga de Campeones 6 1080p 25b0" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="8f628eb9dbef9a06890f11301b900b173a9f25b0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 6 1080p 25b0
 acestream://8f628eb9dbef9a06890f11301b900b173a9f25b0
-#EXTINF:-1 tvg-name="M Liga de Campeones 6 1080p 25b0 dd80" group-title="LIGA DE CAMPEONES" acestream-id="e708f56202d72ee22e29ce5bd36c56092365dd80" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 6 1080p 25b0 dd80
+#EXTINF:-1 tvg-name="M Liga de Campeones 6 1080p 25b0 dd80" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="e708f56202d72ee22e29ce5bd36c56092365dd80" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 6 1080p 25b0 dd80
 acestream://e708f56202d72ee22e29ce5bd36c56092365dd80
-#EXTINF:-1 tvg-name="M Liga de Campeones 7 1080p 0fa0" group-title="LIGA DE CAMPEONES" acestream-id="682e97dd0215d6f9410beb6042f4a4d8ef430fa0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 7 1080p 0fa0
+#EXTINF:-1 tvg-name="M Liga de Campeones 7 1080p 0fa0" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="682e97dd0215d6f9410beb6042f4a4d8ef430fa0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 7 1080p 0fa0
 acestream://682e97dd0215d6f9410beb6042f4a4d8ef430fa0
-#EXTINF:-1 tvg-name="M Liga de Campeones 7 1080p 2d15" group-title="LIGA DE CAMPEONES" acestream-id="cebe79d6baed7ead5ba209c1a74dfdced60a2d15" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 7 1080p 2d15
+#EXTINF:-1 tvg-name="M Liga de Campeones 7 1080p 2d15" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="cebe79d6baed7ead5ba209c1a74dfdced60a2d15" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 7 1080p 2d15
 acestream://cebe79d6baed7ead5ba209c1a74dfdced60a2d15
-#EXTINF:-1 tvg-name="M Liga de Campeones 8 1080p c10a" group-title="LIGA DE CAMPEONES" acestream-id="61bea9de9a186c2a9bf35c5ab18c323dfc30c10a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 8 1080p c10a
+#EXTINF:-1 tvg-name="M Liga de Campeones 8 1080p c10a" tvg-logo="" group-title="LIGA DE CAMPEONES" acestream-id="61bea9de9a186c2a9bf35c5ab18c323dfc30c10a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Liga de Campeones 8 1080p c10a
 acestream://61bea9de9a186c2a9bf35c5ab18c323dfc30c10a
-#EXTINF:-1 tvg-name="M Vamos 720p 2f6d" group-title="MOVISTAR DEPORTES" acestream-id="0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Vamos 720p 2f6d
+#EXTINF:-1 tvg-name="M Vamos 720p 2f6d" tvg-logo="" group-title="MOVISTAR DEPORTES" acestream-id="0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Vamos 720p 2f6d
 acestream://0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
-#EXTINF:-1 tvg-name="M Vamos 1080p fdab" group-title="MOVISTAR DEPORTES" acestream-id="067cb27a186f2d8807e9628de72eef18c7fcfdab" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Vamos 1080p fdab
+#EXTINF:-1 tvg-name="M Vamos 1080p fdab" tvg-logo="" group-title="MOVISTAR DEPORTES" acestream-id="067cb27a186f2d8807e9628de72eef18c7fcfdab" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Vamos 1080p fdab
 acestream://067cb27a186f2d8807e9628de72eef18c7fcfdab
-#EXTINF:-1 tvg-name="M Vamos 1080p 203d" group-title="MOVISTAR DEPORTES" acestream-id="e8cb140fd464e9c981526eb9bf914b930368203d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Vamos 1080p 203d
+#EXTINF:-1 tvg-name="M Vamos 1080p 203d" tvg-logo="" group-title="MOVISTAR DEPORTES" acestream-id="e8cb140fd464e9c981526eb9bf914b930368203d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Vamos 1080p 203d
 acestream://e8cb140fd464e9c981526eb9bf914b930368203d
-#EXTINF:-1 tvg-name="M VAMOS 2 1080p 80a6" group-title="MOVISTAR DEPORTES" acestream-id="21f0cc260f8bf89b0070ac0fbb1be8c3f39d80a6" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M VAMOS 2 1080p 80a6
+#EXTINF:-1 tvg-name="M VAMOS 2 1080p 80a6" tvg-logo="" group-title="MOVISTAR DEPORTES" acestream-id="21f0cc260f8bf89b0070ac0fbb1be8c3f39d80a6" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M VAMOS 2 1080p 80a6
 acestream://21f0cc260f8bf89b0070ac0fbb1be8c3f39d80a6
-#EXTINF:-1 tvg-name="M VAMOS 3 720p 0f34" group-title="MOVISTAR DEPORTES" acestream-id="a790943bc14f8fea8ebb89d2b932895e7c200f34" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M VAMOS 3 720p 0f34
+#EXTINF:-1 tvg-name="M VAMOS 3 720p 0f34" tvg-logo="" group-title="MOVISTAR DEPORTES" acestream-id="a790943bc14f8fea8ebb89d2b932895e7c200f34" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M VAMOS 3 720p 0f34
 acestream://a790943bc14f8fea8ebb89d2b932895e7c200f34
-#EXTINF:-1 tvg-name="M VAMOS 3 1080p ca37" group-title="MOVISTAR DEPORTES" acestream-id="1aa635da41d4ee65e2bb5ef839d5764cf52eca37" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M VAMOS 3 1080p ca37
+#EXTINF:-1 tvg-name="M VAMOS 3 1080p ca37" tvg-logo="" group-title="MOVISTAR DEPORTES" acestream-id="1aa635da41d4ee65e2bb5ef839d5764cf52eca37" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M VAMOS 3 1080p ca37
 acestream://1aa635da41d4ee65e2bb5ef839d5764cf52eca37
-#EXTINF:-1 tvg-name="La 1 TVE 4K 8937" group-title="TDT" acestream-id="5e8f5d5f2a252c2a6c3b36e454d79652f3c18937" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",La 1 TVE 4K 8937
+#EXTINF:-1 tvg-name="La 1 TVE 4K 8937" tvg-logo="" group-title="TDT" acestream-id="5e8f5d5f2a252c2a6c3b36e454d79652f3c18937" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",La 1 TVE 4K 8937
 acestream://5e8f5d5f2a252c2a6c3b36e454d79652f3c18937
-#EXTINF:-1 tvg-name="La 1 TVE 720p 905c" group-title="TDT" acestream-id="8e71870b80abdc37cc39b757f00f6ff5826d905c" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",La 1 TVE 720p 905c
+#EXTINF:-1 tvg-name="La 1 TVE 720p 905c" tvg-logo="" group-title="TDT" acestream-id="8e71870b80abdc37cc39b757f00f6ff5826d905c" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",La 1 TVE 720p 905c
 acestream://8e71870b80abdc37cc39b757f00f6ff5826d905c
-#EXTINF:-1 tvg-name="La 1 TVE 1080p 22c5" group-title="TDT" acestream-id="6f41a6b0d844cbba61aa75df5da7d80568d222c5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",La 1 TVE 1080p 22c5
+#EXTINF:-1 tvg-name="La 1 TVE 1080p 22c5" tvg-logo="" group-title="TDT" acestream-id="6f41a6b0d844cbba61aa75df5da7d80568d222c5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",La 1 TVE 1080p 22c5
 acestream://6f41a6b0d844cbba61aa75df5da7d80568d222c5
-#EXTINF:-1 tvg-name="Esport3 720p 5b50" group-title="DEPORTES" acestream-id="50403627a4a5dfc3e13447ac29612cbbdfbd5b50" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 720p 5b50
+#EXTINF:-1 tvg-name="Esport3 720p 5b50" tvg-logo="" group-title="DEPORTES" acestream-id="50403627a4a5dfc3e13447ac29612cbbdfbd5b50" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 720p 5b50
 acestream://50403627a4a5dfc3e13447ac29612cbbdfbd5b50
-#EXTINF:-1 tvg-name="Esport3 1080p e6b6" group-title="DEPORTES" acestream-id="0da3c66021482f05ccd5d03c3ce8ce3928e3e6b6" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 1080p e6b6
+#EXTINF:-1 tvg-name="Esport3 1080p e6b6" tvg-logo="" group-title="DEPORTES" acestream-id="0da3c66021482f05ccd5d03c3ce8ce3928e3e6b6" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 1080p e6b6
 acestream://0da3c66021482f05ccd5d03c3ce8ce3928e3e6b6
-#EXTINF:-1 tvg-name="Esport3 1080p 2c75" group-title="DEPORTES" acestream-id="761e7f978a36dff56a37a78003356e41c2202c75" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 1080p 2c75
+#EXTINF:-1 tvg-name="Esport3 1080p 2c75" tvg-logo="" group-title="DEPORTES" acestream-id="761e7f978a36dff56a37a78003356e41c2202c75" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 1080p 2c75
 acestream://761e7f978a36dff56a37a78003356e41c2202c75
-#EXTINF:-1 tvg-name="Teledeporte 720p 9734" group-title="DEPORTES" acestream-id="7871eb2e71066203f9b6fa7301c1b82f5b839734" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Teledeporte 720p 9734
+#EXTINF:-1 tvg-name="Teledeporte 720p 9734" tvg-logo="" group-title="DEPORTES" acestream-id="7871eb2e71066203f9b6fa7301c1b82f5b839734" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Teledeporte 720p 9734
 acestream://7871eb2e71066203f9b6fa7301c1b82f5b839734
-#EXTINF:-1 tvg-name="Teledeporte 1080p ad68" group-title="DEPORTES" acestream-id="c9003f80224a0595e6e5d9745c4843ae357aad68" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Teledeporte 1080p ad68
+#EXTINF:-1 tvg-name="Teledeporte 1080p ad68" tvg-logo="" group-title="DEPORTES" acestream-id="c9003f80224a0595e6e5d9745c4843ae357aad68" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Teledeporte 1080p ad68
 acestream://c9003f80224a0595e6e5d9745c4843ae357aad68
-#EXTINF:-1 tvg-name="Teledeporte 1080p a83d" group-title="DEPORTES" acestream-id="c963fb897fb22007f20452bdf741430ebd46a83d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Teledeporte 1080p a83d
+#EXTINF:-1 tvg-name="Teledeporte 1080p a83d" tvg-logo="" group-title="DEPORTES" acestream-id="c963fb897fb22007f20452bdf741430ebd46a83d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Teledeporte 1080p a83d
 acestream://c963fb897fb22007f20452bdf741430ebd46a83d
-#EXTINF:-1 tvg-name="NBA ESPN 720p 999c" group-title="NBA" acestream-id="b7de665a1961424dd92c1079252b1840cdd6999c" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",NBA ESPN 720p 999c
+#EXTINF:-1 tvg-name="NBA ESPN 720p 999c" tvg-logo="" group-title="NBA" acestream-id="b7de665a1961424dd92c1079252b1840cdd6999c" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",NBA ESPN 720p 999c
 acestream://b7de665a1961424dd92c1079252b1840cdd6999c
-#EXTINF:-1 tvg-name="NBA League Pass 720p f7e1" group-title="NBA" acestream-id="39f79353c15a6291f0d136a0ddcbe6c731bff7e1" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",NBA League Pass 720p f7e1
+#EXTINF:-1 tvg-name="NBA League Pass 720p f7e1" tvg-logo="" group-title="NBA" acestream-id="39f79353c15a6291f0d136a0ddcbe6c731bff7e1" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",NBA League Pass 720p f7e1
 acestream://39f79353c15a6291f0d136a0ddcbe6c731bff7e1
-#EXTINF:-1 tvg-name="A Punt FHDp a19c" group-title="ELCANO" acestream-id="89b7355df8e8a8f78c9d6e849b012c608d53a19c" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",A Punt FHDp a19c
+#EXTINF:-1 tvg-name="A Punt FHDp a19c" tvg-logo="" group-title="ELCANO" acestream-id="89b7355df8e8a8f78c9d6e849b012c608d53a19c" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",A Punt FHDp a19c
 acestream://89b7355df8e8a8f78c9d6e849b012c608d53a19c
-#EXTINF:-1 tvg-name="A Punt FHDp 0fbd" group-title="ELCANO" acestream-id="a372ae717311073dde725c16f7faf38f04880fbd" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",A Punt FHDp 0fbd
+#EXTINF:-1 tvg-name="A Punt FHDp 0fbd" tvg-logo="" group-title="ELCANO" acestream-id="a372ae717311073dde725c16f7faf38f04880fbd" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",A Punt FHDp 0fbd
 acestream://a372ae717311073dde725c16f7faf38f04880fbd
-#EXTINF:-1 tvg-name="Azteca 7 SDp 5861" group-title="ELCANO" acestream-id="e7e9364228f5a79cfdd1de105fc494abebab5861" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Azteca 7 SDp 5861
+#EXTINF:-1 tvg-name="Azteca 7 SDp 5861" tvg-logo="" group-title="ELCANO" acestream-id="e7e9364228f5a79cfdd1de105fc494abebab5861" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Azteca 7 SDp 5861
 acestream://e7e9364228f5a79cfdd1de105fc494abebab5861
-#EXTINF:-1 tvg-name="AZTECA DEPORTES FHDp cdd4" group-title="ELCANO" acestream-id="a60f5da7afa6c1dfad3320f04e5170532b0dcdd4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",AZTECA DEPORTES FHDp cdd4
+#EXTINF:-1 tvg-name="AZTECA DEPORTES FHDp cdd4" tvg-logo="" group-title="ELCANO" acestream-id="a60f5da7afa6c1dfad3320f04e5170532b0dcdd4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",AZTECA DEPORTES FHDp cdd4
 acestream://a60f5da7afa6c1dfad3320f04e5170532b0dcdd4
-#EXTINF:-1 tvg-name="CUATRO e67f" group-title="ELCANO" acestream-id="98ca3466e722d21487635e3b73b791edd348e67f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",CUATRO e67f
+#EXTINF:-1 tvg-name="CUATRO e67f" tvg-logo="" group-title="ELCANO" acestream-id="98ca3466e722d21487635e3b73b791edd348e67f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",CUATRO e67f
 acestream://98ca3466e722d21487635e3b73b791edd348e67f
-#EXTINF:-1 tvg-name="DAZN Baloncesto 2 SDp e273" group-title="ELCANO" acestream-id="09ee8afc1d9b468d3b470c682cfcacd58a95e273" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 2 SDp e273
+#EXTINF:-1 tvg-name="DAZN Baloncesto 2 SDp e273" tvg-logo="" group-title="ELCANO" acestream-id="09ee8afc1d9b468d3b470c682cfcacd58a95e273" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto 2 SDp e273
 acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273
-#EXTINF:-1 tvg-name="DAZN Baloncesto FHDp ae2b" group-title="ELCANO" acestream-id="e5b57c3919b1714f01cb6e5f1812d22aa87bae2b" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto FHDp ae2b
+#EXTINF:-1 tvg-name="DAZN Baloncesto FHDp ae2b" tvg-logo="" group-title="ELCANO" acestream-id="e5b57c3919b1714f01cb6e5f1812d22aa87bae2b" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto FHDp ae2b
 acestream://e5b57c3919b1714f01cb6e5f1812d22aa87bae2b
-#EXTINF:-1 tvg-name="DAZN Baloncesto SDp 4dc5" group-title="ELCANO" acestream-id="788891525283f541893b809c54d1b9cbe2344dc5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto SDp 4dc5
+#EXTINF:-1 tvg-name="DAZN Baloncesto SDp 4dc5" tvg-logo="" group-title="ELCANO" acestream-id="788891525283f541893b809c54d1b9cbe2344dc5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",DAZN Baloncesto SDp 4dc5
 acestream://788891525283f541893b809c54d1b9cbe2344dc5
-#EXTINF:-1 tvg-name="Dazn MotoGP FHDp 43a6" group-title="ELCANO" acestream-id="002ebb242685b729fd1235fc24c93110593343a6" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Dazn MotoGP FHDp 43a6
+#EXTINF:-1 tvg-name="Dazn MotoGP FHDp 43a6" tvg-logo="" group-title="ELCANO" acestream-id="002ebb242685b729fd1235fc24c93110593343a6" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Dazn MotoGP FHDp 43a6
 acestream://002ebb242685b729fd1235fc24c93110593343a6
-#EXTINF:-1 tvg-name="Dazn MotoGP FHDp 43a6 369f" group-title="ELCANO" acestream-id="aaf8f939186264a31449c5e31ebf424965b0369f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Dazn MotoGP FHDp 43a6 369f
+#EXTINF:-1 tvg-name="Dazn MotoGP FHDp 43a6 369f" tvg-logo="" group-title="ELCANO" acestream-id="aaf8f939186264a31449c5e31ebf424965b0369f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Dazn MotoGP FHDp 43a6 369f
 acestream://aaf8f939186264a31449c5e31ebf424965b0369f
-#EXTINF:-1 tvg-name="Dazn MotoGP FHDp 1f11" group-title="ELCANO" acestream-id="27fdc342ae5fae5012eaf9502415107d94eb1f11" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Dazn MotoGP FHDp 1f11
+#EXTINF:-1 tvg-name="Dazn MotoGP FHDp 1f11" tvg-logo="" group-title="ELCANO" acestream-id="27fdc342ae5fae5012eaf9502415107d94eb1f11" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Dazn MotoGP FHDp 1f11
 acestream://27fdc342ae5fae5012eaf9502415107d94eb1f11
-#EXTINF:-1 tvg-name="Esport3 FHDp f3a4" group-title="ELCANO" acestream-id="720111bc8ab44e425e24b93785f06ba3184ef3a4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 FHDp f3a4
+#EXTINF:-1 tvg-name="Esport3 FHDp f3a4" tvg-logo="" group-title="ELCANO" acestream-id="720111bc8ab44e425e24b93785f06ba3184ef3a4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 FHDp f3a4
 acestream://720111bc8ab44e425e24b93785f06ba3184ef3a4
-#EXTINF:-1 tvg-name="Esport3 FHDp 97b4" group-title="ELCANO" acestream-id="1aacd162a6e6fcd06216da5a39ebe335ad2a97b4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 FHDp 97b4
+#EXTINF:-1 tvg-name="Esport3 FHDp 97b4" tvg-logo="" group-title="ELCANO" acestream-id="1aacd162a6e6fcd06216da5a39ebe335ad2a97b4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 FHDp 97b4
 acestream://1aacd162a6e6fcd06216da5a39ebe335ad2a97b4
-#EXTINF:-1 tvg-name="Esport3 SDp 9b7b" group-title="ELCANO" acestream-id="1c2b17f41b46cabbc60c64d500fd4a07b1089b7b" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 SDp 9b7b
+#EXTINF:-1 tvg-name="Esport3 SDp 9b7b" tvg-logo="" group-title="ELCANO" acestream-id="1c2b17f41b46cabbc60c64d500fd4a07b1089b7b" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 SDp 9b7b
 acestream://1c2b17f41b46cabbc60c64d500fd4a07b1089b7b
-#EXTINF:-1 tvg-name="Esport3 SDp 93d0" group-title="ELCANO" acestream-id="ff162bf69c1579edf953bf76933c80b1c7e893d0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 SDp 93d0
+#EXTINF:-1 tvg-name="Esport3 SDp 93d0" tvg-logo="" group-title="ELCANO" acestream-id="ff162bf69c1579edf953bf76933c80b1c7e893d0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Esport3 SDp 93d0
 acestream://ff162bf69c1579edf953bf76933c80b1c7e893d0
-#EXTINF:-1 tvg-name="Fox Sports 2 f4d6" group-title="ELCANO" acestream-id="59dd9b2b117440550340921aa6bc98b1bb08f4d6" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Fox Sports 2 f4d6
+#EXTINF:-1 tvg-name="Fox Sports 2 f4d6" tvg-logo="" group-title="ELCANO" acestream-id="59dd9b2b117440550340921aa6bc98b1bb08f4d6" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Fox Sports 2 f4d6
 acestream://59dd9b2b117440550340921aa6bc98b1bb08f4d6
-#EXTINF:-1 tvg-name="LA 1 bc29" group-title="ELCANO" acestream-id="4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LA 1 bc29
+#EXTINF:-1 tvg-name="LA 1 bc29" tvg-logo="" group-title="ELCANO" acestream-id="4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LA 1 bc29
 acestream://4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29
-#EXTINF:-1 tvg-name="LA 1 4K 6a1a" group-title="ELCANO" acestream-id="fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LA 1 4K 6a1a
+#EXTINF:-1 tvg-name="LA 1 4K 6a1a" tvg-logo="" group-title="ELCANO" acestream-id="fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LA 1 4K 6a1a
 acestream://fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a
-#EXTINF:-1 tvg-name="LA 2 2bf8" group-title="ELCANO" acestream-id="303502c689c33f8ff8539a036225c029e42e2bf8" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LA 2 2bf8
+#EXTINF:-1 tvg-name="LA 2 2bf8" tvg-logo="" group-title="ELCANO" acestream-id="303502c689c33f8ff8539a036225c029e42e2bf8" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LA 2 2bf8
 acestream://303502c689c33f8ff8539a036225c029e42e2bf8
-#EXTINF:-1 tvg-name="LA 2 2bf8 1542" group-title="ELCANO" acestream-id="fd4e2f0d5cd849a9f2f64f33c05aea5278031542" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LA 2 2bf8 1542
+#EXTINF:-1 tvg-name="LA 2 2bf8 1542" tvg-logo="" group-title="ELCANO" acestream-id="fd4e2f0d5cd849a9f2f64f33c05aea5278031542" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LA 2 2bf8 1542
 acestream://fd4e2f0d5cd849a9f2f64f33c05aea5278031542
-#EXTINF:-1 tvg-name="M Baloncesto 3 FHDp a50c" group-title="ELCANO" acestream-id="e675aecf437124d37f7f2daf31669f1af532a50c" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto 3 FHDp a50c
+#EXTINF:-1 tvg-name="M Baloncesto 3 FHDp a50c" tvg-logo="" group-title="ELCANO" acestream-id="e675aecf437124d37f7f2daf31669f1af532a50c" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto 3 FHDp a50c
 acestream://e675aecf437124d37f7f2daf31669f1af532a50c
-#EXTINF:-1 tvg-name="M Baloncesto 3 FHDp 2dfb" group-title="ELCANO" acestream-id="70f7638f664442f1a1d4c2389bed5346e4b72dfb" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto 3 FHDp 2dfb
+#EXTINF:-1 tvg-name="M Baloncesto 3 FHDp 2dfb" tvg-logo="" group-title="ELCANO" acestream-id="70f7638f664442f1a1d4c2389bed5346e4b72dfb" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto 3 FHDp 2dfb
 acestream://70f7638f664442f1a1d4c2389bed5346e4b72dfb
-#EXTINF:-1 tvg-name="M Baloncesto FHDp 3e2f" group-title="ELCANO" acestream-id="be93edb36056187656714f66c84026662f483e2f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto FHDp 3e2f
+#EXTINF:-1 tvg-name="M Baloncesto FHDp 3e2f" tvg-logo="" group-title="ELCANO" acestream-id="be93edb36056187656714f66c84026662f483e2f" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto FHDp 3e2f
 acestream://be93edb36056187656714f66c84026662f483e2f
-#EXTINF:-1 tvg-name="M Baloncesto FHDp 3e2f 49b0" group-title="ELCANO" acestream-id="5ba57eae303be35f8b551d2ba27b27ef0dd649b0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto FHDp 3e2f 49b0
+#EXTINF:-1 tvg-name="M Baloncesto FHDp 3e2f 49b0" tvg-logo="" group-title="ELCANO" acestream-id="5ba57eae303be35f8b551d2ba27b27ef0dd649b0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto FHDp 3e2f 49b0
 acestream://5ba57eae303be35f8b551d2ba27b27ef0dd649b0
-#EXTINF:-1 tvg-name="M Baloncesto FHDp 3e2f 0fe0" group-title="ELCANO" acestream-id="7afd36951b7c47b2d784ad1282f0d8fa532d0fe0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto FHDp 3e2f 0fe0
+#EXTINF:-1 tvg-name="M Baloncesto FHDp 3e2f 0fe0" tvg-logo="" group-title="ELCANO" acestream-id="7afd36951b7c47b2d784ad1282f0d8fa532d0fe0" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Baloncesto FHDp 3e2f 0fe0
 acestream://7afd36951b7c47b2d784ad1282f0d8fa532d0fe0
-#EXTINF:-1 tvg-name="M Golf 2 FHDp f782" group-title="ELCANO" acestream-id="8c22182e8ebe7320c97d87d030a6b5741c84f782" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Golf 2 FHDp f782
+#EXTINF:-1 tvg-name="M Golf 2 FHDp f782" tvg-logo="" group-title="ELCANO" acestream-id="8c22182e8ebe7320c97d87d030a6b5741c84f782" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Golf 2 FHDp f782
 acestream://8c22182e8ebe7320c97d87d030a6b5741c84f782
-#EXTINF:-1 tvg-name="M Golf FHDp a90e" group-title="ELCANO" acestream-id="f96a97afa44dd515c09eb6e7863f6cd465c8a90e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Golf FHDp a90e
+#EXTINF:-1 tvg-name="M Golf FHDp a90e" tvg-logo="" group-title="ELCANO" acestream-id="f96a97afa44dd515c09eb6e7863f6cd465c8a90e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Golf FHDp a90e
 acestream://f96a97afa44dd515c09eb6e7863f6cd465c8a90e
-#EXTINF:-1 tvg-name="M Golf FHDp e2e9" group-title="ELCANO" acestream-id="c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Golf FHDp e2e9
+#EXTINF:-1 tvg-name="M Golf FHDp e2e9" tvg-logo="" group-title="ELCANO" acestream-id="c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Golf FHDp e2e9
 acestream://c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9
-#EXTINF:-1 tvg-name="M Golf SDp e89a" group-title="ELCANO" acestream-id="c50eeeff75b016cc115842cd2db4e80c5615e89a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Golf SDp e89a
+#EXTINF:-1 tvg-name="M Golf SDp e89a" tvg-logo="" group-title="ELCANO" acestream-id="c50eeeff75b016cc115842cd2db4e80c5615e89a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",M Golf SDp e89a
 acestream://c50eeeff75b016cc115842cd2db4e80c5615e89a
-#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 8 365b" group-title="ELCANO" acestream-id="29b1e1f1009f52d5adf95e4d6089154d8ec0365b" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR DEPORTES 8 365b
+#EXTINF:-1 tvg-name="MOVISTAR DEPORTES 8 365b" tvg-logo="" group-title="ELCANO" acestream-id="29b1e1f1009f52d5adf95e4d6089154d8ec0365b" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR DEPORTES 8 365b
 acestream://29b1e1f1009f52d5adf95e4d6089154d8ec0365b
-#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4" group-title="ELCANO" acestream-id="9311a4590f5966acbb77e4c2d13e1be17fd258b4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4
+#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4" tvg-logo="" group-title="ELCANO" acestream-id="9311a4590f5966acbb77e4c2d13e1be17fd258b4" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4
 acestream://9311a4590f5966acbb77e4c2d13e1be17fd258b4
-#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4 ca57" group-title="ELCANO" acestream-id="9e5da99bac88a4a3ed200d3bdf260b683145ca57" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4 ca57
+#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4 ca57" tvg-logo="" group-title="ELCANO" acestream-id="9e5da99bac88a4a3ed200d3bdf260b683145ca57" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4 ca57
 acestream://9e5da99bac88a4a3ed200d3bdf260b683145ca57
-#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4 60c1" group-title="ELCANO" acestream-id="1b0374aae74e9792034b21298d6b3dfa25bc60c1" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4 60c1
+#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4 60c1" tvg-logo="" group-title="ELCANO" acestream-id="1b0374aae74e9792034b21298d6b3dfa25bc60c1" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4 60c1
 acestream://1b0374aae74e9792034b21298d6b3dfa25bc60c1
-#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4 424d" group-title="ELCANO" acestream-id="8d752ceceaa26b063d8edfa9c70352ada62c424d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4 424d
+#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4 424d" tvg-logo="" group-title="ELCANO" acestream-id="8d752ceceaa26b063d8edfa9c70352ada62c424d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4 424d
 acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d
-#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4 2c3e" group-title="ELCANO" acestream-id="acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4 2c3e
+#EXTINF:-1 tvg-name="MOVISTAR VAMOS 58b4 2c3e" tvg-logo="" group-title="ELCANO" acestream-id="acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",MOVISTAR VAMOS 58b4 2c3e
 acestream://acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e
-#EXTINF:-1 tvg-name="NBA League Pass FHDp e1ff" group-title="ELCANO" acestream-id="2eedcbcc7173d3622804609460687d3e5a19e1ff" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",NBA League Pass FHDp e1ff
+#EXTINF:-1 tvg-name="NBA League Pass FHDp e1ff" tvg-logo="" group-title="ELCANO" acestream-id="2eedcbcc7173d3622804609460687d3e5a19e1ff" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",NBA League Pass FHDp e1ff
 acestream://2eedcbcc7173d3622804609460687d3e5a19e1ff
-#EXTINF:-1 tvg-name="NBC Sports FHDp 85df" group-title="ELCANO" acestream-id="9e3925c9bef352725ea7226a29662b8fa29485df" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",NBC Sports FHDp 85df
+#EXTINF:-1 tvg-name="NBC Sports FHDp 85df" tvg-logo="" group-title="ELCANO" acestream-id="9e3925c9bef352725ea7226a29662b8fa29485df" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",NBC Sports FHDp 85df
 acestream://9e3925c9bef352725ea7226a29662b8fa29485df
-#EXTINF:-1 tvg-name="RFEF TV FHDp 6455" group-title="ELCANO" acestream-id="0664b139ecacfe236cab92ebbb26f2d5a6816455" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",RFEF TV FHDp 6455
+#EXTINF:-1 tvg-name="RFEF TV FHDp 6455" tvg-logo="" group-title="ELCANO" acestream-id="0664b139ecacfe236cab92ebbb26f2d5a6816455" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",RFEF TV FHDp 6455
 acestream://0664b139ecacfe236cab92ebbb26f2d5a6816455
-#EXTINF:-1 tvg-name="RFEF TV FHDp 6455 d14e" group-title="ELCANO" acestream-id="af565d3fa5193d629eaf01b4fe080b734170d14e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",RFEF TV FHDp 6455 d14e
+#EXTINF:-1 tvg-name="RFEF TV FHDp 6455 d14e" tvg-logo="" group-title="ELCANO" acestream-id="af565d3fa5193d629eaf01b4fe080b734170d14e" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",RFEF TV FHDp 6455 d14e
 acestream://af565d3fa5193d629eaf01b4fe080b734170d14e
-#EXTINF:-1 tvg-name="RFEF TV FHDp e629" group-title="ELCANO" acestream-id="eb1a92754ca21883e4473646eed3a5d69202e629" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",RFEF TV FHDp e629
+#EXTINF:-1 tvg-name="RFEF TV FHDp e629" tvg-logo="" group-title="ELCANO" acestream-id="eb1a92754ca21883e4473646eed3a5d69202e629" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",RFEF TV FHDp e629
 acestream://eb1a92754ca21883e4473646eed3a5d69202e629
-#EXTINF:-1 tvg-name="Sky Sport Tennis FHDp 1d78" group-title="ELCANO" acestream-id="1694a82acf03948111efa7b30765eee5c7091d78" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Sky Sport Tennis FHDp 1d78
+#EXTINF:-1 tvg-name="Sky Sport Tennis FHDp 1d78" tvg-logo="" group-title="ELCANO" acestream-id="1694a82acf03948111efa7b30765eee5c7091d78" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Sky Sport Tennis FHDp 1d78
 acestream://1694a82acf03948111efa7b30765eee5c7091d78
-#EXTINF:-1 tvg-name="Sky Sport Tennis FHDp 5c1a" group-title="ELCANO" acestream-id="9074d0586cce4f2be3d8966555fc3bf3f3795c1a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Sky Sport Tennis FHDp 5c1a
+#EXTINF:-1 tvg-name="Sky Sport Tennis FHDp 5c1a" tvg-logo="" group-title="ELCANO" acestream-id="9074d0586cce4f2be3d8966555fc3bf3f3795c1a" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",Sky Sport Tennis FHDp 5c1a
 acestream://9074d0586cce4f2be3d8966555fc3bf3f3795c1a
-#EXTINF:-1 tvg-name="SPORT TV3 FHDp 20bb" group-title="ELCANO" acestream-id="e39c5d28437407c7c0b3efb97634b2a877c820bb" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 FHDp 20bb
+#EXTINF:-1 tvg-name="SPORT TV3 FHDp 20bb" tvg-logo="" group-title="ELCANO" acestream-id="e39c5d28437407c7c0b3efb97634b2a877c820bb" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 FHDp 20bb
 acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb
-#EXTINF:-1 tvg-name="SPORT TV3 FHDp 20bb 64cd" group-title="ELCANO" acestream-id="8ba4bff3d47cb79e9046e9f4bb465992716964cd" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 FHDp 20bb 64cd
+#EXTINF:-1 tvg-name="SPORT TV3 FHDp 20bb 64cd" tvg-logo="" group-title="ELCANO" acestream-id="8ba4bff3d47cb79e9046e9f4bb465992716964cd" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 FHDp 20bb 64cd
 acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd
-#EXTINF:-1 tvg-name="SPORT TV3 FHDp 20bb 910d" group-title="ELCANO" acestream-id="9379b31e3ef03dd8062723fb4f3e1874b1b3910d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 FHDp 20bb 910d
+#EXTINF:-1 tvg-name="SPORT TV3 FHDp 20bb 910d" tvg-logo="" group-title="ELCANO" acestream-id="9379b31e3ef03dd8062723fb4f3e1874b1b3910d" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 FHDp 20bb 910d
 acestream://9379b31e3ef03dd8062723fb4f3e1874b1b3910d
-#EXTINF:-1 tvg-name="SPORT TV3 FHDp 22b3" group-title="ELCANO" acestream-id="58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 FHDp 22b3
+#EXTINF:-1 tvg-name="SPORT TV3 FHDp 22b3" tvg-logo="" group-title="ELCANO" acestream-id="58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 FHDp 22b3
 acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3
-#EXTINF:-1 tvg-name="SPORT TV3 SDp 91de" group-title="ELCANO" acestream-id="909856c82facbcf43f3526c1b209183dd5dd91de" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 SDp 91de
+#EXTINF:-1 tvg-name="SPORT TV3 SDp 91de" tvg-logo="" group-title="ELCANO" acestream-id="909856c82facbcf43f3526c1b209183dd5dd91de" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",SPORT TV3 SDp 91de
 acestream://909856c82facbcf43f3526c1b209183dd5dd91de
-#EXTINF:-1 tvg-name="TELECINCO ac28" group-title="ELCANO" acestream-id="14b1f7bf6e42f9b7dbb3213cedc6086f7908ac28" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",TELECINCO ac28
+#EXTINF:-1 tvg-name="TELECINCO ac28" tvg-logo="" group-title="ELCANO" acestream-id="14b1f7bf6e42f9b7dbb3213cedc6086f7908ac28" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",TELECINCO ac28
 acestream://14b1f7bf6e42f9b7dbb3213cedc6086f7908ac28
-#EXTINF:-1 tvg-name="TENNIS CHANNEL 8b09" group-title="ELCANO" acestream-id="6945bf402126a38905b2645d61f9915a3b5a8b09" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",TENNIS CHANNEL 8b09
+#EXTINF:-1 tvg-name="TENNIS CHANNEL 8b09" tvg-logo="" group-title="ELCANO" acestream-id="6945bf402126a38905b2645d61f9915a3b5a8b09" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",TENNIS CHANNEL 8b09
 acestream://6945bf402126a38905b2645d61f9915a3b5a8b09
-#EXTINF:-1 tvg-name="TENNIS CHANNEL 8b09 9474" group-title="ELCANO" acestream-id="c1e3479282920d097550ce68edbfb17888ea9474" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",TENNIS CHANNEL 8b09 9474
+#EXTINF:-1 tvg-name="TENNIS CHANNEL 8b09 9474" tvg-logo="" group-title="ELCANO" acestream-id="c1e3479282920d097550ce68edbfb17888ea9474" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",TENNIS CHANNEL 8b09 9474
 acestream://c1e3479282920d097550ce68edbfb17888ea9474
-#EXTINF:-1 tvg-name="LUZ New Era bcc5" group-title="NEW_ERA (OTROS)" acestream-id="41a051a26256fc31000166d642bf0c407221bcc5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LUZ New Era bcc5
+#EXTINF:-1 tvg-name="LUZ New Era bcc5" tvg-logo="" group-title="NEW_ERA (OTROS)" acestream-id="41a051a26256fc31000166d642bf0c407221bcc5" lista-origen="2002 Mamandurrias" paste-code="682cb7103451b27a40bc9aa2",LUZ New Era bcc5
 acestream://41a051a26256fc31000166d642bf0c407221bcc5
