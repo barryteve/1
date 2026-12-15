@@ -472,14 +472,20 @@ def normalizar_nombre_canal(texto: str) -> str:
     return s
 
 
+def limpiar_sufijos_hex_finales(texto: str) -> str:
+    # Elimina uno o varios sufijos de 4 caracteres hexadecimales acumulados al final (ej. "Canal a1b2 c3d4")
+    s = str(texto or "").strip()
+    s = re.sub(r"(?:[\s_-]+[0-9a-fA-F]{4})+$", "", s).strip(" -.")
+    return s
+
+
 def formatear_nombre_con_sufijo_ace(nombre: str, ace_id: str) -> str:
-    # Si viene con "GRUPO - Nombre", limpiamos prefijos decorativos manteniendo el nombre del canal normalizado
     limpio_raw = str(nombre or "").strip()
-    base = normalizar_nombre_canal(limpio_raw)
+    base = limpiar_sufijos_hex_finales(normalizar_nombre_canal(limpio_raw))
     sufijo = str(ace_id or "").strip()[-4:].lower()
     if not base:
         return sufijo
-    if sufijo and not base.lower().endswith(f" {sufijo}"):
+    if sufijo:
         return f"{base} {sufijo}"
     return base
 
@@ -543,8 +549,7 @@ def _construir_extinf_con_info_completa(
                 atributos.append(f'{clave_attr}="{_escapar_atributo_m3u(str(v))}"')
 
     attrs_str = (" " + " ".join(atributos)) if atributos else ""
-    nombre_base = str(tvg_name or raw or "Canal").strip()
-    nombre_mostrado = formatear_nombre_con_sufijo_ace(nombre_base, ace_id)
+    nombre_mostrado = str(tvg_name or raw or "Canal").strip()
     return f"#EXTINF:-1{attrs_str},{nombre_mostrado}"
 
 
@@ -611,7 +616,7 @@ def fase_2_crear_listas_2000_y_unificada(
             grupo_nombre = str(grupo_lista or "").strip()
             tvg_id = str(cfg_canal.get("tvg_id") or tvg_id_item or raw_entry_item.get("tvg_id") or raw_entry_item.get("tvg-id") or "").strip()
             nombre_base_canal = str(cfg_canal.get("tvg_name") or tvg_name_item or raw).strip()
-            tvg_name = formatear_nombre_con_sufijo_ace(nombre_base_canal, ace_id)
+            tvg_name = nombre_base_canal
             ace_k = str(ace_id or "").strip().lower()
             base_norm_k = limpiar_nombre_clave(normalizar_nombre_canal(nombre_base_canal))
             grupo_norm_k = limpiar_nombre_clave(grupo_nombre)
