@@ -67,19 +67,12 @@ def limpiar_texto_match(texto: str) -> str:
 
 
 def construir_nombre_final(canal_norm: str, acestream_id: str) -> str:
-    """
-    Construye el nombre final limpio del canal con un único código hexadecimal
-    de 4 caracteres al final (tomado de los últimos 4 caracteres del acestream_id),
-    evitando códigos hex duplicados o mal colocados en medio del nombre.
-    """
     base = re.sub(r"\*+", " ", str(canal_norm or "")).strip()
-    # Elimina códigos hexadecimales sueltos de 4 caracteres que ya vengan en el texto
     base = re.sub(r"\b[0-9a-fA-F]{4}\b", " ", base)
     base = re.sub(r"\s+", " ", base).strip()
 
     sufijo = re.sub(r"[^0-9a-fA-F]", "", str(acestream_id or ""))[-4:].lower()
     if sufijo:
-        # Si ya termina exactamente con ese sufijo, no lo duplica
         if not re.search(rf"(?:^|\s){re.escape(sufijo)}$", base, flags=re.IGNORECASE):
             return f"{base} {sufijo}".strip()
     return base
@@ -147,9 +140,9 @@ def localizar_listas_origen(raiz: str) -> dict[str, str]:
             os.path.join(raiz, "listas", cod),
             os.path.join(raiz, cod),
         ]
-        for ruta_vig in glob.glob(os.path.join(raiz, "listas", "vigentes", f"{cod}_*")):
+        for ruta_vig in sorted(glob.glob(os.path.join(raiz, "listas", "vigentes", f"{cod}_*"))):
             candidatos.insert(0, ruta_vig)
-        for ruta_ra in glob.glob(os.path.join(raiz, f"{cod}_*")):
+        for ruta_ra in sorted(glob.glob(os.path.join(raiz, f"{cod}_*"))):
             candidatos.insert(0, ruta_ra)
 
         for cand in candidatos:
@@ -237,9 +230,55 @@ def escribir_si_cambia(ruta: str, contenido: str) -> bool:
     return True
 
 
+def subcarpeta_snapshot_lista(cod: str, ruta_vigente: str) -> str:
+    """
+    Deriva la subcarpeta en listas/snapshots/m3u/<subcarpeta> a partir del
+    nombre del archivo vigente (ej. '2001_Elcano_681fc74c...' -> '2001_Elcano').
+    """
+    base = os.path.basename(ruta_vigente)
+    etiqueta = LISTAS_ORIGEN.get(cod, cod).replace(" ", "_")
+    if base.startswith(etiqueta):
+        return etiqueta
+    m = re.match(rf"^({re.escape(cod)}_[A-Za-z0-9ÁÉÍÓÚÜÑáéíóúüñ_-]+?)(?:_[0-9a-fA-F]{{8,}})?$", base)
+    if m:
+        return m.group(1)
+    return etiqueta
+
+
+def guardar_snapshot_m3u(
+    raiz: str,
+    subcarpeta: str,
+    nombre_base: str,
+    stamp: str,
+    contenido_m3u: str,
+) -> str | None:
+    """
+    Guarda un snapshot M3U en listas/snapshots/m3u/<subcarpeta>/<stamp>_<nombre_base>
+    solo si el contenido difiere del último snapshot guardado en esa subcarpeta.
+    """
+    carpeta = os.path.join(raiz, "listas", "snapshots", "m3u", subcarpeta)
+    os.makedirs(carpeta, exist_ok=True)
+
+    existentes = sorted(
+        f for f in os.listdir(carpeta)
+        if os.path.isfile(os.path.join(carpeta, f))
+    )
+    if existentes:
+        ultimo_path = os.path.join(carpeta, existentes[-1])
+        with open(ultimo_path, "r", encoding="utf-8", errors="replace") as f:
+            if f.read() == contenido_m3u:
+                return None
+
+    nombre_snap = f"{stamp}_{nombre_base}"
+    ruta_snap = os.path.join(carpeta, nombre_snap)
+    with open(ruta_snap, "w", encoding="utf-8", newline="\n") as f:
+        f.write(contenido_m3u)
+    return ruta_snap
+
+
 def main() -> None:
     raiz = obtener_raiz_repo()
-    reglas_logo, ruta_logos_json = cargar_logos_json(raiz)
+    reglas_logo, _ = cargar_logos_json(raiz)
     listas_encontradas = localizar_listas_origen(raiz)
 
     orden_grupos = []
@@ -251,13 +290,34 @@ def main() -> None:
         if g not in orden_grupos:
             orden_grupos.append(g)
 
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M%S")
+    snapshots_creados = []
     todos_registros = []
+
+    # 1. Leer cada lista individual, hacer snapshot M3U si cambia y acumular para unificar
     for cod in LISTAS_ORIGEN:
         ruta_lista = listas_encontradas.get(cod)
-        if ruta_lista:
-            todos_registros.extend(parsear_lista_m3u(ruta_lista, cod))
+        if not ruta_lista:
+            continue
 
-    # Deduplicar por acestream_id manteniendo la primera aparición según orden de listas
+        with open(ruta_lista, "r", encoding="utf-8-sig", errors="replace") as f:
+            contenido_lista_raw = f.read()
+
+        subcarpeta = subcarpeta_snapshot_lista(cod, ruta_lista)
+        nombre_base_lista = os.path.basename(ruta_lista)
+        snap_lista = guardar_snapshot_m3u(
+            raiz=raiz,
+            subcarpeta=subcarpeta,
+            nombre_base=nombre_base_lista,
+            stamp=stamp,
+            contenido_m3u=contenido_lista_raw if contenido_lista_raw.endswith("\n") else contenido_lista_raw + "\n",
+        )
+        if snap_lista:
+            snapshots_creados.append(snap_lista)
+
+        todos_registros.extend(parsear_lista_m3u(ruta_lista, cod))
+
+    # 2. Deduplicar por acestream_id manteniendo la primera aparición según orden de listas
     vistos_ace = set()
     entradas_unificadas = []
     for reg in todos_registros:
@@ -299,7 +359,7 @@ def main() -> None:
             "lista_origen": lista_orig,
         })
 
-    # Ordenar según orden_grupos y orden relativo en origen
+    # 3. Ordenar según orden_grupos
     rango_grupo = {g: idx for idx, g in enumerate(orden_grupos)}
     entradas_unificadas.sort(key=lambda x: rango_grupo.get(x["group_title"], 9999))
 
@@ -307,17 +367,27 @@ def main() -> None:
     ruta_m3u = os.path.join(raiz, "listas", "vigentes", "2000_UNIFICADA")
     m3u_cambiado = escribir_si_cambia(ruta_m3u, contenido_m3u)
 
-    # Snapshot / backup JSON y M3U cuando cambia la salida
-    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M%S")
-    carpeta_snap = os.path.join(raiz, "snapshots_2000")
-    os.makedirs(carpeta_snap, exist_ok=True)
-    json_snap_actual = os.path.join(carpeta_snap, "2000_UNIFICADA_latest.json")
-    json_payload = json.dumps(entradas_unificadas, ensure_ascii=False, indent=2) + "\n"
-    snap_cambiado = escribir_si_cambia(json_snap_actual, json_payload)
-    if snap_cambiado or m3u_cambiado:
-        shutil.copyfile(json_snap_actual, os.path.join(carpeta_snap, f"2000_UNIFICADA_{stamp}.json"))
+    # 4. Snapshot M3U de 2000_UNIFICADA en listas/snapshots/m3u/2000_UNIFICADA/
+    snap_unificada = guardar_snapshot_m3u(
+        raiz=raiz,
+        subcarpeta="2000_UNIFICADA",
+        nombre_base="2000_UNIFICADA",
+        stamp=stamp,
+        contenido_m3u=contenido_m3u,
+    )
+    if snap_unificada:
+        snapshots_creados.append(snap_unificada)
 
-    # Actualizar CHANGELOG_2000.md
+    # 5. Snapshot JSON de respaldo si cambia
+    carpeta_snap_json = os.path.join(raiz, "snapshots_2000")
+    os.makedirs(carpeta_snap_json, exist_ok=True)
+    json_snap_actual = os.path.join(carpeta_snap_json, "2000_UNIFICADA_latest.json")
+    json_payload = json.dumps(entradas_unificadas, ensure_ascii=False, indent=2) + "\n"
+    snap_json_cambiado = escribir_si_cambia(json_snap_actual, json_payload)
+    if snap_json_cambiado or m3u_cambiado:
+        shutil.copyfile(json_snap_actual, os.path.join(carpeta_snap_json, f"2000_UNIFICADA_{stamp}.json"))
+
+    # 6. Actualizar CHANGELOG_2000.md
     changelog_path = os.path.join(raiz, "CHANGELOG_2000.md")
     fecha_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
     hash_m3u = hashlib.sha256(contenido_m3u.encode("utf-8")).hexdigest()[:12]
@@ -326,6 +396,7 @@ def main() -> None:
         f"- **Última ejecución:** {fecha_iso}\n"
         f"- **Total canales unificados:** {len(entradas_unificadas)}\n"
         f"- **Listas origen detectadas:** {len(listas_encontradas)} / {len(LISTAS_ORIGEN)}\n"
+        f"- **Snapshots M3U creados:** {len(snapshots_creados)}\n"
         f"- **SHA-256 (12 chars):** `{hash_m3u}`\n"
         f"- **Archivo M3U actualizado:** `{'Sí' if m3u_cambiado else 'Sin cambios'}`\n"
     )
@@ -334,6 +405,7 @@ def main() -> None:
     print(f"Listas origen leídas: {sorted(listas_encontradas.keys())}")
     print(f"Entradas en 2000_UNIFICADA: {len(entradas_unificadas)}")
     print(f"2000_UNIFICADA modificada: {m3u_cambiado}")
+    print(f"Snapshots M3U creados ({len(snapshots_creados)}): {snapshots_creados}")
 
 
 if __name__ == "__main__":
