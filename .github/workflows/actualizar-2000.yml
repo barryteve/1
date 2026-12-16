@@ -1,39 +1,16 @@
-name: Actualizar Lista 2000 Unificada
+name: Actualizar 1000 y Logos
 
 on:
   workflow_dispatch:
-    inputs:
-      ref:
-        description: "Rama de trabajo"
-        required: false
-        default: "main"
-  push:
-    paths:
-      - "listas/logos/logos.json"
-      - "logos.json"
-      - "listas/vigentes/**"
-      - "2001"
-      - "2002"
-      - "2003"
-      - "2004"
-      - "2005"
-      - "2006"
-      - "2008"
-      - "2009"
-      - "2010"
-      - "2011"
-      - "2012"
-      - "listas/script/construir_2000.py"
-
-concurrency:
-  group: build-2000-${{ github.ref }}
-  cancel-in-progress: false
+  schedule:
+    - cron: "0 */6 * * *"
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
-  build-2000:
+  actualizar:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repositorio
@@ -42,29 +19,65 @@ jobs:
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
-      - name: Construir 2000_UNIFICADA y snapshots
-        run: python listas/script/construir_2000.py
+      - name: Generar lista unificada y resumen CHANGELOG.md
+        run: |
+          python - <<'EOF'
+          import datetime
+          import json
+          import os
+          import re
 
-      - name: Commit y push de cambios
+          logos_path = "listas/logos/logos.json"
+          if not os.path.isfile(logos_path) and os.path.isfile("logos.json"):
+              logos_path = "logos.json"
+
+          canales = []
+          if os.path.isfile(logos_path):
+              with open(logos_path, "r", encoding="utf-8-sig") as f:
+                  data = json.load(f)
+              if isinstance(data, list):
+                  canales = data
+
+          lineas_m3u = ["#EXTM3U", ""]
+          for ch in canales:
+              if not isinstance(ch, dict):
+                  continue
+              nombre = str(ch.get("canal_estandarizado") or ch.get("canal_raw") or "").strip()
+              grupo = str(ch.get("group_title") or "SIN ASIGNAR").strip()
+              logo = str(ch.get("logo") or "").strip()
+              ace_id = str(ch.get("acestream_id") or "").strip().lower()
+              if not nombre or not re.fullmatch(r"[0-9a-f]{40}", ace_id):
+                  continue
+              lineas_m3u.append(f'#EXTINF:-1 group-title="{grupo}" tvg-logo="{logo}",{nombre}')
+              lineas_m3u.append(f"acestream://{ace_id}")
+
+          os.makedirs("listas", exist_ok=True)
+          with open("listas/1000_UNIFICADA.m3u", "w", encoding="utf-8") as f:
+              f.write("\n".join(lineas_m3u) + "\n")
+
+          fecha = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")
+          changelog = [
+              "# CHANGELOG",
+              "",
+              f"- **Última ejecución:** {fecha}",
+              f"- **Canales en {logos_path}:** {len(canales)}",
+              f"- **Entradas válidas en listas/1000_UNIFICADA.m3u:** {(len(lineas_m3u) - 2) // 2}",
+              "",
+          ]
+          with open("CHANGELOG.md", "w", encoding="utf-8") as f:
+              f.write("\n".join(changelog))
+          EOF
+
+      - name: Publicar cambios si hubo modificaciones
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           git add -A
-
-          if ! git diff --staged --quiet; then
-            git commit -m "Actualizar 2000_UNIFICADA, snapshots y resumen"
-            if ! GIT_EDITOR=true git pull --rebase --autostash; then
-              git checkout --theirs CHANGELOG_2000.md listas/vigentes/2000 2>/dev/null || true
-              git add -A
-              GIT_EDITOR=true git rebase --continue || {
-                git rebase --abort
-                git pull --rebase=false --no-edit --autostash
-              }
-            fi
-            git push
+          if git diff --staged --quiet; then
+            echo "Sin cambios que commitear."
           else
-            echo "No hay cambios para commitear."
+            git commit -m "Actualizar listas y CHANGELOG desde workflow"
+            git push
           fi
