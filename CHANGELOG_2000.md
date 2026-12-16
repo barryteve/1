@@ -1,8 +1,9 @@
-# Estado Lista 2000 Unificada
+# Registro 2000_UNIFICADA
 
-- **Última ejecución:** 2026-12-16 00:50:43 UTC
-- **Total canales unificados:** 325
-- **Listas origen detectadas:** 11 / 11
-- **Snapshots M3U creados:** 0
-- **SHA-256 (12 chars):** `98369e1a5832`
-- **Archivo M3U actualizado:** `Sin cambios`
+- **Actualizado:** 2026-12-16 01:18:50 UTC
+- **Entradas publicadas en 2000_UNIFICADA:** 453
+- **Backups JSON originales:** `listas/snapshots/json/<carpeta>/2026-12-16_01-18-50.json`
+- **Backups M3U anteriores:** `listas/snapshots/m3u/<carpeta>/<nombre>_2026-12-16_01-18-50.m3u` (12 creados)
+- **Snapshots JSON generados en esta ejecución:** 12
+- **Regla de publicación:** Excluye desactivados en `logos.json`; mantiene hashes duplicados.
+- **Formato de nombre:** `<nombre_normalizado> <4_ultimas_cifras_acestream_id>`
