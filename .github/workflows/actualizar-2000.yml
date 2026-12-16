@@ -52,6 +52,7 @@ jobs:
 
           if ! git diff --staged --quiet; then
             git commit -m "Actualizar 2000_UNIFICADA, snapshots y resumen"
+            git pull --rebase --autostash
             git push
           else
             echo "No hay cambios para commitear."
