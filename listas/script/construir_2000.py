@@ -3,19 +3,23 @@ import json
 import os
 import re
 import unicodedata
+import urllib.request
 from pathlib import Path
-from patchright.sync_api import sync_playwright
 
-BASE_DIR = Path(__file__).resolve().parent
+# El script está en <REPO>/listas/script/construir_2000.py -> parents[2] es la raíz del repo
+REPO_ROOT = Path(__file__).resolve().parents[2]
 
-# Rutas alineadas con tu árbol en listas/
-CARPETA_LISTAS = BASE_DIR / "listas"
+CARPETA_LISTAS = REPO_ROOT / "listas"
 CARPETA_VIGENTES = CARPETA_LISTAS / "vigentes"
 CARPETA_SNAPSHOTS_JSON = CARPETA_LISTAS / "snapshots" / "json"
 CARPETA_SNAPSHOTS_M3U = CARPETA_LISTAS / "snapshots" / "m3u"
 
-ARCHIVO_LOGOS = BASE_DIR / "logos.json"
-ARCHIVO_CHANGELOG = BASE_DIR / "CHANGELOG_2000.md"
+ARCHIVO_LOGOS = (
+    CARPETA_LISTAS / "logos" / "logos.json"
+    if (CARPETA_LISTAS / "logos" / "logos.json").exists()
+    else REPO_ROOT / "logos.json"
+)
+ARCHIVO_CHANGELOG = REPO_ROOT / "CHANGELOG_2000.md"
 
 GRUPO_POR_DEFECTO = "GENERAL"
 BASE_MYLINKPASTE = "https://test.bytokyo.dpdns.org"
@@ -413,134 +417,45 @@ def _deduplicar_canales(canales: list[dict]) -> list[dict]:
     return unicos
 
 
-def _parsear_cuerpo_respuesta(cuerpo: str, codigo_debug: str = "") -> list[dict]:
-    texto = str(cuerpo or "").strip()
-    if not texto:
-        return []
-    try:
-        parsed = json.loads(texto)
-        extraidos = _extraer_desde_estructura_json(parsed, "")
-        if extraidos:
-            dedup = _deduplicar_canales(extraidos)
-            if codigo_debug and all(_es_hash(c.get("canal_raw", "")) for c in dedup):
-                print(f"  [DEBUG JSON {codigo_debug}] Muestra sin nombres: {texto[:300]}")
-            return dedup
-    except Exception:
-        pass
+def descargar_lista_web(codigo: str) -> tuple[list[dict], object | None]:
+    """
+    Descarga directamente el JSON/texto desde la web para `codigo`.
+    Devuelve (canales_parseados, payload_json_original_o_texto).
+    """
+    urls = [
+        f"{BASE_MYLINKPASTE}/resolve/{codigo}",
+        f"{BASE_MYLINKPASTE}/?code={codigo}",
+    ]
+    headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Accept": "application/json, text/plain, text/html;q=0.9, */*;q=0.8",
+        "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
+    }
 
-    if "#EXTM3U" in texto or "#EXTINF" in texto or "acestream://" in texto:
-        return parsear_m3u_bruto(texto, "")
-    return []
-
-
-def obtener_canales_codigo(page, codigo: str) -> list[dict]:
-    codigo = str(codigo or "").strip()
-    url_api = f"{BASE_MYLINKPASTE}/resolve/{codigo}"
-    url_query = f"{BASE_MYLINKPASTE}/?code={codigo}"
-    canales_red: list[dict] = []
-
-    def al_recibir_respuesta(resp):
+    for url in urls:
         try:
-            url_resp = resp.url or ""
-            if codigo not in url_resp and "resolve" not in url_resp:
-                return
-            ct = (resp.headers.get("content-type") or "").lower()
-            if "json" in ct or "text/plain" in ct:
-                cuerpo = resp.text()
-                extraidos = _parsear_cuerpo_respuesta(cuerpo, codigo)
-                if extraidos:
-                    canales_red.clear()
-                    canales_red.extend(extraidos)
-        except Exception:
-            pass
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                cuerpo = resp.read().decode("utf-8", errors="replace").strip()
+                if not cuerpo:
+                    continue
 
-    page.on("response", al_recibir_respuesta)
-    try:
-        try:
-            resp_api = page.context.request.get(
-                url_api,
-                headers={"Accept": "application/json"},
-                timeout=20000,
-            )
-            if resp_api.ok:
-                ct_api = (resp_api.headers.get("content-type") or "").lower()
-                if "json" in ct_api:
-                    extraidos_api = _parsear_cuerpo_respuesta(resp_api.text(), codigo)
-                    if extraidos_api:
-                        return extraidos_api
-        except Exception:
-            pass
-
-        page.goto(url_api, wait_until="domcontentloaded", timeout=45000)
-        try:
-            page.wait_for_load_state("networkidle", timeout=15000)
-        except Exception:
-            pass
-
-        if canales_red:
-            return canales_red
-
-        try:
-            texto_body = page.locator("body").inner_text(timeout=3000)
-            extraidos_body = _parsear_cuerpo_respuesta(texto_body, codigo)
-            if extraidos_body:
-                return extraidos_body
-        except Exception:
-            texto_body = ""
-
-        if page.locator("input[name='code']").count() > 0 or "Just a moment" in texto_body:
-            if "Just a moment" in texto_body:
-                page.wait_for_timeout(5000)
-
-            inp = page.locator("input[name='code']").first
-            if inp.count() > 0:
                 try:
-                    inp.fill(codigo)
-                    btn = page.locator("button[type='submit'], button:has-text('Resolver')").first
-                    if btn.count() > 0:
-                        btn.click()
-                    else:
-                        inp.press("Enter")
-                    page.wait_for_load_state("domcontentloaded", timeout=20000)
-                    page.wait_for_timeout(2500)
+                    parsed = json.loads(cuerpo)
+                    extraidos = _extraer_desde_estructura_json(parsed, "")
+                    if extraidos:
+                        return _deduplicar_canales(extraidos), parsed
                 except Exception:
                     pass
 
-            if canales_red:
-                return canales_red
+                if "#EXTM3U" in cuerpo or "#EXTINF" in cuerpo or "acestream://" in cuerpo:
+                    extraidos_m3u = parsear_m3u_bruto(cuerpo, "")
+                    if extraidos_m3u:
+                        return extraidos_m3u, cuerpo
+        except Exception as e:
+            print(f"  [AVISO {codigo}] Error consultando {url}: {e}")
 
-            try:
-                texto_tras_submit = page.locator("body").inner_text(timeout=3000)
-                extraidos_submit = _parsear_cuerpo_respuesta(texto_tras_submit, codigo)
-                if extraidos_submit:
-                    return extraidos_submit
-            except Exception:
-                pass
-
-        try:
-            resp_q = page.context.request.get(
-                url_query,
-                headers={"Accept": "application/json"},
-                timeout=20000,
-            )
-            if resp_q.ok:
-                extraidos_q = _parsear_cuerpo_respuesta(resp_q.text(), codigo)
-                if extraidos_q:
-                    return extraidos_q
-        except Exception:
-            pass
-
-        titulo_pag = ""
-        try:
-            titulo_pag = page.title()
-            texto_body = page.locator("body").inner_text(timeout=2000)
-        except Exception:
-            pass
-        snippet = re.sub(r"\s+", " ", texto_body)[:220]
-        print(f"  [DEBUG {codigo}] Título: '{titulo_pag}' | Respuesta: '{snippet}'")
-        return []
-    finally:
-        page.remove_listener("response", al_recibir_respuesta)
+    return [], None
 
 
 def cargar_logos_json(ruta: Path = ARCHIVO_LOGOS) -> list[dict]:
@@ -553,17 +468,22 @@ def cargar_logos_json(ruta: Path = ARCHIVO_LOGOS) -> list[dict]:
 
 def guardar_backup_json_original(
     carpeta_snapshot: str,
-    entradas_originales: list[dict],
+    contenido_json_original: object,
     timestamp_str: str,
 ) -> str:
-    """Guarda el backup JSON original de la lista o de la unificada en listas/snapshots/json/<carpeta>/<timestamp>.json."""
+    """Guarda el JSON original en listas/snapshots/json/<carpeta>/<timestamp>.json."""
     dir_destino = CARPETA_SNAPSHOTS_JSON / carpeta_snapshot
     dir_destino.mkdir(parents=True, exist_ok=True)
     ruta_fichero = dir_destino / f"{timestamp_str}.json"
     with open(ruta_fichero, "w", encoding="utf-8") as f:
-        json.dump(entradas_originales, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-    return str(ruta_fichero.relative_to(BASE_DIR)).replace("\\", "/")
+        if isinstance(contenido_json_original, str):
+            f.write(contenido_json_original)
+            if not contenido_json_original.endswith("\n"):
+                f.write("\n")
+        else:
+            json.dump(contenido_json_original, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    return str(ruta_fichero.relative_to(REPO_ROOT)).replace("\\", "/")
 
 
 def guardar_m3u_con_backup_anterior(
@@ -574,8 +494,8 @@ def guardar_m3u_con_backup_anterior(
     timestamp_str: str,
 ) -> bool:
     """
-    Si existía una lista vigente distinta a la nueva, guarda una copia .m3u de la anterior
-    en listas/snapshots/m3u/<carpeta>/<prefijo>_<timestamp>.m3u y actualiza el fichero vigente.
+    Si ya existía una lista vigente distinta a la nueva, guarda una copia .m3u de la anterior
+    en listas/snapshots/m3u/<carpeta>/<prefijo>_<timestamp>.m3u y luego actualiza la vigente.
     """
     ruta_vigente.parent.mkdir(parents=True, exist_ok=True)
     hubo_cambio = False
@@ -591,7 +511,7 @@ def guardar_m3u_con_backup_anterior(
                 contador += 1
             destino_m3u.write_text(contenido_anterior, encoding="utf-8")
             hubo_cambio = True
-            print(f"Backup M3U de versión anterior guardado en '{destino_m3u.relative_to(BASE_DIR)}'.")
+            print(f"Backup M3U anterior guardado en '{destino_m3u.relative_to(REPO_ROOT)}'.")
 
     ruta_vigente.write_text(nuevo_contenido, encoding="utf-8")
     return hubo_cambio
@@ -626,6 +546,9 @@ def construir_m3u_lista_unitaria(canales: list[dict]) -> str:
 
 
 def main() -> None:
+    print(f"Raíz del repositorio: {REPO_ROOT}")
+    print(f"Usando logos desde: {ARCHIVO_LOGOS}")
+
     logos_previos = cargar_logos_json(ARCHIVO_LOGOS)
 
     por_raw: dict[str, dict] = {}
@@ -648,87 +571,51 @@ def main() -> None:
     snapshots_json_creados: list[str] = []
     backups_m3u_creados = 0
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=False,
-            args=[
-                "--no-sandbox",
-                "--disable-dev-shm-usage",
-                "--window-size=1920,1080",
-            ],
+    for cfg in LISTAS_CONFIG:
+        lid = cfg["id"]
+        nombre = cfg["nombre"]
+        carpeta_lista = cfg["carpeta"]
+        codigo = cfg["code"]
+        etiqueta_lista = f"{lid} {nombre}"
+
+        canales_lista, payload_original = descargar_lista_web(codigo)
+        print(f"[{etiqueta_lista}] -> {len(canales_lista)} canales")
+
+        if not canales_lista:
+            continue
+
+        # 1. Backup del JSON original recibido de la web para esta lista
+        snap_ruta = guardar_backup_json_original(
+            carpeta_snapshot=carpeta_lista,
+            contenido_json_original=payload_original if payload_original is not None else canales_lista,
+            timestamp_str=timestamp_archivo,
         )
-        context = browser.new_context(
-            locale="es-ES",
-            viewport={"width": 1920, "height": 1080},
-            extra_http_headers={"Accept": "application/json, text/html;q=0.9, */*;q=0.8"},
-        )
-        page = context.new_page()
+        snapshots_json_creados.append(snap_ruta)
 
-        try:
-            page.goto(BASE_MYLINKPASTE, wait_until="domcontentloaded", timeout=30000)
-            page.wait_for_timeout(3000)
-        except Exception:
-            pass
+        # 2. Copia M3U de la anterior unitaria si existía y cambia, y escritura de la vigente
+        contenido_unitaria = construir_m3u_lista_unitaria(canales_lista)
+        ruta_vigente_unitaria = CARPETA_VIGENTES / f"{carpeta_lista}_{codigo}"
+        if guardar_m3u_con_backup_anterior(
+            ruta_vigente=ruta_vigente_unitaria,
+            carpeta_backup_m3u=CARPETA_SNAPSHOTS_M3U / carpeta_lista,
+            prefijo_backup=carpeta_lista,
+            nuevo_contenido=contenido_unitaria,
+            timestamp_str=timestamp_archivo,
+        ):
+            backups_m3u_creados += 1
 
-        for cfg in LISTAS_CONFIG:
-            lid = cfg["id"]
-            nombre = cfg["nombre"]
-            carpeta_lista = cfg["carpeta"]
-            codigo = cfg["code"]
-            etiqueta_lista = f"{lid} {nombre}"
-
-            canales_lista = obtener_canales_codigo(page, codigo)
-            print(f"[{etiqueta_lista}] -> {len(canales_lista)} canales")
-
-            if not canales_lista:
-                continue
-
-            # 1. Backup del JSON original de la lista unitaria
-            json_original_lista = [
-                {
-                    "canal_raw": item.get("canal_raw", ""),
-                    "group_title_original": item.get("group_title_lista", ""),
-                    "acestream_id": item.get("acestream_id", ""),
-                    "url": item.get("url", ""),
-                    "lista_origen": etiqueta_lista,
-                    "codigo_lista": lid,
-                    "capturado_en": timestamp_archivo,
-                }
-                for item in canales_lista
-            ]
-            snap_ruta = guardar_backup_json_original(
-                carpeta_snapshot=carpeta_lista,
-                entradas_originales=json_original_lista,
-                timestamp_str=timestamp_archivo,
-            )
-            snapshots_json_creados.append(snap_ruta)
-
-            # 2. Copia M3U de la anterior unitaria si había y cambia, y escritura de la vigente
-            contenido_unitaria = construir_m3u_lista_unitaria(canales_lista)
-            ruta_vigente_unitaria = CARPETA_VIGENTES / f"{carpeta_lista}_{codigo}"
-            if guardar_m3u_con_backup_anterior(
-                ruta_vigente=ruta_vigente_unitaria,
-                carpeta_backup_m3u=CARPETA_SNAPSHOTS_M3U / carpeta_lista,
-                prefijo_backup=carpeta_lista,
-                nuevo_contenido=contenido_unitaria,
-                timestamp_str=timestamp_archivo,
-            ):
-                backups_m3u_creados += 1
-
-            for item in canales_lista:
-                canales_recolectados.append({
-                    **item,
-                    "lista_origen": etiqueta_lista,
-                    "codigo_lista": lid,
-                })
-
-        browser.close()
+        for item in canales_lista:
+            canales_recolectados.append({
+                **item,
+                "lista_origen": etiqueta_lista,
+                "codigo_lista": lid,
+            })
 
     if not canales_recolectados:
-        print("AVISO: No se obtuvieron canales en esta ejecución. Se mantienen las listas y backups actuales.")
+        print("AVISO: No se obtuvieron canales de la web en esta ejecución. Se mantienen las listas y backups actuales.")
         return
 
-    # 3. Backup del JSON original global recolectado
+    # 3. Backup del JSON original global recolectado para 2000_UNIFICADA
     json_original_unificada = [
         {
             "canal_raw": item.get("canal_raw", ""),
@@ -743,12 +630,12 @@ def main() -> None:
     ]
     snap_unificada = guardar_backup_json_original(
         carpeta_snapshot="2000_UNIFICADA",
-        entradas_originales=json_original_unificada,
+        contenido_json_original=json_original_unificada,
         timestamp_str=timestamp_archivo,
     )
     snapshots_json_creados.append(snap_unificada)
 
-    # 4. Construcción de la nueva unificada aplicando logos.json
+    # 4. Construcción de la nueva 2000_UNIFICADA aplicando logos.json
     lineas_m3u = ["#EXTM3U", ""]
     logos_actualizados: list[dict] = []
     vistos_en_logos: set[tuple[str, str]] = set()
@@ -791,7 +678,7 @@ def main() -> None:
 
     contenido_unificado = "\n".join(lineas_m3u) + "\n"
 
-    # 5. Copia M3U de la anterior unificada si había y cambia, y escritura de la vigente
+    # 5. Copia M3U de la anterior 2000_UNIFICADA si existía y cambia, y escritura de la vigente
     if guardar_m3u_con_backup_anterior(
         ruta_vigente=CARPETA_VIGENTES / "2000_UNIFICADA",
         carpeta_backup_m3u=CARPETA_SNAPSHOTS_M3U / "2000_UNIFICADA",
@@ -801,6 +688,7 @@ def main() -> None:
     ):
         backups_m3u_creados += 1
 
+    ARCHIVO_LOGOS.parent.mkdir(parents=True, exist_ok=True)
     with open(ARCHIVO_LOGOS, "w", encoding="utf-8") as f:
         json.dump(logos_actualizados, f, ensure_ascii=False, indent=2)
         f.write("\n")
