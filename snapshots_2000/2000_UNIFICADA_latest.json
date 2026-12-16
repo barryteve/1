@@ -2241,105 +2241,6 @@
     "lista_origen": "2003 Shickat"
   },
   {
-    "canal_raw": "La 1 TVE 4K *",
-    "canal_norm": "La 1 TVE 4K",
-    "nombre_final": "La 1 TVE 4K 6164",
-    "acestream_id": "98a59036053921ce00fae9db0a0207519b896164",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
-    "lista_origen": "2001 Elcano"
-  },
-  {
-    "canal_raw": "La 1 TVE 4K **",
-    "canal_norm": "La 1 TVE 4K",
-    "nombre_final": "La 1 TVE 4K a297",
-    "acestream_id": "cb30660072bb53c127892a0933e8c2d0c31ca297",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
-    "lista_origen": "2001 Elcano"
-  },
-  {
-    "canal_raw": "La 1 TVE 720p *",
-    "canal_norm": "La 1 TVE 720p",
-    "nombre_final": "La 1 TVE 720p 7c13",
-    "acestream_id": "a0e9da757a632ad2a85f8a3b61a7c2a8f4bb7c13",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
-    "lista_origen": "2001 Elcano"
-  },
-  {
-    "canal_raw": "La 1 TVE 1080p **",
-    "canal_norm": "La 1 TVE 1080p",
-    "nombre_final": "La 1 TVE 1080p 4cda",
-    "acestream_id": "83f884f0c0c38389de6156fe3f40941551864cda",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
-    "lista_origen": "2001 Elcano"
-  },
-  {
-    "canal_raw": "CUATRO",
-    "canal_norm": "CUATRO",
-    "nombre_final": "CUATRO e67f",
-    "acestream_id": "98ca3466e722d21487635e3b73b791edd348e67f",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/cuatro-es.png",
-    "lista_origen": "2002 Mamandurrias"
-  },
-  {
-    "canal_raw": "LA 1",
-    "canal_norm": "La 1",
-    "nombre_final": "La 1 bc29",
-    "acestream_id": "4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
-    "lista_origen": "2004 Ordóñez"
-  },
-  {
-    "canal_raw": "LA 1 4K",
-    "canal_norm": "La 1 4K",
-    "nombre_final": "La 1 4K 6a1a",
-    "acestream_id": "fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
-    "lista_origen": "2004 Ordóñez"
-  },
-  {
-    "canal_raw": "🔹24 horas",
-    "canal_norm": "24 horas",
-    "nombre_final": "24 horas 6446",
-    "acestream_id": "1f437623c3ecd0cd62225af3046c6458628c6446",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/24h-es.png",
-    "lista_origen": "2004 Ordóñez"
-  },
-  {
-    "canal_raw": "🔹Antena 3",
-    "canal_norm": "Antena 3",
-    "nombre_final": "Antena 3 2876",
-    "acestream_id": "ea8e71ca4c755812bb753838a31f5357426f2876",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/antena-3-es.png",
-    "lista_origen": "2004 Ordóñez"
-  },
-  {
-    "canal_raw": "🔹La Sexta",
-    "canal_norm": "La Sexta",
-    "nombre_final": "La Sexta 7ecf",
-    "acestream_id": "6fa8e5288e9b91c926134362f7c01320f3eb7ecf",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/SEXTA.png",
-    "lista_origen": "2004 Ordóñez"
-  },
-  {
-    "canal_raw": "🔹Rtve 70 aniversario",
-    "canal_norm": "Rtve 70 aniversario",
-    "nombre_final": "Rtve 70 aniversario 6181",
-    "acestream_id": "3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181",
-    "group_title": "TDT Y GENERALISTAS",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimg2.rtve.es%2Fn%2F17060005%3Fw%3D1600&f=1&nofb=1&ipt=f3228ddf475e047d2cc24b101e96546d2ce635229d859fc2cc48442c94302c65&ipo=images",
-    "lista_origen": "2004 Ordóñez"
-  },
-  {
     "canal_raw": "Sky Sport Tennis FHDp *",
     "canal_norm": "Sky Sport Tennis FHDp",
     "nombre_final": "Sky Sport Tennis FHDp 1d78",
@@ -2511,6 +2412,42 @@
     "lista_origen": "2006 Euphorbia"
   },
   {
+    "canal_raw": "La 1 TVE 4K *",
+    "canal_norm": "La 1 TVE 4K",
+    "nombre_final": "La 1 TVE 4K 6164",
+    "acestream_id": "98a59036053921ce00fae9db0a0207519b896164",
+    "group_title": "TDT y generalistas",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
+    "lista_origen": "2001 Elcano"
+  },
+  {
+    "canal_raw": "La 1 TVE 4K **",
+    "canal_norm": "La 1 TVE 4K",
+    "nombre_final": "La 1 TVE 4K a297",
+    "acestream_id": "cb30660072bb53c127892a0933e8c2d0c31ca297",
+    "group_title": "TDT y generalistas",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
+    "lista_origen": "2001 Elcano"
+  },
+  {
+    "canal_raw": "La 1 TVE 720p *",
+    "canal_norm": "La 1 TVE 720p",
+    "nombre_final": "La 1 TVE 720p 7c13",
+    "acestream_id": "a0e9da757a632ad2a85f8a3b61a7c2a8f4bb7c13",
+    "group_title": "TDT y generalistas",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
+    "lista_origen": "2001 Elcano"
+  },
+  {
+    "canal_raw": "La 1 TVE 1080p **",
+    "canal_norm": "La 1 TVE 1080p",
+    "nombre_final": "La 1 TVE 1080p 4cda",
+    "acestream_id": "83f884f0c0c38389de6156fe3f40941551864cda",
+    "group_title": "TDT y generalistas",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
+    "lista_origen": "2001 Elcano"
+  },
+  {
     "canal_raw": "A Punt FHDp **",
     "canal_norm": "A Punt FHDp",
     "nombre_final": "A Punt FHDp a19c",
@@ -2527,6 +2464,33 @@
     "group_title": "TDT y generalistas",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.Gn3s-V8C0iNJTTzX5lK4-gHaHa%3Fpid%3DApi&f=1&ipt=d576ecb748e51c62eecf3436bd6e1efcffecfd31ee83696d89a3376dc527adf4&ipo=images",
     "lista_origen": "2002 Mamandurrias"
+  },
+  {
+    "canal_raw": "CUATRO",
+    "canal_norm": "CUATRO",
+    "nombre_final": "CUATRO e67f",
+    "acestream_id": "98ca3466e722d21487635e3b73b791edd348e67f",
+    "group_title": "TDT y generalistas",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/cuatro-es.png",
+    "lista_origen": "2002 Mamandurrias"
+  },
+  {
+    "canal_raw": "LA 1",
+    "canal_norm": "La 1",
+    "nombre_final": "La 1 bc29",
+    "acestream_id": "4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29",
+    "group_title": "TDT y generalistas",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
+    "lista_origen": "2004 Ordóñez"
+  },
+  {
+    "canal_raw": "LA 1 4K",
+    "canal_norm": "La 1 4K",
+    "nombre_final": "La 1 4K 6a1a",
+    "acestream_id": "fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a",
+    "group_title": "TDT y generalistas",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F14%2F3%2Ftve-la-1-logo-png_seeklogo-143549.png&f=1&nofb=1&ipt=3950fecbfd8502a9ac8ff5471eedf5f851a651c61f6447ea621de9548b32de4c&ipo=images",
+    "lista_origen": "2004 Ordóñez"
   },
   {
     "canal_raw": "LA 2",
@@ -2554,6 +2518,42 @@
     "group_title": "TDT y generalistas",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/telecinco-es.png",
     "lista_origen": "2002 Mamandurrias"
+  },
+  {
+    "canal_raw": "🔹24 horas",
+    "canal_norm": "24 horas",
+    "nombre_final": "24 horas 6446",
+    "acestream_id": "1f437623c3ecd0cd62225af3046c6458628c6446",
+    "group_title": "TDT y generalistas",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/24h-es.png",
+    "lista_origen": "2004 Ordóñez"
+  },
+  {
+    "canal_raw": "🔹Antena 3",
+    "canal_norm": "Antena 3",
+    "nombre_final": "Antena 3 2876",
+    "acestream_id": "ea8e71ca4c755812bb753838a31f5357426f2876",
+    "group_title": "TDT y generalistas",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/antena-3-es.png",
+    "lista_origen": "2004 Ordóñez"
+  },
+  {
+    "canal_raw": "🔹La Sexta",
+    "canal_norm": "La Sexta",
+    "nombre_final": "La Sexta 7ecf",
+    "acestream_id": "6fa8e5288e9b91c926134362f7c01320f3eb7ecf",
+    "group_title": "TDT y generalistas",
+    "logo": "https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/SEXTA.png",
+    "lista_origen": "2004 Ordóñez"
+  },
+  {
+    "canal_raw": "🔹Rtve 70 aniversario",
+    "canal_norm": "Rtve 70 aniversario",
+    "nombre_final": "Rtve 70 aniversario 6181",
+    "acestream_id": "3ccfa8c3d79fa55ebd04a4ad066d5d72fdf46181",
+    "group_title": "TDT y generalistas",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimg2.rtve.es%2Fn%2F17060005%3Fw%3D1600&f=1&nofb=1&ipt=f3228ddf475e047d2cc24b101e96546d2ce635229d859fc2cc48442c94302c65&ipo=images",
+    "lista_origen": "2004 Ordóñez"
   },
   {
     "canal_raw": "MOVISTAR PLUS 1080p **",
