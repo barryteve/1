@@ -64,8 +64,12 @@ acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
 acestream://3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa
 #EXTINF:-1 tvg-name="LaLiga TV Hypermotion 720p e7be" tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION" acestream-id="14f04652e6c7eb01c47ac1621b75e0fee90fe7be" lista-origen="2001 Elcano" canal-raw="LaLiga TV Hypermotion 720p **" canal-norm="LaLiga TV Hypermotion 720p",LaLiga TV Hypermotion 720p e7be
 acestream://14f04652e6c7eb01c47ac1621b75e0fee90fe7be
-
-
+#EXTINF:-1 tvg-name="LaLiga TV Hypermotion 2 1080p 2c6a" tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" group-title="HYPERMOTION" acestream-id="497712562a3f9458f10bd1a570435b687efc2c6a" lista-origen="2001 Elcano" canal-raw="LaLiga TV Hypermotion 2 1080p **" canal-norm="LaLiga TV Hypermotion 2 1080p",LaLiga TV Hypermotion 2 1080p 2c6a
+acestream://497712562a3f9458f10bd1a570435b687efc2c6a
+#EXTINF:-1 tvg-name="LaLiga TV Hypermotion 3 1080p 85dc" tvg-logo="https://telegra.ph/file/0fa86d461144e95473650.jpg" group-title="HYPERMOTION" acestream-id="d3d72582e2fd665658700cedb13ccec4572485dc" lista-origen="2001 Elcano" canal-raw="LaLiga TV Hypermotion 3 1080p **" canal-norm="LaLiga TV Hypermotion 3 1080p",LaLiga TV Hypermotion 3 1080p 85dc
+acestream://d3d72582e2fd665658700cedb13ccec4572485dc
+#EXTINF:-1 tvg-name="LaLiga TV Hypermotion 7f3a" tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION" acestream-id="8ee52f6208e33706171856f99d2ed2dabd317f3a" lista-origen="2003 Shickat" canal-raw="LaLiga Hypermotion 1" canal-norm="LaLiga TV Hypermotion",LaLiga TV Hypermotion 7f3a
+acestream://8ee52f6208e33706171856f99d2ed2dabd317f3a
 #EXTINF:-1 tvg-name="LaLiga TV Hypermotion 0c0d" tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION" acestream-id="568ac81baafba91dc9a28a7554a1dd790fdf0c0d" lista-origen="2003 Shickat" canal-raw="🔹La Liga Hypermotion" canal-norm="LaLiga TV Hypermotion",LaLiga TV Hypermotion 0c0d
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="LaLiga TV Hypermotion 630f" tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION" acestream-id="1f826485f9f3ec3ff9dc29e632f3eead8ef0630f" lista-origen="2003 Shickat" canal-raw="🔹La Liga Hypermotion [ El Cano ]" canal-norm="LaLiga TV Hypermotion",LaLiga TV Hypermotion 630f
@@ -84,12 +88,6 @@ acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
 acestream://e63fbcafbfc9bcb7e1cffa1d2eea97cc77f7a198
 #EXTINF:-1 tvg-name="LaLiga TV Hypermotion fce0" tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION" acestream-id="a19cada553b895e719796741d9d86785c986fce0" lista-origen="2003 Shickat" canal-raw="🄻🄰🄻🄸🄶🄰 🅃🅅 🄷🅈🄿🄴🅁🄼🄾🅃🄸🄾🄽" canal-norm="LaLiga TV Hypermotion",LaLiga TV Hypermotion fce0
 acestream://a19cada553b895e719796741d9d86785c986fce0
-#EXTINF:-1 tvg-name="LaLiga TV Hypermotion 7f3a" tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION" acestream-id="8ee52f6208e33706171856f99d2ed2dabd317f3a" lista-origen="2003 Shickat" canal-raw="LaLiga Hypermotion 1" canal-norm="LaLiga TV Hypermotion",LaLiga TV Hypermotion 7f3a
-acestream://8ee52f6208e33706171856f99d2ed2dabd317f3a
-#EXTINF:-1 tvg-name="LaLiga TV Hypermotion 2 1080p 2c6a" tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" group-title="HYPERMOTION" acestream-id="497712562a3f9458f10bd1a570435b687efc2c6a" lista-origen="2001 Elcano" canal-raw="LaLiga TV Hypermotion 2 1080p **" canal-norm="LaLiga TV Hypermotion 2 1080p",LaLiga TV Hypermotion 2 1080p 2c6a
-acestream://497712562a3f9458f10bd1a570435b687efc2c6a
-#EXTINF:-1 tvg-name="LaLiga TV Hypermotion 3 1080p 85dc" tvg-logo="https://telegra.ph/file/0fa86d461144e95473650.jpg" group-title="HYPERMOTION" acestream-id="d3d72582e2fd665658700cedb13ccec4572485dc" lista-origen="2001 Elcano" canal-raw="LaLiga TV Hypermotion 3 1080p **" canal-norm="LaLiga TV Hypermotion 3 1080p",LaLiga TV Hypermotion 3 1080p 85dc
-acestream://d3d72582e2fd665658700cedb13ccec4572485dc
 #EXTINF:-1 tvg-name="RFEF TV 1080p fd28" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF" acestream-id="91f5dffa18fa26cbf40939c41ebc7148abaafd28" lista-origen="2001 Elcano" canal-raw="RFEF TV 1080p **" canal-norm="RFEF TV 1080p",RFEF TV 1080p fd28
 acestream://91f5dffa18fa26cbf40939c41ebc7148abaafd28
 #EXTINF:-1 tvg-name="RFEF TV FHDp 6455" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF" acestream-id="0664b139ecacfe236cab92ebbb26f2d5a6816455" lista-origen="2002 Mamandurrias" canal-raw="RFEF TV FHDp *" canal-norm="RFEF TV FHDp",RFEF TV FHDp 6455
@@ -176,7 +174,6 @@ acestream://e3daf2d8478bfee25f912be0d28d4a8c10100381
 acestream://71b6746904a54c0ab4766a88aa033aa391f11287
 #EXTINF:-1 tvg-name="Liga de Campeones 7 dded" tvg-logo="https://i.postimg.cc/0yXDxFpg/Liga-de-Campeones-7-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES" acestream-id="60484aaafddbf861a37db13ea37a220e32d9dded" lista-origen="2010 Euphorbia Champion" canal-raw="🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 7" canal-norm="Liga de Campeones 7",Liga de Campeones 7 dded
 acestream://60484aaafddbf861a37db13ea37a220e32d9dded
-
 #EXTINF:-1 tvg-name="DAZN 1 720p 06e8" tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN" acestream-id="ae3df9af80673891226817f0f8839542745b06e8" lista-origen="2001 Elcano" canal-raw="DAZN 1 720p *" canal-norm="DAZN 1 720p",DAZN 1 720p 06e8
 acestream://ae3df9af80673891226817f0f8839542745b06e8
 #EXTINF:-1 tvg-name="DAZN 1 1080p a5de" tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN" acestream-id="8984eba370167ec1dbaf7e1a3625f7390a1fa5de" lista-origen="2001 Elcano" canal-raw="DAZN 1 1080p *" canal-norm="DAZN 1 1080p",DAZN 1 1080p a5de
