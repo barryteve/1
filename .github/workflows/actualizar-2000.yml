@@ -40,8 +40,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Instalar Patchright y Chromium
+        run: |
+          python -m pip install --upgrade pip
+          pip install patchright
+          patchright install chromium
+          patchright install-deps chromium
+
       - name: Construir 2000_UNIFICADA y snapshots
-        run: python listas/script/construir_2000.py
+        run: xvfb-run -a python listas/script/construir_2000.py
 
       - name: Commit y push de cambios
         run: |
