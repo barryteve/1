@@ -1,0 +1,677 @@
+[
+  {
+    "canal_raw": "DAZN Baloncesto 1080p **",
+    "group_title_original": "BALONCESTO",
+    "acestream_id": "cde878817d3373ce77f3e688ce2524bb8f6e4070",
+    "url": "acestream://cde878817d3373ce77f3e688ce2524bb8f6e4070",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN Baloncesto 2 1080p **",
+    "group_title_original": "BALONCESTO",
+    "acestream_id": "7519c266bff89c4b733db335a67899bf4f02453f",
+    "url": "acestream://7519c266bff89c4b733db335a67899bf4f02453f",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Baloncesto 1080p *",
+    "group_title_original": "BALONCESTO",
+    "acestream_id": "f14ceba5ddbdd5bef7413e3879ec4f319d05858c",
+    "url": "acestream://f14ceba5ddbdd5bef7413e3879ec4f319d05858c",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Baloncesto 1080p **",
+    "group_title_original": "BALONCESTO",
+    "acestream_id": "a2f781603271943096f36e8b9d9916931ccad6f9",
+    "url": "acestream://a2f781603271943096f36e8b9d9916931ccad6f9",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Baloncesto 2 1080p *",
+    "group_title_original": "BALONCESTO",
+    "acestream_id": "b7e45416a5ce54e166b872254c03c7c1d135db6e",
+    "url": "acestream://b7e45416a5ce54e166b872254c03c7c1d135db6e",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Baloncesto 2 1080p **",
+    "group_title_original": "BALONCESTO",
+    "acestream_id": "3b26e6c207d6eb36f26028c2ffb9468b796be7fa",
+    "url": "acestream://3b26e6c207d6eb36f26028c2ffb9468b796be7fa",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Baloncesto 3 1080p *",
+    "group_title_original": "BALONCESTO",
+    "acestream_id": "219cb40ab7f6088770545670f0d80c80173d12de",
+    "url": "acestream://219cb40ab7f6088770545670f0d80c80173d12de",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Baloncesto 3 1080p **",
+    "group_title_original": "BALONCESTO",
+    "acestream_id": "dbebe7284da3c2aece3b7a86139852b43f536d82",
+    "url": "acestream://dbebe7284da3c2aece3b7a86139852b43f536d82",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN 2 720p **",
+    "group_title_original": "DAZN",
+    "acestream_id": "e5657e649871a95751c3da49b3989ae3c66f5da0",
+    "url": "acestream://e5657e649871a95751c3da49b3989ae3c66f5da0",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN 2 1080p *",
+    "group_title_original": "DAZN",
+    "acestream_id": "53a19b9569bc86e3a596042ddd33c4a63605f1e4",
+    "url": "acestream://53a19b9569bc86e3a596042ddd33c4a63605f1e4",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN 2 1080p **",
+    "group_title_original": "DAZN",
+    "acestream_id": "716a1ac0a0145f58fcf956f4f0f498cda3508a7b",
+    "url": "acestream://716a1ac0a0145f58fcf956f4f0f498cda3508a7b",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN 3 1080p **",
+    "group_title_original": "DAZN",
+    "acestream_id": "1a8dec8296b7811b96d8890ab58d50999544d873",
+    "url": "acestream://1a8dec8296b7811b96d8890ab58d50999544d873",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Eurosport 1 720p **",
+    "group_title_original": "EUROSPORT",
+    "acestream_id": "a69ee34b6a1760accab78b709c80e86b16a1399f",
+    "url": "acestream://a69ee34b6a1760accab78b709c80e86b16a1399f",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Eurosport 1 1080p **",
+    "group_title_original": "EUROSPORT",
+    "acestream_id": "64753ffd1200963be82cd6d88433f973704b8dec",
+    "url": "acestream://64753ffd1200963be82cd6d88433f973704b8dec",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Eurosport 2 720p **",
+    "group_title_original": "EUROSPORT",
+    "acestream_id": "74a8260e43eff7e9744b2172acaf69d21086b87a",
+    "url": "acestream://74a8260e43eff7e9744b2172acaf69d21086b87a",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Eurosport 2 1080p **",
+    "group_title_original": "EUROSPORT",
+    "acestream_id": "47b8132d8b6e7989eac9506666cdebc3069b53fb",
+    "url": "acestream://47b8132d8b6e7989eac9506666cdebc3069b53fb",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN F1 720p **",
+    "group_title_original": "FORMULA 1",
+    "acestream_id": "a0a33baea562c181d5584ec52469da1c00182fd9",
+    "url": "acestream://a0a33baea562c181d5584ec52469da1c00182fd9",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN F1 1080p **",
+    "group_title_original": "FORMULA 1",
+    "acestream_id": "d5ed3a3b48d04ce41e444e0ff4a7979afb14997a",
+    "url": "acestream://d5ed3a3b48d04ce41e444e0ff4a7979afb14997a",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN F1 1080p **",
+    "group_title_original": "FORMULA 1",
+    "acestream_id": "a7cd1708631b7a3f8ed689a27cd460a93aaa34da",
+    "url": "acestream://a7cd1708631b7a3f8ed689a27cd460a93aaa34da",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN F1 1080p **",
+    "group_title_original": "FORMULA 1",
+    "acestream_id": "34c9911d444359cb399bef96e3eadc7224bcb9c8",
+    "url": "acestream://34c9911d444359cb399bef96e3eadc7224bcb9c8",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "LaLiga TV Hypermotion 720p **",
+    "group_title_original": "HYPERMOTION",
+    "acestream_id": "14f04652e6c7eb01c47ac1621b75e0fee90fe7be",
+    "url": "acestream://14f04652e6c7eb01c47ac1621b75e0fee90fe7be",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "LaLiga TV Hypermotion 2 1080p **",
+    "group_title_original": "HYPERMOTION",
+    "acestream_id": "497712562a3f9458f10bd1a570435b687efc2c6a",
+    "url": "acestream://497712562a3f9458f10bd1a570435b687efc2c6a",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "LaLiga TV Hypermotion 3 1080p **",
+    "group_title_original": "HYPERMOTION",
+    "acestream_id": "d3d72582e2fd665658700cedb13ccec4572485dc",
+    "url": "acestream://d3d72582e2fd665658700cedb13ccec4572485dc",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "DAZN LaLiga 1080p **",
+    "group_title_original": "LA LIGA",
+    "acestream_id": "7caded8e339118a602730f38becd4c9ec8dc07d5",
+    "url": "acestream://7caded8e339118a602730f38becd4c9ec8dc07d5",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ LaLiga 720p **",
+    "group_title_original": "LA LIGA",
+    "acestream_id": "18b1359b07491a49bc5ade579d664e3449aa43f6",
+    "url": "acestream://18b1359b07491a49bc5ade579d664e3449aa43f6",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ LaLiga 1080p *",
+    "group_title_original": "LA LIGA",
+    "acestream_id": "8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b",
+    "url": "acestream://8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ LaLiga 1080p **",
+    "group_title_original": "LA LIGA",
+    "acestream_id": "5e70d92b0bb5d520867937bd4fb5fb7a5248e938",
+    "url": "acestream://5e70d92b0bb5d520867937bd4fb5fb7a5248e938",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ LaLiga 1080p **",
+    "group_title_original": "LA LIGA",
+    "acestream_id": "43c4c353da63ad806e2c26a4ec747965c2ee045c",
+    "url": "acestream://43c4c353da63ad806e2c26a4ec747965c2ee045c",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ LaLiga 2 720p **",
+    "group_title_original": "LA LIGA",
+    "acestream_id": "1e5d8d31adec1ec4483d549ed0d082a3bab91499",
+    "url": "acestream://1e5d8d31adec1ec4483d549ed0d082a3bab91499",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ LaLiga 2 1080p **",
+    "group_title_original": "LA LIGA",
+    "acestream_id": "42c89fd560083de889fa3569f19a3cbd67abbf55",
+    "url": "acestream://42c89fd560083de889fa3569f19a3cbd67abbf55",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ LaLiga 3 1080p **",
+    "group_title_original": "LA LIGA",
+    "acestream_id": "6b953b17bc380f95252637b6259025e31029f8e1",
+    "url": "acestream://6b953b17bc380f95252637b6259025e31029f8e1",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 720p *",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "527bcff5a11d9f8a1b7e40328944e40775de35a4",
+    "url": "acestream://527bcff5a11d9f8a1b7e40328944e40775de35a4",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 720p **",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "013082ea66efb74a3adb774e62d3c9584d71ddda",
+    "url": "acestream://013082ea66efb74a3adb774e62d3c9584d71ddda",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 1080p *",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "bf724ca04fefc226a51c1b6c4f6700fdf3b23a92",
+    "url": "acestream://bf724ca04fefc226a51c1b6c4f6700fdf3b23a92",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 1080p **",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5",
+    "url": "acestream://0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 1080p **",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "5c3503694678989bf60972a3aa4b2051feaacbeb",
+    "url": "acestream://5c3503694678989bf60972a3aa4b2051feaacbeb",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 2 1080p *",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "424065d6d1e52f7aa752d17d8edc3a445ce14923",
+    "url": "acestream://424065d6d1e52f7aa752d17d8edc3a445ce14923",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 3 720p **",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "fc3d482dd17e5652d64bac025b0050dcb15f1dac",
+    "url": "acestream://fc3d482dd17e5652d64bac025b0050dcb15f1dac",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 4 720p **",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "c4393902069d6995e7f4e4afeb115a0998c28182",
+    "url": "acestream://c4393902069d6995e7f4e4afeb115a0998c28182",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 6 1080p **",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "4fae12661f51dc030e17429e69d2772442259c5a",
+    "url": "acestream://4fae12661f51dc030e17429e69d2772442259c5a",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 7 1080p **",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "17b636f1bee348e292a5e3b8b6f406a969a91a83",
+    "url": "acestream://17b636f1bee348e292a5e3b8b6f406a969a91a83",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 9 1080p **",
+    "group_title_original": "LIGA DE CAMPEONES",
+    "acestream_id": "06c4aa7c4b864d9a4523bd2499b2c591a163734f",
+    "url": "acestream://06c4aa7c4b864d9a4523bd2499b2c591a163734f",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "MOVISTAR PLUS 1080p **",
+    "group_title_original": "MOVISTAR",
+    "acestream_id": "c1ed5554ab4df934bd1205fe11d239465355f001",
+    "url": "acestream://c1ed5554ab4df934bd1205fe11d239465355f001",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Deportes 720p **",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "b4e0679a52fe398cda00850236dfdc0ce17631f6",
+    "url": "acestream://b4e0679a52fe398cda00850236dfdc0ce17631f6",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Deportes 1080p **",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "d89fe597b289bc7cbad08d88a23d47f6f86e5ac4",
+    "url": "acestream://d89fe597b289bc7cbad08d88a23d47f6f86e5ac4",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Deportes 3 720p **",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "a93f8769ca7272172c8928ebb0c1a94a31f79b13",
+    "url": "acestream://a93f8769ca7272172c8928ebb0c1a94a31f79b13",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Deportes 5 1080p **",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "2c977d4c3ba3ccde68f6bab9d3f4f1d245eb6b6d",
+    "url": "acestream://2c977d4c3ba3ccde68f6bab9d3f4f1d245eb6b6d",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Deportes 8 1080p **",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "2f529f0a7735d3f790fd6c74ad2c9ef82365ea5f",
+    "url": "acestream://2f529f0a7735d3f790fd6c74ad2c9ef82365ea5f",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Vamos 720p *",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "50670fd16f98f4ba1f261e39a3bd33874e9a77db",
+    "url": "acestream://50670fd16f98f4ba1f261e39a3bd33874e9a77db",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Vamos 720p **",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "cf84c9645d065b4dc733f149193fa5e721ee4b42",
+    "url": "acestream://cf84c9645d065b4dc733f149193fa5e721ee4b42",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ Vamos 1080p *",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "b65df41ddfe4562f33f8988f4d58be79bf11321d",
+    "url": "acestream://b65df41ddfe4562f33f8988f4d58be79bf11321d",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ VAMOS 2 1080p **",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "94efba123d14d9676184093dda3526a8dfaabc1c",
+    "url": "acestream://94efba123d14d9676184093dda3526a8dfaabc1c",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ VAMOS 3 1080p *",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "3025035e4f3d4efac0080c277ca96c8b5ef17358",
+    "url": "acestream://3025035e4f3d4efac0080c277ca96c8b5ef17358",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ VAMOS 3 1080p **",
+    "group_title_original": "MOVISTAR DEPORTES",
+    "acestream_id": "70fbac0b3e001b856a82904e7a4076428f1d098a",
+    "url": "acestream://70fbac0b3e001b856a82904e7a4076428f1d098a",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "RFEF TV 1080p **",
+    "group_title_original": "RFEF TV",
+    "acestream_id": "91f5dffa18fa26cbf40939c41ebc7148abaafd28",
+    "url": "acestream://91f5dffa18fa26cbf40939c41ebc7148abaafd28",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "La 1 TVE 4K *",
+    "group_title_original": "TDT",
+    "acestream_id": "98a59036053921ce00fae9db0a0207519b896164",
+    "url": "acestream://98a59036053921ce00fae9db0a0207519b896164",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "La 1 TVE 4K **",
+    "group_title_original": "TDT",
+    "acestream_id": "cb30660072bb53c127892a0933e8c2d0c31ca297",
+    "url": "acestream://cb30660072bb53c127892a0933e8c2d0c31ca297",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "La 1 TVE 720p *",
+    "group_title_original": "TDT",
+    "acestream_id": "a0e9da757a632ad2a85f8a3b61a7c2a8f4bb7c13",
+    "url": "acestream://a0e9da757a632ad2a85f8a3b61a7c2a8f4bb7c13",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "La 1 TVE 1080p **",
+    "group_title_original": "TDT",
+    "acestream_id": "83f884f0c0c38389de6156fe3f40941551864cda",
+    "url": "acestream://83f884f0c0c38389de6156fe3f40941551864cda",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "M+ 0 1080p **",
+    "group_title_original": "TDT",
+    "acestream_id": "5f0e9d44eb235b485255f9955e8fd660c4d1e2ca",
+    "url": "acestream://5f0e9d44eb235b485255f9955e8fd660c4d1e2ca",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "AYUDANOS **",
+    "group_title_original": "AYUDANOS",
+    "acestream_id": "907769631831a7f0b6c6fd43fb637774555467c3",
+    "url": "acestream://907769631831a7f0b6c6fd43fb637774555467c3",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Esport3 720p *",
+    "group_title_original": "DEPORTES",
+    "acestream_id": "ce2e5c8c445252c79c580f1b6e76646e3678832b",
+    "url": "acestream://ce2e5c8c445252c79c580f1b6e76646e3678832b",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Esport3 1080p *",
+    "group_title_original": "DEPORTES",
+    "acestream_id": "126fc16209e95b12ac221dd671274bf9990865ba",
+    "url": "acestream://126fc16209e95b12ac221dd671274bf9990865ba",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Esport3 1080p **",
+    "group_title_original": "DEPORTES",
+    "acestream_id": "e4885bf864bfb9aaa8788444964c79d666839614",
+    "url": "acestream://e4885bf864bfb9aaa8788444964c79d666839614",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Real Madrid TV 1080p **",
+    "group_title_original": "DEPORTES",
+    "acestream_id": "180ae76e6b3e9629fbf4e56eca50f0b905dd70d1",
+    "url": "acestream://180ae76e6b3e9629fbf4e56eca50f0b905dd70d1",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "SPORT TV3 1080p **",
+    "group_title_original": "DEPORTES",
+    "acestream_id": "d920146acca18d14b3a31a3e2af286c70e821849",
+    "url": "acestream://d920146acca18d14b3a31a3e2af286c70e821849",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Teledeporte 720p **",
+    "group_title_original": "DEPORTES",
+    "acestream_id": "61d1eb8e127587dbf9b07c38a2f94685781d17df",
+    "url": "acestream://61d1eb8e127587dbf9b07c38a2f94685781d17df",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Teledeporte 1080p **",
+    "group_title_original": "DEPORTES",
+    "acestream_id": "d2242470d11e5ea9b9342ac16bbff3505796eca5",
+    "url": "acestream://d2242470d11e5ea9b9342ac16bbff3505796eca5",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Sky Sport Golf **",
+    "group_title_original": "GOLF",
+    "acestream_id": "263eb5021d5dcb362cdbdb55fc15a8d853a737e7",
+    "url": "acestream://263eb5021d5dcb362cdbdb55fc15a8d853a737e7",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Dazn MotoGP 1080p **",
+    "group_title_original": "MOTOGP",
+    "acestream_id": "dd2c5fb5dce25c267d5aee033a69860cb23f87bf",
+    "url": "acestream://dd2c5fb5dce25c267d5aee033a69860cb23f87bf",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Dazn MotoGP 1080p **",
+    "group_title_original": "MOTOGP",
+    "acestream_id": "07f8e78a1a3caf3b0af7f53bf421f974483c0db5",
+    "url": "acestream://07f8e78a1a3caf3b0af7f53bf421f974483c0db5",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Dazn MotoGP 1080p **",
+    "group_title_original": "MOTOGP",
+    "acestream_id": "fdacfdae67638ff641f7a798612734a9aac63bb7",
+    "url": "acestream://fdacfdae67638ff641f7a798612734a9aac63bb7",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "Sky Sport MotoGP 1080p **",
+    "group_title_original": "MOTOGP",
+    "acestream_id": "fb1af5d29b4beec0163b72238f7acc4d7b74565d",
+    "url": "acestream://fb1af5d29b4beec0163b72238f7acc4d7b74565d",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "NBA League Pass 720p *",
+    "group_title_original": "NBA",
+    "acestream_id": "4085f03ff041ed855b3f1097e4c33956e21f3841",
+    "url": "acestream://4085f03ff041ed855b3f1097e4c33956e21f3841",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  },
+  {
+    "canal_raw": "NBA League Pass 1080p **",
+    "group_title_original": "NBA",
+    "acestream_id": "7ac4ac67c57882b0aef80a1b9d27c8ae1ca8ca00",
+    "url": "acestream://7ac4ac67c57882b0aef80a1b9d27c8ae1ca8ca00",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "capturado_en": "2026-12-16_01-10-12"
+  }
+]
