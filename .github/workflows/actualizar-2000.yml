@@ -56,10 +56,13 @@ jobs:
 
           if ! git diff --staged --quiet; then
             git commit -m "Actualizar 2000_UNIFICADA, snapshots y resumen"
-            if ! git pull --rebase --autostash; then
+            if ! GIT_EDITOR=true git pull --rebase --autostash; then
               git checkout --theirs CHANGELOG_2000.md listas/vigentes/2000 2>/dev/null || true
               git add -A
-              git rebase --continue
+              GIT_EDITOR=true git rebase --continue || {
+                git rebase --abort
+                git pull --rebase=false --no-edit --autostash
+              }
             fi
             git push
           else
