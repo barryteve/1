@@ -3114,6 +3114,15 @@
     "activo": true
   },
   {
+    "canal_raw": "M.LaLiga",
+    "canal_estandarizado": "M LaLiga HDR",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+    "lista_origen": "2008 Matteo",
+    "activo": true
+  },
+  {
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
     "canal_estandarizado": "Liga de Campeones",
     "group_title": "LA LIGA DE CAMPEONES",

@@ -692,6 +692,8 @@ acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
 acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 1 bdaa
 acestream://3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 9e38
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 0af5
 acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 6cba
