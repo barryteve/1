@@ -1782,15 +1782,6 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹 Movistar Liga de Campeones",
-    "canal_estandarizado": "Liga de Campeones",
-    "group_title": "LA LIGA DE CAMPEONES",
-    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-    "acestream_id": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
     "canal_estandarizado": "Liga de Campeones",
     "group_title": "LA LIGA DE CAMPEONES",
@@ -1806,6 +1797,15 @@
     "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "e880ab7163b092526a6c85c578d04a5a66658b9e",
     "lista_origen": "2006 Euphorbia",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹 Movistar Liga de Campeones",
+    "canal_estandarizado": "Liga de Campeones",
+    "group_title": "LA LIGA DE CAMPEONES",
+    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
+    "acestream_id": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
@@ -2727,21 +2727,21 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹 Movistar Liga de Campeones 3",
-    "canal_estandarizado": "Liga de Campeones 3",
-    "group_title": "LA LIGA DE CAMPEONES",
-    "logo": "https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png",
-    "acestream_id": "90f7941c6bf7ca4b18084a1dca7bc15b9b179373",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 3",
     "canal_estandarizado": "Liga de Campeones 3",
     "group_title": "LA LIGA DE CAMPEONES",
     "logo": "https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "0463c6bb51aba60f56ac2d1e5ae73da08874ffd7",
     "lista_origen": "2006 Euphorbia",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹 Movistar Liga de Campeones 3",
+    "canal_estandarizado": "Liga de Campeones 3",
+    "group_title": "LA LIGA DE CAMPEONES",
+    "logo": "https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png",
+    "acestream_id": "90f7941c6bf7ca4b18084a1dca7bc15b9b179373",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
@@ -2754,21 +2754,21 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹 Movistar Liga de Campeones 4",
-    "canal_estandarizado": "Liga de Campeones 4",
-    "group_title": "LA LIGA DE CAMPEONES",
-    "logo": "https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png",
-    "acestream_id": "6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 4",
     "canal_estandarizado": "Liga de Campeones 4",
     "group_title": "LA LIGA DE CAMPEONES",
     "logo": "https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "83ecdb4034be5ef94508a2251324b78533dace47",
     "lista_origen": "2010 Euphorbia Champion",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹 Movistar Liga de Campeones 4",
+    "canal_estandarizado": "Liga de Campeones 4",
+    "group_title": "LA LIGA DE CAMPEONES",
+    "logo": "https://i.postimg.cc/HxVSdbJz/Liga-de-Campeones-4-por-Movistar-Plus-2022-logo.png",
+    "acestream_id": "6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
