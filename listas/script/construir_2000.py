@@ -413,17 +413,15 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = "") -> list[dict]:
 
 
 def _deduplicar_canales(canales: list[dict]) -> list[dict]:
+    """Deduplica por hash dentro de una misma lista."""
     unicos: list[dict] = []
-    vistos: set[tuple[str, str]] = set()
+    vistos: set[str] = set()
     for c in canales:
         h = limpiar_hash(c.get("acestream_id") or c.get("hash") or c.get("url") or "")
-        if not h:
+        if not h or h in vistos:
             continue
+        vistos.add(h)
         nombre_c = str(c.get("canal_raw") or c.get("title") or h).strip() or h
-        clave_dup = (h, clave_match(nombre_c))
-        if clave_dup in vistos:
-            continue
-        vistos.add(clave_dup)
         unicos.append({
             **c,
             "canal_raw": nombre_c,
@@ -483,13 +481,6 @@ def cargar_logos_json(ruta: Path = ARCHIVO_LOGOS) -> list[dict]:
 def construir_indices_logos(
     logos_previos: list[dict],
 ) -> tuple[dict[str, dict], dict[str, dict], dict[str, dict], list[tuple[str, dict]]]:
-    """
-    Devuelve:
-    - por_hash
-    - por_exacto (nombre limpio en minúsculas)
-    - por_norm (clave normalizada)
-    - lista_ordenada_prefijos: [(clave_norm, entry), ...] respetando el orden en logos.json
-    """
     por_hash: dict[str, dict] = {}
     por_exacto: dict[str, dict] = {}
     por_norm: dict[str, dict] = {}
@@ -541,7 +532,6 @@ def buscar_config_canal(
     if encontrado:
         return encontrado
 
-    # Respaldo por coincidencia de prefijo para variantes numeradas (ej: "dazn laliga 2" -> "dazn laliga")
     if norm_k:
         for clave_ref, entry_ref in lista_ordenada:
             if len(clave_ref) >= 4 and (norm_k.startswith(clave_ref + " ") or clave_ref.startswith(norm_k + " ")):
@@ -816,10 +806,7 @@ def main() -> None:
     )
     snapshots_json_creados.append(snap_unificada)
 
-    # Preparar entradas unificadas con su orden de logos.json, grupo y nombre respetados
     entradas_unificadas: list[tuple[tuple, dict, dict]] = []
-    vistos_en_m3u: set[tuple[str, str]] = set()
-    vistos_en_logos: set[tuple[str, str]] = set()
 
     for idx_rec, item in enumerate(canales_recolectados):
         raw = item["canal_raw"]
@@ -834,7 +821,6 @@ def main() -> None:
             continue
 
         grupo_final = str(cfg_canal.get("group_title") or grupo_lista or "SIN ASIGNAR").strip() or "SIN ASIGNAR"
-        # Si hay canal_estandarizado en logos.json, se respeta; si no, se limpia sin perder etiquetas del canal
         nombre_base = str(cfg_canal.get("canal_estandarizado") or "").strip()
         if not nombre_base:
             nombre_base = limpiar_emoticonos(raw) or limpiar_nombre_estandar(raw)
@@ -843,11 +829,6 @@ def main() -> None:
         nombre_unificada = f"{nombre_base} {ultimos_4}".strip()
         logo_url = str(cfg_canal.get("logo") or "").strip()
         tvg_id = str(cfg_canal.get("tvg-id") or cfg_canal.get("tvg_id") or "").strip()
-
-        clave_m3u = (ace_id.lower(), nombre_unificada.lower())
-        if clave_m3u in vistos_en_m3u:
-            continue
-        vistos_en_m3u.add(clave_m3u)
 
         orden_logos = cfg_canal.get("_orden_logos")
         if orden_logos is not None:
@@ -863,34 +844,37 @@ def main() -> None:
             "ace_id": ace_id,
         }
 
-        clave_dedup_logos = (limpiar_emoticonos(nombre_base).lower(), ace_id.lower())
-        entrada_logo = None
-        if clave_dedup_logos not in vistos_en_logos:
-            vistos_en_logos.add(clave_dedup_logos)
-            entrada_logo = {
-                **{k: v for k, v in cfg_canal.items() if not str(k).startswith("_") and k not in {
-                    "canal_raw", "canal_estandarizado", "group_title", "logo",
-                    "acestream_id", "lista_origen", "activo"
-                }},
-                "canal_raw": raw,
-                "canal_estandarizado": nombre_base,
-                "group_title": grupo_final,
-                "logo": logo_url,
-                "acestream_id": ace_id,
-                "lista_origen": lista_origen,
-                "activo": True,
-            }
-            if tvg_id:
-                entrada_logo["tvg-id"] = tvg_id
+        entrada_logo = {
+            **{k: v for k, v in cfg_canal.items() if not str(k).startswith("_") and k not in {
+                "canal_raw", "canal_estandarizado", "group_title", "logo",
+                "acestream_id", "lista_origen", "activo"
+            }},
+            "canal_raw": raw,
+            "canal_estandarizado": nombre_base,
+            "group_title": grupo_final,
+            "logo": logo_url,
+            "acestream_id": ace_id,
+            "lista_origen": lista_origen,
+            "activo": True,
+        }
+        if tvg_id:
+            entrada_logo["tvg-id"] = tvg_id
 
         entradas_unificadas.append((clave_orden, entrada_m3u, entrada_logo))
 
+    # Ordenar primero para que prevalezca el orden de logos.json al deduplicar por hash
     entradas_unificadas.sort(key=lambda x: x[0])
 
     lineas_m3u = ["#EXTM3U", ""]
     logos_actualizados: list[dict] = []
+    vistos_hash: set[str] = set()
 
     for _, m3u_info, logo_info in entradas_unificadas:
+        ace_clave = m3u_info["ace_id"].lower()
+        if ace_clave in vistos_hash:
+            continue
+        vistos_hash.add(ace_clave)
+
         atributos = []
         if m3u_info["tvg_id"]:
             atributos.append(f'tvg-id="{m3u_info["tvg_id"]}"')
@@ -929,11 +913,11 @@ def main() -> None:
         f.write("# Registro 2000_UNIFICADA\n\n")
         f.write(f"- **Actualizado:** {fecha_now}\n")
         f.write("- **Index vigente actualizado:** `listas/vigentes/2000`\n")
-        f.write(f"- **Entradas publicadas en 2000_UNIFICADA:** {len(entradas_unificadas)}\n")
+        f.write(f"- **Entradas publicadas en 2000_UNIFICADA:** {len(lineas_m3u) // 2}\n")
         f.write(f"- **Backups JSON originales:** `listas/snapshots/json/<carpeta>/{timestamp_archivo}.json`\n")
         f.write(f"- **Backups M3U anteriores:** `listas/snapshots/m3u/<carpeta>/<nombre>_{timestamp_archivo}.m3u` ({backups_m3u_creados} creados)\n")
         f.write(f"- **Snapshots JSON generados en esta ejecución:** {len(snapshots_json_creados)}\n")
-        f.write("- **Regla de publicación:** Respeta orden y `canal_estandarizado`/`logo`/`group_title` de `logos.json` y añade los 4 últimos caracteres del ID.\n")
+        f.write("- **Regla de publicación:** Ordenado según `logos.json`, deduplicado por `acestream_id` y con los 4 últimos caracteres del ID.\n")
 
 
 if __name__ == "__main__":
