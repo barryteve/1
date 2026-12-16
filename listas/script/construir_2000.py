@@ -1,8 +1,8 @@
 import datetime
 import json
-import os
 import re
 import unicodedata
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -14,12 +14,16 @@ CARPETA_VIGENTES = CARPETA_LISTAS / "vigentes"
 CARPETA_SNAPSHOTS_JSON = CARPETA_LISTAS / "snapshots" / "json"
 CARPETA_SNAPSHOTS_M3U = CARPETA_LISTAS / "snapshots" / "m3u"
 
+ARCHIVO_INDEX_VIGENTE = CARPETA_VIGENTES / "2000"
 ARCHIVO_LOGOS = (
     CARPETA_LISTAS / "logos" / "logos.json"
     if (CARPETA_LISTAS / "logos" / "logos.json").exists()
     else REPO_ROOT / "logos.json"
 )
 ARCHIVO_CHANGELOG = REPO_ROOT / "CHANGELOG_2000.md"
+
+IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
+RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
 
 GRUPO_POR_DEFECTO = "GENERAL"
 BASE_MYLINKPASTE = "https://test.bytokyo.dpdns.org"
@@ -114,8 +118,7 @@ def limpiar_emoticonos(texto: str) -> str:
 
 
 def limpiar_nombre_estandar(texto: str) -> str:
-    s = unicodedata.normalize("NFKD", str(texto or ""))
-    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = limpiar_emoticonos(texto)
     s = re.sub(r"\[[^\]]*\]|\([^)]*\)|<[^>]*>", " ", s)
     s = re.sub(
         r"\b(1080p?|720p?|FHDp?|SDp?|FHD|HD|4K|UHD|HDR|TR|Spain|TVE)\b",
@@ -123,6 +126,7 @@ def limpiar_nombre_estandar(texto: str) -> str:
         s,
         flags=re.IGNORECASE,
     )
+    s = re.sub(r"[^\w\s+]", " ", s, flags=re.UNICODE)
     s = re.sub(r"\s+", " ", s).strip()
     return s or "Canal"
 
@@ -406,22 +410,23 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = "") -> list[dict]:
 
 
 def _deduplicar_canales(canales: list[dict]) -> list[dict]:
+    """Elimina duplicados exactos de hash+nombre normalizado dentro de una misma lista."""
     unicos: list[dict] = []
-    vistos: set[str] = set()
+    vistos: set[tuple[str, str]] = set()
     for c in canales:
         h = limpiar_hash(c.get("acestream_id") or c.get("hash") or c.get("url") or "")
-        if not h or h in vistos:
+        if not h:
             continue
-        vistos.add(h)
-        unicos.append({**c, "acestream_id": h, "hash": h, "url": f"acestream://{h}"})
+        nombre_c = str(c.get("canal_raw") or c.get("title") or h).strip() or h
+        clave_dup = (h, clave_match(nombre_c))
+        if clave_dup in vistos:
+            continue
+        vistos.add(clave_dup)
+        unicos.append({**c, "canal_raw": nombre_c, "title": nombre_c, "acestream_id": h, "hash": h, "url": f"acestream://{h}"})
     return unicos
 
 
 def descargar_lista_web(codigo: str) -> tuple[list[dict], object | None]:
-    """
-    Descarga directamente el JSON/texto desde la web para `codigo`.
-    Devuelve (canales_parseados, payload_json_original_o_texto).
-    """
     urls = [
         f"{BASE_MYLINKPASTE}/resolve/{codigo}",
         f"{BASE_MYLINKPASTE}/?code={codigo}",
@@ -451,7 +456,7 @@ def descargar_lista_web(codigo: str) -> tuple[list[dict], object | None]:
                 if "#EXTM3U" in cuerpo or "#EXTINF" in cuerpo or "acestream://" in cuerpo:
                     extraidos_m3u = parsear_m3u_bruto(cuerpo, "")
                     if extraidos_m3u:
-                        return extraidos_m3u, cuerpo
+                        return _deduplicar_canales(extraidos_m3u), cuerpo
         except Exception as e:
             print(f"  [AVISO {codigo}] Error consultando {url}: {e}")
 
@@ -466,12 +471,63 @@ def cargar_logos_json(ruta: Path = ARCHIVO_LOGOS) -> list[dict]:
     return data if isinstance(data, list) else []
 
 
+def construir_indices_logos(logos_previos: list[dict]) -> tuple[dict[str, dict], dict[str, dict], dict[str, dict]]:
+    """Construye índices por hash, por nombre exacto (limpio) y por clave normalizada."""
+    por_hash: dict[str, dict] = {}
+    por_exacto: dict[str, dict] = {}
+    por_norm: dict[str, dict] = {}
+
+    for entry in logos_previos:
+        if not isinstance(entry, dict):
+            continue
+
+        h = limpiar_hash(entry.get("acestream_id") or entry.get("hash") or entry.get("url") or "")
+        if h and h not in por_hash:
+            por_hash[h] = entry
+
+        candidatos_texto = [
+            str(entry.get("canal_raw") or "").strip(),
+            str(entry.get("canal_estandarizado") or "").strip(),
+            str(entry.get("name") or "").strip(),
+            str(entry.get("title") or "").strip(),
+        ]
+        for txt in candidatos_texto:
+            if not txt:
+                continue
+            exact_k = limpiar_emoticonos(txt).lower()
+            norm_k = clave_match(txt)
+            if exact_k and exact_k not in por_exacto:
+                por_exacto[exact_k] = entry
+            if norm_k and norm_k not in por_norm:
+                por_norm[norm_k] = entry
+
+    return por_hash, por_exacto, por_norm
+
+
+def buscar_config_canal(
+    raw: str,
+    ace_id: str,
+    por_hash: dict[str, dict],
+    por_exacto: dict[str, dict],
+    por_norm: dict[str, dict],
+) -> dict:
+    exact_k = limpiar_emoticonos(raw).lower()
+    norm_k = clave_match(raw)
+
+    # Prioriza coincidencia por nombre exacto/normalizado; si no, por hash
+    return (
+        por_exacto.get(exact_k)
+        or por_norm.get(norm_k)
+        or por_hash.get(ace_id.lower())
+        or {}
+    )
+
+
 def guardar_backup_json_original(
     carpeta_snapshot: str,
     contenido_json_original: object,
     timestamp_str: str,
 ) -> str:
-    """Guarda el JSON original en listas/snapshots/json/<carpeta>/<timestamp>.json."""
     dir_destino = CARPETA_SNAPSHOTS_JSON / carpeta_snapshot
     dir_destino.mkdir(parents=True, exist_ok=True)
     ruta_fichero = dir_destino / f"{timestamp_str}.json"
@@ -493,10 +549,6 @@ def guardar_m3u_con_backup_anterior(
     nuevo_contenido: str,
     timestamp_str: str,
 ) -> bool:
-    """
-    Si ya existía una lista vigente distinta a la nueva, guarda una copia .m3u de la anterior
-    en listas/snapshots/m3u/<carpeta>/<prefijo>_<timestamp>.m3u y luego actualiza la vigente.
-    """
     ruta_vigente.parent.mkdir(parents=True, exist_ok=True)
     hubo_cambio = False
 
@@ -545,25 +597,130 @@ def construir_m3u_lista_unitaria(canales: list[dict]) -> str:
     return "\n".join(lineas) + "\n"
 
 
+def _parsear_fecha_backup_m3u(nombre_archivo: str, prefijo: str) -> datetime.datetime | None:
+    sin_ext = nombre_archivo[:-4] if nombre_archivo.endswith(".m3u") else nombre_archivo
+    marca = f"{prefijo}_"
+    sin_prefijo = sin_ext[len(marca):] if sin_ext.startswith(marca) else sin_ext
+    m = re.match(r"^(\d{4})-?(\d{2})-?(\d{2})[_-](\d{2})-?(\d{2})(?:-?(\d{2}))?", sin_prefijo)
+    if not m:
+        return None
+    anio, mes, dia, hora, minuto = int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4)), int(m.group(5))
+    segundo = int(m.group(6)) if m.group(6) else 0
+    try:
+        return datetime.datetime(anio, mes, dia, hora, minuto, segundo)
+    except ValueError:
+        return None
+
+
+def _construir_items_antiguas_m3u(carpeta: Path, prefijo: str, ruta_web_rel: str, ahora: datetime.datetime) -> list[dict]:
+    if not carpeta.is_dir():
+        return []
+
+    entradas: list[tuple[datetime.datetime, str, str]] = []
+    for ruta in carpeta.iterdir():
+        if not ruta.is_file():
+            continue
+        dt = _parsear_fecha_backup_m3u(ruta.name, prefijo)
+        if dt is None:
+            continue
+        dias = max(0, (ahora.date() - dt.date()).days)
+        etiqueta_dias = "hoy" if dias == 0 else ("hace 1 día" if dias == 1 else f"hace {dias} días")
+        titulo = f"{prefijo} · {dt.strftime('%Y-%m-%d %H:%M')} ({etiqueta_dias})"
+        url_raw = f"{RAW_BASE_REPO}/{ruta_web_rel}/{urllib.parse.quote(ruta.name)}"
+        entradas.append((dt, titulo, url_raw))
+
+    entradas.sort(key=lambda x: x[0], reverse=True)
+
+    return [
+        {
+            "name": titulo,
+            "image": IMAGEN_CARPETA,
+            "url": url_raw,
+            "import": True,
+        }
+        for _, titulo, url_raw in entradas
+    ]
+
+
+def _construir_bloque_index(
+    titulo_grupo: str,
+    nombre_actual: str,
+    ruta_vigente_rel: str,
+    carpeta_antiguas: Path,
+    prefijo_antiguas: str,
+    ruta_web_antiguas: str,
+    ahora: datetime.datetime,
+) -> dict:
+    items_antiguas = _construir_items_antiguas_m3u(carpeta_antiguas, prefijo_antiguas, ruta_web_antiguas, ahora)
+    subgrupos: list[dict] = [
+        {
+            "name": nombre_actual,
+            "image": IMAGEN_CARPETA,
+            "url": f"{RAW_BASE_REPO}/{ruta_vigente_rel}",
+            "import": True,
+        }
+    ]
+    if items_antiguas:
+        subgrupos.append({
+            "name": f"Antiguas ({len(items_antiguas)})",
+            "image": IMAGEN_CARPETA,
+            "groups": items_antiguas,
+        })
+
+    return {
+        "name": titulo_grupo,
+        "image": IMAGEN_CARPETA,
+        "groups": subgrupos,
+    }
+
+
+def construir_index_2000(ahora: datetime.datetime) -> dict:
+    groups = [
+        _construir_bloque_index(
+            titulo_grupo="2000_UNIFICADA",
+            nombre_actual="Lista Unificada 2000",
+            ruta_vigente_rel="listas/vigentes/2000_UNIFICADA",
+            carpeta_antiguas=CARPETA_SNAPSHOTS_M3U / "2000_UNIFICADA",
+            prefijo_antiguas="2000_UNIFICADA",
+            ruta_web_antiguas="listas/snapshots/m3u/2000_UNIFICADA",
+            ahora=ahora,
+        )
+    ]
+
+    for cfg in LISTAS_CONFIG:
+        lid = cfg["id"]
+        nombre = cfg["nombre"]
+        carpeta = cfg["carpeta"]
+        codigo = cfg["code"]
+        groups.append(
+            _construir_bloque_index(
+                titulo_grupo=f"{lid} {nombre}",
+                nombre_actual=f"Lista {lid} ({nombre})",
+                ruta_vigente_rel=f"listas/vigentes/{carpeta}_{codigo}",
+                carpeta_antiguas=CARPETA_SNAPSHOTS_M3U / carpeta,
+                prefijo_antiguas=carpeta,
+                ruta_web_antiguas=f"listas/snapshots/m3u/{carpeta}",
+                ahora=ahora,
+            )
+        )
+
+    return {
+        "name": "2000 · Index",
+        "author": f"Actualizada {ahora.strftime('%d/%m/%y')}",
+        "image": IMAGEN_CARPETA,
+        "groups": groups,
+    }
+
+
 def main() -> None:
     print(f"Raíz del repositorio: {REPO_ROOT}")
     print(f"Usando logos desde: {ARCHIVO_LOGOS}")
 
     logos_previos = cargar_logos_json(ARCHIVO_LOGOS)
-
-    por_raw: dict[str, dict] = {}
-    por_norm: dict[str, dict] = {}
-    for entry in logos_previos:
-        if not isinstance(entry, dict):
-            continue
-        raw_k = str(entry.get("canal_raw") or "").strip().lower()
-        est_k = clave_match(str(entry.get("canal_estandarizado") or entry.get("canal_raw") or ""))
-        if raw_k and raw_k not in por_raw:
-            por_raw[raw_k] = entry
-        if est_k and est_k not in por_norm:
-            por_norm[est_k] = entry
+    por_hash, por_exacto, por_norm = construir_indices_logos(logos_previos)
 
     ahora_utc = datetime.datetime.now(datetime.timezone.utc)
+    ahora_local = datetime.datetime.now()
     timestamp_archivo = ahora_utc.strftime("%Y-%m-%d_%H-%M-%S")
     fecha_now = ahora_utc.strftime("%Y-%m-%d %H:%M:%S UTC")
 
@@ -584,7 +741,6 @@ def main() -> None:
         if not canales_lista:
             continue
 
-        # 1. Backup del JSON original recibido de la web para esta lista
         snap_ruta = guardar_backup_json_original(
             carpeta_snapshot=carpeta_lista,
             contenido_json_original=payload_original if payload_original is not None else canales_lista,
@@ -592,7 +748,6 @@ def main() -> None:
         )
         snapshots_json_creados.append(snap_ruta)
 
-        # 2. Copia M3U de la anterior unitaria si existía y cambia, y escritura de la vigente
         contenido_unitaria = construir_m3u_lista_unitaria(canales_lista)
         ruta_vigente_unitaria = CARPETA_VIGENTES / f"{carpeta_lista}_{codigo}"
         if guardar_m3u_con_backup_anterior(
@@ -615,7 +770,6 @@ def main() -> None:
         print("AVISO: No se obtuvieron canales de la web en esta ejecución. Se mantienen las listas y backups actuales.")
         return
 
-    # 3. Backup del JSON original global recolectado para 2000_UNIFICADA
     json_original_unificada = [
         {
             "canal_raw": item.get("canal_raw", ""),
@@ -635,9 +789,10 @@ def main() -> None:
     )
     snapshots_json_creados.append(snap_unificada)
 
-    # 4. Construcción de la nueva 2000_UNIFICADA aplicando logos.json
+    # Ordenamos y deduplicamos por hash + nombre normalizado final para evitar repetidos
     lineas_m3u = ["#EXTM3U", ""]
     logos_actualizados: list[dict] = []
+    vistos_en_m3u: set[tuple[str, str]] = set()
     vistos_en_logos: set[tuple[str, str]] = set()
 
     for item in canales_recolectados:
@@ -646,27 +801,46 @@ def main() -> None:
         grupo_lista = item["group_title_lista"]
         lista_origen = item["lista_origen"]
 
-        cfg_canal = por_raw.get(raw.lower()) or por_norm.get(clave_match(raw)) or {}
+        cfg_canal = buscar_config_canal(raw, ace_id, por_hash, por_exacto, por_norm)
 
         activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
         if not activo:
             continue
 
         grupo_final = str(cfg_canal.get("group_title") or grupo_lista or "SIN ASIGNAR").strip() or "SIN ASIGNAR"
-        nombre_base = str(cfg_canal.get("canal_estandarizado") or limpiar_nombre_estandar(raw)).strip()
+        nombre_base = str(
+            cfg_canal.get("canal_estandarizado") or limpiar_nombre_estandar(raw)
+        ).strip()
         nombre_norm = limpiar_nombre_estandar(nombre_base)
         ultimos_4 = ace_id[-4:]
         nombre_unificada = f"{nombre_norm} {ultimos_4}".strip()
         logo_url = str(cfg_canal.get("logo") or "").strip()
+        tvg_id = str(cfg_canal.get("tvg-id") or cfg_canal.get("tvg_id") or "").strip()
 
-        logo_attr = f' tvg-logo="{logo_url}"' if logo_url else ""
-        lineas_m3u.append(f'#EXTINF:-1{logo_attr} group-title="{grupo_final}",{nombre_unificada}')
+        clave_m3u = (ace_id.lower(), nombre_unificada.lower())
+        if clave_m3u in vistos_en_m3u:
+            continue
+        vistos_en_m3u.add(clave_m3u)
+
+        atributos = []
+        if tvg_id:
+            atributos.append(f'tvg-id="{tvg_id}"')
+        if logo_url:
+            atributos.append(f'tvg-logo="{logo_url}"')
+        atributos.append(f'group-title="{grupo_final}"')
+        attrs_str = (" " + " ".join(atributos)) if atributos else ""
+
+        lineas_m3u.append(f"#EXTINF:-1{attrs_str},{nombre_unificada}")
         lineas_m3u.append(f"acestream://{ace_id}")
 
-        clave_dedup_logos = (raw.lower(), ace_id.lower())
+        clave_dedup_logos = (clave_match(nombre_base), ace_id.lower())
         if clave_dedup_logos not in vistos_en_logos:
             vistos_en_logos.add(clave_dedup_logos)
-            logos_actualizados.append({
+            entrada_logo = {
+                **{k: v for k, v in cfg_canal.items() if k not in {
+                    "canal_raw", "canal_estandarizado", "group_title", "logo",
+                    "acestream_id", "lista_origen", "activo"
+                }},
                 "canal_raw": raw,
                 "canal_estandarizado": nombre_base,
                 "group_title": grupo_final,
@@ -674,11 +848,13 @@ def main() -> None:
                 "acestream_id": ace_id,
                 "lista_origen": lista_origen,
                 "activo": True,
-            })
+            }
+            if tvg_id:
+                entrada_logo["tvg-id"] = tvg_id
+            logos_actualizados.append(entrada_logo)
 
     contenido_unificado = "\n".join(lineas_m3u) + "\n"
 
-    # 5. Copia M3U de la anterior 2000_UNIFICADA si existía y cambia, y escritura de la vigente
     if guardar_m3u_con_backup_anterior(
         ruta_vigente=CARPETA_VIGENTES / "2000_UNIFICADA",
         carpeta_backup_m3u=CARPETA_SNAPSHOTS_M3U / "2000_UNIFICADA",
@@ -688,6 +864,10 @@ def main() -> None:
     ):
         backups_m3u_creados += 1
 
+    ARCHIVO_INDEX_VIGENTE.parent.mkdir(parents=True, exist_ok=True)
+    contenido_index = json.dumps(construir_index_2000(ahora_local), indent=2, ensure_ascii=False) + "\n"
+    ARCHIVO_INDEX_VIGENTE.write_text(contenido_index, encoding="utf-8")
+
     ARCHIVO_LOGOS.parent.mkdir(parents=True, exist_ok=True)
     with open(ARCHIVO_LOGOS, "w", encoding="utf-8") as f:
         json.dump(logos_actualizados, f, ensure_ascii=False, indent=2)
@@ -696,11 +876,12 @@ def main() -> None:
     with open(ARCHIVO_CHANGELOG, "w", encoding="utf-8") as f:
         f.write("# Registro 2000_UNIFICADA\n\n")
         f.write(f"- **Actualizado:** {fecha_now}\n")
+        f.write("- **Index vigente actualizado:** `listas/vigentes/2000`\n")
         f.write(f"- **Entradas publicadas en 2000_UNIFICADA:** {len(logos_actualizados)}\n")
         f.write(f"- **Backups JSON originales:** `listas/snapshots/json/<carpeta>/{timestamp_archivo}.json`\n")
         f.write(f"- **Backups M3U anteriores:** `listas/snapshots/m3u/<carpeta>/<nombre>_{timestamp_archivo}.m3u` ({backups_m3u_creados} creados)\n")
         f.write(f"- **Snapshots JSON generados en esta ejecución:** {len(snapshots_json_creados)}\n")
-        f.write("- **Regla de publicación:** Excluye desactivados en `logos.json`; mantiene hashes duplicados.\n")
+        f.write("- **Regla de publicación:** Excluye desactivados en `logos.json`; deduplica por hash y nombre normalizado.\n")
         f.write("- **Formato de nombre:** `<nombre_normalizado> <4_ultimas_cifras_acestream_id>`\n")
 
 
