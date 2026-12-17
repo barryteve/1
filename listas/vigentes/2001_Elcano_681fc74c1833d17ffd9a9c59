@@ -6,8 +6,6 @@ acestream://0d1083284f941eb10201ad06c0ed59192a106909
 acestream://b4887efefe2ec4453d661ace41cc33e2cfc3a6a9
 #EXTINF:-1 tvg-name="Dazn MotoGP 1080p *" group-title="MOTOGP",Dazn MotoGP 1080p *
 acestream://a7765a1772ffc1a265ea1ed1e57cc8d83283e3dd
-#EXTINF:-1 tvg-name="NBA League Pass 1080p **" group-title="NBA",NBA League Pass 1080p **
-acestream://2eac4b2b50bf9caee0df5c67a0b7555e3a5c1d03
 #EXTINF:-1 tvg-name="NBA League Pass 720p *" group-title="NBA",NBA League Pass 720p *
 acestream://4085f03ff041ed855b3f1097e4c33956e21f3841
 #EXTINF:-1 tvg-name="NBA League Pass 720p **" group-title="NBA",NBA League Pass 720p **

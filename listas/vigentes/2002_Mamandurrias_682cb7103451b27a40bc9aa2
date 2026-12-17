@@ -84,8 +84,6 @@ acestream://303502c689c33f8ff8539a036225c029e42e2bf8
 acestream://fd4e2f0d5cd849a9f2f64f33c05aea5278031542
 #EXTINF:-1 tvg-name="LUZ —> New Era" group-title="REF_RESOLVED",LUZ —> New Era
 acestream://41a051a26256fc31000166d642bf0c407221bcc5
-#EXTINF:-1 tvg-name="NBA League Pass 1080p **" group-title="NBA",NBA League Pass 1080p **
-acestream://2eac4b2b50bf9caee0df5c67a0b7555e3a5c1d03
 #EXTINF:-1 tvg-name="NBA League Pass 720p *" group-title="NBA",NBA League Pass 720p *
 acestream://4085f03ff041ed855b3f1097e4c33956e21f3841
 #EXTINF:-1 tvg-name="NBA League Pass 720p **" group-title="NBA",NBA League Pass 720p **
