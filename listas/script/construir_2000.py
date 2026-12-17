@@ -197,7 +197,7 @@ def _es_texto_fecha_o_estado(texto: str) -> bool:
         return True
     if re.search(r"\bACTUALIZADO\b", t) or re.search(r"\bUTC\b", t) or re.search(r"\bGMT\b", t):
         return True
-    if re.fullmatch(r"[\d\s:/.-]+", t):
+    if re.fullmatch(r"\d{1,2}[/.-]\d{1,2}(?:[/.-]\d{2,4})?(?:\s+\d{1,2}:\d{2}(?::\d{2})?)?", t):
         return True
     return False
 
@@ -901,7 +901,7 @@ def main() -> None:
         backups_m3u_creados += 1
 
     ARCHIVO_INDEX_VIGENTE.parent.mkdir(parents=True, exist_ok=True)
-    contenido_index = json.dumps(construir_index_2000(ahora_local), indent=2, ensure_ascii=False) + "\n"
+    contenido_index = json.dumps(construir_index_2000(ahora_utc), indent=2, ensure_ascii=False) + "\n"
     ARCHIVO_INDEX_VIGENTE.write_text(contenido_index, encoding="utf-8")
 
     ARCHIVO_LOGOS.parent.mkdir(parents=True, exist_ok=True)
@@ -913,7 +913,7 @@ def main() -> None:
         f.write("# Registro 2000_UNIFICADA\n\n")
         f.write(f"- **Actualizado:** {fecha_now}\n")
         f.write("- **Index vigente actualizado:** `listas/vigentes/2000`\n")
-        f.write(f"- **Entradas publicadas en 2000_UNIFICADA:** {len(lineas_m3u) // 2}\n")
+        f.write(f"- **Entradas publicadas en 2000_UNIFICADA:** {max(0, (len(lineas_m3u) - 2) // 2)}\n")
         f.write(f"- **Backups JSON originales:** `listas/snapshots/json/<carpeta>/{timestamp_archivo}.json`\n")
         f.write(f"- **Backups M3U anteriores:** `listas/snapshots/m3u/<carpeta>/<nombre>_{timestamp_archivo}.m3u` ({backups_m3u_creados} creados)\n")
         f.write(f"- **Snapshots JSON generados en esta ejecución:** {len(snapshots_json_creados)}\n")
