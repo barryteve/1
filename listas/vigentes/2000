@@ -4,11 +4,11 @@
   "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
   "groups": [
     {
-      "name": "2000_UNIFICADA",
+      "name": "Lista Unificada",
       "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
       "groups": [
         {
-          "name": "Lista Unificada 2000",
+          "name": "Lista Unificada",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000_UNIFICADA",
           "import": true
