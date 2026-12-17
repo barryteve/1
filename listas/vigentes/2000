@@ -1,15 +1,15 @@
 {
   "name": "TebasTV",
   "author": "Actualizada 17/12/26",
-  "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.png",
+  "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.jpg",
   "groups": [
     {
       "name": "Unificada",
-      "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.png",
+      "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.jpg",
       "groups": [
         {
           "name": "Unificada",
-          "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.png",
+          "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000_UNIFICADA",
           "import": true
         }
