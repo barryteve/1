@@ -23,6 +23,7 @@ ARCHIVO_LOGOS = (
 ARCHIVO_CHANGELOG = REPO_ROOT / "CHANGELOG_2000.md"
 
 IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
+IMAGEN_TEBASTV = "https://github.com/barryteve/1/blob/main/listas/logos/logo1.png"
 RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
 
 GRUPO_POR_DEFECTO = "GENERAL"
@@ -659,72 +660,42 @@ def _construir_items_antiguas_m3u(carpeta: Path, prefijo: str, ruta_web_rel: str
     ]
 
 
-def _construir_bloque_index(
-    titulo_grupo: str,
-    nombre_actual: str,
-    ruta_vigente_rel: str,
-    carpeta_antiguas: Path,
-    prefijo_antiguas: str,
-    ruta_web_antiguas: str,
-    ahora: datetime.datetime,
-) -> dict:
-    items_antiguas = _construir_items_antiguas_m3u(carpeta_antiguas, prefijo_antiguas, ruta_web_antiguas, ahora)
-    subgrupos: list[dict] = [
+def construir_index_2000(ahora: datetime.datetime) -> dict:
+    items_antiguas = _construir_items_antiguas_m3u(
+        carpeta=CARPETA_SNAPSHOTS_M3U / "2000_UNIFICADA",
+        prefijo="2000_UNIFICADA",
+        ruta_web_rel="listas/snapshots/m3u/2000_UNIFICADA",
+        ahora=ahora,
+    )
+
+    groups: list[dict] = [
         {
-            "name": nombre_actual,
-            "image": IMAGEN_CARPETA,
-            "url": f"{RAW_BASE_REPO}/{ruta_vigente_rel}",
-            "import": True,
+            "name": "Unificada",
+            "image": IMAGEN_TEBASTV,
+            "groups": [
+                {
+                    "name": "Unificada",
+                    "image": IMAGEN_TEBASTV,
+                    "url": f"{RAW_BASE_REPO}/listas/vigentes/2000_UNIFICADA",
+                    "import": True,
+                }
+            ],
         }
     ]
+
     if items_antiguas:
-        subgrupos.append({
-            "name": f"Antiguas ({len(items_antiguas)})",
-            "image": IMAGEN_CARPETA,
-            "groups": items_antiguas,
-        })
-
-    return {
-        "name": titulo_grupo,
-        "image": IMAGEN_CARPETA,
-        "groups": subgrupos,
-    }
-
-
-def construir_index_2000(ahora: datetime.datetime) -> dict:
-    groups = [
-        _construir_bloque_index(
-            titulo_grupo="2000_UNIFICADA",
-            nombre_actual="Lista Unificada 2000",
-            ruta_vigente_rel="listas/vigentes/2000_UNIFICADA",
-            carpeta_antiguas=CARPETA_SNAPSHOTS_M3U / "2000_UNIFICADA",
-            prefijo_antiguas="2000_UNIFICADA",
-            ruta_web_antiguas="listas/snapshots/m3u/2000_UNIFICADA",
-            ahora=ahora,
-        )
-    ]
-
-    for cfg in LISTAS_CONFIG:
-        lid = cfg["id"]
-        nombre = cfg["nombre"]
-        carpeta = cfg["carpeta"]
-        codigo = cfg["code"]
         groups.append(
-            _construir_bloque_index(
-                titulo_grupo=f"{lid} {nombre}",
-                nombre_actual=f"Lista {lid} ({nombre})",
-                ruta_vigente_rel=f"listas/vigentes/{carpeta}_{codigo}",
-                carpeta_antiguas=CARPETA_SNAPSHOTS_M3U / carpeta,
-                prefijo_antiguas=carpeta,
-                ruta_web_antiguas=f"listas/snapshots/m3u/{carpeta}",
-                ahora=ahora,
-            )
+            {
+                "name": f"Antiguas ({len(items_antiguas)})",
+                "image": IMAGEN_CARPETA,
+                "groups": items_antiguas,
+            }
         )
 
     return {
-        "name": "2000 · Index",
+        "name": "TebasTV",
         "author": f"Actualizada {ahora.strftime('%d/%m/%y')}",
-        "image": IMAGEN_CARPETA,
+        "image": IMAGEN_TEBASTV,
         "groups": groups,
     }
 
@@ -737,7 +708,6 @@ def main() -> None:
     por_hash, por_exacto, por_norm, lista_ordenada = construir_indices_logos(logos_previos)
 
     ahora_utc = datetime.datetime.now(datetime.timezone.utc)
-    ahora_local = datetime.datetime.now()
     timestamp_archivo = ahora_utc.strftime("%Y-%m-%d_%H-%M-%S")
     fecha_now = ahora_utc.strftime("%Y-%m-%d %H:%M:%S UTC")
 
