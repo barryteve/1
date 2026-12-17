@@ -14,9 +14,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (28)",
+          "name": "Antiguas (29)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2000_UNIFICADA · 2026-12-17 21:46 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2000_UNIFICADA/2000_UNIFICADA_2026-12-17_21-46-14.m3u",
+              "import": true
+            },
             {
               "name": "2000_UNIFICADA · 2026-12-17 17:34 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -200,9 +206,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (17)",
+          "name": "Antiguas (18)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2001_Elcano · 2026-12-17 21:46 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-17_21-46-14.m3u",
+              "import": true
+            },
             {
               "name": "2001_Elcano · 2026-12-17 17:34 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -320,9 +332,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (17)",
+          "name": "Antiguas (18)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2002_Mamandurrias · 2026-12-17 21:46 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-17_21-46-14.m3u",
+              "import": true
+            },
             {
               "name": "2002_Mamandurrias · 2026-12-17 17:34 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -620,9 +638,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (6)",
+          "name": "Antiguas (7)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2006_Euphorbia · 2026-12-17 21:46 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2006_Euphorbia/2006_Euphorbia_2026-12-17_21-46-14.m3u",
+              "import": true
+            },
             {
               "name": "2006_Euphorbia · 2026-12-16 01:18 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -728,9 +752,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (17)",
+          "name": "Antiguas (18)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2009_LucasTokyo_Unificado · 2026-12-17 21:46 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-17_21-46-14.m3u",
+              "import": true
+            },
             {
               "name": "2009_LucasTokyo_Unificado · 2026-12-17 17:34 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
