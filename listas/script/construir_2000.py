@@ -23,7 +23,7 @@ ARCHIVO_LOGOS = (
 ARCHIVO_CHANGELOG = REPO_ROOT / "CHANGELOG_2000.md"
 
 IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
-IMAGEN_TEBASTV = "https://github.com/barryteve/1/blob/main/listas/logos/logo1.png"
+IMAGEN_UNIFICADA = "https://github.com/barryteve/1/blob/main/listas/logos/logo1.jpg"
 RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
 
 GRUPO_POR_DEFECTO = "GENERAL"
@@ -661,41 +661,81 @@ def _construir_items_antiguas_m3u(carpeta: Path, prefijo: str, ruta_web_rel: str
 
 
 def construir_index_2000(ahora: datetime.datetime) -> dict:
-    items_antiguas = _construir_items_antiguas_m3u(
+    antiguas_unificada = _construir_items_antiguas_m3u(
         carpeta=CARPETA_SNAPSHOTS_M3U / "2000_UNIFICADA",
         prefijo="2000_UNIFICADA",
         ruta_web_rel="listas/snapshots/m3u/2000_UNIFICADA",
         ahora=ahora,
     )
 
+    subgrupos_unificada: list[dict] = [
+        {
+            "name": "Unificada",
+            "image": IMAGEN_UNIFICADA,
+            "url": f"{RAW_BASE_REPO}/listas/vigentes/2000_UNIFICADA",
+            "import": True,
+        }
+    ]
+    if antiguas_unificada:
+        subgrupos_unificada.append(
+            {
+                "name": f"Antiguas ({len(antiguas_unificada)})",
+                "image": IMAGEN_CARPETA,
+                "groups": antiguas_unificada,
+            }
+        )
+
     groups: list[dict] = [
         {
             "name": "Unificada",
-            "image": IMAGEN_TEBASTV,
-            "groups": [
-                {
-                    "name": "Unificada",
-                    "image": IMAGEN_TEBASTV,
-                    "url": f"{RAW_BASE_REPO}/listas/vigentes/2000_UNIFICADA",
-                    "import": True,
-                }
-            ],
+            "image": IMAGEN_UNIFICADA,
+            "groups": subgrupos_unificada,
         }
     ]
 
-    if items_antiguas:
+    for cfg in LISTAS_CONFIG:
+        lid = cfg["id"]
+        nombre = cfg["nombre"]
+        carpeta_lista = cfg["carpeta"]
+        codigo = cfg["code"]
+        nombre_vigente = f"{carpeta_lista}_{codigo}"
+
+        antiguas_lista = _construir_items_antiguas_m3u(
+            carpeta=CARPETA_SNAPSHOTS_M3U / carpeta_lista,
+            prefijo=carpeta_lista,
+            ruta_web_rel=f"listas/snapshots/m3u/{carpeta_lista}",
+            ahora=ahora,
+        )
+
+        subgrupos_lista: list[dict] = [
+            {
+                "name": f"Lista {lid} ({nombre})",
+                "image": IMAGEN_CARPETA,
+                "url": f"{RAW_BASE_REPO}/listas/vigentes/{urllib.parse.quote(nombre_vigente)}",
+                "import": True,
+            }
+        ]
+        if antiguas_lista:
+            subgrupos_lista.append(
+                {
+                    "name": f"Antiguas ({len(antiguas_lista)})",
+                    "image": IMAGEN_CARPETA,
+                    "groups": antiguas_lista,
+                }
+            )
+
         groups.append(
             {
-                "name": f"Antiguas ({len(items_antiguas)})",
+                "name": f"{lid} {nombre}",
                 "image": IMAGEN_CARPETA,
-                "groups": items_antiguas,
+                "groups": subgrupos_lista,
             }
         )
 
     return {
-        "name": "TebasTV",
+        "name": "TEBASTV",
         "author": f"Actualizada {ahora.strftime('%d/%m/%y')}",
-        "image": IMAGEN_TEBASTV,
+        "image": IMAGEN_UNIFICADA,
         "groups": groups,
     }
 
