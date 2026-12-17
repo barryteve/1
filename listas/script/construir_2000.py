@@ -23,7 +23,7 @@ ARCHIVO_LOGOS = (
 ARCHIVO_CHANGELOG = REPO_ROOT / "CHANGELOG_2000.md"
 
 IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
-IMAGEN_UNIFICADA = "https://github.com/barryteve/1/blob/main/listas/logos/logo1.jpg"
+IMAGEN_UNIFICADA = "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg"
 RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
 
 GRUPO_POR_DEFECTO = "GENERAL"
