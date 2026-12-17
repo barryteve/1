@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Actualizado: 17/12/2026 01:24 UTC",
+    "url": ""
+  },
+  {
+    "name": "AYÚDANOS · TELEGRAM",
+    "url": "https://t.me/+E1xsyCXIFmg5NDdk",
+    "linknova_support": "telegram"
+  },
+  {
+    "name": "AYÚDANOS · TWITTER (X)",
+    "url": "https://x.com/ace_stream_",
+    "linknova_support": "twitter"
+  },
+  {
+    "name": "Mantenida por TOKYOGHOULL",
+    "url": "https://t.me/+rOYNiMm0W0ZlMTlk"
+  },
+  {
+    "name": "FORMULA 1",
+    "type": "category",
+    "ref": "2s8ucKtgdR9ktfKUJNs0Nx0qj12EJawjXOruxQ2g6ClElnUB2Z",
+    "ref_resolved": [
+      {
+        "name": "FORMULA 1",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN F1 720p *",
+            "url": "acestream://b4887efefe2ec4453d661ace41cc33e2cfc3a6a9"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MOVISTAR DEPORTES",
+    "type": "category",
+    "ref": "Uoknne93AcWg2mFBFOKTzMS0xomUWbt0WbMSXQLXAuKvHdtk5R",
+    "ref_resolved": [
+      {
+        "name": "MOVISTAR DEPORTES",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "M+ Deportes 6 1080p *",
+            "url": "acestream://0d1083284f941eb10201ad06c0ed59192a106909"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MOTOGP",
+    "type": "category",
+    "ref": "oEqIsPQCKy0P1YZJeRjetPmFr1D0NFMViLUHKJGy2Ce0Rd1It8",
+    "ref_resolved": [
+      {
+        "name": "MOTOGP",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Dazn MotoGP 1080p *",
+            "url": "acestream://a7765a1772ffc1a265ea1ed1e57cc8d83283e3dd"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "NBA",
+    "type": "category",
+    "ref": "tM42bLC3DYizeFzMOHSYdo2H54NWJPTag6iwdy30aZ9j8tiHng",
+    "ref_resolved": [
+      {
+        "name": "NBA",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "NBA League Pass 720p *",
+            "url": "acestream://4085f03ff041ed855b3f1097e4c33956e21f3841"
+          },
+          {
+            "name": "NBA League Pass 720p **",
+            "url": "acestream://fa365e95ca3db3d324b3b4e2e106beb8a960b39a"
+          },
+          {
+            "name": "NBA League Pass 1080p **",
+            "url": "acestream://2eac4b2b50bf9caee0df5c67a0b7555e3a5c1d03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "OTROS",
+    "type": "category",
+    "ref": "nlHM2AHwtfW2U4hh97SJvIvpLKSFNKgwe8InPj33xfjc4RXbz2",
+    "ref_resolved": [
+      {
+        "name": "OTROS",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "OFF siempre *",
+            "url": "acestream://b7ec41cc31c882e4bd7c76917996d6301d8b1a10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "═══ EXTERNOS ═══",
+    "url": ""
+  }
+]

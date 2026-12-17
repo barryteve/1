@@ -1,22 +1,28 @@
 {
-  "name": "TEBASTV",
+  "name": "2000 · Index",
   "author": "Actualizada 17/12/26",
   "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
   "groups": [
     {
-      "name": "UNIFICADA",
+      "name": "2000_UNIFICADA",
       "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
       "groups": [
         {
-          "name": "Lista Unificada",
+          "name": "Lista Unificada 2000",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000_UNIFICADA",
           "import": true
         },
         {
-          "name": "Antiguas (21)",
+          "name": "Antiguas (22)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2000_UNIFICADA · 2026-12-17 01:28 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2000_UNIFICADA/2000_UNIFICADA_2026-12-17_01-28-36.m3u",
+              "import": true
+            },
             {
               "name": "2000_UNIFICADA · 2026-12-17 01:26 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",

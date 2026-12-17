@@ -90,12 +90,12 @@
     "activo": true
   },
   {
-    "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰 2",
+    "canal_raw": "⚽⚽ MOVISTAR LIGA 2 1080P ⚽⚽",
     "canal_estandarizado": "DAZN LaLiga 2",
     "group_title": "LA LIGA",
     "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
     "acestream_id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
-    "lista_origen": "2006 Euphorbia",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
@@ -423,33 +423,6 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹Liga de Campeones [ El Cano ]",
-    "canal_estandarizado": "Liga de Campeones",
-    "group_title": "LA LIGA DE CAMPEONES",
-    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-    "acestream_id": "bf724ca04fefc226a51c1b6c4f6700fdf3b23a92",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "🔹Liga de Campeones 11",
-    "canal_estandarizado": "Liga de Campeones",
-    "group_title": "LA LIGA DE CAMPEONES",
-    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-    "acestream_id": "41f476ec85da28deeb6492a9804c1d493a884627",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "🔹Liga de Campeones 10",
-    "canal_estandarizado": "Liga de Campeones",
-    "group_title": "LA LIGA DE CAMPEONES",
-    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-    "acestream_id": "927ddafbf6c37881023b3a9dec3c4a26480d488f",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
     "canal_raw": "🔹Liga de Campeones",
     "canal_estandarizado": "Liga de Campeones",
     "group_title": "LA LIGA DE CAMPEONES",
@@ -474,6 +447,33 @@
     "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "e880ab7163b092526a6c85c578d04a5a66658b9e",
     "lista_origen": "2006 Euphorbia",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Liga de Campeones [ El Cano ]",
+    "canal_estandarizado": "Liga de Campeones",
+    "group_title": "LA LIGA DE CAMPEONES",
+    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
+    "acestream_id": "bf724ca04fefc226a51c1b6c4f6700fdf3b23a92",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Liga de Campeones 11",
+    "canal_estandarizado": "Liga de Campeones",
+    "group_title": "LA LIGA DE CAMPEONES",
+    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
+    "acestream_id": "41f476ec85da28deeb6492a9804c1d493a884627",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Liga de Campeones 10",
+    "canal_estandarizado": "Liga de Campeones",
+    "group_title": "LA LIGA DE CAMPEONES",
+    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
+    "acestream_id": "927ddafbf6c37881023b3a9dec3c4a26480d488f",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
@@ -1557,21 +1557,21 @@
     "activo": true
   },
   {
-    "canal_raw": "DAZN F1 720p *",
-    "canal_estandarizado": "DAZN F1",
-    "group_title": "F1 Y MOTO GP",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png",
-    "acestream_id": "b4887efefe2ec4453d661ace41cc33e2cfc3a6a9",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
     "canal_raw": "DAZN F1",
     "canal_estandarizado": "DAZN F1",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png",
     "acestream_id": "38e9ae1ee0c96d7c6187c9c4cc60ffccb565bdf7",
     "lista_origen": "2003 Shickat",
+    "activo": true
+  },
+  {
+    "canal_raw": "DAZN F1 720p *",
+    "canal_estandarizado": "DAZN F1",
+    "group_title": "F1 Y MOTO GP",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png",
+    "acestream_id": "b4887efefe2ec4453d661ace41cc33e2cfc3a6a9",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -1665,21 +1665,21 @@
     "activo": true
   },
   {
-    "canal_raw": "Dazn MotoGP FHDp *",
+    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "aaf8f939186264a31449c5e31ebf424965b0369f",
-    "lista_origen": "2002 Mamandurrias",
+    "lista_origen": "2006 Euphorbia",
     "activo": true
   },
   {
-    "canal_raw": "Dazn MotoGP FHDp *",
+    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "002ebb242685b729fd1235fc24c93110593343a6",
-    "lista_origen": "2002 Mamandurrias",
+    "lista_origen": "2012 Euphorbia MotoGP",
     "activo": true
   },
   {
@@ -2007,12 +2007,12 @@
     "activo": true
   },
   {
-    "canal_raw": "📺📺  MOVISTAR PLUS  📺📺",
+    "canal_raw": "🔹Movistar Plus [ Shickat ]",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-    "lista_origen": "2005 Nanostreams",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {

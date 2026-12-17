@@ -94,18 +94,18 @@ acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
 acestream://8677d339ecddd75165c0015025f598b6215974cf
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 0AF5
 acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3A92
-acestream://bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 4627
-acestream://41f476ec85da28deeb6492a9804c1d493a884627
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 488F
-acestream://927ddafbf6c37881023b3a9dec3c4a26480d488f
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 5DE6
 acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 6CBA
 acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 8B9E
 acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3A92
+acestream://bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 4627
+acestream://41f476ec85da28deeb6492a9804c1d493a884627
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 488F
+acestream://927ddafbf6c37881023b3a9dec3c4a26480d488f
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones A052
 acestream://0f7842f8b6c26571e5a974407b61623e56e6a052
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones F370
@@ -346,10 +346,10 @@ acestream://f8b0eae8fda973cf426311541d1668aa592f0a8c
 acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 4BE2
 acestream://d65257bb934b73647374224fd62d836815804be2
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 A6A9
-acestream://b4887efefe2ec4453d661ace41cc33e2cfc3a6a9
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 BDF7
 acestream://38e9ae1ee0c96d7c6187c9c4cc60ffccb565bdf7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 A6A9
+acestream://b4887efefe2ec4453d661ace41cc33e2cfc3a6a9
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 7CDE
 acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 1739

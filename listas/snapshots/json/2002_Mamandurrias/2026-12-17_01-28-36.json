@@ -1,0 +1,417 @@
+[
+  {
+    "name": "AYÚDANOS · TELEGRAM",
+    "url": "https://t.me/+E1xsyCXIFmg5NDdk",
+    "linknova_support": "telegram"
+  },
+  {
+    "name": "AYÚDANOS · TWITTER (X)",
+    "url": "https://x.com/ace_stream_",
+    "linknova_support": "twitter"
+  },
+  {
+    "name": "EVENTOS DIARIOS",
+    "type": "category",
+    "ref": "68e5e74d3451b27a40bca4c6",
+    "ref_resolved": [
+      {
+        "name": "EVENTOS DIARIOS(WEB)",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "ACESTREAM",
+            "url": "http://mistreamt.duckdns.org:8091/eventos"
+          },
+          {
+            "name": "ACESTREAM(WEB LIVE)",
+            "url": "http://mistreamt.duckdns.org:8091/deportesLIVE"
+          },
+          {
+            "name": "NO ACESTREAM(BALONCESTO)",
+            "url": "https://agendas-deportivas.win/agenda_baloncesto"
+          },
+          {
+            "name": "NO ACESTREAM(CICLISMO)",
+            "url": "https://agendas-deportivas.win/agenda_ciclismo"
+          },
+          {
+            "name": "NO ACESTREAM(FÚTBOL AMERICANO)",
+            "url": "https://agendas-deportivas.win/agenda_nfl"
+          },
+          {
+            "name": "NO ACESTREAM(FUTBOL)",
+            "url": "https://agendas-deportivas.win/agenda_futbol"
+          },
+          {
+            "name": "NO ACESTREAM(MOTOR)",
+            "url": "https://agendas-deportivas.win/agenda_motor"
+          },
+          {
+            "name": "NO ACESTREAM(TENIS)",
+            "url": "https://agendas-deportivas.win/agenda_tenis"
+          },
+          {
+            "name": "NO ACESTREAM(WEB SPORTONLINE)",
+            "url": "http://mistreamt.duckdns.org:8091/enlaces/horario.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ELCANO DESDE AQUI PARA ABAJO"
+  },
+  {
+    "name": "ELCANO",
+    "type": "category",
+    "ref": "681fc74c1833d17ffd9a9c59",
+    "ref_resolved": [
+      {
+        "name": "",
+        "type": "category",
+        "ref": "695d5309d05ee80b5cd7efad",
+        "ref_resolved": [
+          {
+            "name": "Actualizado: 17/12/2026 01:24 UTC",
+            "url": ""
+          },
+          {
+            "name": "FORMULA 1",
+            "type": "category",
+            "ref": "2s8ucKtgdR9ktfKUJNs0Nx0qj12EJawjXOruxQ2g6ClElnUB2Z",
+            "ref_resolved": [
+              {
+                "name": "FORMULA 1",
+                "url": "",
+                "subLinks": [
+                  {
+                    "name": "DAZN F1 720p *",
+                    "url": "acestream://b4887efefe2ec4453d661ace41cc33e2cfc3a6a9"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "MOVISTAR DEPORTES",
+            "type": "category",
+            "ref": "Uoknne93AcWg2mFBFOKTzMS0xomUWbt0WbMSXQLXAuKvHdtk5R",
+            "ref_resolved": [
+              {
+                "name": "MOVISTAR DEPORTES",
+                "url": "",
+                "subLinks": [
+                  {
+                    "name": "M+ Deportes 6 1080p *",
+                    "url": "acestream://0d1083284f941eb10201ad06c0ed59192a106909"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "MOTOGP",
+            "type": "category",
+            "ref": "oEqIsPQCKy0P1YZJeRjetPmFr1D0NFMViLUHKJGy2Ce0Rd1It8",
+            "ref_resolved": [
+              {
+                "name": "MOTOGP",
+                "url": "",
+                "subLinks": [
+                  {
+                    "name": "Dazn MotoGP 1080p *",
+                    "url": "acestream://a7765a1772ffc1a265ea1ed1e57cc8d83283e3dd"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "NBA",
+            "type": "category",
+            "ref": "tM42bLC3DYizeFzMOHSYdo2H54NWJPTag6iwdy30aZ9j8tiHng",
+            "ref_resolved": [
+              {
+                "name": "NBA",
+                "url": "",
+                "subLinks": [
+                  {
+                    "name": "NBA League Pass 720p *",
+                    "url": "acestream://4085f03ff041ed855b3f1097e4c33956e21f3841"
+                  },
+                  {
+                    "name": "NBA League Pass 720p **",
+                    "url": "acestream://fa365e95ca3db3d324b3b4e2e106beb8a960b39a"
+                  },
+                  {
+                    "name": "NBA League Pass 1080p **",
+                    "url": "acestream://2eac4b2b50bf9caee0df5c67a0b7555e3a5c1d03"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "OTROS",
+            "type": "category",
+            "ref": "nlHM2AHwtfW2U4hh97SJvIvpLKSFNKgwe8InPj33xfjc4RXbz2",
+            "ref_resolved": [
+              {
+                "name": "OTROS",
+                "url": "",
+                "subLinks": [
+                  {
+                    "name": "OFF siempre *",
+                    "url": "acestream://b7ec41cc31c882e4bd7c76917996d6301d8b1a10"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "═══ EXTERNOS ═══",
+            "url": ""
+          },
+          {
+            "name": "Mantenida por TOKYOGHOULL",
+            "url": "https://t.me/+rOYNiMm0W0ZlMTlk"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ACTUALIZADOS(NEW_ERA) DESDE AQUI PARA ABAJO"
+  },
+  {
+    "name": "NEW_ERA",
+    "type": "category",
+    "ref": "69245ebb3451b27a40bcaa1f",
+    "ref_resolved": [
+      {
+        "name": "ELCANO",
+        "type": "category",
+        "ref": "6924217f3451b27a40bca962",
+        "ref_resolved": [
+          {
+            "name": "ELCANO",
+            "url": "",
+            "subLinks": [
+              {
+                "name": "A Punt FHDp **",
+                "url": "acestream://89b7355df8e8a8f78c9d6e849b012c608d53a19c"
+              },
+              {
+                "name": "À Punt FHDp *",
+                "url": "acestream://a372ae717311073dde725c16f7faf38f04880fbd"
+              },
+              {
+                "name": "Azteca 7 SDp **",
+                "url": "acestream://e7e9364228f5a79cfdd1de105fc494abebab5861"
+              },
+              {
+                "name": "AZTECA DEPORTES FHDp **",
+                "url": "acestream://a60f5da7afa6c1dfad3320f04e5170532b0dcdd4"
+              },
+              {
+                "name": "CUATRO",
+                "url": "acestream://98ca3466e722d21487635e3b73b791edd348e67f"
+              },
+              {
+                "name": "DAZN Baloncesto 2 SDp *",
+                "url": "acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273"
+              },
+              {
+                "name": "DAZN Baloncesto FHDp **",
+                "url": "acestream://e5b57c3919b1714f01cb6e5f1812d22aa87bae2b"
+              },
+              {
+                "name": "DAZN Baloncesto SDp *",
+                "url": "acestream://788891525283f541893b809c54d1b9cbe2344dc5"
+              },
+              {
+                "name": "Dazn MotoGP FHDp *",
+                "url": "acestream://002ebb242685b729fd1235fc24c93110593343a6"
+              },
+              {
+                "name": "Dazn MotoGP FHDp *",
+                "url": "acestream://aaf8f939186264a31449c5e31ebf424965b0369f"
+              },
+              {
+                "name": "Dazn MotoGP FHDp **",
+                "url": "acestream://27fdc342ae5fae5012eaf9502415107d94eb1f11"
+              },
+              {
+                "name": "Esport3 FHDp *",
+                "url": "acestream://720111bc8ab44e425e24b93785f06ba3184ef3a4"
+              },
+              {
+                "name": "Esport3 FHDp **",
+                "url": "acestream://1aacd162a6e6fcd06216da5a39ebe335ad2a97b4"
+              },
+              {
+                "name": "Esport3 SDp *",
+                "url": "acestream://1c2b17f41b46cabbc60c64d500fd4a07b1089b7b"
+              },
+              {
+                "name": "Esport3 SDp **",
+                "url": "acestream://ff162bf69c1579edf953bf76933c80b1c7e893d0"
+              },
+              {
+                "name": "Fox Sports 2 *",
+                "url": "acestream://59dd9b2b117440550340921aa6bc98b1bb08f4d6"
+              },
+              {
+                "name": "LA 1",
+                "url": "acestream://4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29"
+              },
+              {
+                "name": "LA 1 4K",
+                "url": "acestream://fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a"
+              },
+              {
+                "name": "LA 2",
+                "url": "acestream://303502c689c33f8ff8539a036225c029e42e2bf8"
+              },
+              {
+                "name": "LA 2",
+                "url": "acestream://fd4e2f0d5cd849a9f2f64f33c05aea5278031542"
+              },
+              {
+                "name": "M+ Baloncesto 3 FHDp *",
+                "url": "acestream://e675aecf437124d37f7f2daf31669f1af532a50c"
+              },
+              {
+                "name": "M+ Baloncesto 3 FHDp **",
+                "url": "acestream://70f7638f664442f1a1d4c2389bed5346e4b72dfb"
+              },
+              {
+                "name": "M+ Baloncesto FHDp *",
+                "url": "acestream://be93edb36056187656714f66c84026662f483e2f"
+              },
+              {
+                "name": "M+ Baloncesto FHDp *",
+                "url": "acestream://5ba57eae303be35f8b551d2ba27b27ef0dd649b0"
+              },
+              {
+                "name": "M+ Baloncesto FHDp *",
+                "url": "acestream://7afd36951b7c47b2d784ad1282f0d8fa532d0fe0"
+              },
+              {
+                "name": "M+ Golf 2 FHDp *",
+                "url": "acestream://8c22182e8ebe7320c97d87d030a6b5741c84f782"
+              },
+              {
+                "name": "M+ Golf FHDp *",
+                "url": "acestream://f96a97afa44dd515c09eb6e7863f6cd465c8a90e"
+              },
+              {
+                "name": "M+ Golf FHDp **",
+                "url": "acestream://c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9"
+              },
+              {
+                "name": "M+ Golf SDp *",
+                "url": "acestream://c50eeeff75b016cc115842cd2db4e80c5615e89a"
+              },
+              {
+                "name": "MOVISTAR DEPORTES 8",
+                "url": "acestream://29b1e1f1009f52d5adf95e4d6089154d8ec0365b"
+              },
+              {
+                "name": "MOVISTAR VAMOS",
+                "url": "acestream://9311a4590f5966acbb77e4c2d13e1be17fd258b4"
+              },
+              {
+                "name": "MOVISTAR VAMOS",
+                "url": "acestream://9e5da99bac88a4a3ed200d3bdf260b683145ca57"
+              },
+              {
+                "name": "MOVISTAR VAMOS",
+                "url": "acestream://1b0374aae74e9792034b21298d6b3dfa25bc60c1"
+              },
+              {
+                "name": "MOVISTAR VAMOS",
+                "url": "acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d"
+              },
+              {
+                "name": "MOVISTAR VAMOS",
+                "url": "acestream://acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e"
+              },
+              {
+                "name": "NBA League Pass FHDp *",
+                "url": "acestream://2eedcbcc7173d3622804609460687d3e5a19e1ff"
+              },
+              {
+                "name": "NBC Sports FHDp *",
+                "url": "acestream://9e3925c9bef352725ea7226a29662b8fa29485df"
+              },
+              {
+                "name": "RFEF TV FHDp *",
+                "url": "acestream://0664b139ecacfe236cab92ebbb26f2d5a6816455"
+              },
+              {
+                "name": "RFEF TV FHDp *",
+                "url": "acestream://af565d3fa5193d629eaf01b4fe080b734170d14e"
+              },
+              {
+                "name": "RFEF TV FHDp **",
+                "url": "acestream://eb1a92754ca21883e4473646eed3a5d69202e629"
+              },
+              {
+                "name": "Sky Sport Tennis FHDp *",
+                "url": "acestream://1694a82acf03948111efa7b30765eee5c7091d78"
+              },
+              {
+                "name": "Sky Sport Tennis FHDp **",
+                "url": "acestream://9074d0586cce4f2be3d8966555fc3bf3f3795c1a"
+              },
+              {
+                "name": "SPORT TV3 FHDp *",
+                "url": "acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb"
+              },
+              {
+                "name": "SPORT TV3 FHDp *",
+                "url": "acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd"
+              },
+              {
+                "name": "SPORT TV3 FHDp *",
+                "url": "acestream://9379b31e3ef03dd8062723fb4f3e1874b1b3910d"
+              },
+              {
+                "name": "SPORT TV3 FHDp **",
+                "url": "acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3"
+              },
+              {
+                "name": "SPORT TV3 SDp **",
+                "url": "acestream://909856c82facbcf43f3526c1b209183dd5dd91de"
+              },
+              {
+                "name": "TELECINCO",
+                "url": "acestream://14b1f7bf6e42f9b7dbb3213cedc6086f7908ac28"
+              },
+              {
+                "name": "TENNIS CHANNEL",
+                "url": "acestream://6945bf402126a38905b2645d61f9915a3b5a8b09"
+              },
+              {
+                "name": "TENNIS CHANNEL",
+                "url": "acestream://c1e3479282920d097550ce68edbfb17888ea9474"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "NEW_ERA (OTROS)",
+    "type": "category",
+    "ref": "xsVZ82OK3NwaA98QTl3l3ptMtIIJWD0k7hKw3D9mBCligqh6jm",
+    "ref_resolved": [
+      {
+        "name": "LUZ —> New Era",
+        "url": "acestream://41a051a26256fc31000166d642bf0c407221bcc5"
+      }
+    ]
+  }
+]
