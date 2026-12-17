@@ -284,6 +284,8 @@ acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
 acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
 #EXTINF:-1 tvg-name="🔹RePlay" group-title="MAS_DEPORTE",🔹RePlay
 acestream://6605130035de561a705c8e68bf3b765922f9637b
+#EXTINF:-1 tvg-name="🔹Sky Sports La Liga [ El Cano ]" group-title="MAS_DEPORTE",🔹Sky Sports La Liga [ El Cano ]
+acestream://310d5a09d2a44d73d9d8dc6f12d08655b05de0b5
 #EXTINF:-1 tvg-name="🔹Sky Sports Main Event" group-title="MAS_DEPORTE",🔹Sky Sports Main Event
 acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
 #EXTINF:-1 tvg-name="🔹Tennis Channel" group-title="MAS_DEPORTE",🔹Tennis Channel

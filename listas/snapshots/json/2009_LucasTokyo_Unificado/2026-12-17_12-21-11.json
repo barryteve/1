@@ -1,0 +1,759 @@
+[
+  {
+    "name": "Actualizado: 17/12/2026 12:00 UTC",
+    "url": ""
+  },
+  {
+    "name": "AYÚDANOS · TELEGRAM",
+    "url": "https://t.me/+E1xsyCXIFmg5NDdk",
+    "linknova_support": "telegram"
+  },
+  {
+    "name": "AYÚDANOS · TWITTER (X)",
+    "url": "https://x.com/ace_stream_",
+    "linknova_support": "twitter"
+  },
+  {
+    "name": "Mantenida por TOKYOGHOULL",
+    "url": "https://t.me/+rOYNiMm0W0ZlMTlk"
+  },
+  {
+    "name": "BALONCESTO",
+    "type": "category",
+    "ref": "7gmldp13fIX2HoLXv0xoFnqqUvzlqsNguF9w8znvFanBA5lBsP",
+    "ref_resolved": [
+      {
+        "name": "BALONCESTO",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN Baloncesto 720p **",
+            "url": "acestream://10d3f7f68c9b95c17cffd9b7780b3a9bb034562e"
+          },
+          {
+            "name": "DAZN Baloncesto 1080p **",
+            "url": "acestream://9f7cc367c61d0cb60148f51e7e25efab5d593750"
+          },
+          {
+            "name": "DAZN Baloncesto 1080p **",
+            "url": "acestream://cde878817d3373ce77f3e688ce2524bb8f6e4070"
+          },
+          {
+            "name": "DAZN Baloncesto 2 1080p **",
+            "url": "acestream://7519c266bff89c4b733db335a67899bf4f02453f"
+          },
+          {
+            "name": "DAZN Baloncesto 3 1080p **",
+            "url": "acestream://a8b9119efc26359e0a95ae1d6c25292c60815b8b"
+          },
+          {
+            "name": "M+ Baloncesto 1080p **",
+            "url": "acestream://a2f781603271943096f36e8b9d9916931ccad6f9"
+          },
+          {
+            "name": "M+ Baloncesto 2 1080p **",
+            "url": "acestream://3b26e6c207d6eb36f26028c2ffb9468b796be7fa"
+          },
+          {
+            "name": "M+ Baloncesto 3 1080p **",
+            "url": "acestream://dbebe7284da3c2aece3b7a86139852b43f536d82"
+          },
+          {
+            "name": "M+ Baloncesto 5 1080p **",
+            "url": "acestream://eb3218d4d5edac7c9b415f9c389a541766e8c1a6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DAZN",
+    "type": "category",
+    "ref": "byu4x9chRkyUj6QhEeeQagPHtSYr5qJiiFLwWUF5VsrcLVLA1e",
+    "ref_resolved": [
+      {
+        "name": "DAZN",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN 1 720p **",
+            "url": "acestream://cc3146575303594f1c31d3f6027bc1736123610b"
+          },
+          {
+            "name": "DAZN 1 1080p **",
+            "url": "acestream://69c36dd37e1b28d06b2b1a8ff7d7a11d0f6622fe"
+          },
+          {
+            "name": "DAZN 2 720p **",
+            "url": "acestream://e5657e649871a95751c3da49b3989ae3c66f5da0"
+          },
+          {
+            "name": "DAZN 2 1080p **",
+            "url": "acestream://716a1ac0a0145f58fcf956f4f0f498cda3508a7b"
+          },
+          {
+            "name": "DAZN 3 1080p **",
+            "url": "acestream://1a8dec8296b7811b96d8890ab58d50999544d873"
+          },
+          {
+            "name": "DAZN 4 **",
+            "url": "acestream://4e580b56087c3c1b15fc0b350224d329b90def26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "EUROSPORT",
+    "type": "category",
+    "ref": "xks0O15hamPrMuvL4PhpLPvAv9h45wXfOJkaO76AsWORG3gnUz",
+    "ref_resolved": [
+      {
+        "name": "EUROSPORT",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Eurosport 1 720p **",
+            "url": "acestream://a69ee34b6a1760accab78b709c80e86b16a1399f"
+          },
+          {
+            "name": "Eurosport 1 1080p **",
+            "url": "acestream://64753ffd1200963be82cd6d88433f973704b8dec"
+          },
+          {
+            "name": "Eurosport 2 720p **",
+            "url": "acestream://74a8260e43eff7e9744b2172acaf69d21086b87a"
+          },
+          {
+            "name": "Eurosport 2 1080p **",
+            "url": "acestream://1f5e656e653f248a8afaf2114626edf18be76c4e"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "FORMULA 1",
+    "type": "category",
+    "ref": "2s8ucKtgdR9ktfKUJNs0Nx0qj12EJawjXOruxQ2g6ClElnUB2Z",
+    "ref_resolved": [
+      {
+        "name": "FORMULA 1",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN F1 720p **",
+            "url": "acestream://211724be0a48336daa96a337ab717bfc79bb20be"
+          },
+          {
+            "name": "DAZN F1 720p **",
+            "url": "acestream://a0a33baea562c181d5584ec52469da1c00182fd9"
+          },
+          {
+            "name": "DAZN F1 1080p **",
+            "url": "acestream://34c9911d444359cb399bef96e3eadc7224bcb9c8"
+          },
+          {
+            "name": "DAZN F1 1080p **",
+            "url": "acestream://a7cd1708631b7a3f8ed689a27cd460a93aaa34da"
+          },
+          {
+            "name": "DAZN F1 1080p **",
+            "url": "acestream://d5ed3a3b48d04ce41e444e0ff4a7979afb14997a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "HYPERMOTION",
+    "type": "category",
+    "ref": "WGkfkY2pSr3No8WEnYYsaoZSr1xaan4hti7HBM7KAS3rPvC4mB",
+    "ref_resolved": [
+      {
+        "name": "HYPERMOTION",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "LaLiga TV Hypermotion 720p **",
+            "url": "acestream://14f04652e6c7eb01c47ac1621b75e0fee90fe7be"
+          },
+          {
+            "name": "LaLiga TV Hypermotion 1080p **",
+            "url": "acestream://2c047641e547886820d08db683278d2c9b863277"
+          },
+          {
+            "name": "LaLiga TV Hypermotion 2 1080p **",
+            "url": "acestream://497712562a3f9458f10bd1a570435b687efc2c6a"
+          },
+          {
+            "name": "LaLiga TV Hypermotion 3 1080p **",
+            "url": "acestream://d3d72582e2fd665658700cedb13ccec4572485dc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "LA LIGA",
+    "type": "category",
+    "ref": "krjtEl8eRpSwUXltc6AEr87kdyQIgdrZfgcg9IKEyjUZJhV4Mb",
+    "ref_resolved": [
+      {
+        "name": "LA LIGA",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN LaLiga 1080p **",
+            "url": "acestream://6718492345fd1a00a616d1ad5e34fd870ce71a92"
+          },
+          {
+            "name": "DAZN LaLiga 1080p **",
+            "url": "acestream://7caded8e339118a602730f38becd4c9ec8dc07d5"
+          },
+          {
+            "name": "DAZN LaLiga 1080p **",
+            "url": "acestream://171003f5dd8c0808d89b82c9a4a53cd6d0162a0b"
+          },
+          {
+            "name": "DAZN LaLiga 2 720p **",
+            "url": "acestream://441bab054976b94d435b358ff6a9283ac9a2fe7c"
+          },
+          {
+            "name": "DAZN LaLiga 2 1080p **",
+            "url": "acestream://12e985b1e088c11cf9567e3fde75e89a5ba70e8b"
+          },
+          {
+            "name": "DAZN LaLiga 4 720p **",
+            "url": "acestream://81b418c5e91275f19f2510a5bc336a00da9d9c2d"
+          },
+          {
+            "name": "DAZN LaLiga 5 1080p **",
+            "url": "acestream://0758ecbaa9b444f7cc27cdd5cb8cf8c16dc77151"
+          },
+          {
+            "name": "M+ LaLiga 720p **",
+            "url": "acestream://8f92dfb2ad3623a1da2a15a8ce52358d60fa7a43"
+          },
+          {
+            "name": "M+ LaLiga 1080p **",
+            "url": "acestream://caf6b1aac4235890e27879f26896ee0ce62a031f"
+          },
+          {
+            "name": "M+ LaLiga 1080p **",
+            "url": "acestream://f7108cd50f7b0a7e673481be096b6b5b2360c6b4"
+          },
+          {
+            "name": "M+ LaLiga 2 720p **",
+            "url": "acestream://1e5d8d31adec1ec4483d549ed0d082a3bab91499"
+          },
+          {
+            "name": "M+ LaLiga 2 1080p **",
+            "url": "acestream://42c89fd560083de889fa3569f19a3cbd67abbf55"
+          },
+          {
+            "name": "M+ LaLiga 3 720p **",
+            "url": "acestream://c631299bad3f278efe2f794e88ecde742003646c"
+          },
+          {
+            "name": "M+ LaLiga 3 1080p **",
+            "url": "acestream://6b953b17bc380f95252637b6259025e31029f8e1"
+          },
+          {
+            "name": "M+ LaLiga 4 720p **",
+            "url": "acestream://37545fd6ba19ad3886f10ce4dfd80c3cd352cecc"
+          },
+          {
+            "name": "M+ LaLiga 4 1080p **",
+            "url": "acestream://29d69a822978713729c6121b0fc812dac2a41131"
+          },
+          {
+            "name": "M+ LALIGA 5 1080p **",
+            "url": "acestream://fb50dd6afd618e51d1d457764af59f295f735feb"
+          },
+          {
+            "name": "M+ LaLiga Bar 1080p **",
+            "url": "acestream://3f39f7017d77b428cc106b7d7c26f8f9ceb4add5"
+          },
+          {
+            "name": "SKY Sports LaLiga 1080p **",
+            "url": "acestream://401c2d60173443038ad90b9f5ba498468cc58a6f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "LIGA DE CAMPEONES",
+    "type": "category",
+    "ref": "PGE9WgsOnwcLntPYjxJHDFUfhY9X5piUg5qboW2Syv7MpKXG94",
+    "ref_resolved": [
+      {
+        "name": "LIGA DE CAMPEONES",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "M+ Liga de Campeones 720p **",
+            "url": "acestream://013082ea66efb74a3adb774e62d3c9584d71ddda"
+          },
+          {
+            "name": "M+ Liga de Campeones 1080p **",
+            "url": "acestream://2a7d0034374857d07655624ead989f9854902023"
+          },
+          {
+            "name": "M+ Liga de Campeones 1080p **",
+            "url": "acestream://0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5"
+          },
+          {
+            "name": "M+ Liga de Campeones 2 1080p **",
+            "url": "acestream://20ab7c1e51902e50549255d12db06ebd87ece587"
+          },
+          {
+            "name": "M+ Liga de Campeones 3 720p **",
+            "url": "acestream://fc3d482dd17e5652d64bac025b0050dcb15f1dac"
+          },
+          {
+            "name": "M+ Liga de Campeones 3 1080p **",
+            "url": "acestream://277b53b65892fc2225e3069a4f85263ec733c311"
+          },
+          {
+            "name": "M+ Liga de Campeones 5 1080p **",
+            "url": "acestream://e530b9e2c3de37b10afe840f7eb5ef98843a35ee"
+          },
+          {
+            "name": "M+ Liga de Campeones 6 720p **",
+            "url": "acestream://9dee7f035f2bda6ed9813d04dce4ea783ba00ecf"
+          },
+          {
+            "name": "M+ Liga de Campeones 6 1080p **",
+            "url": "acestream://4fae12661f51dc030e17429e69d2772442259c5a"
+          },
+          {
+            "name": "M+ Liga de Campeones 6 1080p **",
+            "url": "acestream://4ba509ccd971a5d61e97be1b3be390d8da1cb83c"
+          },
+          {
+            "name": "M+ Liga de Campeones 7 1080p **",
+            "url": "acestream://17b636f1bee348e292a5e3b8b6f406a969a91a83"
+          },
+          {
+            "name": "M+ Liga de Campeones 9 1080p **",
+            "url": "acestream://f482f989cf68bd15e134b36cf34a0be5dd3b848c"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MOVISTAR",
+    "type": "category",
+    "ref": "JSXwveqY5wx2JGHBjMZhtgwwLfTaCYOteVFom9Sr9EZgnb7PQd",
+    "ref_resolved": [
+      {
+        "name": "MOVISTAR",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "MOVISTAR PLUS 1080p **",
+            "url": "acestream://c1ed5554ab4df934bd1205fe11d239465355f001"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MOVISTAR DEPORTES",
+    "type": "category",
+    "ref": "Uoknne93AcWg2mFBFOKTzMS0xomUWbt0WbMSXQLXAuKvHdtk5R",
+    "ref_resolved": [
+      {
+        "name": "MOVISTAR DEPORTES",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "M+ Deportes 720p **",
+            "url": "acestream://b4e0679a52fe398cda00850236dfdc0ce17631f6"
+          },
+          {
+            "name": "M+ Deportes 1080p **",
+            "url": "acestream://d89fe597b289bc7cbad08d88a23d47f6f86e5ac4"
+          },
+          {
+            "name": "M+ Deportes 2 720p **",
+            "url": "acestream://5ddcd1e5b34e20ad39f34e8811be9e1e9ed69b25"
+          },
+          {
+            "name": "M+ Deportes 2 1080p **",
+            "url": "acestream://7d11e17b9c00716fddd5f27b2a09cc006f09f9b1"
+          },
+          {
+            "name": "M+ Deportes 3 720p **",
+            "url": "acestream://a93f8769ca7272172c8928ebb0c1a94a31f79b13"
+          },
+          {
+            "name": "M+ Deportes 3 1080p **",
+            "url": "acestream://e649486c87da9ce072ecc9aec15161f5e041bd0c"
+          },
+          {
+            "name": "M+ Deportes 4 1080p **",
+            "url": "acestream://a4c2594ea9e4a71936220811b568836e5fb59478"
+          },
+          {
+            "name": "M+ Deportes 6 1080p **",
+            "url": "acestream://a0f4f85c27673df5b898e7b58b5d347256b67673"
+          },
+          {
+            "name": "M+ Deportes 7 1080p **",
+            "url": "acestream://06de25c5fd07a092eff7a5df648c72220b4b4795"
+          },
+          {
+            "name": "M+ Golf 1080p **",
+            "url": "acestream://d6a977354dbb02a5137df12c1a5d95e1fd0ce2ac"
+          },
+          {
+            "name": "M+ Golf 1080p **",
+            "url": "acestream://8f94e4c9f9636ad3437f609c6063e67b54d72e06"
+          },
+          {
+            "name": "M+ Vamos 720p **",
+            "url": "acestream://6d18622c8e610ac89103797d814d32e2369b7f79"
+          },
+          {
+            "name": "M+ VAMOS 2 1080p **",
+            "url": "acestream://94efba123d14d9676184093dda3526a8dfaabc1c"
+          },
+          {
+            "name": "M+ VAMOS 2 1080p **",
+            "url": "acestream://3ecce4f93e5ed62934d07d82bc2fff0cf94306c5"
+          },
+          {
+            "name": "M+ VAMOS 3 720p **",
+            "url": "acestream://de27d8a54ab55c54265ede7cdf99879ce1052f6c"
+          },
+          {
+            "name": "M+ VAMOS 3 1080p **",
+            "url": "acestream://cded75a263b7089fb2938b5b7029fbdd766712d3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "RFEF TV",
+    "type": "category",
+    "ref": "NtN7M2JLjTcCzp1YWpWDbDK9VuWSO8n6Tl2uBUm5GIkzpMpHAM",
+    "ref_resolved": [
+      {
+        "name": "RFEF TV",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "RFEF TV 1080p **",
+            "url": "acestream://91f5dffa18fa26cbf40939c41ebc7148abaafd28"
+          },
+          {
+            "name": "RFEF TV 1080p **",
+            "url": "acestream://c58a7f51b847ff39e18c0139a900f92a7ba9f610"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "TDT",
+    "type": "category",
+    "ref": "EE2t82tDUBZMjAFx4fknn6rtnE9xO8mZEuADBoSglTfzecQtS8",
+    "ref_resolved": [
+      {
+        "name": "TDT",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "CUATRO 1080p **",
+            "url": "acestream://baa4ca78b17465002576fa5299a2114d1f2b725e"
+          },
+          {
+            "name": "La 1 TVE 4K **",
+            "url": "acestream://cb30660072bb53c127892a0933e8c2d0c31ca297"
+          },
+          {
+            "name": "La 1 TVE 1080p **",
+            "url": "acestream://ead22cb4d895260753073cb3b0cfb5a620df4dc0"
+          },
+          {
+            "name": "La 1 TVE 1080p **",
+            "url": "acestream://83f884f0c0c38389de6156fe3f40941551864cda"
+          },
+          {
+            "name": "La 2 TVE 1080p **",
+            "url": "acestream://643096694cf2ca7a8ea4e002c610628a37664ce1"
+          },
+          {
+            "name": "M+ 0 1080p **",
+            "url": "acestream://5f0e9d44eb235b485255f9955e8fd660c4d1e2ca"
+          },
+          {
+            "name": "Telecinco 1080p **",
+            "url": "acestream://fba184aaa214d20b4071fc96b0ecf316c88c71bb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DEPORTES",
+    "type": "category",
+    "ref": "b3k2Y593QxNiwem9RCHq4Jo1gyKv48BvzhMRr2uMqH6So7Zfme",
+    "ref_resolved": [
+      {
+        "name": "DEPORTES",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "A Punt 1080p **",
+            "url": "acestream://a5d9c98f82871734bd25176b397c7cb2490c6241"
+          },
+          {
+            "name": "A Punt 1080p **",
+            "url": "acestream://951cc94b0b1607b3c090b936927adfa1f559d4c7"
+          },
+          {
+            "name": "Esport3 720p **",
+            "url": "acestream://b0576a4b3bbcd3707a1754766b3f4eb111fc7a6b"
+          },
+          {
+            "name": "Esport3 1080p **",
+            "url": "acestream://e4885bf864bfb9aaa8788444964c79d666839614"
+          },
+          {
+            "name": "Gol TV 1080p **",
+            "url": "acestream://f7ddb3643280f17d5b607a2a0f4b5077248e7ad0"
+          },
+          {
+            "name": "La Otra 1080p **",
+            "url": "acestream://d410ad1567bb8834b73d863c8d3ab372ebfd2c71"
+          },
+          {
+            "name": "RALLY TV **",
+            "url": "acestream://d51cd725a2a6fa473475408e3f816c185548ab2a"
+          },
+          {
+            "name": "Real Madrid TV 1080p **",
+            "url": "acestream://180ae76e6b3e9629fbf4e56eca50f0b905dd70d1"
+          },
+          {
+            "name": "SPORT TV3 720p **",
+            "url": "acestream://39623f96a308e6340a9fb96ec2371cd20aff7a53"
+          },
+          {
+            "name": "Teledeporte 720p **",
+            "url": "acestream://61d1eb8e127587dbf9b07c38a2f94685781d17df"
+          },
+          {
+            "name": "Teledeporte 1080p **",
+            "url": "acestream://d2242470d11e5ea9b9342ac16bbff3505796eca5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "GOLF",
+    "type": "category",
+    "ref": "qkoLudx9imNlh8hWwPXGMjISfSZy2Ic59quePdzUnvRLhBggpM",
+    "ref_resolved": [
+      {
+        "name": "GOLF",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Sky Sport Golf **",
+            "url": "acestream://da93f040b71f20ba8cfe6a319361186a91806116"
+          },
+          {
+            "name": "Sky Sport Golf **",
+            "url": "acestream://263eb5021d5dcb362cdbdb55fc15a8d853a737e7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MOTOGP",
+    "type": "category",
+    "ref": "oEqIsPQCKy0P1YZJeRjetPmFr1D0NFMViLUHKJGy2Ce0Rd1It8",
+    "ref_resolved": [
+      {
+        "name": "MOTOGP",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Dazn MotoGP 720p **",
+            "url": "acestream://917217ed9dbc5c278cc6f495d857ffdbdeddc72a"
+          },
+          {
+            "name": "Dazn MotoGP 1080p **",
+            "url": "acestream://374709bd2efebf7e3b7df0dd0d1ad3b27fd33725"
+          },
+          {
+            "name": "Dazn MotoGP 1080p **",
+            "url": "acestream://c6674ba8d376baed3cf462e0f41bfadd7b9d8a65"
+          },
+          {
+            "name": "Dazn MotoGP 1080p **",
+            "url": "acestream://fdacfdae67638ff641f7a798612734a9aac63bb7"
+          },
+          {
+            "name": "Sky Sport MotoGP 720p **",
+            "url": "acestream://71413460ef97379462bb9a41644004fd413179ef"
+          },
+          {
+            "name": "Sky Sport MotoGP 1080p **",
+            "url": "acestream://fb1af5d29b4beec0163b72238f7acc4d7b74565d"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MUNDIAL",
+    "type": "category",
+    "ref": "EB3iRcBqixM6FsmSRTyfBTCCadN656UpdJnvuBRFgewJFPzDro",
+    "ref_resolved": [
+      {
+        "name": "MUNDIAL",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Direct Sport 1080p **",
+            "url": "acestream://58656d5839a6e6948bfbb5643ec8cfcaf55151c7"
+          },
+          {
+            "name": "Direct Sport 1 1080p **",
+            "url": "acestream://c564300de6f6c09590de36c15c533530c87f050d"
+          },
+          {
+            "name": "Direct Sport 2 1080p **",
+            "url": "acestream://cebc813dc9c74b9feba2ddc6b3c2f94634925f02"
+          },
+          {
+            "name": "TNT Sport 1 **",
+            "url": "acestream://b8348e42e3eb745858efbaf086ca525f96188fdf"
+          },
+          {
+            "name": "TyC Sports 1080p **",
+            "url": "acestream://630ed948e75705aec250b7d969b5dd93d9c26265"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "NBA",
+    "type": "category",
+    "ref": "tM42bLC3DYizeFzMOHSYdo2H54NWJPTag6iwdy30aZ9j8tiHng",
+    "ref_resolved": [
+      {
+        "name": "NBA",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "NBA League Pass 720p *",
+            "url": "acestream://4085f03ff041ed855b3f1097e4c33956e21f3841"
+          },
+          {
+            "name": "NBA League Pass 720p **",
+            "url": "acestream://fa365e95ca3db3d324b3b4e2e106beb8a960b39a"
+          },
+          {
+            "name": "NBA League Pass 1080p **",
+            "url": "acestream://2eac4b2b50bf9caee0df5c67a0b7555e3a5c1d03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "TENNIS",
+    "type": "category",
+    "ref": "F1HK7Tc7qJNuyu45GU4NPbVlsvxQ8TpQKvqxmJ7awxwguc7vuj",
+    "ref_resolved": [
+      {
+        "name": "TENNIS",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Sky Sport Tennis 1080p **",
+            "url": "acestream://053b877f92fe28bd7c06a9a4dc48680b05f1915a"
+          },
+          {
+            "name": "Tennis Channel 1080p **",
+            "url": "acestream://8eb363e27125265feaf2228e546f1fe547f080e3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "UFC",
+    "type": "category",
+    "ref": "4XLisAyRPqISxORQCe1zwOBr6SMrgJMOxjAbpxOURScfHaTSsv",
+    "ref_resolved": [
+      {
+        "name": "UFC",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "UFC **",
+            "url": "acestream://da680b67f11f2acf4e8cd60425266368fbd28ff4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "OTROS",
+    "type": "category",
+    "ref": "nlHM2AHwtfW2U4hh97SJvIvpLKSFNKgwe8InPj33xfjc4RXbz2",
+    "ref_resolved": [
+      {
+        "name": "OTROS",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "OFF **",
+            "url": "acestream://a1ce1a1806edf2e84db155651635aabb614307ec"
+          },
+          {
+            "name": "OFF SIEMPRE **",
+            "url": "acestream://6c0b04249cb3e54f9fde68383a7e0c57a9ebaaa5"
+          },
+          {
+            "name": "OFF SIEMPRE **",
+            "url": "acestream://08ddcb94031731efde4b30a7e52adb23b5ebceef"
+          },
+          {
+            "name": "Tyson Fury vs Anthony Joshua **",
+            "url": "acestream://a77019c7d27cc767c4227679620868143e06f02b"
+          },
+          {
+            "name": "TYSON FURY VS ANTHONY JOSHUA **",
+            "url": "acestream://52d4ac0df14ae4f89e31fbd5da9c1888b0864e91"
+          },
+          {
+            "name": "Tyson Fury vs Anthony Joshua - 5:00 PM - Netflix Español **",
+            "url": "acestream://5aec2c51e6351756cf97869c51696d2ae6e014e5"
+          },
+          {
+            "name": "TYSON FURY VS ANTHONY JOSHUA NETFLIX **",
+            "url": "acestream://31bf73494a354f3e6a563fc2050df3e12d6ddc5e"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "═══ EXTERNOS ═══",
+    "url": ""
+  }
+]
