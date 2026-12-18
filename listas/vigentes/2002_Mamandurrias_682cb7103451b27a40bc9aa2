@@ -69,9 +69,9 @@ acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d
 #EXTINF:-1 tvg-name="MOVISTAR VAMOS" group-title="ELCANO",MOVISTAR VAMOS
 acestream://acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e
 #EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
-acestream://83cb4bd1cc2b9ce7a5bf8dedb36ea5481bc013ac
-#EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
 acestream://b2f4a84c248e90d2aecdd75f86d576702a6b667f
+#EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
+acestream://83cb4bd1cc2b9ce7a5bf8dedb36ea5481bc013ac
 #EXTINF:-1 tvg-name="RFEF TV FHDp *" group-title="ELCANO",RFEF TV FHDp *
 acestream://0664b139ecacfe236cab92ebbb26f2d5a6816455
 #EXTINF:-1 tvg-name="RFEF TV FHDp *" group-title="ELCANO",RFEF TV FHDp *

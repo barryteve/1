@@ -1,22 +1,28 @@
 {
   "name": "TEBASTV",
   "author": "Actualizada 18/12/26",
-  "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
+  "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.jpg",
   "groups": [
     {
       "name": "Unificada",
-      "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
+      "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.jpg",
       "groups": [
         {
           "name": "Unificada",
-          "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
+          "image": "https://github.com/barryteve/1/blob/main/listas/logos/logo1.jpg",
           "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000_UNIFICADA",
           "import": true
         },
         {
-          "name": "Antiguas (31)",
+          "name": "Antiguas (32)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2000_UNIFICADA · 2026-12-18 17:32 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2000_UNIFICADA/2000_UNIFICADA_2026-12-18_17-32-58.m3u",
+              "import": true
+            },
             {
               "name": "2000_UNIFICADA · 2026-12-18 11:57 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -218,9 +224,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (20)",
+          "name": "Antiguas (21)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2001_Elcano · 2026-12-18 17:32 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-18_17-32-58.m3u",
+              "import": true
+            },
             {
               "name": "2001_Elcano · 2026-12-18 11:57 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -356,9 +368,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (20)",
+          "name": "Antiguas (21)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2002_Mamandurrias · 2026-12-18 17:32 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-18_17-32-58.m3u",
+              "import": true
+            },
             {
               "name": "2002_Mamandurrias · 2026-12-18 11:57 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -794,9 +812,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (20)",
+          "name": "Antiguas (21)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2009_LucasTokyo_Unificado · 2026-12-18 17:32 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-18_17-32-58.m3u",
+              "import": true
+            },
             {
               "name": "2009_LucasTokyo_Unificado · 2026-12-18 11:57 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
