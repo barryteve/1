@@ -92,6 +92,8 @@ acestream://9732997a3f8e243f8a4b2bb780892909b32f9990
 acestream://7bd9eb646507e01086eb535511f378a75b8bea63
 #EXTINF:-1 tvg-name="🔹Liga de Campeones [ El Cano ]" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹Liga de Campeones [ El Cano ]
 acestream://bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
+#EXTINF:-1 tvg-name="🔹Liga de Campeones [ Shickat ]" group-title="MOVISTAR_LIGA_DE_CAMPEONES",🔹Liga de Campeones [ Shickat ]
+acestream://29244ad44da06fb203df1545a7a80f91d4d7c8f1
 #EXTINF:-1 tvg-name="🔹Movistar Baloncesto 2 [ El Cano ]" group-title="MOVISTAR_DAZN_BALONCESTO",🔹Movistar Baloncesto 2 [ El Cano ]
 acestream://10fc38a9d78f71ddd14fb62a1197afeba41af155
 #EXTINF:-1 tvg-name="🔹Movistar Baloncesto 3 [ El Cano ]" group-title="MOVISTAR_DAZN_BALONCESTO",🔹Movistar Baloncesto 3 [ El Cano ]
@@ -144,6 +146,8 @@ acestream://a0be4c8e580f963568b83537b73f36ef9f98a690
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 #EXTINF:-1 tvg-name="🔹Movistar La Liga 2" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga 2
 acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-name="🔹Movistar La Liga 2 [ Shickat ]" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga 2 [ Shickat ]
+acestream://e600ebda205b2c651f36ce4646c3a6d784c712b7
 #EXTINF:-1 tvg-name="🔹Movistar La Liga 3" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga 3
 acestream://571ce113b9d600a145766443d7417eccab2e1846
 #EXTINF:-1 tvg-name="🔹Movistar La Liga 4" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga 4
