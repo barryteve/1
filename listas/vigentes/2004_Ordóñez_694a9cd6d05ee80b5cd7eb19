@@ -166,8 +166,10 @@ acestream://0364449064d322a1bc0f97d568452053810ef8bc
 acestream://60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
 #EXTINF:-1 tvg-name="🔹Movistar Plus" group-title="MOVISTAR",🔹Movistar Plus
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 tvg-name="🔹Movistar Plus" group-title="MOVISTAR",🔹Movistar Plus
-acestream://23b457d4c63c686f1b30589487e47343a1ed9225
+#EXTINF:-1 tvg-name="🔹Movistar Plus [ El Cano ]" group-title="MOVISTAR",🔹Movistar Plus [ El Cano ]
+acestream://527f92fd8a24ec6e3178eeb3f2b0d8b454c6fba9
+#EXTINF:-1 tvg-name="🔹Movistar Plus [ El Cano ]" group-title="MOVISTAR",🔹Movistar Plus [ El Cano ]
+acestream://a1ec2689c6915b4ea4f78962c9398423275cc6e4
 #EXTINF:-1 tvg-name="🔹Movistar Plus [ Shickat ]" group-title="MOVISTAR",🔹Movistar Plus [ Shickat ]
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-name="🔹Movistar Temático 1" group-title="MOVISTAR",🔹Movistar Temático 1
@@ -180,10 +182,14 @@ acestream://86262568aa72b956b06ac67b1c310a32248a0e98
 acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
 #EXTINF:-1 tvg-name="🔹Movistar Vamos 2 [ El Cano ]" group-title="MOVISTAR_DEPORTES",🔹Movistar Vamos 2 [ El Cano ]
 acestream://f0967542e51b0aef673faa78ecc7a4dfc20fdf4d
+#EXTINF:-1 tvg-name="🔹Movistar Vamos 2 [ El Cano ]" group-title="MOVISTAR_DEPORTES",🔹Movistar Vamos 2 [ El Cano ]
+acestream://07abea1a96c10672093f09d849c41b8801b50e41
 #EXTINF:-1 tvg-name="🔹Movistar Vamos 3 [ El Cano ]" group-title="MOVISTAR_DEPORTES",🔹Movistar Vamos 3 [ El Cano ]
 acestream://46eb90714b463fa91d155530e3605a47a9ee25f4
 #EXTINF:-1 tvg-name="🔹Movistar Vamos [ El Cano ]" group-title="MOVISTAR_DEPORTES",🔹Movistar Vamos [ El Cano ]
 acestream://6870d548807cbbfa17a7c2eba92f8f35d0e22508
+#EXTINF:-1 tvg-name="🔹Movistar Vamos [ El Cano ]" group-title="MOVISTAR_DEPORTES",🔹Movistar Vamos [ El Cano ]
+acestream://97630f86166fc60877097cd7af1dee1b895af7f6
 #EXTINF:-1 tvg-name="🔹MTV" group-title="LA_TDT",🔹MTV
 acestream://9a84a44833e4b8dc39a296584d4f587b7ae3163c
 #EXTINF:-1 tvg-name="🔹Neox" group-title="LA_TDT",🔹Neox
@@ -206,10 +212,16 @@ acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
 acestream://004556418b644afb93952ffab1a7e17fb3bbda6f
 #EXTINF:-1 tvg-name="🔹TDP  [ El Cano ]" group-title="LA_TDT",🔹TDP  [ El Cano ]
 acestream://285cef3fd38897effbb649df459bc56ef013cb48
+#EXTINF:-1 tvg-name="🔹TDP  [ El Cano ]" group-title="LA_TDT",🔹TDP  [ El Cano ]
+acestream://491a83f7e52cecab268e3b9adbcf845846ba704a
+#EXTINF:-1 tvg-name="🔹TDP  [ El Cano ]" group-title="LA_TDT",🔹TDP  [ El Cano ]
+acestream://724bd560abd94bae7cb31044c962b373df6a7097
 #EXTINF:-1 tvg-name="🔹Tr3ce Tv" group-title="LA_TDT",🔹Tr3ce Tv
 acestream://9a760acb2e2880b12e533e9121a86af715394bfe
 #EXTINF:-1 tvg-name="🔹Warner Tv" group-title="MOVISTAR",🔹Warner Tv
 acestream://b047cae03e6a2a9a1fe10d14a7b0aea7741d0f71
+#EXTINF:-1 tvg-name="23b457d4c63c686f1b30589487e47343a1ed9225" group-title="ТЕСТ",23b457d4c63c686f1b30589487e47343a1ed9225
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1 tvg-name="🔹Dazn 1" group-title="TODO_DAZN",🔹Dazn 1
 acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 #EXTINF:-1 tvg-name="🔹Dazn 1 [ El Cano ]" group-title="TODO_DAZN",🔹Dazn 1 [ El Cano ]

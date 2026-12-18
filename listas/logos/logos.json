@@ -351,12 +351,30 @@
     "activo": true
   },
   {
+    "canal_raw": "RFEF TV 1080p **",
+    "canal_estandarizado": "RFEF TV FHDp",
+    "group_title": "RFEF",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images",
+    "acestream_id": "83cb4bd1cc2b9ce7a5bf8dedb36ea5481bc013ac",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
     "canal_raw": "RFEF TV FHDp *",
     "canal_estandarizado": "RFEF TV FHDp",
     "group_title": "RFEF",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images",
     "acestream_id": "0664b139ecacfe236cab92ebbb26f2d5a6816455",
     "lista_origen": "2002 Mamandurrias",
+    "activo": true
+  },
+  {
+    "canal_raw": "RFEF TV 1080p **",
+    "canal_estandarizado": "RFEF TV FHDp",
+    "group_title": "RFEF",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images",
+    "acestream_id": "b2f4a84c248e90d2aecdd75f86d576702a6b667f",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -675,6 +693,24 @@
     "activo": true
   },
   {
+    "canal_raw": "DAZN 1 720p **",
+    "canal_estandarizado": "DAZN 1",
+    "group_title": "DAZN",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23",
+    "acestream_id": "9e3ed583125d71b589ee494db66bc1398f7c5048",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "DAZN 1 1080p **",
+    "canal_estandarizado": "DAZN 1",
+    "group_title": "DAZN",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23",
+    "acestream_id": "bd9bf73925058c4b705b177c32ef51ec1dcf7871",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
     "canal_raw": "🔹Dazn 1",
     "canal_estandarizado": "DAZN 1",
     "group_title": "DAZN",
@@ -711,15 +747,6 @@
     "activo": true
   },
   {
-    "canal_raw": "DAZN 2 720p **",
-    "canal_estandarizado": "DAZN 2",
-    "group_title": "DAZN",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495",
-    "acestream_id": "bcab544da7497d22b020f21832df3d643311e3cd",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
     "canal_raw": "🔹Dazn 2",
     "canal_estandarizado": "DAZN 2",
     "group_title": "DAZN",
@@ -735,6 +762,15 @@
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495",
     "acestream_id": "43004e955731cd3afcc34d24e5178d4b427bff37",
     "lista_origen": "2003 Shickat",
+    "activo": true
+  },
+  {
+    "canal_raw": "DAZN 2 720p **",
+    "canal_estandarizado": "DAZN 2",
+    "group_title": "DAZN",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495",
+    "acestream_id": "f5c9d38b46099eba7df738cef2384ad0e84b4913",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -762,6 +798,15 @@
     "logo": "https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75",
     "acestream_id": "85fd2f5f6a38fead496a8e8697c874f459f92bab",
     "lista_origen": "2006 Euphorbia",
+    "activo": true
+  },
+  {
+    "canal_raw": "DAZN 3 1080p **",
+    "canal_estandarizado": "DAZN 3",
+    "group_title": "DAZN",
+    "logo": "https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75",
+    "acestream_id": "622f08c5810d3a8bd062cef29ea8d06f197c3273",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -798,6 +843,15 @@
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn04.png?w=96&h=72&tok=fc8f17",
     "acestream_id": "7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
     "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "DAZN 4 **",
+    "canal_estandarizado": "DAZN 4",
+    "group_title": "DAZN",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn04.png?w=96&h=72&tok=fc8f17",
+    "acestream_id": "b3c03f58ceb89f5f9c97ed9076ea99b849dbcac9",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -981,6 +1035,24 @@
     "activo": true
   },
   {
+    "canal_raw": "🔹Movistar Vamos [ El Cano ]",
+    "canal_estandarizado": "M Vamos",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
+    "acestream_id": "97630f86166fc60877097cd7af1dee1b895af7f6",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Movistar Vamos 2 [ El Cano ]",
+    "canal_estandarizado": "M Vamos 2",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
+    "acestream_id": "07abea1a96c10672093f09d849c41b8801b50e41",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
     "canal_raw": "🔹Movistar Vamos 2 [ El Cano ]",
     "canal_estandarizado": "M Vamos 2",
     "group_title": "MOVISTAR DEPORTES",
@@ -1050,6 +1122,24 @@
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images",
     "acestream_id": "a76e54c2e2e04efb9720f93fb434a07ece1bb71c",
     "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "Esport3 1080p *",
+    "canal_estandarizado": "Esport3 FHDp",
+    "group_title": "DEPORTES",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images",
+    "acestream_id": "d709d8817a70308ca71cc66cd94140ad09da4040",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "Esport3 720p *",
+    "canal_estandarizado": "Esport3 FHDp",
+    "group_title": "DEPORTES",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images",
+    "acestream_id": "83e226fc944208982f253a9f37850baa098eb6d0",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -1219,6 +1309,24 @@
     "canal_estandarizado": "TDP El Cano",
     "group_title": "DEPORTES",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images",
+    "acestream_id": "491a83f7e52cecab268e3b9adbcf845846ba704a",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹TDP  [ El Cano ]",
+    "canal_estandarizado": "TDP El Cano",
+    "group_title": "DEPORTES",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images",
+    "acestream_id": "724bd560abd94bae7cb31044c962b373df6a7097",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹TDP  [ El Cano ]",
+    "canal_estandarizado": "TDP El Cano",
+    "group_title": "DEPORTES",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images",
     "acestream_id": "285cef3fd38897effbb649df459bc56ef013cb48",
     "lista_origen": "2004 Ordóñez",
     "activo": true
@@ -1237,35 +1345,17 @@
     "canal_estandarizado": "DAZN Baloncesto",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "6473b19d65736e5c806ecce78c47b92fb15907a8",
+    "acestream_id": "040f24b2a366bf34fa97a9f264f76439a69bb7f0",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
-    "canal_raw": "DAZN Baloncesto 720p *",
+    "canal_raw": "🏀🏀🏀BASKET🏀🏀🏀",
     "canal_estandarizado": "DAZN Baloncesto",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
     "acestream_id": "5f1649df93001f5373f26cd84eab8947b56e1325",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "DAZN Baloncesto 1080p **",
-    "canal_estandarizado": "DAZN Baloncesto",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "41e0cc89c21fb3896c0d1ae79daa33fdd2e09beb",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "DAZN Baloncesto 1080p *",
-    "canal_estandarizado": "DAZN Baloncesto",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "744720a95cbbb4a662d54f3491a2d1fd1efdd2cd",
-    "lista_origen": "2001 Elcano",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
@@ -1318,7 +1408,7 @@
     "canal_estandarizado": "DAZN Baloncesto",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "37cb17f9f6fee28cee350f35e07b44167d367cf2",
+    "acestream_id": "7085827d36614e2175b0b20481da844b14b31734",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -1327,7 +1417,7 @@
     "canal_estandarizado": "DAZN Baloncesto",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "e76e154b96fb32e69f073ea4df9b55ff85c87d8c",
+    "acestream_id": "29373dc3f35d0e85e89a2272a1d8b0ed96089e9d",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -1341,21 +1431,21 @@
     "activo": true
   },
   {
+    "canal_raw": "DAZN Baloncesto 2 1080p **",
+    "canal_estandarizado": "DAZN Baloncesto 2",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
+    "acestream_id": "ede69ffecb14cd65d31257e238c57f1125089236",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
     "canal_raw": "DAZN Baloncesto 2 SDp *",
     "canal_estandarizado": "DAZN Baloncesto 2",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
     "acestream_id": "09ee8afc1d9b468d3b470c682cfcacd58a95e273",
     "lista_origen": "2002 Mamandurrias",
-    "activo": true
-  },
-  {
-    "canal_raw": "DAZN Baloncesto 2 720p *",
-    "canal_estandarizado": "DAZN Baloncesto 2",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "afe01800fc370cc25f934af7f23966c39612ebb2",
-    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -1399,7 +1489,7 @@
     "canal_estandarizado": "M+ Baloncesto",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
-    "acestream_id": "f14ceba5ddbdd5bef7413e3879ec4f319d05858c",
+    "acestream_id": "857f6e7439f8a915b2d5bac7e4fa5acd059acb8f",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -1408,7 +1498,7 @@
     "canal_estandarizado": "M+ Baloncesto",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
-    "acestream_id": "68664101918a79fefba791c47d824489aef5dc7c",
+    "acestream_id": "5992d586fee56dbc27be91f6fc21cb703e96db0d",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -1417,16 +1507,7 @@
     "canal_estandarizado": "M+ Baloncesto",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
-    "acestream_id": "c02041d56f58100e5119f81e024e3cda083b6ee3",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "M+ Baloncesto 2 1080p *",
-    "canal_estandarizado": "M+ Baloncesto",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
-    "acestream_id": "b7e45416a5ce54e166b872254c03c7c1d135db6e",
+    "acestream_id": "54f4887c6f0f397387b3065926d830901a1577c3",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -1445,6 +1526,15 @@
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/m/mbam3.png?w=96&h=72&tok=d19e1f",
     "acestream_id": "8b9eaf7ca1b964ee2cf1cc358a4e13defe622660",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "M+ Baloncesto 3 1080p *",
+    "canal_estandarizado": "M+ Baloncesto 3",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mbam3.png?w=96&h=72&tok=d19e1f",
+    "acestream_id": "6aea00f932e280cd2a642e6eabe4376dfcfedb71",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -1521,15 +1611,6 @@
     "activo": true
   },
   {
-    "canal_raw": "NBA League Pass 720p *",
-    "canal_estandarizado": "NBA League Pass FHDp",
-    "group_title": "BALONCESTO",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw7.pngwing.com%2Fpngs%2F709%2F787%2Fpng-transparent-national-basketball-association-nba-logo.png&f=1&nofb=1&ipt=ae19ed9298c5be3737cc45ec0cd3635117f59defe3ae12f93370e3988a5b4a88&ipo=images",
-    "acestream_id": "4085f03ff041ed855b3f1097e4c33956e21f3841",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
     "canal_raw": "NBA League Pass FHDp *",
     "canal_estandarizado": "NBA League Pass FHDp",
     "group_title": "BALONCESTO",
@@ -1563,6 +1644,15 @@
     "logo": "https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c",
     "acestream_id": "314eb626864faf52e01624361bd6906b5406127f",
     "lista_origen": "2005 Nanostreams",
+    "activo": true
+  },
+  {
+    "canal_raw": "Eurosport 1 720p **",
+    "canal_estandarizado": "Eurosport 1",
+    "group_title": "EUROSPORT",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c",
+    "acestream_id": "b4808e137cd9b343f87e4ce4efce8c1628b3820b",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -1608,6 +1698,15 @@
     "logo": "https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6",
     "acestream_id": "12a4595f177744ff0d7312c411db81893bc78727",
     "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "Eurosport 2 720p **",
+    "canal_estandarizado": "Eurosport 2",
+    "group_title": "EUROSPORT",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6",
+    "acestream_id": "2e6ce2974bc3be1d29511638a828abb5efe3adfc",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -1764,21 +1863,21 @@
     "activo": true
   },
   {
-    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+    "canal_raw": "Dazn MotoGP FHDp *",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "aaf8f939186264a31449c5e31ebf424965b0369f",
-    "lista_origen": "2006 Euphorbia",
+    "lista_origen": "2002 Mamandurrias",
     "activo": true
   },
   {
-    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+    "canal_raw": "Dazn MotoGP FHDp *",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "002ebb242685b729fd1235fc24c93110593343a6",
-    "lista_origen": "2012 Euphorbia MotoGP",
+    "lista_origen": "2002 Mamandurrias",
     "activo": true
   },
   {
@@ -2097,21 +2196,21 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹Movistar Plus [ Shickat ]",
+    "canal_raw": "📺📺  MOVISTAR PLUS  📺📺",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-    "lista_origen": "2004 Ordóñez",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
-    "canal_raw": "🔹Movistar Plus",
+    "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "23b457d4c63c686f1b30589487e47343a1ed9225",
-    "lista_origen": "2004 Ordóñez",
+    "lista_origen": "2010 Euphorbia Champion",
     "activo": true
   },
   {
@@ -2124,21 +2223,21 @@
     "activo": true
   },
   {
-    "canal_raw": "MOVISTAR PLUS 1080p *",
-    "canal_estandarizado": "Movistar Plus+",
-    "group_title": "Cine y Series",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
-    "acestream_id": "527f92fd8a24ec6e3178eeb3f2b0d8b454c6fba9",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "MOVISTAR PLUS 1080p **",
+    "canal_raw": "🔹Movistar Plus [ El Cano ]",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "a1ec2689c6915b4ea4f78962c9398423275cc6e4",
-    "lista_origen": "2001 Elcano",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Movistar Plus [ El Cano ]",
+    "canal_estandarizado": "Movistar Plus+",
+    "group_title": "Cine y Series",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
+    "acestream_id": "527f92fd8a24ec6e3178eeb3f2b0d8b454c6fba9",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
@@ -2175,15 +2274,6 @@
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.Gn3s-V8C0iNJTTzX5lK4-gHaHa%3Fpid%3DApi&f=1&ipt=d576ecb748e51c62eecf3436bd6e1efcffecfd31ee83696d89a3376dc527adf4&ipo=images",
     "acestream_id": "89b7355df8e8a8f78c9d6e849b012c608d53a19c",
     "lista_origen": "2002 Mamandurrias",
-    "activo": true
-  },
-  {
-    "canal_raw": "A Punt 1080p **",
-    "canal_estandarizado": "A Punt FHDp",
-    "group_title": "TDT y generalistas",
-    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.Gn3s-V8C0iNJTTzX5lK4-gHaHa%3Fpid%3DApi&f=1&ipt=d576ecb748e51c62eecf3436bd6e1efcffecfd31ee83696d89a3376dc527adf4&ipo=images",
-    "acestream_id": "d60e2eda869f14378884e0f45cd3a6b70061c8a1",
-    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -2337,6 +2427,15 @@
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png",
     "acestream_id": "8c22182e8ebe7320c97d87d030a6b5741c84f782",
     "lista_origen": "2002 Mamandurrias",
+    "activo": true
+  },
+  {
+    "canal_raw": "M+ Golf 1080p **",
+    "canal_estandarizado": "M Golf FHDp",
+    "group_title": "GOLF",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png",
+    "acestream_id": "0328eec792503056be8c8c54a350a4a8f0813e9c",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -2646,38 +2745,20 @@
     "activo": true
   },
   {
-    "canal_raw": "Teledeporte 1080p **",
+    "canal_raw": "Teledeporte 720p *",
     "canal_estandarizado": "Teledeporte 1080p **",
     "group_title": "DEPORTES",
     "logo": "",
-    "acestream_id": "491a83f7e52cecab268e3b9adbcf845846ba704a",
+    "acestream_id": "fb0579e07e6d8400912aac2513c3b64b0eb62649",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
-    "canal_raw": "Teledeporte 1080p *",
-    "canal_estandarizado": "Teledeporte 1080p **",
-    "group_title": "DEPORTES",
-    "logo": "",
-    "acestream_id": "b9d34d8912fcd31135ea413ab94ba15ed1a459bb",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "M+ VAMOS 2 1080p **",
-    "canal_estandarizado": "M+ VAMOS 2 1080p **",
-    "group_title": "MOVISTAR DEPORTES",
-    "logo": "",
-    "acestream_id": "07abea1a96c10672093f09d849c41b8801b50e41",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "M+ VAMOS 3 1080p **",
+    "canal_raw": "M+ VAMOS 3 720p *",
     "canal_estandarizado": "M+ VAMOS 3 1080p **",
     "group_title": "MOVISTAR DEPORTES",
     "logo": "",
-    "acestream_id": "897a014595f7247d8429c48747d342fb19c77ef6",
+    "acestream_id": "7921c46778b57ffbf7d4973978afe883bd25399e",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -2686,25 +2767,25 @@
     "canal_estandarizado": "M+ VAMOS 3 1080p **",
     "group_title": "MOVISTAR DEPORTES",
     "logo": "",
-    "acestream_id": "3025035e4f3d4efac0080c277ca96c8b5ef17358",
+    "acestream_id": "12e561101fd56f7f0967be18e459e89b1f00ad20",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
-    "canal_raw": "M+ VAMOS 3 720p **",
-    "canal_estandarizado": "M+ VAMOS 3 720p **",
-    "group_title": "MOVISTAR DEPORTES",
-    "logo": "",
-    "acestream_id": "b2cf28280a43ed145d5ee6d33d9807fc17088fc8",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "M+ Vamos 1080p **",
+    "canal_raw": "M+ Vamos 720p *",
     "canal_estandarizado": "M+ Vamos 720p **",
     "group_title": "MOVISTAR DEPORTES",
     "logo": "",
-    "acestream_id": "97630f86166fc60877097cd7af1dee1b895af7f6",
+    "acestream_id": "efe6240756d0daaf1555b354d11f7c7307377069",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "M+ Vamos 1080p *",
+    "canal_estandarizado": "M+ Vamos 720p **",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "",
+    "acestream_id": "9e26e6ec53fe2b35dcf0daac5effde7fa58aa4a6",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -2718,11 +2799,38 @@
     "activo": true
   },
   {
-    "canal_raw": "Disney + LaLiga 1 *",
-    "canal_estandarizado": "Disney + LaLiga 1 *",
-    "group_title": "LA LIGA",
+    "canal_raw": "RALLY TV **",
+    "canal_estandarizado": "RALLY TV **",
+    "group_title": "DEPORTES",
     "logo": "",
-    "acestream_id": "5ab8387dc1bf3038748cf2344a96ee2c8ee2ecfb",
+    "acestream_id": "edfc63904e39eed407b1c480816bf99782d69e76",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "Sky Sport Golf **",
+    "canal_estandarizado": "Sky Sport Golf **",
+    "group_title": "GOLF",
+    "logo": "",
+    "acestream_id": "ef01ae3e768f6f652418e9e0ba546268b8a9106b",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "Sky Sport Golf **",
+    "canal_estandarizado": "Sky Sport Golf **",
+    "group_title": "GOLF",
+    "logo": "",
+    "acestream_id": "b7e25c841f1a7ca8620567523f1dfb04f4bb20d8",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "Sky Sports Golf 720p *",
+    "canal_estandarizado": "Sky Sports Golf 720p *",
+    "group_title": "GOLF",
+    "logo": "",
+    "acestream_id": "1196d74ed907fb09f2f5682de810b3fe18d9b4e4",
     "lista_origen": "2001 Elcano",
     "activo": true
   }

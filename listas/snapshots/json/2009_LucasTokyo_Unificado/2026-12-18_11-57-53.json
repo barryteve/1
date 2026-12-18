@@ -1,0 +1,263 @@
+[
+  {
+    "name": "Actualizado: 18/12/2026 11:30 UTC",
+    "url": ""
+  },
+  {
+    "name": "AYÚDANOS · TELEGRAM",
+    "url": "https://t.me/+E1xsyCXIFmg5NDdk",
+    "linknova_support": "telegram"
+  },
+  {
+    "name": "AYÚDANOS · TWITTER (X)",
+    "url": "https://x.com/ace_stream_",
+    "linknova_support": "twitter"
+  },
+  {
+    "name": "Mantenida por TOKYOGHOULL",
+    "url": "https://t.me/+rOYNiMm0W0ZlMTlk"
+  },
+  {
+    "name": "BALONCESTO",
+    "type": "category",
+    "ref": "I8Qgq2zQPAnXvJir0RCVQ0S98Fw6tjPWS735OOFpryxguF3a2y",
+    "ref_resolved": [
+      {
+        "name": "BALONCESTO",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN Baloncesto 1080p **",
+            "url": "acestream://040f24b2a366bf34fa97a9f264f76439a69bb7f0"
+          },
+          {
+            "name": "DAZN Baloncesto 2 1080p **",
+            "url": "acestream://ede69ffecb14cd65d31257e238c57f1125089236"
+          },
+          {
+            "name": "DAZN Baloncesto 2 1080p **",
+            "url": "acestream://351a742e7d89d600c9d168356d2002fb1d1202cf"
+          },
+          {
+            "name": "DAZN Baloncesto 3 720p *",
+            "url": "acestream://29373dc3f35d0e85e89a2272a1d8b0ed96089e9d"
+          },
+          {
+            "name": "DAZN Baloncesto 3 1080p **",
+            "url": "acestream://7085827d36614e2175b0b20481da844b14b31734"
+          },
+          {
+            "name": "M+ Baloncesto 1080p *",
+            "url": "acestream://857f6e7439f8a915b2d5bac7e4fa5acd059acb8f"
+          },
+          {
+            "name": "M+ Baloncesto 1080p **",
+            "url": "acestream://54f4887c6f0f397387b3065926d830901a1577c3"
+          },
+          {
+            "name": "M+ Baloncesto 2 1080p **",
+            "url": "acestream://87d88b2a8941d423409d18269526c7edad72b892"
+          },
+          {
+            "name": "M+ Baloncesto 3 1080p *",
+            "url": "acestream://6aea00f932e280cd2a642e6eabe4376dfcfedb71"
+          },
+          {
+            "name": "M+ Baloncesto 3 1080p **",
+            "url": "acestream://8b9eaf7ca1b964ee2cf1cc358a4e13defe622660"
+          },
+          {
+            "name": "M+ Baloncesto 5 1080p **",
+            "url": "acestream://5992d586fee56dbc27be91f6fc21cb703e96db0d"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DAZN",
+    "type": "category",
+    "ref": "6WLkvQZoCmvdGMd7jx5NYiPNuxyzKFzBS2kkJOhw3t0fnh6mo8",
+    "ref_resolved": [
+      {
+        "name": "DAZN",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN 1 720p **",
+            "url": "acestream://9e3ed583125d71b589ee494db66bc1398f7c5048"
+          },
+          {
+            "name": "DAZN 1 1080p **",
+            "url": "acestream://bd9bf73925058c4b705b177c32ef51ec1dcf7871"
+          },
+          {
+            "name": "DAZN 2 720p **",
+            "url": "acestream://f5c9d38b46099eba7df738cef2384ad0e84b4913"
+          },
+          {
+            "name": "DAZN 2 1080p **",
+            "url": "acestream://6666989340576bd7bdeacfad0b3a6c375624bbbb"
+          },
+          {
+            "name": "DAZN 3 1080p **",
+            "url": "acestream://622f08c5810d3a8bd062cef29ea8d06f197c3273"
+          },
+          {
+            "name": "DAZN 4 **",
+            "url": "acestream://b3c03f58ceb89f5f9c97ed9076ea99b849dbcac9"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "EUROSPORT",
+    "type": "category",
+    "ref": "U33AvhNLe9a5mIjwhRVUK4LLpDXWBwai23B6aaHcajsK7KQ32w",
+    "ref_resolved": [
+      {
+        "name": "EUROSPORT",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Eurosport 1 720p **",
+            "url": "acestream://b4808e137cd9b343f87e4ce4efce8c1628b3820b"
+          },
+          {
+            "name": "Eurosport 2 720p **",
+            "url": "acestream://2e6ce2974bc3be1d29511638a828abb5efe3adfc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MOVISTAR DEPORTES",
+    "type": "category",
+    "ref": "fkRTfcadd2QlNeGP0XgjlC65cUFtTRzHz9TUFdl73vAv10fbBw",
+    "ref_resolved": [
+      {
+        "name": "MOVISTAR DEPORTES",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "M+ Golf 1080p **",
+            "url": "acestream://0328eec792503056be8c8c54a350a4a8f0813e9c"
+          },
+          {
+            "name": "M+ Vamos 720p *",
+            "url": "acestream://efe6240756d0daaf1555b354d11f7c7307377069"
+          },
+          {
+            "name": "M+ Vamos 1080p *",
+            "url": "acestream://9e26e6ec53fe2b35dcf0daac5effde7fa58aa4a6"
+          },
+          {
+            "name": "M+ Vamos 1080p **",
+            "url": "acestream://97630f86166fc60877097cd7af1dee1b895af7f6"
+          },
+          {
+            "name": "M+ VAMOS 2 1080p **",
+            "url": "acestream://07abea1a96c10672093f09d849c41b8801b50e41"
+          },
+          {
+            "name": "M+ VAMOS 3 720p *",
+            "url": "acestream://7921c46778b57ffbf7d4973978afe883bd25399e"
+          },
+          {
+            "name": "M+ VAMOS 3 1080p *",
+            "url": "acestream://12e561101fd56f7f0967be18e459e89b1f00ad20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "RFEF TV",
+    "type": "category",
+    "ref": "2SvfrsL5QJ7HghMXuOTEegY5OjlwlC69E08s3Nr2Qm2DTQipPC",
+    "ref_resolved": [
+      {
+        "name": "RFEF TV",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "RFEF TV 1080p **",
+            "url": "acestream://83cb4bd1cc2b9ce7a5bf8dedb36ea5481bc013ac"
+          },
+          {
+            "name": "RFEF TV 1080p **",
+            "url": "acestream://b2f4a84c248e90d2aecdd75f86d576702a6b667f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DEPORTES",
+    "type": "category",
+    "ref": "1jomKCCTuuyJBRKqJoN9P3mkUkLKV8iRwY81zKYQp0U1o3sqyS",
+    "ref_resolved": [
+      {
+        "name": "DEPORTES",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Esport3 720p *",
+            "url": "acestream://83e226fc944208982f253a9f37850baa098eb6d0"
+          },
+          {
+            "name": "Esport3 1080p *",
+            "url": "acestream://d709d8817a70308ca71cc66cd94140ad09da4040"
+          },
+          {
+            "name": "RALLY TV **",
+            "url": "acestream://edfc63904e39eed407b1c480816bf99782d69e76"
+          },
+          {
+            "name": "Teledeporte 720p *",
+            "url": "acestream://fb0579e07e6d8400912aac2513c3b64b0eb62649"
+          },
+          {
+            "name": "Teledeporte 1080p *",
+            "url": "acestream://724bd560abd94bae7cb31044c962b373df6a7097"
+          },
+          {
+            "name": "Teledeporte 1080p **",
+            "url": "acestream://491a83f7e52cecab268e3b9adbcf845846ba704a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "GOLF",
+    "type": "category",
+    "ref": "6UFRWTh2Ol7y9WhyPocB5AZPUdllvqt8wDyVqHAwUKV8Y91HkR",
+    "ref_resolved": [
+      {
+        "name": "GOLF",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Sky Sport Golf **",
+            "url": "acestream://b7e25c841f1a7ca8620567523f1dfb04f4bb20d8"
+          },
+          {
+            "name": "Sky Sport Golf **",
+            "url": "acestream://ef01ae3e768f6f652418e9e0ba546268b8a9106b"
+          },
+          {
+            "name": "Sky Sports Golf 720p *",
+            "url": "acestream://1196d74ed907fb09f2f5682de810b3fe18d9b4e4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "═══ EXTERNOS ═══",
+    "url": ""
+  }
+]
