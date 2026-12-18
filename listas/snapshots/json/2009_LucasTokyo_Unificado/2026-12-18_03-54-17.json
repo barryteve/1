@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Actualizado: 18/12/2026 03:53 UTC",
+    "url": ""
+  },
+  {
+    "name": "AYÚDANOS · TELEGRAM",
+    "url": "https://t.me/+E1xsyCXIFmg5NDdk",
+    "linknova_support": "telegram"
+  },
+  {
+    "name": "AYÚDANOS · TWITTER (X)",
+    "url": "https://x.com/ace_stream_",
+    "linknova_support": "twitter"
+  },
+  {
+    "name": "Mantenida por TOKYOGHOULL",
+    "url": "https://t.me/+rOYNiMm0W0ZlMTlk"
+  },
+  {
+    "name": "BALONCESTO",
+    "type": "category",
+    "ref": "dnNfc0D0Z2H8lP3E4CdiWRfJEY9Nzgs8XT24rvjf6Lul0evIbN",
+    "ref_resolved": [
+      {
+        "name": "BALONCESTO",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN Baloncesto 720p *",
+            "url": "acestream://5f1649df93001f5373f26cd84eab8947b56e1325"
+          },
+          {
+            "name": "DAZN Baloncesto 1080p *",
+            "url": "acestream://744720a95cbbb4a662d54f3491a2d1fd1efdd2cd"
+          },
+          {
+            "name": "DAZN Baloncesto 1080p **",
+            "url": "acestream://41e0cc89c21fb3896c0d1ae79daa33fdd2e09beb"
+          },
+          {
+            "name": "DAZN Baloncesto 1080p **",
+            "url": "acestream://6473b19d65736e5c806ecce78c47b92fb15907a8"
+          },
+          {
+            "name": "DAZN Baloncesto 2 720p *",
+            "url": "acestream://afe01800fc370cc25f934af7f23966c39612ebb2"
+          },
+          {
+            "name": "DAZN Baloncesto 2 1080p **",
+            "url": "acestream://351a742e7d89d600c9d168356d2002fb1d1202cf"
+          },
+          {
+            "name": "DAZN Baloncesto 3 720p *",
+            "url": "acestream://e76e154b96fb32e69f073ea4df9b55ff85c87d8c"
+          },
+          {
+            "name": "DAZN Baloncesto 3 1080p **",
+            "url": "acestream://37cb17f9f6fee28cee350f35e07b44167d367cf2"
+          },
+          {
+            "name": "M+ Baloncesto 1080p *",
+            "url": "acestream://f14ceba5ddbdd5bef7413e3879ec4f319d05858c"
+          },
+          {
+            "name": "M+ Baloncesto 1080p **",
+            "url": "acestream://c02041d56f58100e5119f81e024e3cda083b6ee3"
+          },
+          {
+            "name": "M+ Baloncesto 2 1080p *",
+            "url": "acestream://b7e45416a5ce54e166b872254c03c7c1d135db6e"
+          },
+          {
+            "name": "M+ Baloncesto 2 1080p **",
+            "url": "acestream://87d88b2a8941d423409d18269526c7edad72b892"
+          },
+          {
+            "name": "M+ Baloncesto 3 1080p **",
+            "url": "acestream://8b9eaf7ca1b964ee2cf1cc358a4e13defe622660"
+          },
+          {
+            "name": "M+ Baloncesto 5 1080p **",
+            "url": "acestream://68664101918a79fefba791c47d824489aef5dc7c"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DAZN",
+    "type": "category",
+    "ref": "6WLkvQZoCmvdGMd7jx5NYiPNuxyzKFzBS2kkJOhw3t0fnh6mo8",
+    "ref_resolved": [
+      {
+        "name": "DAZN",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "DAZN 2 720p **",
+            "url": "acestream://bcab544da7497d22b020f21832df3d643311e3cd"
+          },
+          {
+            "name": "DAZN 2 1080p **",
+            "url": "acestream://6666989340576bd7bdeacfad0b3a6c375624bbbb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "LA LIGA",
+    "type": "category",
+    "ref": "xPdHX32YDgGM2zB921kOVLaa1py0pHLt8RYqBuRma3M891IxBD",
+    "ref_resolved": [
+      {
+        "name": "LA LIGA",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "Disney + LaLiga 1 *",
+            "url": "acestream://5ab8387dc1bf3038748cf2344a96ee2c8ee2ecfb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MOVISTAR",
+    "type": "category",
+    "ref": "YFysBl6gdI4xc6fsFEOyxwIW4PebhvOv9LSgVhLBUIP9TKfKIH",
+    "ref_resolved": [
+      {
+        "name": "MOVISTAR",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "MOVISTAR PLUS 1080p *",
+            "url": "acestream://527f92fd8a24ec6e3178eeb3f2b0d8b454c6fba9"
+          },
+          {
+            "name": "MOVISTAR PLUS 1080p **",
+            "url": "acestream://a1ec2689c6915b4ea4f78962c9398423275cc6e4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MOVISTAR DEPORTES",
+    "type": "category",
+    "ref": "fkRTfcadd2QlNeGP0XgjlC65cUFtTRzHz9TUFdl73vAv10fbBw",
+    "ref_resolved": [
+      {
+        "name": "MOVISTAR DEPORTES",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "M+ Vamos 1080p **",
+            "url": "acestream://97630f86166fc60877097cd7af1dee1b895af7f6"
+          },
+          {
+            "name": "M+ VAMOS 2 1080p **",
+            "url": "acestream://07abea1a96c10672093f09d849c41b8801b50e41"
+          },
+          {
+            "name": "M+ VAMOS 3 720p **",
+            "url": "acestream://b2cf28280a43ed145d5ee6d33d9807fc17088fc8"
+          },
+          {
+            "name": "M+ VAMOS 3 1080p *",
+            "url": "acestream://3025035e4f3d4efac0080c277ca96c8b5ef17358"
+          },
+          {
+            "name": "M+ VAMOS 3 1080p **",
+            "url": "acestream://897a014595f7247d8429c48747d342fb19c77ef6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DEPORTES",
+    "type": "category",
+    "ref": "TLdnaXmEsTXbDBscAVHFUeefbBlBK2gBqw3rKFjm7TYe7wxuRx",
+    "ref_resolved": [
+      {
+        "name": "DEPORTES",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "A Punt 1080p **",
+            "url": "acestream://d60e2eda869f14378884e0f45cd3a6b70061c8a1"
+          },
+          {
+            "name": "Teledeporte 1080p *",
+            "url": "acestream://b9d34d8912fcd31135ea413ab94ba15ed1a459bb"
+          },
+          {
+            "name": "Teledeporte 1080p **",
+            "url": "acestream://491a83f7e52cecab268e3b9adbcf845846ba704a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "NBA",
+    "type": "category",
+    "ref": "uyCcv2Hu55GMqSRE9VYUAx1ob0ElCsc0xE086HCBxFdbUNhKbA",
+    "ref_resolved": [
+      {
+        "name": "NBA",
+        "url": "",
+        "subLinks": [
+          {
+            "name": "NBA League Pass 720p *",
+            "url": "acestream://4085f03ff041ed855b3f1097e4c33956e21f3841"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "═══ EXTERNOS ═══",
+    "url": ""
+  }
+]
