@@ -775,9 +775,11 @@ def construir_index_3000(ahora: datetime.datetime) -> dict:
             }
         )
 
+    ahora_es = ahora.astimezone(ZoneInfo("Europe/Madrid"))
+    fecha_hora = ahora_es.strftime("%d/%m/%y %H:%M")
     return {
-        "name": "TEBASTV 3000",
-        "author": f"Actualizada {ahora.strftime('%d/%m/%y')}",
+        "name": f"TEBASTV 3000 {fecha_hora}",
+        "author": f"Actualizada {fecha_hora}",
         "image": IMAGEN_UNIFICADA,
         "groups": groups,
     }
