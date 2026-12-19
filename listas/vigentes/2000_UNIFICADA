@@ -16,6 +16,12 @@ acestream://dd0310daedad5375ee19deb402eee47aedf2c999
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 1 1F65
 acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 1 4F60
+acestream://a951af0e70464000f258365ec18400024ab54f60
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 1 943A
+acestream://edc3ebf08cac569abd9dcf42c1ae879bbc24943a
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 1 D861
+acestream://f7ceb319b8dc105714a8a6cbdee9c83ee11ad861
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 1 F4B1
 acestream://0e50439e68aa2435b38f0563bb2f2e98f32ff4b1
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 1 FHD BDAA
@@ -24,8 +30,14 @@ acestream://3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa
 acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 59C3
 acestream://5091ea94b75ba4b50b078b4102a3d0e158ef59c3
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 B951
+acestream://d0f6a9aced43c755b3b034cd2f50144ca4b9b951
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 CB0C
 acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 CE35
+acestream://38d6425d8423ae0e41fe49a4b62703eb54d0ce35
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 FEFE
+acestream://01e8d474aedb6a0bb4b603bbfb0efcf8f246fefe
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 1080p 12B7
 acestream://e600ebda205b2c651f36ce4646c3a6d784c712b7
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 1080p 21A3
@@ -62,6 +74,10 @@ acestream://49958ec0244138d1262acd01fceb18ed20507b5b
 acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 127C
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion A618
+acestream://160b6e07462039749be6688dc6d98d6fa75ca618
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion FBDB
+acestream://78e8d19c38658f2083ea9bb398294c3178aefbdb
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion FCE0
 acestream://a19cada553b895e719796741d9d86785c986fce0
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 7F3A
@@ -72,14 +88,22 @@ acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 acestream://1f826485f9f3ec3ff9dc29e632f3eead8ef0630f
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion D9FE
 acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 4B81
+acestream://2a13ef939eb2f766e9e5115ef01634980f934b81
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 4E83
+acestream://3f9b4d43613848dcd18dec33197cc58b77284e83
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 6F18
 acestream://cafdd40301fad92c6929960e98b1a6feefcf6f18
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 A198
 acestream://e63fbcafbfc9bcb7e1cffa1d2eea97cc77f7a198
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 FCAA
 acestream://dd6354679c6ac02e563a774ec9bfdc3d4a7ffcaa
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/0fa86d461144e95473650.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 3 71C8
+acestream://1478d05f8495453620782e9181d67981dbcb71c8
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/0fa86d461144e95473650.jpg" group-title="HYPERMOTION",LaLiga TV Hypermotion 3 83C7
 acestream://15a248cca55d2fe77b047f78316bd1ad040c83c7
+#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF",RFEF TV FHDp 1219
+acestream://dfb5fdf63b726b250869d13cf0eb744574921219
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF",RFEF TV FHDp 13AC
 acestream://83cb4bd1cc2b9ce7a5bf8dedb36ea5481bc013ac
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF",RFEF TV FHDp 667F
@@ -160,6 +184,8 @@ acestream://7bd9eb646507e01086eb535511f378a75b8bea63
 acestream://626f30abf7243049bbb9035218784265976d3108
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 B151
 acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 BE68
+acestream://96f210203f717600f696ba5b64faa1b5bb30be68
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 F025
 acestream://b03f9310155cf3b4eafc1dfba763781abc3ff025
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 5048
@@ -168,6 +194,8 @@ acestream://9e3ed583125d71b589ee494db66bc1398f7c5048
 acestream://bd9bf73925058c4b705b177c32ef51ec1dcf7871
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 A5DE
 acestream://8984eba370167ec1dbaf7e1a3625f7390a1fa5de
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" group-title="DAZN",DAZN 2 22A7
+acestream://9987551219ce919398243fe96fb19108a50922a7
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" group-title="DAZN",DAZN 2 BBBB
 acestream://6666989340576bd7bdeacfad0b3a6c375624bbbb
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" group-title="DAZN",DAZN 2 F516
@@ -288,6 +316,8 @@ acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb
 acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="DEPORTES",SPORT TV3 FHDp 910D
 acestream://9379b31e3ef03dd8062723fb4f3e1874b1b3910d
+#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="DEPORTES",SPORT TV3 FHDp F42E
+acestream://a52386b6f329d5d0166520836d16c35c30f9f42e
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="DEPORTES",SPORT TV3 FHDp 22B3
 acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" group-title="DEPORTES",SPORT TV3 SDp 91DE
@@ -332,10 +362,6 @@ acestream://7afd36951b7c47b2d784ad1282f0d8fa532d0fe0
 acestream://be93edb36056187656714f66c84026662f483e2f
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" group-title="BALONCESTO",M+ Baloncesto 49B0
 acestream://5ba57eae303be35f8b551d2ba27b27ef0dd649b0
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" group-title="BALONCESTO",M+ Baloncesto CB8F
-acestream://857f6e7439f8a915b2d5bac7e4fa5acd059acb8f
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" group-title="BALONCESTO",M+ Baloncesto DB0D
-acestream://5992d586fee56dbc27be91f6fc21cb703e96db0d
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" group-title="BALONCESTO",M+ Baloncesto B892
 acestream://87d88b2a8941d423409d18269526c7edad72b892
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mbam3.png?w=96&h=72&tok=d19e1f" group-title="BALONCESTO",M+ Baloncesto 3 2660
@@ -358,6 +384,8 @@ acestream://d0631ff508811ffc285c4e6e15facc3ad235d2bc
 acestream://e72d03fb9694164317260f684470be9ab781ed95
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw7.pngwing.com%2Fpngs%2F709%2F787%2Fpng-transparent-national-basketball-association-nba-logo.png&f=1&nofb=1&ipt=ae19ed9298c5be3737cc45ec0cd3635117f59defe3ae12f93370e3988a5b4a88&ipo=images" group-title="BALONCESTO",NBA League Pass FHDp E1FF
 acestream://2eedcbcc7173d3622804609460687d3e5a19e1ff
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" group-title="EUROSPORT",Eurosport 1 015F
+acestream://20bf919ae1034a334fdf20f03f4dfa0fdac5015f
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" group-title="EUROSPORT",Eurosport 1 0A62
 acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" group-title="EUROSPORT",Eurosport 1 126A
@@ -378,6 +406,8 @@ acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
 acestream://12a4595f177744ff0d7312c411db81893bc78727
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" group-title="EUROSPORT",Eurosport 2 B8E0
 acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" group-title="EUROSPORT",Eurosport 2 BAD7
+acestream://ec20c165ee536c7381509d394f0a0335999ebad7
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" group-title="EUROSPORT",Eurosport 2 ADFC
 acestream://2e6ce2974bc3be1d29511638a828abb5efe3adfc
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" group-title="EUROSPORT",Eurosport 2 El Cano DF85
@@ -390,6 +420,8 @@ acestream://f8b0eae8fda973cf426311541d1668aa592f0a8c
 acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 4BE2
 acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 7850
+acestream://910826becd4d285e7204c45a7b688290050d7850
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 BDF7
 acestream://38e9ae1ee0c96d7c6187c9c4cc60ffccb565bdf7
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-f1-es.png" group-title="F1 Y MOTO GP",DAZN F1 7CDE
@@ -420,10 +452,14 @@ acestream://002ebb242685b729fd1235fc24c93110593343a6
 acestream://c53bdb3be55d12c5188d25085f1bb16911c15cea
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images" group-title="F1 Y MOTO GP",DAZN MotoGP 86EF
 acestream://9ad6aa4ed4683e7ea58bf1de241516e1fcd886ef
+#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images" group-title="F1 Y MOTO GP",DAZN MotoGP 9AA3
+acestream://bf4f8bcf8b03fbdfffd73a8cd441e9b9a6f39aa3
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images" group-title="F1 Y MOTO GP",DAZN MotoGP C3E4
 acestream://3104d58909f284e949844fb6a39e0baf1a6fc3e4
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images" group-title="F1 Y MOTO GP",DAZN MotoGP CEB1
 acestream://4c5edd25e0b77512172aa1b06c55773ff0d8ceb1
+#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images" group-title="F1 Y MOTO GP",DAZN MotoGP DCA4
+acestream://e64ca1a0f0a7f8499a3dbbceb33defa21a02dca4
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images" group-title="F1 Y MOTO GP",SKY MOTO GP 2028
 acestream://342ca6975a4884d81f9fec5c4085a47060bd2028
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fu7UNH06SU4KsMM4ZGWr7wghkJYN75PNCEMxnIYULpA__VPg8zfEOYMIAhUaIdmZnqw&f=1&nofb=1&ipt=4e436ad6d60a953cda771b8cb650ecb129e4fa2f0a32e55d220486fc1c06acd3&ipo=images" group-title="F1 Y MOTO GP",SKY SPORT F1 0076
@@ -632,3 +668,73 @@ acestream://1196d74ed907fb09f2f5682de810b3fe18d9b4e4
 acestream://e6ccca6f3261af56653fbb3f5130d193ce831ce6
 #EXTINF:-1 group-title="DEPORTES",Real Madrid TV 1080p ** 5D0A
 acestream://416e569c6dddfcf995f97ccac5b5d8a143915d0a
+#EXTINF:-1 group-title="AYUDANOS",AYUDANOS * 9BF0
+acestream://3d6534a042907163c0cc84b232d3194a1fbc9bf0
+#EXTINF:-1 group-title="DEPORTES",Bein Sports 2 TR 1080p * 9104
+acestream://4c976b24c2a8b386bdb3445b01ecabd7a76a9104
+#EXTINF:-1 group-title="DEPORTES",Bein Sports 3 TR 720p * 856B
+acestream://a9d8a246d679fded575664b4bf79be0e898d856b
+#EXTINF:-1 group-title="DEPORTES",Sport TV4 1080p * 636D
+acestream://e2c350643712f81461675bfc16b46df0de69636d
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 1080p * 45D1
+acestream://dabfb6a8a93a065f8be22d85668e399840e645d1
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 1080p ** 0A87
+acestream://a945905060f3d10242ca8c75144ae0264dfa0a87
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 1080p ** 5E10
+acestream://31a9a1b80ee6a03b9687d8ff74f8cf40e4035e10
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 1080p ** A9EE
+acestream://7536dec7d95f3416bcc9a789115acfbad0aaa9ee
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 2 1080p * 97EF
+acestream://1c961313f6fbe76b2e1c591aa11ee6a24ee397ef
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 2 720p ** 74C8
+acestream://591fb65361fffabdaa47981a19cd3314e8f774c8
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 3 720p * EFF6
+acestream://3dc39fb87136cd31f526a8d56908d8d748dfeff6
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 4 1080p * F0CC
+acestream://87bd99b4be4ae42160760be6a7cf66eb8e3df0cc
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 720p * A496
+acestream://5f30c92b168b4d25fc45661dd411f1f6e0fca496
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 720p * FC81
+acestream://ebd2accf5e9ccf2a83427460d6e1ee3d910bfc81
+#EXTINF:-1 group-title="LA LIGA",M+ LaLiga 720p ** 0B0D
+acestream://d95d52a6bf9d9390cfe46479a85f6f8d92710b0d
+#EXTINF:-1 group-title="LA LIGA",SKY Sports LaLiga 1080p * 8A8D
+acestream://5b61283c238a08d0d8bd32970c4dfdbaf3848a8d
+#EXTINF:-1 group-title="LA LIGA",SKY Sports LaLiga 720p * 177C
+acestream://9920ba8f40baffaaf23d24b75dc3de1cbae4177c
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p * 7FCB
+acestream://f9682ac9f3a16acaf0a69885b7028bbf7b737fcb
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 1080p * DD8B
+acestream://d028f529a5202fb10632283acae9be8b70d9dd8b
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 1080p * 8EBF
+acestream://7978a55a4a08b082fd9afed05ed85fbb3bf18ebf
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 720p * F46C
+acestream://13be74effd7400ef017bba21e285149444c2f46c
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p * FBA1
+acestream://299b0736af6086df2c4de250f1e60c1f797dfba1
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p * 3BDE
+acestream://abc065780c3630426d49e3698dcfad5fc28e3bde
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 7 1080p * B0DD
+acestream://8259efbd27d31a7beee191fafb608b7c3ff6b0dd
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 720p * 9C4C
+acestream://8439aeefc122429d6de62373e8580f6e71479c4c
+#EXTINF:-1 group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 8 1080p * 3054
+acestream://a674ff9ac78e4255fe2a5cdc9c149387a6183054
+#EXTINF:-1 group-title="MOVISTAR DEPORTES",M+ Deportes 2 720p * CFDD
+acestream://d01a355d01995259841742c2df9221c3c32ecfdd
+#EXTINF:-1 group-title="MOVISTAR DEPORTES",M+ Deportes 3 1080p * 3E8F
+acestream://52ae949da9695210922c5dbc7855bf1778453e8f
+#EXTINF:-1 group-title="MOVISTAR DEPORTES",M+ Deportes 3 720p * 11EC
+acestream://7e6235d4a2c478f9147586f5a0895bcd523411ec
+#EXTINF:-1 group-title="MOVISTAR DEPORTES",M+ Deportes 4 1080p * E43D
+acestream://ed0f623d4603ed451d4095a3724ddb4d1bd3e43d
+#EXTINF:-1 group-title="MOVISTAR DEPORTES",M+ Deportes 4 720p * 3BA5
+acestream://819b5ad507dde20719e0d94da44c04895ab63ba5
+#EXTINF:-1 group-title="MOVISTAR DEPORTES",M+ Deportes 5 1080p * F6CD
+acestream://a831df265e7a43e8dbd8b5d30c6fa9430cfbf6cd
+#EXTINF:-1 group-title="MOVISTAR DEPORTES",M+ Deportes 6 1080p * 7DA0
+acestream://25be37ac8d4b568ab101999ca6d35cdad8537da0
+#EXTINF:-1 group-title="MOVISTAR DEPORTES",M+ Deportes 7 1080p * 6E3A
+acestream://d4ececad5dc143f4aa901b71d1fe9ceaf1d96e3a
+#EXTINF:-1 group-title="OTROS",OFF siempre * ED7B
+acestream://26c8e4e961f4892553a31580210efaba0f43ed7b
