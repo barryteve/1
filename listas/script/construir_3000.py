@@ -481,7 +481,7 @@ def cargar_logos_json(ruta: Path = ARCHIVO_LOGOS) -> list[dict]:
 
 def construir_indices_logos(
     logos_previos: list[dict],
-) -> tuple[dict[str, dict], dict[str, dict], dict[str, dict]]:
+) -> tuple[dict[str, dict], dict[str, dict], dict[str, dict], list[tuple[str, dict]]]:
     por_hash: dict[str, dict] = {}
     por_exacto: dict[str, dict] = {}
     por_norm: dict[str, dict] = {}
@@ -664,7 +664,7 @@ def construir_index_3000(ahora: datetime.datetime) -> dict:
     antiguas_unificada = _construir_items_antiguas_m3u(
         carpeta=CARPETA_SNAPSHOTS_M3U / "3000_UNIFICADA",
         prefijo="3000_UNIFICADA",
-        ruta_web_rel="listas/snapshots/m3u/2000_UNIFICADA",
+        ruta_web_rel="listas/snapshots/m3u/3000_UNIFICADA",
         ahora=ahora,
     )
 
@@ -745,7 +745,7 @@ def main() -> None:
     print(f"Usando logos desde: {ARCHIVO_LOGOS}")
 
     logos_previos = cargar_logos_json(ARCHIVO_LOGOS)
-    por_hash, por_exacto, por_norm = construir_indices_logos(logos_previos)
+    por_hash, por_exacto, por_norm, lista_ordenada = construir_indices_logos(logos_previos)
 
     ahora_utc = datetime.datetime.now(datetime.timezone.utc)
     timestamp_archivo = ahora_utc.strftime("%Y-%m-%d_%H-%M-%S")
@@ -824,7 +824,7 @@ def main() -> None:
         grupo_lista = item["group_title_lista"]
         lista_origen = item["lista_origen"]
 
-        cfg_canal = buscar_config_canal(raw, ace_id, por_hash, por_exacto, por_norm)
+        cfg_canal = buscar_config_canal(raw, ace_id, por_hash, por_exacto, por_norm, lista_ordenada)
 
         activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
         if not activo:
