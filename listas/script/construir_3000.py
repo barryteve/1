@@ -22,6 +22,7 @@ ARCHIVO_LOGOS = (
     else REPO_ROOT / "logos_3000.json"
 )
 ARCHIVO_CHANGELOG = REPO_ROOT / "CHANGELOG_3000.md"
+ARCHIVO_ORDEN_GRUPOS = CARPETA_LISTAS / "logos" / "orden_grupos_3000.json"
 ARCHIVO_000 = REPO_ROOT / "000"
 
 IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
@@ -556,6 +557,18 @@ def descargar_lista_web(codigo: str) -> tuple[list[dict], object | None]:
     return [], None
 
 
+
+def cargar_orden_grupos(ruta: Path = ARCHIVO_ORDEN_GRUPOS) -> list[str]:
+    if not ruta.is_file():
+        return []
+    try:
+        data = json.loads(ruta.read_text(encoding="utf-8-sig"))
+        if isinstance(data, list):
+            return [str(x).strip() for x in data if str(x).strip()]
+    except Exception:
+        pass
+    return []
+
 def cargar_logos_json(ruta: Path = ARCHIVO_LOGOS) -> list[dict]:
     if not ruta.is_file():
         return []
@@ -875,6 +888,8 @@ def main() -> None:
     print(f"Usando logos desde: {ARCHIVO_LOGOS}")
 
     logos_previos = cargar_logos_json(ARCHIVO_LOGOS)
+    orden_grupos_guardado = cargar_orden_grupos(ARCHIVO_ORDEN_GRUPOS)
+    orden_grupos_map = {g: i for i, g in enumerate(orden_grupos_guardado)}
     por_hash, por_exacto, por_norm, lista_ordenada = construir_indices_logos(logos_previos)
 
     ahora_utc = datetime.datetime.now(datetime.timezone.utc)
@@ -986,11 +1001,17 @@ def main() -> None:
 
         nombre_unificada = formar_nombre_final(nombre_base_limpio, raw=raw, ace_id=ace_id)
 
+        rank_grupo = orden_grupos_map.get(grupo_final, 999999)
+        canal_num_val = cfg_canal.get("canal_num")
+        try:
+            canal_num_ord = int(canal_num_val) if canal_num_val not in (None, "") else 999999
+        except Exception:
+            canal_num_ord = 999999
         orden_logos = cfg_canal.get("_orden_logos")
         if orden_logos is not None:
-            clave_orden = (0, orden_logos, grupo_final.lower(), nombre_unificada.lower(), idx_rec)
+            clave_orden = (0, rank_grupo, canal_num_ord, orden_logos, idx_rec)
         else:
-            clave_orden = (1, 999999, grupo_final.lower(), nombre_unificada.lower(), idx_rec)
+            clave_orden = (1, rank_grupo, canal_num_ord, 999999, idx_rec)
 
         codigo_lista = str(item.get("codigo_lista") or cfg_canal.get("codigo_lista") or "").strip()
 
