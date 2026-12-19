@@ -62,6 +62,9 @@ acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
 acestream://2aac40ea49f27285e810735b3a17c8fc8c4969cd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2005" group-title="LA LIGA",M LALIGA 1 c680
 acestream://623f9ce3c4adfcd9771da41a6cc433632cf2c680
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",M LaLiga 2 1080 12b7
+
+623f9ce3c4adfcd9771da41a6cc433632cf2c680
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",M LaLiga 2 12b7
 acestream://e600ebda205b2c651f36ce4646c3a6d784c712b7
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",M LaLiga 2 720 01c6
