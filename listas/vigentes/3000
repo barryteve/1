@@ -14,9 +14,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (6)",
+          "name": "Antiguas (7)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "3000_UNIFICADA · 2026-12-19 15:10 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_15-10-17.m3u",
+              "import": true
+            },
             {
               "name": "3000_UNIFICADA · 2026-12-19 14:48 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -68,9 +74,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (34)",
+          "name": "Antiguas (35)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2001_Elcano · 2026-12-19 15:10 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_15-10-17.m3u",
+              "import": true
+            },
             {
               "name": "2001_Elcano · 2026-12-19 14:48 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -290,9 +302,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (34)",
+          "name": "Antiguas (35)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2002_Mamandurrias · 2026-12-19 15:10 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_15-10-17.m3u",
+              "import": true
+            },
             {
               "name": "2002_Mamandurrias · 2026-12-19 14:48 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -830,9 +848,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (34)",
+          "name": "Antiguas (35)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 15:10 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_15-10-17.m3u",
+              "import": true
+            },
             {
               "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:48 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",

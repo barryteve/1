@@ -85,9 +85,9 @@ acestream://93b46b09e43b41a651f0c303214b7cf79263f28f
 #EXTINF:-1 tvg-name="M+ Golf 1080p *" group-title="MOVISTAR_DEPORTES",M+ Golf 1080p *
 acestream://9b47aa6d30cb6665a37a80ad390b33cac0bea6cb
 #EXTINF:-1 tvg-name="M+ Golf 1080p **" group-title="MOVISTAR_DEPORTES",M+ Golf 1080p **
-acestream://38ec6e05e29f817cf84d224e3341cb8e6c459e74
-#EXTINF:-1 tvg-name="M+ Golf 1080p **" group-title="MOVISTAR_DEPORTES",M+ Golf 1080p **
 acestream://7f57db43ed490c5ff8a75d7a45d64fd55a1a9ba8
+#EXTINF:-1 tvg-name="M+ Golf 1080p **" group-title="MOVISTAR_DEPORTES",M+ Golf 1080p **
+acestream://38ec6e05e29f817cf84d224e3341cb8e6c459e74
 #EXTINF:-1 tvg-name="M+ Golf 2 1080p *" group-title="MOVISTAR_DEPORTES",M+ Golf 2 1080p *
 acestream://a79daea45bdd414c5519469067a271a64b6c9ec1
 #EXTINF:-1 tvg-name="M+ Golf 2 FHDp *" group-title="ELCANO",M+ Golf 2 FHDp *
@@ -117,11 +117,11 @@ acestream://bab82b1b3213f55bb8a034824c41d4d130e01b2a
 #EXTINF:-1 tvg-name="M+ LALIGA 5 1080p **" group-title="LA_LIGA",M+ LALIGA 5 1080p **
 acestream://5bfaac61cd5d2338b5a0b68d1652702165fc3266
 #EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
-acestream://b91951d96a8365cb27a6820f40987a381d409497
-#EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
 acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
 #EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
 acestream://ad0e71b61c642f5586edaac5310f73243b28874e
+#EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
+acestream://b91951d96a8365cb27a6820f40987a381d409497
 #EXTINF:-1 tvg-name="M+ LaLiga Bar 1080p **" group-title="LA_LIGA",M+ LaLiga Bar 1080p **
 acestream://e0243fd200f6afefd835e68215d35f089960291e
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 1080p *" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 1080p *
@@ -163,9 +163,9 @@ acestream://3b8364bd98b5479b6583a5d7cec4723d2d3c33c8
 #EXTINF:-1 tvg-name="RFEF TV 1080p *" group-title="RFEF_TV",RFEF TV 1080p *
 acestream://097ec613bbbb0fc753239f16af88d71fc1d4cf90
 #EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
-acestream://d3a496789f9a468cbc5fa48c3cce54e5ff0553e2
-#EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
 acestream://7f555dd3f9b6eff41722476e8ad43b1753d75af1
+#EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
+acestream://d3a496789f9a468cbc5fa48c3cce54e5ff0553e2
 #EXTINF:-1 tvg-name="RFEF TV FHDp *" group-title="ELCANO",RFEF TV FHDp *
 acestream://0664b139ecacfe236cab92ebbb26f2d5a6816455
 #EXTINF:-1 tvg-name="RFEF TV FHDp *" group-title="ELCANO",RFEF TV FHDp *
@@ -189,7 +189,7 @@ acestream://98ca3466e722d21487635e3b73b791edd348e67f
 #EXTINF:-1 tvg-name="DAZN 1 1080p *" group-title="DAZN",DAZN 1 1080p *
 acestream://a2a16e1c30c4e84ae4e32b301f2b0520d27f3c2a
 #EXTINF:-1 tvg-name="DAZN 1 1080p **" group-title="DAZN",DAZN 1 1080p **
-acestream://f5371ced835f4b65c6c6d68b77ae68e3b302c3cc
+acestream://0fb3eb39901a7546e2595309032957a05b5cc8dd
 #EXTINF:-1 tvg-name="DAZN 1 720p *" group-title="DAZN",DAZN 1 720p *
 acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed
 #EXTINF:-1 tvg-name="DAZN 1 720p **" group-title="DAZN",DAZN 1 720p **
@@ -217,9 +217,9 @@ acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273
 #EXTINF:-1 tvg-name="DAZN Baloncesto 3 1080p **" group-title="BALONCESTO",DAZN Baloncesto 3 1080p **
 acestream://5a73d3adb05bf728ea7c0d7eaefeccd86e1cec47
 #EXTINF:-1 tvg-name="DAZN Baloncesto 3 720p *" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
-acestream://a8e0be22fe3d0bdd10747fae4ad24022c1efd46a
-#EXTINF:-1 tvg-name="DAZN Baloncesto 3 720p *" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
 acestream://07660d9f2e89f29b61cdf48310b0c3ae6e6be734
+#EXTINF:-1 tvg-name="DAZN Baloncesto 3 720p *" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
+acestream://a8e0be22fe3d0bdd10747fae4ad24022c1efd46a
 #EXTINF:-1 tvg-name="DAZN Baloncesto FHDp **" group-title="ELCANO",DAZN Baloncesto FHDp **
 acestream://e5b57c3919b1714f01cb6e5f1812d22aa87bae2b
 #EXTINF:-1 tvg-name="DAZN Baloncesto SDp *" group-title="ELCANO",DAZN Baloncesto SDp *
