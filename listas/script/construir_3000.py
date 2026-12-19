@@ -963,6 +963,7 @@ def main() -> None:
             atributos.append(f'tvg-id="{m3u_info["tvg_id"]}"')
         if m3u_info["logo_url"]:
             atributos.append(f'tvg-logo="{m3u_info["logo_url"]}"')
+        atributos.append('origin-list="2001-2012"')
         atributos.append(f'group-title="{m3u_info["grupo_final"]}"')
         attrs_str = (" " + " ".join(atributos)) if atributos else ""
 
