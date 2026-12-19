@@ -1,4 +1,5 @@
 import datetime
+from zoneinfo import ZoneInfo
 import json
 import re
 import unicodedata
@@ -665,16 +666,18 @@ ARCHIVO_000 = REPO_ROOT / "000"
 
 
 def actualizar_fecha_archivo_000(ahora: datetime.datetime, ruta: Path = ARCHIVO_000) -> bool:
-    """Actualiza el campo "author": "Actualizada DD/MM/AA" en el archivo 000 si existe."""
+    """Actualiza el campo "author": "Actualizada DD/MM/AA HH:MM" en el archivo 000 si existe."""
     if not ruta.is_file():
         print(f"AVISO: No se encontró {ruta}; no se actualiza la fecha.")
         return False
 
     contenido = ruta.read_text(encoding="utf-8")
-    fecha_corta = ahora.strftime("%d/%m/%y")
+    ahora_es = ahora.astimezone(ZoneInfo("Europe/Madrid"))
+    fecha_hora = ahora_es.strftime("%d/%m/%y %H:%M")
+
     nuevo_contenido, count = re.subn(
         r'("author"\s*:\s*")Actualizada\s+[^"]*(")',
-        rf'\g<1>Actualizada {fecha_corta}\g<2>',
+        rf'\g<1>Actualizada {fecha_hora}\g<2>',
         contenido,
         count=1,
     )
@@ -684,10 +687,10 @@ def actualizar_fecha_archivo_000(ahora: datetime.datetime, ruta: Path = ARCHIVO_
 
     if nuevo_contenido != contenido:
         ruta.write_text(nuevo_contenido, encoding="utf-8")
-        print(f"Fecha actualizada en {ruta.relative_to(REPO_ROOT)}: Actualizada {fecha_corta}")
+        print(f"Fecha y hora actualizadas en {ruta.relative_to(REPO_ROOT)}: Actualizada {fecha_hora}")
         return True
 
-    print(f"Fecha en {ruta.relative_to(REPO_ROOT)} ya está en Actualizada {fecha_corta}.")
+    print(f"Fecha y hora en {ruta.relative_to(REPO_ROOT)} ya están en Actualizada {fecha_hora}.")
     return False
 
 
