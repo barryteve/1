@@ -1,9 +1,9 @@
 # Registro 3000_UNIFICADA
 
-- **Actualizado:** 2026-12-19 15:33:42 UTC
+- **Actualizado:** 2026-12-19 16:03:19 UTC
 - **Index vigente actualizado:** `listas/vigentes/3000`
-- **Entradas publicadas en 3000_UNIFICADA:** 376
-- **Backups JSON originales:** `listas/snapshots/json/<carpeta>/2026-12-19_15-33-42.json`
-- **Backups M3U anteriores:** `listas/snapshots/m3u/<carpeta>/<nombre>_2026-12-19_15-33-42.m3u` (4 creados)
+- **Entradas publicadas en 3000_UNIFICADA:** 375
+- **Backups JSON originales:** `listas/snapshots/json/<carpeta>/2026-12-19_16-03-19.json`
+- **Backups M3U anteriores:** `listas/snapshots/m3u/<carpeta>/<nombre>_2026-12-19_16-03-19.m3u` (4 creados)
 - **Snapshots JSON generados en esta ejecución:** 12
-- **Regla de publicación:** Ordenado según `logos.json`, deduplicado por `acestream_id` y con los 4 últimos caracteres del ID.
+- **Regla de publicación:** Ordenado según `logos_3000.json`, deduplicado por `acestream_id`, nombres normalizados y con los 4 últimos caracteres del ID.
