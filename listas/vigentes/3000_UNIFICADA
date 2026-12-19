@@ -210,6 +210,8 @@ acestream://9732997a3f8e243f8a4b2bb780892909b32f9990
 acestream://7bd9eb646507e01086eb535511f378a75b8bea63
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 3108
 acestream://626f30abf7243049bbb9035218784265976d3108
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 3c2a
+acestream://a2a16e1c30c4e84ae4e32b301f2b0520d27f3c2a
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 b151
 acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 f025
@@ -748,5 +750,5 @@ acestream://68982ec52a32a711a44625f6e1a835acd9032a74
 acestream://4228faa494bcc8c5f6549bce4bdfe6f6d6abeb05
 #EXTINF:-1 tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3E%C5%8A%CE%94%C5%8A%D1%B2%E2%9F%86%CE%93%C9%8C%CE%9E%CE%94%CE%9C%E2%9F%86%3C/text%3E%3C/svg%3E" group-title="DIRECTOS EVENTOS",ŊΔŊѲ ΓɌΞΔΜ 0502
 acestream://3c49188ac3b8fa1f6661ee49213387b1a12e0502
-#EXTINF:-1 group-title="🔑 тест",f36d25e7e52f1ba8d7e56eb859c636563214f541 f541
-acestream://f36d25e7e52f1ba8d7e56eb859c636563214f541
+#EXTINF:-1 group-title="ref_resolved",LUZ New Era bcc5
+acestream://41a051a26256fc31000166d642bf0c407221bcc5
