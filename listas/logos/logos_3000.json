@@ -1,14 +1,5 @@
 [
   {
-    "canal_raw": "🔹Movistar La Liga [ Shickat ]",
-    "canal_estandarizado": "Dazn LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
-    "acestream_id": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
     "canal_raw": "🔹Dazn La Liga",
     "canal_estandarizado": "Dazn LaLiga 1",
     "group_title": "LA LIGA",
@@ -342,21 +333,21 @@
     "activo": true
   },
   {
-    "canal_raw": "⚽⚽ MOVISTAR LIGA 3 1080P ⚽⚽",
+    "canal_raw": "🐸🐸🐸 MOVISTAR LIGA🐸🐸🐸",
     "canal_estandarizado": "M LaLiga 1",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "571ce113b9d600a145766443d7417eccab2e1846",
+    "acestream_id": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
     "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
-    "canal_raw": "🏆🏆LIGA CAMPEONES 🏆🏆",
-    "canal_estandarizado": "M LaLiga 1",
+    "canal_raw": "🔹Movistar La Liga 3",
+    "canal_estandarizado": "M LaLiga 3",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "a04015db1c03bf7b0f58702fb253da3c3f375f65",
-    "lista_origen": "2005 Nanostreams",
+    "acestream_id": "571ce113b9d600a145766443d7417eccab2e1846",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
@@ -643,6 +634,15 @@
     "canal_estandarizado": "Liga de Campeones",
     "group_title": "LA LIGA DE CAMPEONES",
     "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
+    "acestream_id": "a04015db1c03bf7b0f58702fb253da3c3f375f65",
+    "lista_origen": "2010 Euphorbia Champion",
+    "activo": true
+  },
+  {
+    "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
+    "canal_estandarizado": "Liga de Campeones",
+    "group_title": "LA LIGA DE CAMPEONES",
+    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "ac21a32b6a6eaded381caa508d1a83c796b36cba",
     "lista_origen": "2010 Euphorbia Champion",
     "activo": true
@@ -676,7 +676,7 @@
   },
   {
     "canal_raw": "🔹Liga de Campeones 11",
-    "canal_estandarizado": "Liga de Campeones",
+    "canal_estandarizado": "Liga de Campeones 11",
     "group_title": "LA LIGA DE CAMPEONES",
     "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "41f476ec85da28deeb6492a9804c1d493a884627",
@@ -685,7 +685,7 @@
   },
   {
     "canal_raw": "🔹Liga de Campeones 10",
-    "canal_estandarizado": "Liga de Campeones",
+    "canal_estandarizado": "Liga de Campeones 10",
     "group_title": "LA LIGA DE CAMPEONES",
     "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "927ddafbf6c37881023b3a9dec3c4a26480d488f",
@@ -703,7 +703,7 @@
   },
   {
     "canal_raw": "🏆🏆 LIGA CAMPEONES 3🏆🏆",
-    "canal_estandarizado": "Liga de Campeones",
+    "canal_estandarizado": "Liga de Campeones 3",
     "group_title": "LA LIGA DE CAMPEONES",
     "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "90f7941c6bf7ca4b18084a1dca7bc15b9b179373",
@@ -712,7 +712,7 @@
   },
   {
     "canal_raw": "🏆🏆LIGA CAMPEONES 4🏆🏆",
-    "canal_estandarizado": "Liga de Campeones",
+    "canal_estandarizado": "Liga de Campeones 4",
     "group_title": "LA LIGA DE CAMPEONES",
     "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
@@ -721,7 +721,7 @@
   },
   {
     "canal_raw": "🏆🏆 LIGA CAMPEONES 2🏆🏆",
-    "canal_estandarizado": "Liga de Campeones",
+    "canal_estandarizado": "Liga de Campeones 2",
     "group_title": "LA LIGA DE CAMPEONES",
     "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
     "acestream_id": "338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
@@ -2439,21 +2439,21 @@
     "activo": true
   },
   {
-    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+    "canal_raw": "Dazn MotoGP FHDp *",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "aaf8f939186264a31449c5e31ebf424965b0369f",
-    "lista_origen": "2006 Euphorbia",
+    "lista_origen": "2002 Mamandurrias",
     "activo": true
   },
   {
-    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+    "canal_raw": "Dazn MotoGP FHDp *",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "002ebb242685b729fd1235fc24c93110593343a6",
-    "lista_origen": "2012 Euphorbia MotoGP",
+    "lista_origen": "2002 Mamandurrias",
     "activo": true
   },
   {
@@ -2763,12 +2763,12 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹Movistar Plus [ Shickat ]",
+    "canal_raw": "📺📺  MOVISTAR PLUS  📺📺",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-    "lista_origen": "2004 Ordóñez",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
@@ -3372,15 +3372,6 @@
     "logo": "",
     "acestream_id": "f36d25e7e52f1ba8d7e56eb859c636563214f541",
     "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "LUZ —> New Era",
-    "canal_estandarizado": "LUZ New Era",
-    "group_title": "ref_resolved",
-    "logo": "",
-    "acestream_id": "41a051a26256fc31000166d642bf0c407221bcc5",
-    "lista_origen": "2002 Mamandurrias",
     "activo": true
   }
 ]
