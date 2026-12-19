@@ -966,6 +966,9 @@ def main() -> None:
             if es_manual and str(cfg_canal.get("group_title") or "").strip()
             else str(cfg_canal.get("group_title") or grupo_lista or "SIN ASIGNAR").strip()
         ) or "SIN ASIGNAR"
+        logo_url = str(cfg_canal.get("logo") or "").strip()
+        tvg_id = str(cfg_canal.get("tvg-id") or cfg_canal.get("tvg_id") or "").strip()
+
         exact_match = por_exacto.get(limpiar_emoticonos(raw).lower())
         if exact_match:
             grupo_final = (
@@ -982,9 +985,6 @@ def main() -> None:
             nombre_base_limpio = formar_nombre_final(nombre_base_cfg or sugerir_nombre_estandar(raw), raw=raw, ace_id="")
 
         nombre_unificada = formar_nombre_final(nombre_base_limpio, raw=raw, ace_id=ace_id)
-
-        logo_url = str(cfg_canal.get("logo") or "").strip()
-        tvg_id = str(cfg_canal.get("tvg-id") or cfg_canal.get("tvg_id") or "").strip()
 
         orden_logos = cfg_canal.get("_orden_logos")
         if orden_logos is not None:
