@@ -569,6 +569,10 @@ def cargar_orden_grupos(ruta: Path = ARCHIVO_ORDEN_GRUPOS) -> list[str]:
         pass
     return []
 
+
+def _norm_grupo_key(g: str) -> str:
+    return re.sub(r"[\s_]+", " ", limpiar_emoticonos(str(g or "")).strip().lower())
+
 def cargar_logos_json(ruta: Path = ARCHIVO_LOGOS) -> list[dict]:
     if not ruta.is_file():
         return []
@@ -889,7 +893,15 @@ def main() -> None:
 
     logos_previos = cargar_logos_json(ARCHIVO_LOGOS)
     orden_grupos_guardado = cargar_orden_grupos(ARCHIVO_ORDEN_GRUPOS)
-    orden_grupos_map = {g: i for i, g in enumerate(orden_grupos_guardado)}
+    if not orden_grupos_guardado and logos_previos:
+        vistos_g: list[str] = []
+        for entry in logos_previos:
+            if isinstance(entry, dict):
+                g_e = str(entry.get("group_title") or "").strip()
+                if g_e and g_e not in vistos_g:
+                    vistos_g.append(g_e)
+        orden_grupos_guardado = vistos_g
+    orden_grupos_map = {_norm_grupo_key(g): i for i, g in enumerate(orden_grupos_guardado)}
     por_hash, por_exacto, por_norm, lista_ordenada = construir_indices_logos(logos_previos)
 
     ahora_utc = datetime.datetime.now(datetime.timezone.utc)
@@ -1070,7 +1082,8 @@ def main() -> None:
         lineas_m3u.append(f'acestream://{m3u_info["ace_id"]}')
 
         if logo_info is not None:
-            logos_actualizados.append(logo_info)
+            logo_con_num = {**logo_info, "canal_num": len(logos_actualizados) + 1}
+            logos_actualizados.append(logo_con_num)
 
     # Conservar historial de entradas previas no presentes en la tanda actual
     for entry in logos_previos:
