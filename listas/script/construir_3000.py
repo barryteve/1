@@ -892,14 +892,24 @@ def main() -> None:
 
         cfg_canal = buscar_config_canal(raw, ace_id, por_hash, por_exacto, por_norm, lista_ordenada)
 
+        es_manual = bool(cfg_canal.get("manual") or cfg_canal.get("bloqueado_manual"))
         activo = bool(cfg_canal.get("activo", True)) if "activo" in cfg_canal else True
         if not activo:
             continue
 
-        grupo_final = str(cfg_canal.get("group_title") or grupo_lista or "SIN ASIGNAR").strip() or "SIN ASIGNAR"
+        grupo_final = (
+            str(cfg_canal.get("group_title") or "").strip()
+            if es_manual and str(cfg_canal.get("group_title") or "").strip()
+            else str(cfg_canal.get("group_title") or grupo_lista or "SIN ASIGNAR").strip()
+        ) or "SIN ASIGNAR"
         nombre_base = str(cfg_canal.get("canal_estandarizado") or "").strip()
-        nombre_unificada = normalizar_nombre_coherente(raw, nombre_base, ace_id)
-        nombre_base_limpio = re.sub(rf"\s+{re.escape(ace_id[-4:])}$", "", nombre_unificada, flags=re.IGNORECASE).strip()
+        if nombre_base:
+            nombre_base_limpio = re.sub(r"\s+[0-9a-fA-F]{4}$", "", nombre_base).strip() or nombre_base
+            sufijo = limpiar_hash(ace_id)[-4:]
+            nombre_unificada = f"{nombre_base_limpio} {sufijo}".strip() if sufijo else nombre_base_limpio
+        else:
+            nombre_unificada = normalizar_nombre_coherente(raw, "", ace_id)
+            nombre_base_limpio = re.sub(r"\s+[0-9a-fA-F]{4}$", "", nombre_unificada, flags=re.IGNORECASE).strip()
 
         logo_url = str(cfg_canal.get("logo") or "").strip()
         tvg_id = str(cfg_canal.get("tvg-id") or cfg_canal.get("tvg_id") or "").strip()
@@ -962,14 +972,20 @@ def main() -> None:
         if logo_info is not None:
             logos_actualizados.append(logo_info)
 
-    # Conservar historial de entradas previas no presentes en la tanda actual como inactivas
+    # Conservar historial de entradas previas no presentes en la tanda actual
     for entry in logos_previos:
         if not isinstance(entry, dict):
             continue
         h_prev = limpiar_hash(entry.get("acestream_id") or entry.get("hash") or entry.get("url") or "")
+        es_manual_prev = bool(entry.get("manual") or entry.get("bloqueado_manual"))
         if h_prev and h_prev not in vistos_hash:
             vistos_hash.add(h_prev)
-            logos_actualizados.append({**entry, "activo": False})
+            if es_manual_prev:
+                logos_actualizados.append(dict(entry))
+            else:
+                logos_actualizados.append({**entry, "activo": False})
+        elif not h_prev and es_manual_prev:
+            logos_actualizados.append(dict(entry))
 
     contenido_unificado = "\n".join(lineas_m3u) + "\n"
 
