@@ -181,9 +181,9 @@ acestream://95b4a701f6744315668812c6a212499edeffd4f2
 #EXTINF:-1 tvg-name="Eurosport 2 720p **" group-title="EUROSPORT",Eurosport 2 720p **
 acestream://728d01273d964f0ee3eae01b7605b0308f883501
 #EXTINF:-1 tvg-name="Sky Sport Golf **" group-title="GOLF",Sky Sport Golf **
-acestream://74f30eb6bc178a91634cb0e66785b294ed622099
-#EXTINF:-1 tvg-name="Sky Sport Golf **" group-title="GOLF",Sky Sport Golf **
 acestream://95a2caf576cdb487c4178631445b9fe50b916358
+#EXTINF:-1 tvg-name="Sky Sport Golf **" group-title="GOLF",Sky Sport Golf **
+acestream://74f30eb6bc178a91634cb0e66785b294ed622099
 #EXTINF:-1 tvg-name="Sky Sport Tennis 1080p **" group-title="TENNIS",Sky Sport Tennis 1080p **
 acestream://04bba15a94e731212dd414aa5c50ca3c208aee34
 #EXTINF:-1 tvg-name="Sky Sports Golf 720p *" group-title="GOLF",Sky Sports Golf 720p *

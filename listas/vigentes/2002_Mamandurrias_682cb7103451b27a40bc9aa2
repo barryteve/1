@@ -263,9 +263,9 @@ acestream://2eedcbcc7173d3622804609460687d3e5a19e1ff
 #EXTINF:-1 tvg-name="NBC Sports FHDp *" group-title="ELCANO",NBC Sports FHDp *
 acestream://9e3925c9bef352725ea7226a29662b8fa29485df
 #EXTINF:-1 tvg-name="Sky Sport Golf **" group-title="GOLF",Sky Sport Golf **
-acestream://74f30eb6bc178a91634cb0e66785b294ed622099
-#EXTINF:-1 tvg-name="Sky Sport Golf **" group-title="GOLF",Sky Sport Golf **
 acestream://95a2caf576cdb487c4178631445b9fe50b916358
+#EXTINF:-1 tvg-name="Sky Sport Golf **" group-title="GOLF",Sky Sport Golf **
+acestream://74f30eb6bc178a91634cb0e66785b294ed622099
 #EXTINF:-1 tvg-name="Sky Sport Tennis 1080p **" group-title="TENNIS",Sky Sport Tennis 1080p **
 acestream://04bba15a94e731212dd414aa5c50ca3c208aee34
 #EXTINF:-1 tvg-name="Sky Sport Tennis FHDp *" group-title="ELCANO",Sky Sport Tennis FHDp *
