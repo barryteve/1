@@ -10,15 +10,15 @@
     {
       "name": "🏴‍☠️ AceSport",
       "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
-      "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000",
-      "import": true
-    },
-    {
-      "name": "🏴‍☠️ AceSport 2",
-      "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
       "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/3000",
       "import": true
     },
+    #{
+    #  "name": "🏴‍☠️ AceSport 2",
+    #  "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
+    #  "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000",
+    #  "import": true
+    #},
 
     {
       "name": "🏴‍☠️ TDT",
