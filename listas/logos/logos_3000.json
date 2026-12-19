@@ -1,4 +1,3 @@
-
 [
   {
     "canal_raw": "🔹Movistar La Liga 3",
@@ -1105,15 +1104,6 @@
     "logo": "https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75",
     "acestream_id": "1a8dec8296b7811b96d8890ab58d50999544d873",
     "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "DAZN 4 1080p *",
-    "canal_estandarizado": "DAZN 4",
-    "group_title": "DAZN",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn04.png?w=96&h=72&tok=fc8f17",
-    "acestream_id": "84d4a97e05e2bd5885eb9b0bc07aa95e8f4f079d",
-    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -2449,21 +2439,21 @@
     "activo": true
   },
   {
-    "canal_raw": "Dazn MotoGP FHDp *",
+    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "aaf8f939186264a31449c5e31ebf424965b0369f",
-    "lista_origen": "2002 Mamandurrias",
+    "lista_origen": "2006 Euphorbia",
     "activo": true
   },
   {
-    "canal_raw": "Dazn MotoGP FHDp *",
+    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "002ebb242685b729fd1235fc24c93110593343a6",
-    "lista_origen": "2002 Mamandurrias",
+    "lista_origen": "2012 Euphorbia MotoGP",
     "activo": true
   },
   {
@@ -2773,12 +2763,12 @@
     "activo": true
   },
   {
-    "canal_raw": "📺📺  MOVISTAR PLUS  📺📺",
+    "canal_raw": "🔹Movistar Plus [ Shickat ]",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-    "lista_origen": "2005 Nanostreams",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
