@@ -32,12 +32,26 @@ acestream://1aacd162a6e6fcd06216da5a39ebe335ad2a97b4
 acestream://1c2b17f41b46cabbc60c64d500fd4a07b1089b7b
 #EXTINF:-1 tvg-name="Esport3 SDp **" group-title="ELCANO",Esport3 SDp **
 acestream://ff162bf69c1579edf953bf76933c80b1c7e893d0
+#EXTINF:-1 tvg-name="M+ Baloncesto 1080p *" group-title="BALONCESTO",M+ Baloncesto 1080p *
+acestream://3d4a0549e7812c22cedcb1d79a79064a17fb7636
+#EXTINF:-1 tvg-name="M+ Baloncesto 1080p **" group-title="BALONCESTO",M+ Baloncesto 1080p **
+acestream://e683ac498f7789208e498ddb1dfc7c43f3c850c9
+#EXTINF:-1 tvg-name="M+ Baloncesto 2 1080p **" group-title="BALONCESTO",M+ Baloncesto 2 1080p **
+acestream://48560b90a60b0824b9444d0e0d4f46f74dae1a08
+#EXTINF:-1 tvg-name="M+ Baloncesto 3 1080p *" group-title="BALONCESTO",M+ Baloncesto 3 1080p *
+acestream://d3ef29903f8ec9e5c8b8d20243646be19f233089
 #EXTINF:-1 tvg-name="M+ Baloncesto 3 1080p **" group-title="BALONCESTO",M+ Baloncesto 3 1080p **
 acestream://1afd8eab383acd24cb1f98bbd0c8d152474223e2
 #EXTINF:-1 tvg-name="M+ Baloncesto 3 FHDp *" group-title="ELCANO",M+ Baloncesto 3 FHDp *
 acestream://e675aecf437124d37f7f2daf31669f1af532a50c
 #EXTINF:-1 tvg-name="M+ Baloncesto 3 FHDp **" group-title="ELCANO",M+ Baloncesto 3 FHDp **
 acestream://70f7638f664442f1a1d4c2389bed5346e4b72dfb
+#EXTINF:-1 tvg-name="M+ Baloncesto 4 1080p *" group-title="BALONCESTO",M+ Baloncesto 4 1080p *
+acestream://e01c8d655cb8e8b7bb9630dc4352f82ea595b281
+#EXTINF:-1 tvg-name="M+ Baloncesto 4 1080p **" group-title="BALONCESTO",M+ Baloncesto 4 1080p **
+acestream://77712aacf126763af96a8fc77d2912b3ce580b1e
+#EXTINF:-1 tvg-name="M+ Baloncesto 5 1080p *" group-title="BALONCESTO",M+ Baloncesto 5 1080p *
+acestream://48bce686e397a14f85fccd4429f235743500a112
 #EXTINF:-1 tvg-name="M+ Baloncesto 5 1080p **" group-title="BALONCESTO",M+ Baloncesto 5 1080p **
 acestream://ae233126733d737170f119fb71a75cfe0e58cf9f
 #EXTINF:-1 tvg-name="M+ Baloncesto 720p **" group-title="BALONCESTO",M+ Baloncesto 720p **
@@ -89,9 +103,9 @@ acestream://c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9
 #EXTINF:-1 tvg-name="M+ Golf SDp *" group-title="ELCANO",M+ Golf SDp *
 acestream://c50eeeff75b016cc115842cd2db4e80c5615e89a
 #EXTINF:-1 tvg-name="M+ LaLiga 1080p *" group-title="LA_LIGA",M+ LaLiga 1080p *
-acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
-#EXTINF:-1 tvg-name="M+ LaLiga 1080p *" group-title="LA_LIGA",M+ LaLiga 1080p *
 acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
+#EXTINF:-1 tvg-name="M+ LaLiga 1080p *" group-title="LA_LIGA",M+ LaLiga 1080p *
+acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
 #EXTINF:-1 tvg-name="M+ LaLiga 1080p **" group-title="LA_LIGA",M+ LaLiga 1080p **
 acestream://2aac40ea49f27285e810735b3a17c8fc8c4969cd
 #EXTINF:-1 tvg-name="M+ LaLiga 2 720p **" group-title="LA_LIGA",M+ LaLiga 2 720p **
@@ -107,9 +121,9 @@ acestream://bab82b1b3213f55bb8a034824c41d4d130e01b2a
 #EXTINF:-1 tvg-name="M+ LALIGA 5 1080p **" group-title="LA_LIGA",M+ LALIGA 5 1080p **
 acestream://5bfaac61cd5d2338b5a0b68d1652702165fc3266
 #EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
-acestream://b91951d96a8365cb27a6820f40987a381d409497
-#EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
 acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
+#EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
+acestream://b91951d96a8365cb27a6820f40987a381d409497
 #EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
 acestream://ad0e71b61c642f5586edaac5310f73243b28874e
 #EXTINF:-1 tvg-name="M+ LaLiga Bar 1080p **" group-title="LA_LIGA",M+ LaLiga Bar 1080p **
@@ -153,9 +167,9 @@ acestream://3b8364bd98b5479b6583a5d7cec4723d2d3c33c8
 #EXTINF:-1 tvg-name="RFEF TV 1080p *" group-title="RFEF_TV",RFEF TV 1080p *
 acestream://097ec613bbbb0fc753239f16af88d71fc1d4cf90
 #EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
-acestream://85c958c2cbdc0d2c6eb66132feb4f586f4e6f430
-#EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
 acestream://6b47868de395e449bf70b3e758fad17bfb008df3
+#EXTINF:-1 tvg-name="RFEF TV 1080p **" group-title="RFEF_TV",RFEF TV 1080p **
+acestream://85c958c2cbdc0d2c6eb66132feb4f586f4e6f430
 #EXTINF:-1 tvg-name="RFEF TV FHDp *" group-title="ELCANO",RFEF TV FHDp *
 acestream://0664b139ecacfe236cab92ebbb26f2d5a6816455
 #EXTINF:-1 tvg-name="RFEF TV FHDp *" group-title="ELCANO",RFEF TV FHDp *
@@ -196,6 +210,8 @@ acestream://f4958817a6183f04b9471b646fe341cb20a75653
 acestream://a980db50775dde211934cb7420465305bb7d9998
 #EXTINF:-1 tvg-name="DAZN 4 1080p *" group-title="DAZN",DAZN 4 1080p *
 acestream://84d4a97e05e2bd5885eb9b0bc07aa95e8f4f079d
+#EXTINF:-1 tvg-name="DAZN Baloncesto 1080p **" group-title="BALONCESTO",DAZN Baloncesto 1080p **
+acestream://e5b2076aa993e2b52a05311fb06c72f398fa68e5
 #EXTINF:-1 tvg-name="DAZN Baloncesto 2 1080p **" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
 acestream://9e271b0a3c1da36bc510799c13af04793220d1f9
 #EXTINF:-1 tvg-name="DAZN Baloncesto 2 1080p **" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
@@ -206,6 +222,8 @@ acestream://93524b3f52055763a311b2683632bb48bf1cdd65
 acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273
 #EXTINF:-1 tvg-name="DAZN Baloncesto 3 1080p **" group-title="BALONCESTO",DAZN Baloncesto 3 1080p **
 acestream://293b69fa9ddccd1fdd215e4f19b69c8a651aadc9
+#EXTINF:-1 tvg-name="DAZN Baloncesto 3 720p *" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
+acestream://a8e0be22fe3d0bdd10747fae4ad24022c1efd46a
 #EXTINF:-1 tvg-name="DAZN Baloncesto 3 720p *" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
 acestream://07660d9f2e89f29b61cdf48310b0c3ae6e6be734
 #EXTINF:-1 tvg-name="DAZN Baloncesto FHDp **" group-title="ELCANO",DAZN Baloncesto FHDp **
