@@ -1,5 +1,14 @@
 [
   {
+    "canal_raw": "🔹Movistar La Liga HDR 💯",
+    "canal_estandarizado": "🔹Movistar La Liga HDR 💯",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "7108ad98920a87cc7dc857748e69a5d725890b98",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
     "canal_raw": "🔹Dazn La Liga",
     "canal_estandarizado": "Dazn LaLiga 1",
     "group_title": "LA LIGA",
@@ -54,42 +63,6 @@
     "activo": true
   },
   {
-    "canal_raw": "DAZN LaLiga 720p **",
-    "canal_estandarizado": "DAZN LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
-    "acestream_id": "f34330d75c0c85810b604e4ee4021dd501472589",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "DAZN LaLiga 1080p **",
-    "canal_estandarizado": "DAZN LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
-    "acestream_id": "1ad86bb23e7059259b8fcdb68168661ffdd55bca",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "Dazn laliga FHD",
-    "canal_estandarizado": "DAZN LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
-    "acestream_id": "3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa",
-    "lista_origen": "2008 Matteo",
-    "activo": true
-  },
-  {
-    "canal_raw": "⚽⚽ MOVISTAR LIGA 2 1080P ⚽⚽",
-    "canal_estandarizado": "DAZN LaLiga 2",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
-    "acestream_id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
-    "lista_origen": "2005 Nanostreams",
-    "activo": true
-  },
-  {
     "canal_raw": "DAZN LaLiga 2",
     "canal_estandarizado": "DAZN LaLiga 2",
     "group_title": "LA LIGA",
@@ -136,7 +109,7 @@
   },
   {
     "canal_raw": "DAZN LaLiga 2 720p **",
-    "canal_estandarizado": "DAZN LaLiga 2",
+    "canal_estandarizado": "DAZN LaLiga 2 720p **",
     "group_title": "LA LIGA",
     "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
     "acestream_id": "d5d25040064f8a50dfc732fd2a2a11ebbc073b76",
@@ -144,17 +117,8 @@
     "activo": true
   },
   {
-    "canal_raw": "DAZN LaLiga 2 1080p **",
-    "canal_estandarizado": "DAZN LaLiga 2",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
-    "acestream_id": "5007b960a00fa6fac1bfd6bf56f3af0e8d755991",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
     "canal_raw": "🎱🎱DAZN LA LIGA 2 1080P🎱🎱",
-    "canal_estandarizado": "DAZN LaLiga 2",
+    "canal_estandarizado": "DAZN LaLiga 2 1080",
     "group_title": "LA LIGA",
     "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
     "acestream_id": "b63fcadc2390455d8a328f6c16b8b0a9adec21a3",
@@ -162,8 +126,17 @@
     "activo": true
   },
   {
+    "canal_raw": "DAZN LaLiga 2 1080p **",
+    "canal_estandarizado": "DAZN LaLiga 2 1080p **",
+    "group_title": "LA LIGA",
+    "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
+    "acestream_id": "5007b960a00fa6fac1bfd6bf56f3af0e8d755991",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
     "canal_raw": "DAZN LaLiga 4 720p **",
-    "canal_estandarizado": "DAZN LaLiga 4",
+    "canal_estandarizado": "DAZN LaLiga 4 720p **",
     "group_title": "LA LIGA",
     "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
     "acestream_id": "2d450118c9b3c5d9996a48d380d7b2f8bfd39e5f",
@@ -172,11 +145,38 @@
   },
   {
     "canal_raw": "DAZN LaLiga 5 1080p **",
-    "canal_estandarizado": "DAZN LaLiga 5",
+    "canal_estandarizado": "DAZN LaLiga 5 1080p **",
     "group_title": "LA LIGA",
     "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
     "acestream_id": "404e290adeff0ff5829b40d35650ecd8b7275b59",
     "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "DAZN LaLiga 720p **",
+    "canal_estandarizado": "DAZN LaLiga 720p **",
+    "group_title": "LA LIGA",
+    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "acestream_id": "f34330d75c0c85810b604e4ee4021dd501472589",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "DAZN LaLiga 1080p **",
+    "canal_estandarizado": "DAZN LaLiga 1080p **",
+    "group_title": "LA LIGA",
+    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "acestream_id": "1ad86bb23e7059259b8fcdb68168661ffdd55bca",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "Dazn laliga FHD",
+    "canal_estandarizado": "Dazn laliga FHD",
+    "group_title": "LA LIGA",
+    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "acestream_id": "3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa",
+    "lista_origen": "2008 Matteo",
     "activo": true
   },
   {
@@ -225,51 +225,6 @@
     "activo": true
   },
   {
-    "canal_raw": "M+ LaLiga 720p *",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "M+ LaLiga 720p *",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "ad0e71b61c642f5586edaac5310f73243b28874e",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "M+ LaLiga 720p *",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "b91951d96a8365cb27a6820f40987a381d409497",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_raw": "⚽⚽ MOVISTAR LA LIGA 1080P⚽⚽",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "623f9ce3c4adfcd9771da41a6cc433632cf2c680",
-    "lista_origen": "2005 Nanostreams",
-    "activo": true
-  },
-  {
-    "canal_raw": "M+ LaLiga 1080p *",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
     "canal_raw": "🔹Movistar La Liga HDR [ El Cano ] sd",
     "canal_estandarizado": "M LaLiga 1",
     "group_title": "LA LIGA",
@@ -288,15 +243,6 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹Movistar La Liga HDR 💯",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "7108ad98920a87cc7dc857748e69a5d725890b98",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
     "canal_raw": "🔹Movistar La Liga 2 [ Shickat ]",
     "canal_estandarizado": "M LaLiga 2",
     "group_title": "LA LIGA",
@@ -306,30 +252,12 @@
     "activo": true
   },
   {
-    "canal_raw": "M+ LaLiga 2 720p **",
-    "canal_estandarizado": "M LaLiga 2",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "9e243c5ee233aa3862796ed4db2dd881d89601c6",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
     "canal_raw": "🔹Movistar La Liga 3",
     "canal_estandarizado": "M LaLiga 3",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "571ce113b9d600a145766443d7417eccab2e1846",
     "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "M+ LaLiga 3 720p *",
-    "canal_estandarizado": "M LaLiga 3",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "4446cf1f02bb2f26cb6cacde0fa9c02eee7d0fcd",
-    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -351,17 +279,26 @@
     "activo": true
   },
   {
-    "canal_raw": "M+ LaLiga 4 1080p *",
-    "canal_estandarizado": "M LaLiga 4",
+    "canal_raw": "M+ LaLiga 2 720p **",
+    "canal_estandarizado": "M LaLiga 2 720p **",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "bcb1fd32937fd165753d203c01c36b53915f0a42",
+    "acestream_id": "9e243c5ee233aa3862796ed4db2dd881d89601c6",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "M+ LaLiga 3 720p *",
+    "canal_estandarizado": "M LaLiga 3 720p *",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "4446cf1f02bb2f26cb6cacde0fa9c02eee7d0fcd",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
     "canal_raw": "M+ LaLiga 4 720p **",
-    "canal_estandarizado": "M LaLiga 4",
+    "canal_estandarizado": "M LaLiga 4 720p",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "bab82b1b3213f55bb8a034824c41d4d130e01b2a",
@@ -369,8 +306,17 @@
     "activo": true
   },
   {
+    "canal_raw": "M+ LaLiga 4 1080p *",
+    "canal_estandarizado": "M LaLiga 4 1080p",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "bcb1fd32937fd165753d203c01c36b53915f0a42",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
     "canal_raw": "M+ LALIGA 5 1080p **",
-    "canal_estandarizado": "M LALIGA 5",
+    "canal_estandarizado": "M LALIGA 5 1080p",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "5bfaac61cd5d2338b5a0b68d1652702165fc3266",
@@ -378,8 +324,44 @@
     "activo": true
   },
   {
+    "canal_raw": "M+ LaLiga 720p *",
+    "canal_estandarizado": "M LaLiga 720p",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "M+ LaLiga 720p *",
+    "canal_estandarizado": "M LaLiga 720p",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "ad0e71b61c642f5586edaac5310f73243b28874e",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "M+ LaLiga 720p *",
+    "canal_estandarizado": "M LaLiga 720p",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "b91951d96a8365cb27a6820f40987a381d409497",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "M+ LaLiga 1080p *",
+    "canal_estandarizado": "M LaLiga 1080p",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
     "canal_raw": "M+ LaLiga 1080p **",
-    "canal_estandarizado": "M LaLiga",
+    "canal_estandarizado": "M LaLiga 1080p **",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "2aac40ea49f27285e810735b3a17c8fc8c4969cd",
@@ -388,11 +370,29 @@
   },
   {
     "canal_raw": "M+ LaLiga Bar 1080p **",
-    "canal_estandarizado": "M LaLiga bar",
+    "canal_estandarizado": "M LaLiga Bar 1080p **",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "e0243fd200f6afefd835e68215d35f089960291e",
     "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "⚽⚽ MOVISTAR LIGA 2 1080P ⚽⚽",
+    "canal_estandarizado": "M LA LIGA 2 1080",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
+    "acestream_id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
+    "lista_origen": "2005 Nanostreams",
+    "activo": true
+  },
+  {
+    "canal_raw": "⚽⚽ MOVISTAR LA LIGA 1080P⚽⚽",
+    "canal_estandarizado": "M LA LIGA 1080",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "623f9ce3c4adfcd9771da41a6cc433632cf2c680",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
@@ -916,6 +916,15 @@
     "acestream_id": "41f476ec85da28deeb6492a9804c1d493a884627",
     "lista_origen": "2004 Ordóñez",
     "activo": true
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 1080p *",
+    "canal_estandarizado": "Liga de Campeones 1 1080p *",
+    "group_title": "LA LIGA DE CAMPEONES",
+    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
+    "acestream_id": "03d050d08fca172e9e66114e31e71c23fe0d37ee",
+    "lista_origen": "2001 Elcano",
+    "activo": false
   },
   {
     "canal_raw": "🄳🄰🅉🄽 1",
@@ -1510,6 +1519,15 @@
     "acestream_id": "594b59d435527327c9b6965f247995b907bfc285",
     "lista_origen": "2003 Shickat",
     "activo": true
+  },
+  {
+    "canal_raw": "M+ Deportes 1080p **",
+    "canal_estandarizado": "M Deportes 1",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png",
+    "acestream_id": "1ea99918b72ea4de0c4d55a2555f475b3ae41bd9",
+    "lista_origen": "2001 Elcano",
+    "activo": false
   },
   {
     "canal_raw": "Azteca 7 SDp **",
@@ -3346,24 +3364,6 @@
     "acestream_id": "3c49188ac3b8fa1f6661ee49213387b1a12e0502",
     "lista_origen": "2005 Nanostreams",
     "activo": true
-  },
-  {
-    "canal_raw": "M+ Liga de Campeones 1080p *",
-    "canal_estandarizado": "Liga de Campeones 1 1080p *",
-    "group_title": "LA LIGA DE CAMPEONES",
-    "logo": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-    "acestream_id": "03d050d08fca172e9e66114e31e71c23fe0d37ee",
-    "lista_origen": "2001 Elcano",
-    "activo": false
-  },
-  {
-    "canal_raw": "M+ Deportes 1080p **",
-    "canal_estandarizado": "M Deportes 1",
-    "group_title": "MOVISTAR DEPORTES",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png",
-    "acestream_id": "1ea99918b72ea4de0c4d55a2555f475b3ae41bd9",
-    "lista_origen": "2001 Elcano",
-    "activo": false
   },
   {
     "canal_raw": "f36d25e7e52f1ba8d7e56eb859c636563214f541",
