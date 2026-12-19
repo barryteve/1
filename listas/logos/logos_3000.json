@@ -2439,21 +2439,21 @@
     "activo": true
   },
   {
-    "canal_raw": "Dazn MotoGP FHDp *",
+    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "aaf8f939186264a31449c5e31ebf424965b0369f",
-    "lista_origen": "2002 Mamandurrias",
+    "lista_origen": "2006 Euphorbia",
     "activo": true
   },
   {
-    "canal_raw": "Dazn MotoGP FHDp *",
+    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "002ebb242685b729fd1235fc24c93110593343a6",
-    "lista_origen": "2002 Mamandurrias",
+    "lista_origen": "2012 Euphorbia MotoGP",
     "activo": true
   },
   {
@@ -2763,12 +2763,12 @@
     "activo": true
   },
   {
-    "canal_raw": "📺📺  MOVISTAR PLUS  📺📺",
+    "canal_raw": "🔹Movistar Plus [ Shickat ]",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-    "lista_origen": "2005 Nanostreams",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
@@ -3381,6 +3381,24 @@
     "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3E%C5%8A%CE%94%C5%8A%D1%B2%E2%9F%86%CE%93%C9%8C%CE%9E%CE%94%CE%9C%E2%9F%86%3C/text%3E%3C/svg%3E",
     "acestream_id": "3c49188ac3b8fa1f6661ee49213387b1a12e0502",
     "lista_origen": "2005 Nanostreams",
+    "activo": true
+  },
+  {
+    "canal_raw": "LUZ —> New Era",
+    "canal_estandarizado": "LUZ New Era",
+    "group_title": "ref_resolved",
+    "logo": "",
+    "acestream_id": "41a051a26256fc31000166d642bf0c407221bcc5",
+    "lista_origen": "2002 Mamandurrias",
+    "activo": true
+  },
+  {
+    "canal_raw": "f36d25e7e52f1ba8d7e56eb859c636563214f541",
+    "canal_estandarizado": "f36d25e7e52f1ba8d7e56eb859c636563214f541",
+    "group_title": "🔑 тест",
+    "logo": "",
+    "acestream_id": "f36d25e7e52f1ba8d7e56eb859c636563214f541",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   }
 ]
