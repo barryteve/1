@@ -18,6 +18,15 @@
     "activo": true
   },
   {
+    "canal_raw": "🔹Movistar La Liga",
+    "canal_estandarizado": "Dazn LaLiga 1",
+    "group_title": "LA LIGA",
+    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "acestream_id": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
     "canal_raw": "🔹Dazn La Liga [ El Cano ]",
     "canal_estandarizado": "Dazn LaLiga 1",
     "group_title": "LA LIGA",
@@ -195,15 +204,6 @@
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "7108ad98920a87cc7dc857748e69a5d725890b98",
     "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "M.LaLiga",
-    "canal_estandarizado": "M LaLiga HDR",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
-    "lista_origen": "2008 Matteo",
     "activo": true
   },
   {
@@ -2745,12 +2745,21 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹Movistar Plus [ Shickat ]",
+    "canal_raw": "📺📺  MOVISTAR PLUS  📺📺",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-    "lista_origen": "2004 Ordóñez",
+    "lista_origen": "2005 Nanostreams",
+    "activo": true
+  },
+  {
+    "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
+    "canal_estandarizado": "Movistar Plus+",
+    "group_title": "Cine y Series",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
+    "acestream_id": "23b457d4c63c686f1b30589487e47343a1ed9225",
+    "lista_origen": "2010 Euphorbia Champion",
     "activo": true
   },
   {
@@ -2760,15 +2769,6 @@
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "199190e3f28c1de0be34bccf0d3568dc65209b99",
     "lista_origen": "2003 Shickat",
-    "activo": true
-  },
-  {
-    "canal_raw": "23b457d4c63c686f1b30589487e47343a1ed9225",
-    "canal_estandarizado": "Movistar Plus+",
-    "group_title": "Cine y Series",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
-    "acestream_id": "23b457d4c63c686f1b30589487e47343a1ed9225",
-    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
