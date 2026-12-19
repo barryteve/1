@@ -7,7 +7,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-# El script está en <REPO>/listas/script/construir_2000.py -> parents[2] es la raíz del repo
+# El script está en <REPO>/listas/script/construir_3000.py -> parents[2] es la raíz del repo
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 CARPETA_LISTAS = REPO_ROOT / "listas"
@@ -22,6 +22,7 @@ ARCHIVO_LOGOS = (
     else REPO_ROOT / "logos_3000.json"
 )
 ARCHIVO_CHANGELOG = REPO_ROOT / "CHANGELOG_3000.md"
+ARCHIVO_000 = REPO_ROOT / "000"
 
 IMAGEN_CARPETA = "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg"
 IMAGEN_UNIFICADA = "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg"
@@ -78,6 +79,11 @@ CLAVES_CONTENEDOR = {
     "entries", "records", "children", "nodes", "meta", "info"
 }
 
+PATRON_CALIDADES = re.compile(
+    r"\b(1080p?|720p?|FHDp?|SDp?|FHD|HD|4K|UHD|HDR|TR|Spain|TVE)\b",
+    flags=re.IGNORECASE,
+)
+
 
 def limpiar_hash(valor: str) -> str:
     s = str(valor or "").strip()
@@ -122,15 +128,30 @@ def limpiar_emoticonos(texto: str) -> str:
 def limpiar_nombre_estandar(texto: str) -> str:
     s = limpiar_emoticonos(texto)
     s = re.sub(r"\[[^\]]*\]|\([^)]*\)|<[^>]*>", " ", s)
-    s = re.sub(
-        r"\b(1080p?|720p?|FHDp?|SDp?|FHD|HD|4K|UHD|HDR|TR|Spain|TVE)\b",
-        " ",
-        s,
-        flags=re.IGNORECASE,
-    )
+    s = PATRON_CALIDADES.sub(" ", s)
+    s = re.sub(r"\*+", " ", s)
     s = re.sub(r"[^\w\s+]", " ", s, flags=re.UNICODE)
     s = re.sub(r"\s+", " ", s).strip()
     return s or "Canal"
+
+
+def normalizar_nombre_coherente(raw: str, estandarizado: str = "", ace_id: str = "") -> str:
+    base = str(estandarizado or "").strip()
+    if not base:
+        base = limpiar_nombre_estandar(raw)
+    base = limpiar_emoticonos(base)
+    base = re.sub(r"\[[^\]]*\]|\([^)]*\)|<[^>]*>", " ", base)
+    base = PATRON_CALIDADES.sub(" ", base)
+    base = re.sub(r"\*+", " ", base)
+    base = re.sub(r"\s+", " ", base).strip()
+
+    sufijo = limpiar_hash(ace_id)[-4:]
+    if sufijo:
+        base = re.sub(rf"(?:\s+{re.escape(sufijo)})+$", "", base, flags=re.IGNORECASE).strip()
+        if estandarizado:
+            base = re.sub(r"\s+[0-9a-fA-F]{4}$", "", base).strip()
+        return f"{base or limpiar_nombre_estandar(raw)} {sufijo}".strip()
+    return base or limpiar_nombre_estandar(raw)
 
 
 def clave_match(texto: str) -> str:
@@ -415,7 +436,6 @@ def _extraer_desde_estructura_json(obj, grupo_actual: str = "") -> list[dict]:
 
 
 def _deduplicar_canales(canales: list[dict]) -> list[dict]:
-    """Deduplica por hash dentro de una misma lista."""
     unicos: list[dict] = []
     vistos: set[str] = set()
     for c in canales:
@@ -486,7 +506,7 @@ def construir_indices_logos(
     por_hash: dict[str, dict] = {}
     por_exacto: dict[str, dict] = {}
     por_norm: dict[str, dict] = {}
-    lista_ordenada: list[tuple[str, dict]] = []
+    candidatos_prefijo: list[tuple[str, dict]] = []
 
     for idx, entry in enumerate(logos_previos):
         if not isinstance(entry, dict):
@@ -498,25 +518,27 @@ def construir_indices_logos(
         if h and h not in por_hash:
             por_hash[h] = entry_con_orden
 
-        candidatos_texto = [
-            str(entry.get("canal_raw") or "").strip(),
-            str(entry.get("canal_estandarizado") or "").strip(),
-            str(entry.get("name") or "").strip(),
-            str(entry.get("title") or "").strip(),
-        ]
-        for txt in candidatos_texto:
-            if not txt:
-                continue
-            exact_k = limpiar_emoticonos(txt).lower()
-            norm_k = clave_match(txt)
+        raw_txt = str(entry.get("canal_raw") or entry.get("name") or entry.get("title") or "").strip()
+        est_txt = str(entry.get("canal_estandarizado") or "").strip()
+
+        if raw_txt:
+            exact_k = limpiar_emoticonos(raw_txt).lower()
             if exact_k and exact_k not in por_exacto:
                 por_exacto[exact_k] = entry_con_orden
+
+        for txt in (raw_txt, est_txt):
+            if not txt:
+                continue
+            norm_k = clave_match(txt)
             if norm_k and norm_k not in por_norm:
                 por_norm[norm_k] = entry_con_orden
-                if entry_con_orden.get("logo"):
-                    lista_ordenada.append((norm_k, entry_con_orden))
+            if est_txt and entry_con_orden.get("logo"):
+                est_k = clave_match(est_txt)
+                if len(est_k) >= 6:
+                    candidatos_prefijo.append((est_k, entry_con_orden))
 
-    return por_hash, por_exacto, por_norm, lista_ordenada
+    candidatos_prefijo.sort(key=lambda x: len(x[0]), reverse=True)
+    return por_hash, por_exacto, por_norm, candidatos_prefijo
 
 
 def buscar_config_canal(
@@ -528,18 +550,23 @@ def buscar_config_canal(
     lista_ordenada: list[tuple[str, dict]],
 ) -> dict:
     exact_k = limpiar_emoticonos(raw).lower()
-    norm_k = clave_match(raw)
+    if exact_k in por_exacto:
+        return por_exacto[exact_k]
 
-    encontrado = por_exacto.get(exact_k) or por_norm.get(norm_k)
-    if encontrado:
-        return encontrado
+    norm_k = clave_match(raw)
+    if norm_k in por_norm:
+        return por_norm[norm_k]
 
     if norm_k:
         for clave_ref, entry_ref in lista_ordenada:
-            if len(clave_ref) >= 4 and (norm_k.startswith(clave_ref + " ") or clave_ref.startswith(norm_k + " ")):
+            if norm_k == clave_ref or norm_k.startswith(clave_ref + " ") or clave_ref.startswith(norm_k + " "):
                 return entry_ref
 
-    return por_hash.get(ace_id.lower()) or {}
+    por_h = por_hash.get(ace_id.lower())
+    if por_h and (por_h.get("canal_estandarizado") or por_h.get("group_title")):
+        return por_h
+
+    return {}
 
 
 def guardar_backup_json_original(
@@ -661,12 +688,7 @@ def _construir_items_antiguas_m3u(carpeta: Path, prefijo: str, ruta_web_rel: str
     ]
 
 
-
-ARCHIVO_000 = REPO_ROOT / "000"
-
-
 def actualizar_fecha_archivo_000(ahora: datetime.datetime, ruta: Path = ARCHIVO_000) -> bool:
-    """Actualiza "name" (añadiendo DD/MM/AA HH:MM) y "author" ("Actualizada DD/MM/AA HH:MM") en el archivo 000 si existe."""
     if not ruta.is_file():
         print(f"AVISO: No se encontró {ruta}; no se actualiza la fecha.")
         return False
@@ -682,7 +704,6 @@ def actualizar_fecha_archivo_000(ahora: datetime.datetime, ruta: Path = ARCHIVO_
         count=1,
     )
 
-    # Actualiza "name": conserva el título base (y emojis) y reemplaza/añade la marca DD/MM/AA [HH:MM] al final
     nuevo_contenido, count_name = re.subn(
         r'("name"\s*:\s*")(.*?)(\s+\d{2}/\d{2}/\d{2}(?:\s+\d{2}:\d{2})?)?(")',
         rf'\g<1>\g<2> {fecha_hora}\g<4>',
@@ -877,11 +898,9 @@ def main() -> None:
 
         grupo_final = str(cfg_canal.get("group_title") or grupo_lista or "SIN ASIGNAR").strip() or "SIN ASIGNAR"
         nombre_base = str(cfg_canal.get("canal_estandarizado") or "").strip()
-        if not nombre_base:
-            nombre_base = limpiar_emoticonos(raw) or limpiar_nombre_estandar(raw)
+        nombre_unificada = normalizar_nombre_coherente(raw, nombre_base, ace_id)
+        nombre_base_limpio = re.sub(rf"\s+{re.escape(ace_id[-4:])}$", "", nombre_unificada, flags=re.IGNORECASE).strip()
 
-        ultimos_4 = ace_id[-4:]
-        nombre_unificada = f"{nombre_base} {ultimos_4}".strip()
         logo_url = str(cfg_canal.get("logo") or "").strip()
         tvg_id = str(cfg_canal.get("tvg-id") or cfg_canal.get("tvg_id") or "").strip()
 
@@ -905,7 +924,7 @@ def main() -> None:
                 "acestream_id", "lista_origen", "activo"
             }},
             "canal_raw": raw,
-            "canal_estandarizado": nombre_base,
+            "canal_estandarizado": nombre_base_limpio,
             "group_title": grupo_final,
             "logo": logo_url,
             "acestream_id": ace_id,
@@ -917,7 +936,6 @@ def main() -> None:
 
         entradas_unificadas.append((clave_orden, entrada_m3u, entrada_logo))
 
-    # Ordenar primero para que prevalezca el orden de logos.json al deduplicar por hash
     entradas_unificadas.sort(key=lambda x: x[0])
 
     lineas_m3u = ["#EXTM3U", ""]
@@ -943,6 +961,15 @@ def main() -> None:
 
         if logo_info is not None:
             logos_actualizados.append(logo_info)
+
+    # Conservar historial de entradas previas no presentes en la tanda actual como inactivas
+    for entry in logos_previos:
+        if not isinstance(entry, dict):
+            continue
+        h_prev = limpiar_hash(entry.get("acestream_id") or entry.get("hash") or entry.get("url") or "")
+        if h_prev and h_prev not in vistos_hash:
+            vistos_hash.add(h_prev)
+            logos_actualizados.append({**entry, "activo": False})
 
     contenido_unificado = "\n".join(lineas_m3u) + "\n"
 
@@ -973,7 +1000,7 @@ def main() -> None:
         f.write(f"- **Backups JSON originales:** `listas/snapshots/json/<carpeta>/{timestamp_archivo}.json`\n")
         f.write(f"- **Backups M3U anteriores:** `listas/snapshots/m3u/<carpeta>/<nombre>_{timestamp_archivo}.m3u` ({backups_m3u_creados} creados)\n")
         f.write(f"- **Snapshots JSON generados en esta ejecución:** {len(snapshots_json_creados)}\n")
-        f.write("- **Regla de publicación:** Ordenado según `logos.json`, deduplicado por `acestream_id` y con los 4 últimos caracteres del ID.\n")
+        f.write("- **Regla de publicación:** Ordenado según `logos_3000.json`, deduplicado por `acestream_id`, nombres normalizados y con los 4 últimos caracteres del ID.\n")
 
 
 if __name__ == "__main__":
