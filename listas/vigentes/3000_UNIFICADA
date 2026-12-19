@@ -436,6 +436,8 @@ acestream://e548a0a080afc9cfe8cda616bdc33d11d2ec3941
 acestream://2d450118c9b3c5d9996a48d380d7b2f8bfd39e5f
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 5 1080p 1080 5b59
 acestream://404e290adeff0ff5829b40d35650ecd8b7275b59
+#EXTINF:-1 tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ELA%20LIGA%20EN%20RUSO%3C/text%3E%3C/svg%3E" origin-list="2004" group-title="LA LIGA",LaLiga en Ruso 3f04
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 1 HDR 7b10
 acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 1 HDR f065
@@ -496,8 +498,6 @@ acestream://5bfaac61cd5d2338b5a0b68d1652702165fc3266
 acestream://e0243fd200f6afefd835e68215d35f089960291e
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fu7UNH06SU4KsMM4ZGWr7wghkJYN75PNCEMxnIYULpA__VPg8zfEOYMIAhUaIdmZnqw&f=1&nofb=1&ipt=4e436ad6d60a953cda771b8cb650ecb129e4fa2f0a32e55d220486fc1c06acd3&ipo=images" origin-list="2004" group-title="LA LIGA",Sky Sports LaLiga 8a8d
 acestream://5b61283c238a08d0d8bd32970c4dfdbaf3848a8d
-#EXTINF:-1 tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ELA%20LIGA%20EN%20RUSO%3C/text%3E%3C/svg%3E" origin-list="2004" group-title="LA LIGA",Z LaLiga en Ruso 3f04
-acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2001" group-title="EUROSPORT",Eurosport 1 1080p 1080 bcbf
 acestream://8d1dc57716dc46438dd8d682238082634278bcbf
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2001" group-title="EUROSPORT",Eurosport 1 1080p 1080 b30a
@@ -542,8 +542,6 @@ acestream://1f826485f9f3ec3ff9dc29e632f3eead8ef0630f
 acestream://8ee52f6208e33706171856f99d2ed2dabd317f3a
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" origin-list="2006" group-title="HYPERMOTION",LaLiga Hypermotion 1 fce0
 acestream://a19cada553b895e719796741d9d86785c986fce0
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" origin-list="2005" group-title="HYPERMOTION",LaLiga Hypermotion 1 d9fe
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" origin-list="2004" group-title="HYPERMOTION",LaLiga Hypermotion 2 6f18
 acestream://cafdd40301fad92c6929960e98b1a6feefcf6f18
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/7431c20a1684dd79bca18.jpg" origin-list="2005" group-title="HYPERMOTION",LaLiga Hypermotion 2 a198
@@ -552,75 +550,77 @@ acestream://e63fbcafbfc9bcb7e1cffa1d2eea97cc77f7a198
 acestream://dd6354679c6ac02e563a774ec9bfdc3d4a7ffcaa
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/0fa86d461144e95473650.jpg" origin-list="2004" group-title="HYPERMOTION",LaLiga Hypermotion 3 83c7
 acestream://15a248cca55d2fe77b047f78316bd1ad040c83c7
-#EXTINF:-1 origin-list="2005" group-title="LA LIGA DE CAMPEONES",LIGA de Liga de Liga de Liga de Campeones 5f65
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" origin-list="2005" group-title="HYPERMOTION",LIGA LaLiga Hypermotion d9fe
+acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 origin-list="2005" group-title="LA LIGA DE CAMPEONES",LIGA de Liga de Liga de Campeones 5f65
 acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 2 ceea
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 2 ceea
 acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 2 a36b
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 2 a36b
 acestream://658946dcef46b8a61cf8d877ec3849b4bcd2a36b
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 2 8be6
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 2 8be6
 acestream://08a08761320d722f21f5cd9d43062805ea848be6
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 2 4923
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 2 4923
 acestream://424065d6d1e52f7aa752d17d8edc3a445ce14923
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 3 9373
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 3 9373
 acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2006" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 3 ffd7
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2006" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 3 ffd7
 acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 3 3f7d
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 3 3f7d
 acestream://21ba5e6ebbaf143331fbc7d5ec8296626c1d3f7d
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 3 0d73
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 3 0d73
 acestream://d3fb8576889bd7740279d4df2b25ad07a6a40d73
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 4 b661
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 4 b661
 acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 4 ce47
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 4 ce47
 acestream://83ecdb4034be5ef94508a2251324b78533dace47
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 4 a2ec
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 4 a2ec
 acestream://fe9b12d7022f160b896872a86926224b0cdca2ec
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 5 7076
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 5 7076
 acestream://42464375d3070ef1cbba2e7b2106bf8c80037076
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 5 0381
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 5 0381
 acestream://e3daf2d8478bfee25f912be0d28d4a8c10100381
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 5 ad8c
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mrqY3JD3/Liga-de-Campeones-5-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 5 ad8c
 acestream://a9c74cf2e0c00730c693e9b528cda85b934cad8c
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/CLNbrz5x/Liga-de-Campeones-6-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 6 9beb
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/CLNbrz5x/Liga-de-Campeones-6-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 6 9beb
 acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/CLNbrz5x/Liga-de-Campeones-6-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 6 1287
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/CLNbrz5x/Liga-de-Campeones-6-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 6 1287
 acestream://71b6746904a54c0ab4766a88aa033aa391f11287
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/CLNbrz5x/Liga-de-Campeones-6-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 6 04e8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/CLNbrz5x/Liga-de-Campeones-6-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 6 04e8
 acestream://97c8615fee99473a37d72f72d40d9837a53a04e8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0yXDxFpg/Liga-de-Campeones-7-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 7 aa8a
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0yXDxFpg/Liga-de-Campeones-7-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 7 aa8a
 acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0yXDxFpg/Liga-de-Campeones-7-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 7 dded
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0yXDxFpg/Liga-de-Campeones-7-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 7 dded
 acestream://60484aaafddbf861a37db13ea37a220e32d9dded
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0yXDxFpg/Liga-de-Campeones-7-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 7 94f7
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0yXDxFpg/Liga-de-Campeones-7-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 7 94f7
 acestream://47c7b8f66f3c9fbc4d630ad0983ed717311694f7
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 8 9990
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 8 9990
 acestream://9732997a3f8e243f8a4b2bb780892909b32f9990
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 9 ea63
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 9 ea63
 acestream://7bd9eb646507e01086eb535511f378a75b8bea63
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 10 488f
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 10 488f
 acestream://927ddafbf6c37881023b3a9dec3c4a26480d488f
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 11 4627
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 11 4627
 acestream://41f476ec85da28deeb6492a9804c1d493a884627
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 5de6
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 5de6
 acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2006" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 8b9e
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2006" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 8b9e
 acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 0af5
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 0af5
 acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 6cba
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2010" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 6cba
 acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones 3a92
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones 3a92
 acestream://bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Liga de Campeones c8f1
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2004" group-title="LA LIGA DE CAMPEONES",Liga de Liga de Liga de Liga de Campeones c8f1
 acestream://29244ad44da06fb203df1545a7a80f91d4d7c8f1
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2008" group-title="LA LIGA DE CAMPEONES",M. Liga de Liga de Liga de Liga de Liga de Campeones f370
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2008" group-title="LA LIGA DE CAMPEONES",M. Liga de Liga de Liga de Liga de Campeones f370
 acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2001" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Liga de Campeones 2 1080p 1080 15a3
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2001" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Campeones 2 1080p 1080 15a3
 acestream://92a5b8f28a3f38854337473f2503ebcc827e15a3
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2001" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Liga de Campeones 3 1080p 1080 b246
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2001" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Campeones 3 1080p 1080 b246
 acestream://ffd12a1bc30f87c13cd65d53094af861cd39b246
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2003" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Liga de Campeones a052
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2003" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Campeones a052
 acestream://0f7842f8b6c26571e5a974407b61623e56e6a052
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 2 1080p 1080 db8b
 acestream://5ba3eb9d873cad5844a730fd315c02937431db8b
