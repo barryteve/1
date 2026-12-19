@@ -1,6 +1,6 @@
 {
-  "name": "TEBASTV 3000 19/12/26 17:23",
-  "author": "Actualizada 19/12/26 17:23",
+  "name": "TEBASTV 3000 19/12/26 17:25",
+  "author": "Actualizada 19/12/26 17:25",
   "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
   "groups": [
     {
@@ -14,9 +14,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (14)",
+          "name": "Antiguas (15)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "3000_UNIFICADA · 2026-12-19 16:25 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-25-18.m3u",
+              "import": true
+            },
             {
               "name": "3000_UNIFICADA · 2026-12-19 16:23 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
