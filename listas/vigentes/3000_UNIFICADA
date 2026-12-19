@@ -50,8 +50,6 @@ acestream://8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
 acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 f231
 acestream://107c3ce5a5d2527c9f06e4eab87477201791f231
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 ceea
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 3a46
 acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 874e
@@ -62,7 +60,7 @@ acestream://b91951d96a8365cb27a6820f40987a381d409497
 acestream://623f9ce3c4adfcd9771da41a6cc433632cf2c680
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 9c63
 acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 69cd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 69cd
 acestream://2aac40ea49f27285e810735b3a17c8fc8c4969cd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 7b10
 acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
@@ -138,6 +136,8 @@ acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
 acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF",Canal 2 74cf
 acestream://8677d339ecddd75165c0015025f598b6215974cf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-por-movistar-plus-es.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones ceea
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 0af5
 acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 5de6
@@ -156,19 +156,19 @@ acestream://bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
 acestream://0f7842f8b6c26571e5a974407b61623e56e6a052
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones f370
 acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 2 8be6
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 2 8be6
 acestream://08a08761320d722f21f5cd9d43062805ea848be6
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 2 a36b
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 2 a36b
 acestream://658946dcef46b8a61cf8d877ec3849b4bcd2a36b
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 2 4923
 acestream://424065d6d1e52f7aa752d17d8edc3a445ce14923
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 2 15a3
 acestream://92a5b8f28a3f38854337473f2503ebcc827e15a3
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3 3f7d
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3 3f7d
 acestream://21ba5e6ebbaf143331fbc7d5ec8296626c1d3f7d
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3 9373
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3 9373
 acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3 ffd7
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3 ffd7
 acestream://0463c6bb51aba60f56ac2d1e5ae73da08874ffd7
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 3 0d73
 acestream://d3fb8576889bd7740279d4df2b25ad07a6a40d73
@@ -258,8 +258,6 @@ acestream://af393f93814d03160d48d2730759593b7bea5b47
 acestream://5d3f582738467aaf213e408601aca5cc13fa9359
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M DEPORTES c2b3
 acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M Deportes 1 1bd9
-acestream://1ea99918b72ea4de0c4d55a2555f475b3ae41bd9
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M DEPORTES 2 52b5
 acestream://3afe1af18f8ff78e9946856911b00c67477052b5
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M DEPORTES 2 5a61
@@ -614,10 +612,10 @@ acestream://60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ 4ec9
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ 9b99
-acestream://199190e3f28c1de0be34bccf0d3568dc65209b99
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ 9225
 acestream://23b457d4c63c686f1b30589487e47343a1ed9225
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ 9b99
+acestream://199190e3f28c1de0be34bccf0d3568dc65209b99
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ c6e4
 acestream://a1ec2689c6915b4ea4f78962c9398423275cc6e4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ fba9
