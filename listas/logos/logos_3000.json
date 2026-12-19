@@ -1,50 +1,5 @@
 [
   {
-    "canal_raw": "🔹Movistar La Liga 3",
-    "canal_estandarizado": "M LaLiga 3",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "571ce113b9d600a145766443d7417eccab2e1846",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "🔹Movistar La Liga [ Shickat ]",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "🔹Movistar La Liga HDR [ El Cano ] sd",
-    "canal_estandarizado": "M LaLiga 1 HDR",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "ba7ae8913bc07a8221273768a49b0dd79b577b10",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "🔹Movistar La Liga [ El Cano ]",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "🔹Movistar La Liga [ El Cano ]",
-    "canal_estandarizado": "M LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "4d5be4a9ac0640abdaae6055e95733c7b21b799b",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
     "canal_raw": "🔹Dazn La Liga",
     "canal_estandarizado": "Dazn LaLiga 1",
     "group_title": "LA LIGA",
@@ -153,15 +108,6 @@
     "activo": true
   },
   {
-    "canal_raw": "⚽⚽ MOVISTAR LIGA 2 1080P ⚽⚽",
-    "canal_estandarizado": "DAZN LaLiga 2",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
-    "acestream_id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
-    "lista_origen": "2005 Nanostreams",
-    "activo": true
-  },
-  {
     "canal_raw": "DAZN LaLiga 2",
     "canal_estandarizado": "DAZN LaLiga 2",
     "group_title": "LA LIGA",
@@ -207,15 +153,6 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹Movistar La Liga 2 [ Shickat ]",
-    "canal_estandarizado": "DAZN LaLiga 2 1080p",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
-    "acestream_id": "e600ebda205b2c651f36ce4646c3a6d784c712b7",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
     "canal_raw": "🎱🎱DAZN LA LIGA 2 1080P🎱🎱",
     "canal_estandarizado": "DAZN LaLiga 2 1080p",
     "group_title": "LA LIGA",
@@ -239,6 +176,51 @@
     "group_title": "LA LIGA",
     "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
     "acestream_id": "173578a13c94732e3ab2860cb1d4d31fef357882",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Movistar La Liga 2 [ Shickat ]",
+    "canal_estandarizado": "M LaLiga 2",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "e600ebda205b2c651f36ce4646c3a6d784c712b7",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "⚽⚽ MOVISTAR LIGA 2 1080P ⚽⚽",
+    "canal_estandarizado": "M LaLiga 2 1080",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
+    "lista_origen": "2005 Nanostreams",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Movistar La Liga [ Shickat ]",
+    "canal_estandarizado": "M LaLiga 1",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Movistar La Liga [ El Cano ]",
+    "canal_estandarizado": "M LaLiga 1",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Movistar La Liga [ El Cano ]",
+    "canal_estandarizado": "M LaLiga 1",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "4d5be4a9ac0640abdaae6055e95733c7b21b799b",
     "lista_origen": "2004 Ordóñez",
     "activo": true
   },
@@ -315,6 +297,15 @@
     "activo": true
   },
   {
+    "canal_raw": "🔹Movistar La Liga HDR [ El Cano ] sd",
+    "canal_estandarizado": "M LaLiga 1 HDR",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "ba7ae8913bc07a8221273768a49b0dd79b577b10",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
     "canal_raw": "🔹Movistar La Liga HDR [ Shickat ]",
     "canal_estandarizado": "M LaLiga 1 HDR",
     "group_title": "LA LIGA",
@@ -348,6 +339,15 @@
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "9e243c5ee233aa3862796ed4db2dd881d89601c6",
     "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "🔹Movistar La Liga 3",
+    "canal_estandarizado": "M LaLiga 3",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "571ce113b9d600a145766443d7417eccab2e1846",
+    "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
@@ -3372,6 +3372,6 @@
     "logo": "",
     "acestream_id": "41a051a26256fc31000166d642bf0c407221bcc5",
     "lista_origen": "2002 Mamandurrias",
-    "activo": true
+    "activo": false
   }
 ]
