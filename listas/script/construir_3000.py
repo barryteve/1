@@ -920,12 +920,15 @@ def main() -> None:
         else:
             clave_orden = (1, 999999, grupo_final.lower(), nombre_unificada.lower(), idx_rec)
 
+        codigo_lista = str(item.get("codigo_lista") or cfg_canal.get("codigo_lista") or "").strip()
+
         entrada_m3u = {
             "nombre_unificada": nombre_unificada,
             "grupo_final": grupo_final,
             "logo_url": logo_url,
             "tvg_id": tvg_id,
             "ace_id": ace_id,
+            "origin_list": codigo_lista,
         }
 
         entrada_logo = {
@@ -939,6 +942,7 @@ def main() -> None:
             "logo": logo_url,
             "acestream_id": ace_id,
             "lista_origen": lista_origen,
+            "codigo_lista": codigo_lista or str(cfg_canal.get("codigo_lista") or "").strip(),
             "activo": True,
         }
         if tvg_id:
@@ -963,7 +967,9 @@ def main() -> None:
             atributos.append(f'tvg-id="{m3u_info["tvg_id"]}"')
         if m3u_info["logo_url"]:
             atributos.append(f'tvg-logo="{m3u_info["logo_url"]}"')
-        atributos.append('origin-list="2001-2012"')
+        origin_val = str(m3u_info.get("origin_list") or "").strip()
+        if origin_val:
+            atributos.append(f'origin-list="{origin_val}"')
         atributos.append(f'group-title="{m3u_info["grupo_final"]}"')
         attrs_str = (" " + " ".join(atributos)) if atributos else ""
 
