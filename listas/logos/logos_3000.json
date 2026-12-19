@@ -1,45 +1,45 @@
 [
   {
     "canal_raw": "🔹Movistar La Liga 3",
-    "canal_estandarizado": "Dazn LaLiga 1",
+    "canal_estandarizado": "M LaLiga 3",
     "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "571ce113b9d600a145766443d7417eccab2e1846",
     "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
     "canal_raw": "🔹Movistar La Liga [ Shickat ]",
-    "canal_estandarizado": "Dazn LaLiga 1",
+    "canal_estandarizado": "M LaLiga 1",
     "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
     "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
     "canal_raw": "🔹Movistar La Liga HDR [ El Cano ] sd",
-    "canal_estandarizado": "Dazn LaLiga 1",
+    "canal_estandarizado": "M LaLiga 1 HDR",
     "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "ba7ae8913bc07a8221273768a49b0dd79b577b10",
     "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
     "canal_raw": "🔹Movistar La Liga [ El Cano ]",
-    "canal_estandarizado": "Dazn LaLiga 1",
+    "canal_estandarizado": "M LaLiga 1",
     "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b",
     "lista_origen": "2004 Ordóñez",
     "activo": true
   },
   {
     "canal_raw": "🔹Movistar La Liga [ El Cano ]",
-    "canal_estandarizado": "Dazn LaLiga 1",
+    "canal_estandarizado": "M LaLiga 1",
     "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "4d5be4a9ac0640abdaae6055e95733c7b21b799b",
     "lista_origen": "2004 Ordóñez",
     "activo": true
@@ -942,15 +942,6 @@
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23",
     "acestream_id": "626f30abf7243049bbb9035218784265976d3108",
     "lista_origen": "2006 Euphorbia",
-    "activo": true
-  },
-  {
-    "canal_raw": "DAZN 1 1080p *",
-    "canal_estandarizado": "DAZN 1",
-    "group_title": "DAZN",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23",
-    "acestream_id": "a2a16e1c30c4e84ae4e32b301f2b0520d27f3c2a",
-    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -2448,21 +2439,21 @@
     "activo": true
   },
   {
-    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+    "canal_raw": "Dazn MotoGP FHDp *",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "aaf8f939186264a31449c5e31ebf424965b0369f",
-    "lista_origen": "2006 Euphorbia",
+    "lista_origen": "2002 Mamandurrias",
     "activo": true
   },
   {
-    "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
+    "canal_raw": "Dazn MotoGP FHDp *",
     "canal_estandarizado": "DAZN MotoGP",
     "group_title": "F1 Y MOTO GP",
     "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Fmoto-gp-1-logo-png-transparent.png&f=1&nofb=1&ipt=cbff850b4235ef626bc5fcf1777fcd7a5ebba8745129e4828f6166f24dcd3f53&ipo=images",
     "acestream_id": "002ebb242685b729fd1235fc24c93110593343a6",
-    "lista_origen": "2012 Euphorbia MotoGP",
+    "lista_origen": "2002 Mamandurrias",
     "activo": true
   },
   {
@@ -2772,12 +2763,12 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹Movistar Plus [ Shickat ]",
+    "canal_raw": "📺📺  MOVISTAR PLUS  📺📺",
     "canal_estandarizado": "Movistar Plus+",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-    "lista_origen": "2004 Ordóñez",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
@@ -3375,12 +3366,12 @@
     "activo": true
   },
   {
-    "canal_raw": "LUZ —> New Era",
-    "canal_estandarizado": "LUZ New Era",
-    "group_title": "ref_resolved",
+    "canal_raw": "f36d25e7e52f1ba8d7e56eb859c636563214f541",
+    "canal_estandarizado": "f36d25e7e52f1ba8d7e56eb859c636563214f541",
+    "group_title": "🔑 тест",
     "logo": "",
-    "acestream_id": "41a051a26256fc31000166d642bf0c407221bcc5",
-    "lista_origen": "2002 Mamandurrias",
-    "activo": true
+    "acestream_id": "f36d25e7e52f1ba8d7e56eb859c636563214f541",
+    "lista_origen": "2004 Ordóñez",
+    "activo": false
   }
 ]
