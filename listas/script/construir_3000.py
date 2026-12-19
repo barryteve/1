@@ -660,6 +660,37 @@ def _construir_items_antiguas_m3u(carpeta: Path, prefijo: str, ruta_web_rel: str
     ]
 
 
+
+ARCHIVO_000 = REPO_ROOT / "000"
+
+
+def actualizar_fecha_archivo_000(ahora: datetime.datetime, ruta: Path = ARCHIVO_000) -> bool:
+    """Actualiza el campo "author": "Actualizada DD/MM/AA" en el archivo 000 si existe."""
+    if not ruta.is_file():
+        print(f"AVISO: No se encontró {ruta}; no se actualiza la fecha.")
+        return False
+
+    contenido = ruta.read_text(encoding="utf-8")
+    fecha_corta = ahora.strftime("%d/%m/%y")
+    nuevo_contenido, count = re.subn(
+        r'("author"\s*:\s*")Actualizada\s+[^"]*(")',
+        rf'\g<1>Actualizada {fecha_corta}\g<2>',
+        contenido,
+        count=1,
+    )
+    if count == 0:
+        print(f"AVISO: No se encontró el campo author en {ruta}; no se actualiza la fecha.")
+        return False
+
+    if nuevo_contenido != contenido:
+        ruta.write_text(nuevo_contenido, encoding="utf-8")
+        print(f"Fecha actualizada en {ruta.relative_to(REPO_ROOT)}: Actualizada {fecha_corta}")
+        return True
+
+    print(f"Fecha en {ruta.relative_to(REPO_ROOT)} ya está en Actualizada {fecha_corta}.")
+    return False
+
+
 def construir_index_3000(ahora: datetime.datetime) -> dict:
     antiguas_unificada = _construir_items_antiguas_m3u(
         carpeta=CARPETA_SNAPSHOTS_M3U / "3000_UNIFICADA",
@@ -913,6 +944,7 @@ def main() -> None:
     ARCHIVO_INDEX_VIGENTE.parent.mkdir(parents=True, exist_ok=True)
     contenido_index = json.dumps(construir_index_3000(ahora_utc), indent=2, ensure_ascii=False) + "\n"
     ARCHIVO_INDEX_VIGENTE.write_text(contenido_index, encoding="utf-8")
+    actualizar_fecha_archivo_000(ahora_utc)
 
     ARCHIVO_LOGOS.parent.mkdir(parents=True, exist_ok=True)
     with open(ARCHIVO_LOGOS, "w", encoding="utf-8") as f:
