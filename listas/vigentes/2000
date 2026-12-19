@@ -14,9 +14,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (46)",
+          "name": "Antiguas (47)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2000_UNIFICADA · 2026-12-19 13:44 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2000_UNIFICADA/2000_UNIFICADA_2026-12-19_13-44-41.m3u",
+              "import": true
+            },
             {
               "name": "2000_UNIFICADA · 2026-12-19 13:43 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
