@@ -155,10 +155,12 @@ acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
 #EXTINF:-1 tvg-name="🔹Movistar La Liga 4 [ El Cano ]" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga 4 [ El Cano ]
 acestream://49958ec0244138d1262acd01fceb18ed20507b5b
 #EXTINF:-1 tvg-name="🔹Movistar La Liga [ El Cano ]" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga [ El Cano ]
+acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
+#EXTINF:-1 tvg-name="🔹Movistar La Liga [ El Cano ]" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga [ El Cano ]
 acestream://8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
 #EXTINF:-1 tvg-name="🔹Movistar La Liga HDR 💯" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga HDR 💯
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-name="🔹Movistar La Liga HDR [ El Cano ] 📍" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga HDR [ El Cano ] 📍
+#EXTINF:-1 tvg-name="🔹Movistar La Liga HDR [ El Cano ] sd" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga HDR [ El Cano ] sd
 acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
 #EXTINF:-1 tvg-name="🔹Movistar La Liga HDR [ Shickat ]" group-title="MOVISTAR_LA_LIGA",🔹Movistar La Liga HDR [ Shickat ]
 acestream://79c9dbec46dfa7de3acea6e5e05118e17dc0f065
@@ -255,9 +257,13 @@ acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
 #EXTINF:-1 tvg-name="🔹Dazn La Liga" group-title="DAZN_LA_LIGA",🔹Dazn La Liga
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 #EXTINF:-1 tvg-name="🔹Dazn La Liga 2 [ El Cano ]" group-title="DAZN_LA_LIGA",🔹Dazn La Liga 2 [ El Cano ]
+acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85
+#EXTINF:-1 tvg-name="🔹Dazn La Liga 2 [ El Cano ]" group-title="DAZN_LA_LIGA",🔹Dazn La Liga 2 [ El Cano ]
 acestream://173578a13c94732e3ab2860cb1d4d31fef357882
 #EXTINF:-1 tvg-name="🔹Dazn La Liga 2 [ El Cano ]" group-title="DAZN_LA_LIGA",🔹Dazn La Liga 2 [ El Cano ]
 acestream://e548a0a080afc9cfe8cda616bdc33d11d2ec3941
+#EXTINF:-1 tvg-name="🔹Dazn La Liga [ El Cano ]" group-title="DAZN_LA_LIGA",🔹Dazn La Liga [ El Cano ]
+acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
 #EXTINF:-1 tvg-name="🔹Dazn La Liga [ El Cano ]" group-title="DAZN_LA_LIGA",🔹Dazn La Liga [ El Cano ]
 acestream://dd0310daedad5375ee19deb402eee47aedf2c999
 #EXTINF:-1 tvg-name="🔹Dazn La Liga [ Shickat ]" group-title="DAZN_LA_LIGA",🔹Dazn La Liga [ Shickat ]
@@ -275,6 +281,8 @@ acestream://b8cad4710b1c3b2b84a82c1ece40c08517b8f766
 #EXTINF:-1 tvg-name="🔹Eurosport 1" group-title="EUROSPORT",🔹Eurosport 1
 acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62
 #EXTINF:-1 tvg-name="🔹Eurosport 1 [ El Cano ]" group-title="EUROSPORT",🔹Eurosport 1 [ El Cano ]
+acestream://8d1dc57716dc46438dd8d682238082634278bcbf
+#EXTINF:-1 tvg-name="🔹Eurosport 1 [ El Cano ]" group-title="EUROSPORT",🔹Eurosport 1 [ El Cano ]
 acestream://4c07ff1d1b205dd5a84ee5348cf2fea8adb73484
 #EXTINF:-1 tvg-name="🔹Eurosport 2" group-title="EUROSPORT",🔹Eurosport 2
 acestream://12a4595f177744ff0d7312c411db81893bc78727
@@ -282,6 +290,8 @@ acestream://12a4595f177744ff0d7312c411db81893bc78727
 acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
 #EXTINF:-1 tvg-name="🔹Eurosport 2" group-title="EUROSPORT",🔹Eurosport 2
 acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
+#EXTINF:-1 tvg-name="🔹Eurosport 2 [ El Cano ]" group-title="EUROSPORT",🔹Eurosport 2 [ El Cano ]
+acestream://5d6ec861f0d762ea0bdc1a76a392c240f2c41a16
 #EXTINF:-1 tvg-name="🔹Eurosport 2 [ El Cano ]" group-title="EUROSPORT",🔹Eurosport 2 [ El Cano ]
 acestream://6c40db4a124582e3ef9b6417873a20a509aadf85
 #EXTINF:-1 tvg-name="♨️ Evento" group-title="REF_RESOLVED",♨️ Evento
@@ -297,11 +307,13 @@ acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
 #EXTINF:-1 tvg-name="🔹Premier Sports 2" group-title="MAS_DEPORTE",🔹Premier Sports 2
 acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
 #EXTINF:-1 tvg-name="🔹Primera Federación [ El Cano ]" group-title="PRIMERA_FEDERACION",🔹Primera Federación [ El Cano ]
+acestream://097ec613bbbb0fc753239f16af88d71fc1d4cf90
+#EXTINF:-1 tvg-name="🔹Primera Federación [ El Cano ]" group-title="PRIMERA_FEDERACION",🔹Primera Federación [ El Cano ]
 acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
 #EXTINF:-1 tvg-name="🔹RePlay" group-title="MAS_DEPORTE",🔹RePlay
 acestream://6605130035de561a705c8e68bf3b765922f9637b
 #EXTINF:-1 tvg-name="🔹Sky Sports La Liga [ El Cano ]" group-title="MAS_DEPORTE",🔹Sky Sports La Liga [ El Cano ]
-acestream://310d5a09d2a44d73d9d8dc6f12d08655b05de0b5
+acestream://5b61283c238a08d0d8bd32970c4dfdbaf3848a8d
 #EXTINF:-1 tvg-name="🔹Sky Sports Main Event" group-title="MAS_DEPORTE",🔹Sky Sports Main Event
 acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
 #EXTINF:-1 tvg-name="🔹Tennis Channel" group-title="MAS_DEPORTE",🔹Tennis Channel

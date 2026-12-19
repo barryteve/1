@@ -1,8 +1,8 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="🇪🇸AXN Spain🇪🇸" group-title="GENERAL",🇪🇸AXN Spain🇪🇸
+#EXTINF:-1 tvg-name="🇪🇸AXN SPAIN🇪🇸" group-title="GENERAL",🇪🇸AXN SPAIN🇪🇸
 acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c
-#EXTINF:-1 tvg-name="🇪🇸HBO Max Avances Spain🇪🇸" group-title="GENERAL",🇪🇸HBO Max Avances Spain🇪🇸
+#EXTINF:-1 tvg-name="🇪🇸HBO MAX AVANCES SPAIN🇪🇸" group-title="GENERAL",🇪🇸HBO MAX AVANCES SPAIN🇪🇸
 acestream://039719b35e6987a9b5888a8f4b903b3d31d2552d
 #EXTINF:-1 tvg-name="⚽⚽  LA LIGA HYPERMOTION ⚽⚽" group-title="GENERAL",⚽⚽  LA LIGA HYPERMOTION ⚽⚽
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
@@ -10,13 +10,13 @@ acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
 acestream://e63fbcafbfc9bcb7e1cffa1d2eea97cc77f7a198
 #EXTINF:-1 tvg-name="🐸🐸🐸 LIGA HYPERMOTION 🐸🐸🐸" group-title="GENERAL",🐸🐸🐸 LIGA HYPERMOTION 🐸🐸🐸
 acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 tvg-name="🇪🇸🇪🇸🇪🇸M+ Acción 🇪🇸🇪🇸🇪🇸" group-title="GENERAL",🇪🇸🇪🇸🇪🇸M+ Acción 🇪🇸🇪🇸🇪🇸
+#EXTINF:-1 tvg-name="🇪🇸M+ ACCIÓN 🇪🇸" group-title="GENERAL",🇪🇸M+ ACCIÓN 🇪🇸
 acestream://f3a6d058791f0818a3301f9d5eeb60cfb54d905d
-#EXTINF:-1 tvg-name="🇪🇸M+ Documentales HD Spain🇪🇸" group-title="GENERAL",🇪🇸M+ Documentales HD Spain🇪🇸
+#EXTINF:-1 tvg-name="🇪🇸M+ DOCUMENTALES 🇪🇸" group-title="GENERAL",🇪🇸M+ DOCUMENTALES 🇪🇸
 acestream://3c1b00267a398093848ded743cfdb547e2232216
 #EXTINF:-1 tvg-name="🇪🇸M+ DRAMA HD Spain🇪🇸" group-title="GENERAL",🇪🇸M+ DRAMA HD Spain🇪🇸
 acestream://fc469b1e22f9a75bf7079995876955b9b293ef7e
-#EXTINF:-1 tvg-name="🇪🇸M+ Indie HD Spain🇪🇸" group-title="GENERAL",🇪🇸M+ Indie HD Spain🇪🇸
+#EXTINF:-1 tvg-name="🇪🇸M+ INDIE 🇪🇸" group-title="GENERAL",🇪🇸M+ INDIE 🇪🇸
 acestream://205cf36437bf4e0643398f62f212832d4b8e271f
 #EXTINF:-1 tvg-name="🇪🇸M+ NAVIDAD 🇪🇸" group-title="GENERAL",🇪🇸M+ NAVIDAD 🇪🇸
 acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed
@@ -64,6 +64,8 @@ acestream://c53bdb3be55d12c5188d25085f1bb16911c15cea
 acestream://314eb626864faf52e01624361bd6906b5406127f
 #EXTINF:-1 tvg-name="🚴‍♂️🚴‍♂️ EUROSPORT 2 🚴‍♂️🚴‍♂️" group-title="GENERAL",🚴‍♂️🚴‍♂️ EUROSPORT 2 🚴‍♂️🚴‍♂️
 acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
+#EXTINF:-1 tvg-name="🇪🇸 HISTORIA 🇪🇸" group-title="GENERAL",🇪🇸 HISTORIA 🇪🇸
+acestream://68982ec52a32a711a44625f6e1a835acd9032a74
 #EXTINF:-1 tvg-name="🏆🏆LIGA CAMPEONES 🏆🏆" group-title="GENERAL",🏆🏆LIGA CAMPEONES 🏆🏆
 acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
 #EXTINF:-1 tvg-name="🏆🏆 LIGA CAMPEONES 2🏆🏆" group-title="GENERAL",🏆🏆 LIGA CAMPEONES 2🏆🏆
@@ -72,15 +74,13 @@ acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
 acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
 #EXTINF:-1 tvg-name="🏆🏆LIGA CAMPEONES 4🏆🏆" group-title="GENERAL",🏆🏆LIGA CAMPEONES 4🏆🏆
 acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-name="🇪🇸M+CineEspañol🇪🇸" group-title="GENERAL",🇪🇸M+CineEspañol🇪🇸
+#EXTINF:-1 tvg-name="🇪🇸M+CINEESPAÑOL🇪🇸" group-title="GENERAL",🇪🇸M+CINEESPAÑOL🇪🇸
 acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72
-#EXTINF:-1 tvg-name="🇪🇸M+Comedia🇪🇸" group-title="GENERAL",🇪🇸M+Comedia🇪🇸
+#EXTINF:-1 tvg-name="🇪🇸M+COMEDIA🇪🇸" group-title="GENERAL",🇪🇸M+COMEDIA🇪🇸
 acestream://b5b4cf132f1c655ed2f0aaa759a6012db140740a
-#EXTINF:-1 tvg-name="🇪🇸🇪🇸🇪🇸M+ESTRENOS 🇪🇸🇪🇸🇪🇸" group-title="GENERAL",🇪🇸🇪🇸🇪🇸M+ESTRENOS 🇪🇸🇪🇸🇪🇸
-acestream://fe6dead974cebbb7626458a763ff0e2150dffbe0
 #EXTINF:-1 tvg-name="🇪🇸M+Hits🇪🇸" group-title="GENERAL",🇪🇸M+Hits🇪🇸
 acestream://bb78482832c454dfbb932912d65726619f924873
-#EXTINF:-1 tvg-name="🇪🇸M+Originales🇪🇸" group-title="GENERAL",🇪🇸M+Originales🇪🇸
+#EXTINF:-1 tvg-name="🇪🇸M+ORIGINALES🇪🇸" group-title="GENERAL",🇪🇸M+ORIGINALES🇪🇸
 acestream://0364449064d322a1bc0f97d568452053810ef8bc
 #EXTINF:-1 tvg-name="🇪🇸M+THRILLER🇪🇸" group-title="GENERAL",🇪🇸M+THRILLER🇪🇸
 acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
