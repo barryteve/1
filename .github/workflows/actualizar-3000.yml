@@ -36,6 +36,7 @@ jobs:
           import json
           import os
           import re
+          import unicodedata
 
           vigente_path = "listas/vigentes/3000_UNIFICADA"
           changelog_path = "CHANGELOG_3000.md"
@@ -46,6 +47,20 @@ jobs:
           logos_path = "listas/logos/logos_3000.json"
           if not os.path.isfile(logos_path) and os.path.isfile("logos_3000.json"):
               logos_path = "logos_3000.json"
+
+          def limpiar_nombre(raw: str, est: str, ace_id: str) -> str:
+              base = (est or raw or "").strip()
+              base = unicodedata.normalize("NFKD", base)
+              base = "".join(ch for ch in base if not unicodedata.combining(ch))
+              base = re.sub(r"\[[^\]]*\]|\([^)]*\)|<[^>]*>", " ", base)
+              base = re.sub(r"\b(1080p?|720p?|FHDp?|SDp?|FHD|HD|4K|UHD|HDR|TR|Spain|TVE)\b", " ", base, flags=re.IGNORECASE)
+              base = re.sub(r"\*+", " ", base)
+              base = re.sub(r"\s+", " ", base).strip()
+              sufijo = ace_id[-4:].lower()
+              base = re.sub(rf"(?:\s+{re.escape(sufijo)})+$", "", base, flags=re.IGNORECASE).strip()
+              if est:
+                  base = re.sub(r"\s+[0-9a-fA-F]{4}$", "", base).strip()
+              return f"{base or ace_id} {sufijo}".strip()
 
           canales = []
           if os.path.isfile(logos_path):
@@ -65,11 +80,11 @@ jobs:
               if not ace_id or not re.fullmatch(r"[0-9a-f]{40}", ace_id) or ace_id in vistos:
                   continue
               vistos.add(ace_id)
-              base_nombre = str(ch.get("canal_estandarizado") or ch.get("canal_raw") or "").strip()
-              if not base_nombre:
-                  continue
-              sufijo = ace_id[-4:].lower()
-              nombre = base_nombre if re.search(rf"\b{re.escape(sufijo)}$", base_nombre, flags=re.IGNORECASE) else f"{base_nombre} {sufijo}"
+              nombre = limpiar_nombre(
+                  str(ch.get("canal_raw") or ""),
+                  str(ch.get("canal_estandarizado") or ""),
+                  ace_id,
+              )
               grupo = str(ch.get("group_title") or "SIN ASIGNAR").strip()
               logo = str(ch.get("logo") or "").strip()
               attrs = [f'group-title="{grupo}"']
