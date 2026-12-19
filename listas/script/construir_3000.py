@@ -80,7 +80,12 @@ CLAVES_CONTENEDOR = {
 }
 
 PATRON_CALIDADES = re.compile(
-    r"\b(1080p?|720p?|FHDp?|SDp?|FHD|HD|4K|UHD|HDR|TR|Spain|TVE)\b",
+    r"\b(SDp?|TR|Spain|TVE)\b",
+    flags=re.IGNORECASE,
+)
+
+PATRON_CALIDADES_CONSERVAR = re.compile(
+    r"\b(4K|UHD|FHDp?|FHD|1080p?|720p?|HDR|HD)\b",
     flags=re.IGNORECASE,
 )
 
@@ -135,23 +140,82 @@ def limpiar_nombre_estandar(texto: str) -> str:
     return s or "Canal"
 
 
-def normalizar_nombre_coherente(raw: str, estandarizado: str = "", ace_id: str = "") -> str:
-    base = str(estandarizado or "").strip()
-    if not base:
-        base = limpiar_nombre_estandar(raw)
-    base = limpiar_emoticonos(base)
-    base = re.sub(r"\[[^\]]*\]|\([^)]*\)|<[^>]*>", " ", base)
-    base = PATRON_CALIDADES.sub(" ", base)
-    base = re.sub(r"\*+", " ", base)
-    base = re.sub(r"\s+", " ", base).strip()
+def extraer_calidades_raw(texto: str) -> list[str]:
+    """Extrae calidades a conservar (720, 1080, FHD, HDR, etc.) en orden canónico."""
+    s = limpiar_emoticonos(texto)
+    encontrados = [m.group(0).upper() for m in PATRON_CALIDADES_CONSERVAR.finditer(s)]
+    mapa = {
+        "720P": "720",
+        "720": "720",
+        "1080P": "1080",
+        "1080": "1080",
+        "FHDP": "FHD",
+        "FHD": "FHD",
+        "HDR": "HDR",
+        "UHD": "4K",
+        "4K": "4K",
+        "HD": "HD",
+    }
+    orden_canon = ["4K", "HDR", "FHD", "1080", "720", "HD"]
+    normalizados = {mapa.get(tok, tok) for tok in encontrados}
+    return [tok for tok in orden_canon if tok in normalizados]
+
+
+def sugerir_nombre_estandar(raw: str) -> str:
+    """Sugiere un nombre base estándar conservando 720, 1080, FHD, HDR."""
+    base = limpiar_nombre_estandar(raw)
+    calidades = extraer_calidades_raw(raw)
+    # Quitar calidades ya presentes si quedaron pegadas al final
+    base_sin_cal = re.sub(r"\b(4K|UHD|FHDP?|FHD|1080P?|720P?|HDR|HD)\b", " ", base, flags=re.IGNORECASE)
+    base_sin_cal = re.sub(r"\s+", " ", base_sin_cal).strip() or base
+    if calidades:
+        return f"{base_sin_cal} {' '.join(calidades)}".strip()
+    return base_sin_cal
+
+
+def sugerir_categoria_estandar(raw: str, grupo_lista: str = "") -> str:
+    """Sugiere una categoría estándar a partir del grupo de origen o del nombre del canal."""
+    candidato = str(grupo_lista or "").strip()
+    if candidato and not _es_texto_fecha_o_estado(candidato):
+        return normalizar_grupo(candidato)
+    t = f"{raw} {grupo_lista}".upper()
+    if any(k in t for k in ("F1", "FORMULA 1", "MOTOGP", "DAZN", "LALIGA", "MOVISTAR", "CHAMPIONS", "GOL", "DEPORTE", "SPORT")):
+        return "DEPORTES"
+    if any(k in t for k in ("SERIES", "PELICULAS", "CINE", "ESTRENOS", "HBO", "NETFLIX", "DISNEY")):
+        return "CINE_Y_SERIES"
+    if any(k in t for k in ("TDT", "LA 1", "LA 2", "ANTENA 3", "CUATRO", "TELECINCO", "LASEXTA")):
+        return "TDT_ESPANA"
+    return GRUPO_POR_DEFECTO
+
+
+def formar_nombre_final(nombre_base: str, raw: str = "", ace_id: str = "") -> str:
+    """Compone el nombre final estándar: <base con calidades 720/1080/FHD/HDR> <4 últimos chars del hash>."""
+    base_limpio = limpiar_emoticonos(nombre_base or "")
+    base_limpio = re.sub(r"\[[^\]]*\]|\([^)]*\)|<[^>]*>", " ", base_limpio)
+    base_limpio = PATRON_CALIDADES.sub(" ", base_limpio)
+    base_limpio = re.sub(r"\s+[0-9a-fA-F]{4}$", "", base_limpio).strip()
+    base_limpio = re.sub(r"\s+", " ", base_limpio).strip()
+
+    if not base_limpio:
+        base_limpio = sugerir_nombre_estandar(raw)
+
+    # Asegurar que las calidades del raw (720, 1080, FHD, HDR) se respetan si no están ya en base_limpio
+    calidades_raw = extraer_calidades_raw(raw)
+    base_upper = f" {base_limpio.upper()} "
+    faltantes = [c for c in calidades_raw if f" {c} " not in base_upper]
+    if faltantes:
+        base_limpio = f"{base_limpio} {' '.join(faltantes)}".strip()
 
     sufijo = limpiar_hash(ace_id)[-4:]
     if sufijo:
-        base = re.sub(rf"(?:\s+{re.escape(sufijo)})+$", "", base, flags=re.IGNORECASE).strip()
-        if estandarizado:
-            base = re.sub(r"\s+[0-9a-fA-F]{4}$", "", base).strip()
-        return f"{base or limpiar_nombre_estandar(raw)} {sufijo}".strip()
-    return base or limpiar_nombre_estandar(raw)
+        base_limpio = re.sub(rf"(?:\s+{re.escape(sufijo)})+$", "", base_limpio, flags=re.IGNORECASE).strip()
+        return f"{base_limpio} {sufijo}".strip()
+    return base_limpio
+
+
+def normalizar_nombre_coherente(raw: str, estandarizado: str = "", ace_id: str = "") -> str:
+    base = str(estandarizado or "").strip() or sugerir_nombre_estandar(raw)
+    return formar_nombre_final(base, raw=raw, ace_id=ace_id)
 
 
 def clave_match(texto: str) -> str:
@@ -902,14 +966,22 @@ def main() -> None:
             if es_manual and str(cfg_canal.get("group_title") or "").strip()
             else str(cfg_canal.get("group_title") or grupo_lista or "SIN ASIGNAR").strip()
         ) or "SIN ASIGNAR"
-        nombre_base = str(cfg_canal.get("canal_estandarizado") or "").strip()
-        if nombre_base:
-            nombre_base_limpio = re.sub(r"\s+[0-9a-fA-F]{4}$", "", nombre_base).strip() or nombre_base
-            sufijo = limpiar_hash(ace_id)[-4:]
-            nombre_unificada = f"{nombre_base_limpio} {sufijo}".strip() if sufijo else nombre_base_limpio
+        exact_match = por_exacto.get(limpiar_emoticonos(raw).lower())
+        if exact_match:
+            grupo_final = (
+                str(exact_match.get("group_title") or "").strip()
+                or grupo_final
+            )
+            logo_url = str(exact_match.get("logo") or logo_url or "").strip()
+            tvg_id = str(exact_match.get("tvg-id") or exact_match.get("tvg_id") or tvg_id or "").strip()
+            nombre_base_cfg = str(exact_match.get("canal_estandarizado") or "").strip()
+            nombre_base_limpio = formar_nombre_final(nombre_base_cfg or sugerir_nombre_estandar(raw), raw=raw, ace_id="")
         else:
-            nombre_unificada = normalizar_nombre_coherente(raw, "", ace_id)
-            nombre_base_limpio = re.sub(r"\s+[0-9a-fA-F]{4}$", "", nombre_unificada, flags=re.IGNORECASE).strip()
+            grupo_final = grupo_final if grupo_final != "SIN ASIGNAR" else sugerir_categoria_estandar(raw, grupo_lista)
+            nombre_base_cfg = str(cfg_canal.get("canal_estandarizado") or "").strip()
+            nombre_base_limpio = formar_nombre_final(nombre_base_cfg or sugerir_nombre_estandar(raw), raw=raw, ace_id="")
+
+        nombre_unificada = formar_nombre_final(nombre_base_limpio, raw=raw, ace_id=ace_id)
 
         logo_url = str(cfg_canal.get("logo") or "").strip()
         tvg_id = str(cfg_canal.get("tvg-id") or cfg_canal.get("tvg_id") or "").strip()
