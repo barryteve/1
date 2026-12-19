@@ -63,15 +63,6 @@
     "activo": true
   },
   {
-    "canal_raw": "DAZN LaLiga 5 1080p **",
-    "canal_estandarizado": "DAZN LaLiga 1",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
-    "acestream_id": "404e290adeff0ff5829b40d35650ecd8b7275b59",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
     "canal_raw": "DAZN LaLiga 4 720p **",
     "canal_estandarizado": "DAZN LaLiga 1",
     "group_title": "LA LIGA",
@@ -189,21 +180,12 @@
     "activo": true
   },
   {
-    "canal_raw": "🔹Movistar La Liga 2 [ Shickat ]",
-    "canal_estandarizado": "M LaLiga 2",
+    "canal_raw": "DAZN LaLiga 5 1080p **",
+    "canal_estandarizado": "DAZN LaLiga 5",
     "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "e600ebda205b2c651f36ce4646c3a6d784c712b7",
-    "lista_origen": "2004 Ordóñez",
-    "activo": true
-  },
-  {
-    "canal_raw": "🐸🐸🐸 MOVISTAR LIGA🐸🐸🐸",
-    "canal_estandarizado": "M LaLiga 2 1080",
-    "group_title": "LA LIGA",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
-    "acestream_id": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
-    "lista_origen": "2005 Nanostreams",
+    "logo": "https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg",
+    "acestream_id": "404e290adeff0ff5829b40d35650ecd8b7275b59",
+    "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
@@ -289,7 +271,7 @@
   },
   {
     "canal_raw": "M+ LaLiga Bar 1080p **",
-    "canal_estandarizado": "M LaLiga 1 1080p **",
+    "canal_estandarizado": "M LaLiga bar 1080p **",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "e0243fd200f6afefd835e68215d35f089960291e",
@@ -333,12 +315,30 @@
     "activo": true
   },
   {
+    "canal_raw": "🔹Movistar La Liga 2 [ Shickat ]",
+    "canal_estandarizado": "M LaLiga 2",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "e600ebda205b2c651f36ce4646c3a6d784c712b7",
+    "lista_origen": "2004 Ordóñez",
+    "activo": true
+  },
+  {
     "canal_raw": "M+ LaLiga 2 720p **",
     "canal_estandarizado": "M LaLiga 2 720p **",
     "group_title": "LA LIGA",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
     "acestream_id": "9e243c5ee233aa3862796ed4db2dd881d89601c6",
     "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "🐸🐸🐸 MOVISTAR LIGA🐸🐸🐸",
+    "canal_estandarizado": "M LaLiga 1",
+    "group_title": "LA LIGA",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png",
+    "acestream_id": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
