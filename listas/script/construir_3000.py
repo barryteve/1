@@ -666,7 +666,7 @@ ARCHIVO_000 = REPO_ROOT / "000"
 
 
 def actualizar_fecha_archivo_000(ahora: datetime.datetime, ruta: Path = ARCHIVO_000) -> bool:
-    """Actualiza el campo "author": "Actualizada DD/MM/AA HH:MM" en el archivo 000 si existe."""
+    """Actualiza "name" (añadiendo DD/MM/AA HH:MM) y "author" ("Actualizada DD/MM/AA HH:MM") en el archivo 000 si existe."""
     if not ruta.is_file():
         print(f"AVISO: No se encontró {ruta}; no se actualiza la fecha.")
         return False
@@ -675,22 +675,31 @@ def actualizar_fecha_archivo_000(ahora: datetime.datetime, ruta: Path = ARCHIVO_
     ahora_es = ahora.astimezone(ZoneInfo("Europe/Madrid"))
     fecha_hora = ahora_es.strftime("%d/%m/%y %H:%M")
 
-    nuevo_contenido, count = re.subn(
+    nuevo_contenido, count_author = re.subn(
         r'("author"\s*:\s*")Actualizada\s+[^"]*(")',
         rf'\g<1>Actualizada {fecha_hora}\g<2>',
         contenido,
         count=1,
     )
-    if count == 0:
-        print(f"AVISO: No se encontró el campo author en {ruta}; no se actualiza la fecha.")
+
+    # Actualiza "name": conserva el título base (y emojis) y reemplaza/añade la marca DD/MM/AA [HH:MM] al final
+    nuevo_contenido, count_name = re.subn(
+        r'("name"\s*:\s*")(.*?)(\s+\d{2}/\d{2}/\d{2}(?:\s+\d{2}:\d{2})?)?(")',
+        rf'\g<1>\g<2> {fecha_hora}\g<4>',
+        nuevo_contenido,
+        count=1,
+    )
+
+    if count_author == 0 and count_name == 0:
+        print(f"AVISO: No se encontraron los campos author/name en {ruta}; no se actualiza la fecha.")
         return False
 
     if nuevo_contenido != contenido:
         ruta.write_text(nuevo_contenido, encoding="utf-8")
-        print(f"Fecha y hora actualizadas en {ruta.relative_to(REPO_ROOT)}: Actualizada {fecha_hora}")
+        print(f"Fecha y hora actualizadas en {ruta.relative_to(REPO_ROOT)}: {fecha_hora}")
         return True
 
-    print(f"Fecha y hora en {ruta.relative_to(REPO_ROOT)} ya están en Actualizada {fecha_hora}.")
+    print(f"Fecha y hora en {ruta.relative_to(REPO_ROOT)} ya están en {fecha_hora}.")
     return False
 
 
