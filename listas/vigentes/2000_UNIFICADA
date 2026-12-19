@@ -140,6 +140,8 @@ acestream://b40212c43e96e97542ea00f2129212a054853a57
 acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF",Canal 1 <1RFEF> 437D
 acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
+#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF",Canal 1 <1RFEF> 6920
+acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" group-title="RFEF",Canal 2 <1RFEF> 74CF
 acestream://8677d339ecddd75165c0015025f598b6215974cf
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" group-title="LA LIGA DE CAMPEONES",Liga de Campeones 0AF5
@@ -752,9 +754,7 @@ acestream://68982ec52a32a711a44625f6e1a835acd9032a74
 acestream://4228faa494bcc8c5f6549bce4bdfe6f6d6abeb05
 #EXTINF:-1 tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3E%C5%8A%CE%94%C5%8A%D1%B2%E2%9F%86%CE%93%C9%8C%CE%9E%CE%94%CE%9C%E2%9F%86%3C/text%3E%3C/svg%3E" group-title="DIRECTOS EVENTOS",ŊΔŊѲ ΓɌΞΔΜ 0502
 acestream://3c49188ac3b8fa1f6661ee49213387b1a12e0502
-#EXTINF:-1 group-title="AYUDANOS",f36d25e7e52f1ba8d7e56eb859c636563214f541 F541
-acestream://f36d25e7e52f1ba8d7e56eb859c636563214f541
-#EXTINF:-1 group-title="AYUDANOS",LUZ —> New Era BCC5
+#EXTINF:-1 group-title="ref_resolved",LUZ New Era BCC5
 acestream://41a051a26256fc31000166d642bf0c407221bcc5
-#EXTINF:-1 group-title="AYUDANOS",🟧🟧🟧🟧🟧🟧🟧 6920
-acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
+#EXTINF:-1 group-title="🔑 тест",f36d25e7e52f1ba8d7e56eb859c636563214f541 F541
+acestream://f36d25e7e52f1ba8d7e56eb859c636563214f541
