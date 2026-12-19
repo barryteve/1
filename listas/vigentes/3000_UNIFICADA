@@ -1,9 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn laliga 49af
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn laliga 1 49af
 acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn laliga bdaa
-acestream://3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn LaLiga 1 496a
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn LaLiga 1 c999
@@ -16,6 +14,12 @@ acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
 acestream://0e50439e68aa2435b38f0563bb2f2e98f32ff4b1
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 33fe
 acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 db85
+acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 5991
+acestream://5007b960a00fa6fac1bfd6bf56f3af0e8d755991
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 21a3
+acestream://b63fcadc2390455d8a328f6c16b8b0a9adec21a3
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 59c3
 acestream://5091ea94b75ba4b50b078b4102a3d0e158ef59c3
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 cb0c
@@ -24,70 +28,66 @@ acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c
 acestream://e548a0a080afc9cfe8cda616bdc33d11d2ec3941
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 7882
 acestream://173578a13c94732e3ab2860cb1d4d31fef357882
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 db85
-acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 3b76
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 720 3b76
 acestream://d5d25040064f8a50dfc732fd2a2a11ebbc073b76
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 21a3
-acestream://b63fcadc2390455d8a328f6c16b8b0a9adec21a3
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" group-title="LA LIGA",DAZN LaLiga 2 5991
-acestream://5007b960a00fa6fac1bfd6bf56f3af0e8d755991
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 4 720 9e5f
+acestream://2d450118c9b3c5d9996a48d380d7b2f8bfd39e5f
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 5 5b59
 acestream://404e290adeff0ff5829b40d35650ecd8b7275b59
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 2589
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 720 2589
 acestream://f34330d75c0c85810b604e4ee4021dd501472589
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 9e5f
-acestream://2d450118c9b3c5d9996a48d380d7b2f8bfd39e5f
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",DAZN LaLiga 5bca
 acestream://1ad86bb23e7059259b8fcdb68168661ffdd55bca
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M La Liga 0b98
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn laliga FHD bdaa
+acestream://3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga Bar 291e
+acestream://e0243fd200f6afefd835e68215d35f089960291e
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga HDR 0b98
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 9e38
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga HDR 9e38
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1ed7
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 6b9b
-acestream://8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 799b
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga HDR 7b10
+acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga HDR f065
+acestream://79c9dbec46dfa7de3acea6e5e05118e17dc0f065
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 799b
 acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga f231
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 9c63
+acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 1ed7
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 6b9b
+acestream://8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 f231
 acestream://107c3ce5a5d2527c9f06e4eab87477201791f231
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LALIGA c680
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 720 3a46
+acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 720 874e
+acestream://ad0e71b61c642f5586edaac5310f73243b28874e
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 720 9497
+acestream://b91951d96a8365cb27a6820f40987a381d409497
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 69cd
+acestream://2aac40ea49f27285e810735b3a17c8fc8c4969cd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LALIGA 1 c680
 acestream://623f9ce3c4adfcd9771da41a6cc433632cf2c680
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 2 12b7
 acestream://e600ebda205b2c651f36ce4646c3a6d784c712b7
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 2 01c6
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 2 720 01c6
 acestream://9e243c5ee233aa3862796ed4db2dd881d89601c6
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 3 1846
 acestream://571ce113b9d600a145766443d7417eccab2e1846
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 3 0fcd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 3 720 0fcd
 acestream://4446cf1f02bb2f26cb6cacde0fa9c02eee7d0fcd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 4 a6f1
 acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 4 7b5b
 acestream://49958ec0244138d1262acd01fceb18ed20507b5b
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 4 1b2a
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 4 720 1b2a
 acestream://bab82b1b3213f55bb8a034824c41d4d130e01b2a
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 4 0a42
 acestream://bcb1fd32937fd165753d203c01c36b53915f0a42
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LALIGA 5 3266
 acestream://5bfaac61cd5d2338b5a0b68d1652702165fc3266
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 3a46
-acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 874e
-acestream://ad0e71b61c642f5586edaac5310f73243b28874e
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 9497
-acestream://b91951d96a8365cb27a6820f40987a381d409497
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 9c63
-acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 69cd
-acestream://2aac40ea49f27285e810735b3a17c8fc8c4969cd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga Bar 291e
-acestream://e0243fd200f6afefd835e68215d35f089960291e
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 7b10
-acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga f065
-acestream://79c9dbec46dfa7de3acea6e5e05118e17dc0f065
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fu7UNH06SU4KsMM4ZGWr7wghkJYN75PNCEMxnIYULpA__VPg8zfEOYMIAhUaIdmZnqw&f=1&nofb=1&ipt=4e436ad6d60a953cda771b8cb650ecb129e4fa2f0a32e55d220486fc1c06acd3&ipo=images" group-title="LA LIGA",Sky Sports La Liga 8a8d
 acestream://5b61283c238a08d0d8bd32970c4dfdbaf3848a8d
 #EXTINF:-1 tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ELA%20LIGA%20EN%20RUSO%3C/text%3E%3C/svg%3E" group-title="LA LIGA",ZLa Liga en Ruso 3f04
@@ -612,10 +612,10 @@ acestream://60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ 4ec9
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ 9225
-acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ 9b99
 acestream://199190e3f28c1de0be34bccf0d3568dc65209b99
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ 9225
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ c6e4
 acestream://a1ec2689c6915b4ea4f78962c9398423275cc6e4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" group-title="Cine y Series",Movistar Plus+ fba9
