@@ -1,14 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn LaLiga 1 1846
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 3 1846
 acestream://571ce113b9d600a145766443d7417eccab2e1846
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn LaLiga 1 1ed7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 1ed7
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn LaLiga 1 7b10
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 HDR 7b10
 acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn LaLiga 1 6b9b
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 6b9b
 acestream://8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn LaLiga 1 799b
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" group-title="LA LIGA",M LaLiga 1 799b
 acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" group-title="LA LIGA",Dazn LaLiga 1 496a
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
@@ -220,8 +220,8 @@ acestream://b03f9310155cf3b4eafc1dfba763781abc3ff025
 acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 dc9a
 acestream://ad1da06c1179a782387f49f48a1b8e30e51adc9a
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 5274
-acestream://d19d8598e104b48c5d7f24a51bed9096e7d15274
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 c3cc
+acestream://f5371ced835f4b65c6c6d68b77ae68e3b302c3cc
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" group-title="DAZN",DAZN 1 a5de
 acestream://8984eba370167ec1dbaf7e1a3625f7390a1fa5de
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" group-title="DAZN",DAZN 2 9275
@@ -404,8 +404,6 @@ acestream://31b39590a7c8e5925b58672eee5b796022f13fce
 acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
 #EXTINF:-1 group-title="DEPORTES",Teledeporte 1080p ** e080
 acestream://4915307f3573752faf2a7390cee9dda8a48be080
-#EXTINF:-1 group-title="DEPORTES",Teledeporte 1080p ** 8aa8
-acestream://68910a2b808f9b56e61f13775eff07c4fb448aa8
 #EXTINF:-1 group-title="DEPORTES",Teledeporte 1080p ** fe6f
 acestream://7707d15c118931476263fe5e0c2431afa27afe6f
 #EXTINF:-1 group-title="DEPORTES",Real Madrid TV 1080p * cb32

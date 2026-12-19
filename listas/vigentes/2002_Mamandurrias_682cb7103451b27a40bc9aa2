@@ -85,9 +85,9 @@ acestream://93b46b09e43b41a651f0c303214b7cf79263f28f
 #EXTINF:-1 tvg-name="M+ Golf 1080p *" group-title="MOVISTAR_DEPORTES",M+ Golf 1080p *
 acestream://9b47aa6d30cb6665a37a80ad390b33cac0bea6cb
 #EXTINF:-1 tvg-name="M+ Golf 1080p **" group-title="MOVISTAR_DEPORTES",M+ Golf 1080p **
-acestream://7f57db43ed490c5ff8a75d7a45d64fd55a1a9ba8
-#EXTINF:-1 tvg-name="M+ Golf 1080p **" group-title="MOVISTAR_DEPORTES",M+ Golf 1080p **
 acestream://38ec6e05e29f817cf84d224e3341cb8e6c459e74
+#EXTINF:-1 tvg-name="M+ Golf 1080p **" group-title="MOVISTAR_DEPORTES",M+ Golf 1080p **
+acestream://7f57db43ed490c5ff8a75d7a45d64fd55a1a9ba8
 #EXTINF:-1 tvg-name="M+ Golf 2 1080p *" group-title="MOVISTAR_DEPORTES",M+ Golf 2 1080p *
 acestream://a79daea45bdd414c5519469067a271a64b6c9ec1
 #EXTINF:-1 tvg-name="M+ Golf 2 FHDp *" group-title="ELCANO",M+ Golf 2 FHDp *
@@ -117,9 +117,9 @@ acestream://bab82b1b3213f55bb8a034824c41d4d130e01b2a
 #EXTINF:-1 tvg-name="M+ LALIGA 5 1080p **" group-title="LA_LIGA",M+ LALIGA 5 1080p **
 acestream://5bfaac61cd5d2338b5a0b68d1652702165fc3266
 #EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
-acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
-#EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
 acestream://b91951d96a8365cb27a6820f40987a381d409497
+#EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
+acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
 #EXTINF:-1 tvg-name="M+ LaLiga 720p *" group-title="LA_LIGA",M+ LaLiga 720p *
 acestream://ad0e71b61c642f5586edaac5310f73243b28874e
 #EXTINF:-1 tvg-name="M+ LaLiga Bar 1080p **" group-title="LA_LIGA",M+ LaLiga Bar 1080p **
@@ -176,8 +176,6 @@ acestream://eb1a92754ca21883e4473646eed3a5d69202e629
 acestream://7707d15c118931476263fe5e0c2431afa27afe6f
 #EXTINF:-1 tvg-name="Teledeporte 1080p **" group-title="DEPORTES",Teledeporte 1080p **
 acestream://4915307f3573752faf2a7390cee9dda8a48be080
-#EXTINF:-1 tvg-name="Teledeporte 720p *" group-title="DEPORTES",Teledeporte 720p *
-acestream://68910a2b808f9b56e61f13775eff07c4fb448aa8
 #EXTINF:-1 tvg-name="A Punt FHDp **" group-title="ELCANO",A Punt FHDp **
 acestream://89b7355df8e8a8f78c9d6e849b012c608d53a19c
 #EXTINF:-1 tvg-name="À Punt FHDp *" group-title="ELCANO",À Punt FHDp *
@@ -191,7 +189,7 @@ acestream://98ca3466e722d21487635e3b73b791edd348e67f
 #EXTINF:-1 tvg-name="DAZN 1 1080p *" group-title="DAZN",DAZN 1 1080p *
 acestream://a2a16e1c30c4e84ae4e32b301f2b0520d27f3c2a
 #EXTINF:-1 tvg-name="DAZN 1 1080p **" group-title="DAZN",DAZN 1 1080p **
-acestream://d19d8598e104b48c5d7f24a51bed9096e7d15274
+acestream://f5371ced835f4b65c6c6d68b77ae68e3b302c3cc
 #EXTINF:-1 tvg-name="DAZN 1 720p *" group-title="DAZN",DAZN 1 720p *
 acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed
 #EXTINF:-1 tvg-name="DAZN 1 720p **" group-title="DAZN",DAZN 1 720p **
