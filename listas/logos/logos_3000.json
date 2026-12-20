@@ -135,24 +135,24 @@
     "canal_num": 12,
     "codigo_lista": "2006",
     "manual": false,
+    "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄻🄰🄻🄸🄶🄰 2",
+    "canal_estandarizado": "DAZN LaLiga 2",
+    "group_title": "LA LIGA",
+    "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
+    "acestream_id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
+    "lista_origen": "2006 Euphorbia",
+    "activo": true
+  },
+  {
+    "canal_num": 13,
+    "codigo_lista": "2006",
+    "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄻🄰🄻🄸🄶🄰 2",
     "canal_estandarizado": "DAZN LaLiga 2",
     "group_title": "LA LIGA",
     "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
     "acestream_id": "4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c",
     "lista_origen": "2006 Euphorbia",
-    "activo": true
-  },
-  {
-    "canal_num": 13,
-    "codigo_lista": "2005",
-    "manual": false,
-    "canal_raw": "⚽⚽ MOVISTAR LIGA 2 1080P ⚽⚽",
-    "canal_estandarizado": "DAZN LaLiga 2 1080",
-    "group_title": "LA LIGA",
-    "logo": "https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg",
-    "acestream_id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
-    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
@@ -361,14 +361,14 @@
   },
   {
     "canal_num": 31,
-    "codigo_lista": "2004",
+    "codigo_lista": "2005",
     "manual": false,
-    "canal_raw": "🔹La Liga Hypermotion [ Shickat ]",
+    "canal_raw": "⚽⚽  LA LIGA HYPERMOTION ⚽⚽",
     "canal_estandarizado": "LaLiga Hypermotion 1",
     "group_title": "HYPERMOTION",
     "logo": "https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg",
     "acestream_id": "135c420f704d717b8913b2a66b2722fd6b2c127c",
-    "lista_origen": "2004 Ordóñez",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
@@ -751,7 +751,7 @@
     "canal_estandarizado": "DAZN Baloncesto 2 1080p 1080",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "9e271b0a3c1da36bc510799c13af04793220d1f9",
+    "acestream_id": "2acb4ae850f2726370bd35aaa376af3c07842ae7",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -763,7 +763,7 @@
     "canal_estandarizado": "DAZN Baloncesto 2 1080p 1080",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "7911c0b6a9742ca7eb0de95eb336ef34514028f6",
+    "acestream_id": "e02c30c1dc3d5f95efd87042c563227e7340a981",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -799,7 +799,7 @@
     "canal_estandarizado": "DAZN Baloncesto 3 1080p 1080",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "5a73d3adb05bf728ea7c0d7eaefeccd86e1cec47",
+    "acestream_id": "4ec6b90ce1d7a7277cb7477100793096145db57f",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
@@ -817,18 +817,6 @@
   },
   {
     "canal_num": 69,
-    "codigo_lista": "2001",
-    "manual": false,
-    "canal_raw": "DAZN Baloncesto 3 720p *",
-    "canal_estandarizado": "DAZN Baloncesto 3 720p 720",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "07660d9f2e89f29b61cdf48310b0c3ae6e6be734",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_num": 70,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Dazn Baloncesto 3 [ El Cano ] 📍",
@@ -840,7 +828,7 @@
     "activo": true
   },
   {
-    "canal_num": 71,
+    "canal_num": 70,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "DAZN Baloncesto 1080p *",
@@ -852,19 +840,19 @@
     "activo": true
   },
   {
-    "canal_num": 72,
+    "canal_num": 71,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "DAZN Baloncesto 1080p **",
     "canal_estandarizado": "DAZN Baloncesto 1080p 1080",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
-    "acestream_id": "e5b2076aa993e2b52a05311fb06c72f398fa68e5",
+    "acestream_id": "dc1c6e5e0a7d3e54eabb0fd6eae4ceb52a14b176",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
-    "canal_num": 73,
+    "canal_num": 72,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "DAZN Baloncesto FHDp **",
@@ -876,7 +864,7 @@
     "activo": true
   },
   {
-    "canal_num": 74,
+    "canal_num": 73,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Dazn Baloncesto [ El Cano ]",
@@ -888,7 +876,7 @@
     "activo": true
   },
   {
-    "canal_num": 75,
+    "canal_num": 74,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Dazn Baloncesto [ El Cano ] 📍",
@@ -900,7 +888,7 @@
     "activo": true
   },
   {
-    "canal_num": 76,
+    "canal_num": 75,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "DAZN Baloncesto 2 SDp *",
@@ -912,7 +900,7 @@
     "activo": true
   },
   {
-    "canal_num": 77,
+    "canal_num": 76,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "DAZN Baloncesto SDp *",
@@ -924,19 +912,19 @@
     "activo": true
   },
   {
-    "canal_num": 78,
+    "canal_num": 77,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "M+ Baloncesto 2 1080p **",
     "canal_estandarizado": "Movistar+ Baloncesto 2 1080p 1080",
     "group_title": "BALONCESTO",
     "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
-    "acestream_id": "48560b90a60b0824b9444d0e0d4f46f74dae1a08",
+    "acestream_id": "5df103dc969a9395a27d9cfc8366fcbd85fc063c",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
-    "canal_num": 79,
+    "canal_num": 78,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Baloncesto 2 [ El Cano ]",
@@ -948,31 +936,7 @@
     "activo": true
   },
   {
-    "canal_num": 80,
-    "codigo_lista": "2001",
-    "manual": false,
-    "canal_raw": "M+ Baloncesto 3 1080p *",
-    "canal_estandarizado": "Movistar+ Baloncesto 3 1080p 1080",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mbam3.png?w=96&h=72&tok=d19e1f",
-    "acestream_id": "d3ef29903f8ec9e5c8b8d20243646be19f233089",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_num": 81,
-    "codigo_lista": "2001",
-    "manual": false,
-    "canal_raw": "M+ Baloncesto 3 1080p **",
-    "canal_estandarizado": "Movistar+ Baloncesto 3 1080p 1080",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mbam3.png?w=96&h=72&tok=d19e1f",
-    "acestream_id": "1afd8eab383acd24cb1f98bbd0c8d152474223e2",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_num": 82,
+    "canal_num": 79,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Baloncesto 3 FHDp *",
@@ -984,7 +948,7 @@
     "activo": true
   },
   {
-    "canal_num": 83,
+    "canal_num": 80,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Baloncesto 3 FHDp **",
@@ -996,7 +960,7 @@
     "activo": true
   },
   {
-    "canal_num": 84,
+    "canal_num": 81,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Baloncesto 3 [ El Cano ]",
@@ -1008,7 +972,7 @@
     "activo": true
   },
   {
-    "canal_num": 85,
+    "canal_num": 82,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Baloncesto 4 [ El Cano ]",
@@ -1020,7 +984,7 @@
     "activo": true
   },
   {
-    "canal_num": 86,
+    "canal_num": 83,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "M+ Baloncesto 5 1080p *",
@@ -1032,7 +996,7 @@
     "activo": true
   },
   {
-    "canal_num": 87,
+    "canal_num": 84,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Baloncesto 5 [ El Cano ]",
@@ -1044,31 +1008,7 @@
     "activo": true
   },
   {
-    "canal_num": 88,
-    "codigo_lista": "2001",
-    "manual": false,
-    "canal_raw": "M+ Baloncesto 1080p *",
-    "canal_estandarizado": "Movistar+ Baloncesto 1080p 1080",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
-    "acestream_id": "3d4a0549e7812c22cedcb1d79a79064a17fb7636",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_num": 89,
-    "codigo_lista": "2001",
-    "manual": false,
-    "canal_raw": "M+ Baloncesto 1080p **",
-    "canal_estandarizado": "Movistar+ Baloncesto 1080p 1080",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
-    "acestream_id": "e683ac498f7789208e498ddb1dfc7c43f3c850c9",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_num": 90,
+    "canal_num": 85,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Baloncesto FHDp *",
@@ -1080,7 +1020,7 @@
     "activo": true
   },
   {
-    "canal_num": 91,
+    "canal_num": 86,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Baloncesto FHDp *",
@@ -1092,7 +1032,7 @@
     "activo": true
   },
   {
-    "canal_num": 92,
+    "canal_num": 87,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Baloncesto FHDp *",
@@ -1104,19 +1044,7 @@
     "activo": true
   },
   {
-    "canal_num": 93,
-    "codigo_lista": "2001",
-    "manual": false,
-    "canal_raw": "M+ Baloncesto 720p **",
-    "canal_estandarizado": "Movistar+ Baloncesto 720p 720",
-    "group_title": "BALONCESTO",
-    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
-    "acestream_id": "848adca707e7a8ff872a859d5e6766325230336d",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_num": 94,
+    "canal_num": 88,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Baloncesto [ El Cano ]",
@@ -1128,7 +1056,7 @@
     "activo": true
   },
   {
-    "canal_num": 95,
+    "canal_num": 89,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🇺🇸🏀🇺🇸🏀  NBA  🏀🇺🇸🏀🇺🇸",
@@ -1140,7 +1068,7 @@
     "activo": true
   },
   {
-    "canal_num": 96,
+    "canal_num": 90,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "NBA League Pass FHDp *",
@@ -1152,7 +1080,7 @@
     "activo": true
   },
   {
-    "canal_num": 97,
+    "canal_num": 91,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Golf 2 FHDp *",
@@ -1164,7 +1092,7 @@
     "activo": true
   },
   {
-    "canal_num": 98,
+    "canal_num": 92,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Golf FHDp *",
@@ -1176,7 +1104,7 @@
     "activo": true
   },
   {
-    "canal_num": 99,
+    "canal_num": 93,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Golf FHDp **",
@@ -1188,7 +1116,7 @@
     "activo": true
   },
   {
-    "canal_num": 100,
+    "canal_num": 94,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Golf",
@@ -1200,7 +1128,7 @@
     "activo": true
   },
   {
-    "canal_num": 101,
+    "canal_num": 95,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Golf",
@@ -1212,7 +1140,7 @@
     "activo": true
   },
   {
-    "canal_num": 102,
+    "canal_num": 96,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Golf [ El Cano ]",
@@ -1224,7 +1152,7 @@
     "activo": true
   },
   {
-    "canal_num": 103,
+    "canal_num": 97,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "M+ Golf SDp *",
@@ -1236,7 +1164,7 @@
     "activo": true
   },
   {
-    "canal_num": 104,
+    "canal_num": 98,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Deportes 2",
@@ -1248,7 +1176,7 @@
     "activo": true
   },
   {
-    "canal_num": 105,
+    "canal_num": 99,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Deportes 2",
@@ -1260,7 +1188,7 @@
     "activo": true
   },
   {
-    "canal_num": 106,
+    "canal_num": 100,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Deportes 3",
@@ -1272,7 +1200,7 @@
     "activo": true
   },
   {
-    "canal_num": 107,
+    "canal_num": 101,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Deportes 4",
@@ -1284,7 +1212,7 @@
     "activo": true
   },
   {
-    "canal_num": 108,
+    "canal_num": 102,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Deportes 5",
@@ -1296,7 +1224,7 @@
     "activo": true
   },
   {
-    "canal_num": 109,
+    "canal_num": 103,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Deportes 6",
@@ -1308,7 +1236,7 @@
     "activo": true
   },
   {
-    "canal_num": 110,
+    "canal_num": 104,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "MOVISTAR DEPORTES 8",
@@ -1320,7 +1248,7 @@
     "activo": true
   },
   {
-    "canal_num": 111,
+    "canal_num": 105,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Deportes",
@@ -1332,7 +1260,7 @@
     "activo": true
   },
   {
-    "canal_num": 112,
+    "canal_num": 106,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Deportes",
@@ -1344,7 +1272,7 @@
     "activo": true
   },
   {
-    "canal_num": 113,
+    "canal_num": 107,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🏅🏅 MOVISTAR DEPORTES🏅🏅",
@@ -1356,7 +1284,7 @@
     "activo": true
   },
   {
-    "canal_num": 114,
+    "canal_num": 108,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Ellas Vamos",
@@ -1368,43 +1296,31 @@
     "activo": true
   },
   {
-    "canal_num": 115,
-    "codigo_lista": "2001",
-    "manual": false,
-    "canal_raw": "M+ VAMOS 2 1080p *",
-    "canal_estandarizado": "Movistar+ Vamos 2 1080p 1080",
-    "group_title": "MOVISTAR DEPORTES",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
-    "acestream_id": "30b101b743caf453a9a8cec9da0f8c878a84dc78",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_num": 116,
+    "canal_num": 109,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "M+ VAMOS 2 1080p **",
     "canal_estandarizado": "Movistar+ Vamos 2 1080p 1080",
     "group_title": "MOVISTAR DEPORTES",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
-    "acestream_id": "9482f207078a82ebe5244e5c3a146a358f06410c",
+    "acestream_id": "e87883933b3398a5b38de69fd2ca86ab2522bb9e",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
-    "canal_num": 117,
+    "canal_num": 110,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "M+ VAMOS 2 1080p **",
     "canal_estandarizado": "Movistar+ Vamos 2 1080p 1080",
     "group_title": "MOVISTAR DEPORTES",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
-    "acestream_id": "8913f856a230bc6a82571bc9c3687255dd98031e",
+    "acestream_id": "12f872ccf8d6d1e824fe010c3677084bd813e53a",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
-    "canal_num": 118,
+    "canal_num": 111,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Vamos 2 [ El Cano ]",
@@ -1416,7 +1332,7 @@
     "activo": true
   },
   {
-    "canal_num": 119,
+    "canal_num": 112,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Vamos 2 [ El Cano ]",
@@ -1428,7 +1344,7 @@
     "activo": true
   },
   {
-    "canal_num": 120,
+    "canal_num": 113,
     "codigo_lista": "2006",
     "manual": false,
     "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 2",
@@ -1440,7 +1356,7 @@
     "activo": true
   },
   {
-    "canal_num": 121,
+    "canal_num": 114,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "M+ VAMOS 3 720p *",
@@ -1452,7 +1368,7 @@
     "activo": true
   },
   {
-    "canal_num": 122,
+    "canal_num": 115,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Vamos 3 [ El Cano ]",
@@ -1464,7 +1380,7 @@
     "activo": true
   },
   {
-    "canal_num": 123,
+    "canal_num": 116,
     "codigo_lista": "2006",
     "manual": false,
     "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🅅🄰🄼🄾🅂 3",
@@ -1476,7 +1392,7 @@
     "activo": true
   },
   {
-    "canal_num": 124,
+    "canal_num": 117,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "M+ Vamos 720p *",
@@ -1488,19 +1404,7 @@
     "activo": true
   },
   {
-    "canal_num": 125,
-    "codigo_lista": "2001",
-    "manual": false,
-    "canal_raw": "M+ Vamos 720p **",
-    "canal_estandarizado": "Movistar+ Vamos 720p 720",
-    "group_title": "MOVISTAR DEPORTES",
-    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
-    "acestream_id": "77cac9811ed3609961d324fdcd1e2bf484d6524b",
-    "lista_origen": "2001 Elcano",
-    "activo": true
-  },
-  {
-    "canal_num": 126,
+    "canal_num": 118,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "MOVISTAR VAMOS",
@@ -1512,7 +1416,7 @@
     "activo": true
   },
   {
-    "canal_num": 127,
+    "canal_num": 119,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "MOVISTAR VAMOS",
@@ -1524,7 +1428,7 @@
     "activo": true
   },
   {
-    "canal_num": 128,
+    "canal_num": 120,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "MOVISTAR VAMOS",
@@ -1536,7 +1440,7 @@
     "activo": true
   },
   {
-    "canal_num": 129,
+    "canal_num": 121,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "MOVISTAR VAMOS",
@@ -1548,7 +1452,7 @@
     "activo": true
   },
   {
-    "canal_num": 130,
+    "canal_num": 122,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Vamos",
@@ -1560,7 +1464,7 @@
     "activo": true
   },
   {
-    "canal_num": 131,
+    "canal_num": 123,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Vamos",
@@ -1572,7 +1476,7 @@
     "activo": true
   },
   {
-    "canal_num": 132,
+    "canal_num": 124,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Vamos",
@@ -1584,7 +1488,7 @@
     "activo": true
   },
   {
-    "canal_num": 133,
+    "canal_num": 125,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Vamos [ El Cano ]",
@@ -1596,7 +1500,7 @@
     "activo": true
   },
   {
-    "canal_num": 134,
+    "canal_num": 126,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Vamos [ El Cano ]",
@@ -1608,7 +1512,7 @@
     "activo": true
   },
   {
-    "canal_num": 135,
+    "canal_num": 127,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "AZTECA DEPORTES FHDp **",
@@ -1620,7 +1524,7 @@
     "activo": true
   },
   {
-    "canal_num": 136,
+    "canal_num": 128,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Azteca 7 SDp **",
@@ -1632,7 +1536,7 @@
     "activo": true
   },
   {
-    "canal_num": 137,
+    "canal_num": 129,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eleven Sports 1 4k",
@@ -1644,7 +1548,7 @@
     "activo": true
   },
   {
-    "canal_num": 138,
+    "canal_num": 130,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Esport 3   [ El Cano ]",
@@ -1656,7 +1560,7 @@
     "activo": true
   },
   {
-    "canal_num": 139,
+    "canal_num": 131,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Esport3 FHDp *",
@@ -1668,7 +1572,7 @@
     "activo": true
   },
   {
-    "canal_num": 140,
+    "canal_num": 132,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Esport3 FHDp **",
@@ -1680,7 +1584,7 @@
     "activo": true
   },
   {
-    "canal_num": 141,
+    "canal_num": 133,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Esport3 SDp *",
@@ -1692,7 +1596,7 @@
     "activo": true
   },
   {
-    "canal_num": 142,
+    "canal_num": 134,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Esport3 SDp **",
@@ -1704,7 +1608,7 @@
     "activo": true
   },
   {
-    "canal_num": 143,
+    "canal_num": 135,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹FlixOlé 1",
@@ -1716,7 +1620,7 @@
     "activo": true
   },
   {
-    "canal_num": 144,
+    "canal_num": 136,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹FlixOlé 2",
@@ -1728,7 +1632,7 @@
     "activo": true
   },
   {
-    "canal_num": 145,
+    "canal_num": 137,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Fox Sports 2 *",
@@ -1740,7 +1644,7 @@
     "activo": true
   },
   {
-    "canal_num": 146,
+    "canal_num": 138,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Match! Futbol 1",
@@ -1752,7 +1656,7 @@
     "activo": true
   },
   {
-    "canal_num": 147,
+    "canal_num": 139,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Match! Futbol 3",
@@ -1764,7 +1668,7 @@
     "activo": true
   },
   {
-    "canal_num": 148,
+    "canal_num": 140,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "NBC Sports FHDp *",
@@ -1776,7 +1680,7 @@
     "activo": true
   },
   {
-    "canal_num": 149,
+    "canal_num": 141,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Premier Sports 1",
@@ -1788,7 +1692,7 @@
     "activo": true
   },
   {
-    "canal_num": 150,
+    "canal_num": 142,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Premier Sports 2",
@@ -1800,7 +1704,7 @@
     "activo": true
   },
   {
-    "canal_num": 151,
+    "canal_num": 143,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "Real Madrid TV 1080p *",
@@ -1812,19 +1716,19 @@
     "activo": true
   },
   {
-    "canal_num": 152,
+    "canal_num": 144,
     "codigo_lista": "2001",
     "manual": false,
     "canal_raw": "Real Madrid TV 1080p **",
     "canal_estandarizado": "Real Madrid TV 1080p 1080",
     "group_title": "DEPORTES",
     "logo": "",
-    "acestream_id": "3b8364bd98b5479b6583a5d7cec4723d2d3c33c8",
+    "acestream_id": "ae1ee5ccb60d218dd73ed2038536b246486c803d",
     "lista_origen": "2001 Elcano",
     "activo": true
   },
   {
-    "canal_num": 153,
+    "canal_num": 145,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹RePlay",
@@ -1836,7 +1740,7 @@
     "activo": true
   },
   {
-    "canal_num": 154,
+    "canal_num": 146,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Sky Sports Main Event",
@@ -1848,7 +1752,7 @@
     "activo": true
   },
   {
-    "canal_num": 155,
+    "canal_num": 147,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹SkyShowTime 1",
@@ -1860,7 +1764,7 @@
     "activo": true
   },
   {
-    "canal_num": 156,
+    "canal_num": 148,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "SPORT TV3 FHDp *",
@@ -1872,7 +1776,7 @@
     "activo": true
   },
   {
-    "canal_num": 157,
+    "canal_num": 149,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "SPORT TV3 FHDp *",
@@ -1884,7 +1788,7 @@
     "activo": true
   },
   {
-    "canal_num": 158,
+    "canal_num": 150,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "SPORT TV3 FHDp *",
@@ -1896,7 +1800,7 @@
     "activo": true
   },
   {
-    "canal_num": 159,
+    "canal_num": 151,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "SPORT TV3 FHDp **",
@@ -1908,7 +1812,7 @@
     "activo": true
   },
   {
-    "canal_num": 160,
+    "canal_num": 152,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "SPORT TV3 SDp **",
@@ -1920,7 +1824,31 @@
     "activo": true
   },
   {
-    "canal_num": 161,
+    "canal_num": 153,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "Teledeporte 720p *",
+    "canal_estandarizado": "Teledeporte 720",
+    "group_title": "DEPORTES",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images",
+    "acestream_id": "68910a2b808f9b56e61f13775eff07c4fb448aa8",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_num": 154,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "Teledeporte 720p **",
+    "canal_estandarizado": "Teledeporte 720",
+    "group_title": "DEPORTES",
+    "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images",
+    "acestream_id": "45ec70cf3e95c4e9128254510b4da2bc7681a5ef",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_num": 155,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹TDP  [ El Cano ]",
@@ -1932,7 +1860,7 @@
     "activo": true
   },
   {
-    "canal_num": 162,
+    "canal_num": 156,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹TDP  [ El Cano ]",
@@ -1944,7 +1872,7 @@
     "activo": true
   },
   {
-    "canal_num": 163,
+    "canal_num": 157,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹TDP  [ El Cano ]",
@@ -1956,7 +1884,7 @@
     "activo": true
   },
   {
-    "canal_num": 164,
+    "canal_num": 158,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🥊🥊UFC FIGHT PASS 🥊🥊",
@@ -1968,7 +1896,7 @@
     "activo": true
   },
   {
-    "canal_num": 165,
+    "canal_num": 159,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Eurosport 1",
@@ -1980,7 +1908,7 @@
     "activo": true
   },
   {
-    "canal_num": 166,
+    "canal_num": 160,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 1",
@@ -1992,7 +1920,7 @@
     "activo": true
   },
   {
-    "canal_num": 167,
+    "canal_num": 161,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 1",
@@ -2004,7 +1932,7 @@
     "activo": true
   },
   {
-    "canal_num": 168,
+    "canal_num": 162,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 1",
@@ -2016,7 +1944,7 @@
     "activo": true
   },
   {
-    "canal_num": 169,
+    "canal_num": 163,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🚴‍♂️🚴‍♂️ EUROSPORT 1🚴‍♂️🚴‍♂️",
@@ -2028,7 +1956,7 @@
     "activo": true
   },
   {
-    "canal_num": 170,
+    "canal_num": 164,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 1 [ El Cano ]",
@@ -2040,7 +1968,7 @@
     "activo": true
   },
   {
-    "canal_num": 171,
+    "canal_num": 165,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 1 [ El Cano ]",
@@ -2052,7 +1980,7 @@
     "activo": true
   },
   {
-    "canal_num": 172,
+    "canal_num": 166,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 2",
@@ -2064,7 +1992,7 @@
     "activo": true
   },
   {
-    "canal_num": 173,
+    "canal_num": 167,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 2",
@@ -2076,7 +2004,7 @@
     "activo": true
   },
   {
-    "canal_num": 174,
+    "canal_num": 168,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 2",
@@ -2088,7 +2016,7 @@
     "activo": true
   },
   {
-    "canal_num": 175,
+    "canal_num": 169,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 2 [ El Cano ]",
@@ -2100,7 +2028,7 @@
     "activo": true
   },
   {
-    "canal_num": 176,
+    "canal_num": 170,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Eurosport 2 [ El Cano ]",
@@ -2112,7 +2040,7 @@
     "activo": true
   },
   {
-    "canal_num": 177,
+    "canal_num": 171,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🐸🐸🐸  ŊΔŊѲ⟆ΓɌΞΔΜ⟆  🐸🐸🐸",
@@ -2124,7 +2052,7 @@
     "activo": true
   },
   {
-    "canal_num": 178,
+    "canal_num": 172,
     "codigo_lista": "2006",
     "manual": false,
     "canal_raw": "🟧🟧🟧🟧🟧🟧🟧",
@@ -2136,7 +2064,7 @@
     "activo": true
   },
   {
-    "canal_num": 179,
+    "canal_num": 173,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🇪🇸CAZA Y PESCA 🇪🇸",
@@ -2148,7 +2076,7 @@
     "activo": true
   },
   {
-    "canal_num": 180,
+    "canal_num": 174,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🇪🇸 HISTORIA 🇪🇸",
@@ -2160,7 +2088,7 @@
     "activo": true
   },
   {
-    "canal_num": 181,
+    "canal_num": 175,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Documentales",
@@ -2172,7 +2100,7 @@
     "activo": true
   },
   {
-    "canal_num": 182,
+    "canal_num": 176,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Documentales",
@@ -2184,7 +2112,7 @@
     "activo": true
   },
   {
-    "canal_num": 183,
+    "canal_num": 177,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Documentales",
@@ -2196,7 +2124,7 @@
     "activo": true
   },
   {
-    "canal_num": 184,
+    "canal_num": 178,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🏆🏆LIGA CAMPEONES 🏆🏆",
@@ -2208,7 +2136,7 @@
     "activo": true
   },
   {
-    "canal_num": 185,
+    "canal_num": 179,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones  2",
@@ -2220,7 +2148,7 @@
     "activo": true
   },
   {
-    "canal_num": 186,
+    "canal_num": 180,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 2",
@@ -2232,7 +2160,7 @@
     "activo": true
   },
   {
-    "canal_num": 187,
+    "canal_num": 181,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 2",
@@ -2244,7 +2172,7 @@
     "activo": true
   },
   {
-    "canal_num": 188,
+    "canal_num": 182,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 2 [ El Cano ]",
@@ -2256,7 +2184,7 @@
     "activo": true
   },
   {
-    "canal_num": 189,
+    "canal_num": 183,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 3",
@@ -2268,7 +2196,7 @@
     "activo": true
   },
   {
-    "canal_num": 190,
+    "canal_num": 184,
     "codigo_lista": "2006",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 3",
@@ -2280,7 +2208,7 @@
     "activo": true
   },
   {
-    "canal_num": 191,
+    "canal_num": 185,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 3",
@@ -2292,7 +2220,7 @@
     "activo": true
   },
   {
-    "canal_num": 192,
+    "canal_num": 186,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 3 [ El Cano ]",
@@ -2304,7 +2232,7 @@
     "activo": true
   },
   {
-    "canal_num": 193,
+    "canal_num": 187,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 4",
@@ -2316,7 +2244,7 @@
     "activo": true
   },
   {
-    "canal_num": 194,
+    "canal_num": 188,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 4",
@@ -2328,7 +2256,7 @@
     "activo": true
   },
   {
-    "canal_num": 195,
+    "canal_num": 189,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 4",
@@ -2340,7 +2268,7 @@
     "activo": true
   },
   {
-    "canal_num": 196,
+    "canal_num": 190,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 5",
@@ -2352,7 +2280,7 @@
     "activo": true
   },
   {
-    "canal_num": 197,
+    "canal_num": 191,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 5",
@@ -2364,7 +2292,7 @@
     "activo": true
   },
   {
-    "canal_num": 198,
+    "canal_num": 192,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 5 [ El Cano ]",
@@ -2376,7 +2304,7 @@
     "activo": true
   },
   {
-    "canal_num": 199,
+    "canal_num": 193,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 6",
@@ -2388,7 +2316,7 @@
     "activo": true
   },
   {
-    "canal_num": 200,
+    "canal_num": 194,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 6",
@@ -2400,7 +2328,7 @@
     "activo": true
   },
   {
-    "canal_num": 201,
+    "canal_num": 195,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 6 [ Él Cano ]",
@@ -2412,7 +2340,7 @@
     "activo": true
   },
   {
-    "canal_num": 202,
+    "canal_num": 196,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 7",
@@ -2424,7 +2352,7 @@
     "activo": true
   },
   {
-    "canal_num": 203,
+    "canal_num": 197,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂 7",
@@ -2436,7 +2364,7 @@
     "activo": true
   },
   {
-    "canal_num": 204,
+    "canal_num": 198,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 7 [ El Cano ]",
@@ -2448,7 +2376,7 @@
     "activo": true
   },
   {
-    "canal_num": 205,
+    "canal_num": 199,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 8",
@@ -2460,7 +2388,7 @@
     "activo": true
   },
   {
-    "canal_num": 206,
+    "canal_num": 200,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 9",
@@ -2472,7 +2400,7 @@
     "activo": true
   },
   {
-    "canal_num": 207,
+    "canal_num": 201,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 10",
@@ -2484,7 +2412,7 @@
     "activo": true
   },
   {
-    "canal_num": 208,
+    "canal_num": 202,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones 11",
@@ -2496,7 +2424,7 @@
     "activo": true
   },
   {
-    "canal_num": 209,
+    "canal_num": 203,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones",
@@ -2508,7 +2436,7 @@
     "activo": true
   },
   {
-    "canal_num": 210,
+    "canal_num": 204,
     "codigo_lista": "2006",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
@@ -2520,7 +2448,7 @@
     "activo": true
   },
   {
-    "canal_num": 211,
+    "canal_num": 205,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
@@ -2532,7 +2460,7 @@
     "activo": true
   },
   {
-    "canal_num": 212,
+    "canal_num": 206,
     "codigo_lista": "2010",
     "manual": false,
     "canal_raw": "🄻🄸🄶🄰 🄳🄴 🄲🄰🄼🄿🄴🄾🄽🄴🅂",
@@ -2544,7 +2472,7 @@
     "activo": true
   },
   {
-    "canal_num": 213,
+    "canal_num": 207,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones [ El Cano ]",
@@ -2556,7 +2484,7 @@
     "activo": true
   },
   {
-    "canal_num": 214,
+    "canal_num": 208,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Liga de Campeones [ Shickat ]",
@@ -2568,7 +2496,7 @@
     "activo": true
   },
   {
-    "canal_num": 215,
+    "canal_num": 209,
     "codigo_lista": "2008",
     "manual": false,
     "canal_raw": "M. Liga de campeones",
@@ -2580,7 +2508,7 @@
     "activo": true
   },
   {
-    "canal_num": 216,
+    "canal_num": 210,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Liga de Campeones",
@@ -2592,19 +2520,19 @@
     "activo": true
   },
   {
-    "canal_num": 217,
-    "codigo_lista": "2004",
+    "canal_num": 211,
+    "codigo_lista": "2010",
     "manual": false,
-    "canal_raw": "23b457d4c63c686f1b30589487e47343a1ed9225",
+    "canal_raw": "🄼🄾🅅🄸🅂🅃🄰🅁 🄿🄻🅄🅂+",
     "canal_estandarizado": "23b457d4c63c686f1b30589487e47343a1ed9225",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "23b457d4c63c686f1b30589487e47343a1ed9225",
-    "lista_origen": "2004 Ordóñez",
+    "lista_origen": "2010 Euphorbia Champion",
     "activo": true
   },
   {
-    "canal_num": 218,
+    "canal_num": 212,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹AXN Movies",
@@ -2616,7 +2544,7 @@
     "activo": true
   },
   {
-    "canal_num": 219,
+    "canal_num": 213,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Calle 13",
@@ -2628,7 +2556,7 @@
     "activo": true
   },
   {
-    "canal_num": 220,
+    "canal_num": 214,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Comedy Central",
@@ -2640,7 +2568,7 @@
     "activo": true
   },
   {
-    "canal_num": 221,
+    "canal_num": 215,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🇪🇸HBO MAX AVANCES SPAIN🇪🇸",
@@ -2652,7 +2580,7 @@
     "activo": true
   },
   {
-    "canal_num": 222,
+    "canal_num": 216,
     "codigo_lista": "2008",
     "manual": false,
     "canal_raw": "M. LALIGA HDR",
@@ -2664,7 +2592,7 @@
     "activo": true
   },
   {
-    "canal_num": 223,
+    "canal_num": 217,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Acción",
@@ -2676,7 +2604,7 @@
     "activo": true
   },
   {
-    "canal_num": 224,
+    "canal_num": 218,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🇪🇸M+ ACCIÓN 🇪🇸",
@@ -2688,7 +2616,7 @@
     "activo": true
   },
   {
-    "canal_num": 225,
+    "canal_num": 219,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Clasicos",
@@ -2700,7 +2628,7 @@
     "activo": true
   },
   {
-    "canal_num": 226,
+    "canal_num": 220,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Comedia",
@@ -2712,7 +2640,7 @@
     "activo": true
   },
   {
-    "canal_num": 227,
+    "canal_num": 221,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Drama",
@@ -2724,7 +2652,7 @@
     "activo": true
   },
   {
-    "canal_num": 228,
+    "canal_num": 222,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Cine Español",
@@ -2736,7 +2664,7 @@
     "activo": true
   },
   {
-    "canal_num": 229,
+    "canal_num": 223,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Español",
@@ -2748,7 +2676,7 @@
     "activo": true
   },
   {
-    "canal_num": 230,
+    "canal_num": 224,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Español",
@@ -2760,7 +2688,7 @@
     "activo": true
   },
   {
-    "canal_num": 231,
+    "canal_num": 225,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Estrenos",
@@ -2772,7 +2700,7 @@
     "activo": true
   },
   {
-    "canal_num": 232,
+    "canal_num": 226,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Hits",
@@ -2784,7 +2712,7 @@
     "activo": true
   },
   {
-    "canal_num": 233,
+    "canal_num": 227,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Indie",
@@ -2796,7 +2724,7 @@
     "activo": true
   },
   {
-    "canal_num": 234,
+    "canal_num": 228,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Cine Thriller",
@@ -2808,7 +2736,7 @@
     "activo": true
   },
   {
-    "canal_num": 235,
+    "canal_num": 229,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Clásicos",
@@ -2820,7 +2748,7 @@
     "activo": true
   },
   {
-    "canal_num": 236,
+    "canal_num": 230,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Comedia",
@@ -2832,7 +2760,7 @@
     "activo": true
   },
   {
-    "canal_num": 237,
+    "canal_num": 231,
     "codigo_lista": "2006",
     "manual": false,
     "canal_raw": "M+ COMEDIA",
@@ -2844,7 +2772,7 @@
     "activo": true
   },
   {
-    "canal_num": 238,
+    "canal_num": 232,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Drama",
@@ -2856,7 +2784,7 @@
     "activo": true
   },
   {
-    "canal_num": 239,
+    "canal_num": 233,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Estrenos",
@@ -2868,7 +2796,7 @@
     "activo": true
   },
   {
-    "canal_num": 240,
+    "canal_num": 234,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Festival de San Sebastián",
@@ -2880,7 +2808,7 @@
     "activo": true
   },
   {
-    "canal_num": 241,
+    "canal_num": 235,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Hits",
@@ -2892,7 +2820,7 @@
     "activo": true
   },
   {
-    "canal_num": 242,
+    "canal_num": 236,
     "codigo_lista": "2006",
     "manual": false,
     "canal_raw": "M+ HITS",
@@ -2904,7 +2832,7 @@
     "activo": true
   },
   {
-    "canal_num": 243,
+    "canal_num": 237,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Indie",
@@ -2916,7 +2844,7 @@
     "activo": true
   },
   {
-    "canal_num": 244,
+    "canal_num": 238,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Originales",
@@ -2928,7 +2856,7 @@
     "activo": true
   },
   {
-    "canal_num": 245,
+    "canal_num": 239,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Originales",
@@ -2940,7 +2868,7 @@
     "activo": true
   },
   {
-    "canal_num": 246,
+    "canal_num": 240,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Originales",
@@ -2952,7 +2880,7 @@
     "activo": true
   },
   {
-    "canal_num": 247,
+    "canal_num": 241,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "Movistar Plus",
@@ -2964,7 +2892,7 @@
     "activo": true
   },
   {
-    "canal_num": 248,
+    "canal_num": 242,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Plus",
@@ -2976,19 +2904,19 @@
     "activo": true
   },
   {
-    "canal_num": 249,
-    "codigo_lista": "2004",
+    "canal_num": 243,
+    "codigo_lista": "2005",
     "manual": false,
-    "canal_raw": "🔹Movistar Plus [ Shickat ]",
+    "canal_raw": "📺📺  MOVISTAR PLUS  📺📺",
     "canal_estandarizado": "Movistar+ Plus",
     "group_title": "Cine y Series",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png",
     "acestream_id": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-    "lista_origen": "2004 Ordóñez",
+    "lista_origen": "2005 Nanostreams",
     "activo": true
   },
   {
-    "canal_num": 250,
+    "canal_num": 244,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Plus [ El Cano ]",
@@ -3000,7 +2928,7 @@
     "activo": true
   },
   {
-    "canal_num": 251,
+    "canal_num": 245,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Plus [ El Cano ]",
@@ -3012,7 +2940,7 @@
     "activo": true
   },
   {
-    "canal_num": 252,
+    "canal_num": 246,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Temático 1",
@@ -3024,7 +2952,7 @@
     "activo": true
   },
   {
-    "canal_num": 253,
+    "canal_num": 247,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Movistar Temático 2",
@@ -3036,7 +2964,7 @@
     "activo": true
   },
   {
-    "canal_num": 254,
+    "canal_num": 248,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Somos",
@@ -3048,7 +2976,7 @@
     "activo": true
   },
   {
-    "canal_num": 255,
+    "canal_num": 249,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹SyFy",
@@ -3060,7 +2988,7 @@
     "activo": true
   },
   {
-    "canal_num": 256,
+    "canal_num": 250,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹TCM",
@@ -3072,7 +3000,7 @@
     "activo": true
   },
   {
-    "canal_num": 257,
+    "canal_num": 251,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Warner Tv",
@@ -3084,7 +3012,7 @@
     "activo": true
   },
   {
-    "canal_num": 258,
+    "canal_num": 252,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Sky Sport Tennis FHDp *",
@@ -3096,7 +3024,7 @@
     "activo": true
   },
   {
-    "canal_num": 259,
+    "canal_num": 253,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Sky Sport Tennis FHDp **",
@@ -3108,7 +3036,7 @@
     "activo": true
   },
   {
-    "canal_num": 260,
+    "canal_num": 254,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "TENNIS CHANNEL",
@@ -3120,7 +3048,7 @@
     "activo": true
   },
   {
-    "canal_num": 261,
+    "canal_num": 255,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "TENNIS CHANNEL",
@@ -3132,7 +3060,7 @@
     "activo": true
   },
   {
-    "canal_num": 262,
+    "canal_num": 256,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Tennis Channel",
@@ -3144,7 +3072,7 @@
     "activo": true
   },
   {
-    "canal_num": 263,
+    "canal_num": 257,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "A Punt FHDp **",
@@ -3156,7 +3084,7 @@
     "activo": true
   },
   {
-    "canal_num": 264,
+    "canal_num": 258,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "À Punt FHDp *",
@@ -3168,7 +3096,7 @@
     "activo": true
   },
   {
-    "canal_num": 265,
+    "canal_num": 259,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Antena 3",
@@ -3180,7 +3108,7 @@
     "activo": true
   },
   {
-    "canal_num": 266,
+    "canal_num": 260,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Atreseries",
@@ -3192,7 +3120,7 @@
     "activo": true
   },
   {
-    "canal_num": 267,
+    "canal_num": 261,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹BABY Tv",
@@ -3204,7 +3132,7 @@
     "activo": true
   },
   {
-    "canal_num": 268,
+    "canal_num": 262,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "CUATRO",
@@ -3216,7 +3144,7 @@
     "activo": true
   },
   {
-    "canal_num": 269,
+    "canal_num": 263,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹 Cuatro",
@@ -3228,7 +3156,7 @@
     "activo": true
   },
   {
-    "canal_num": 270,
+    "canal_num": 264,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Disney Junior",
@@ -3240,7 +3168,7 @@
     "activo": true
   },
   {
-    "canal_num": 271,
+    "canal_num": 265,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹24 horas",
@@ -3252,7 +3180,7 @@
     "activo": true
   },
   {
-    "canal_num": 272,
+    "canal_num": 266,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "LA 1 4K",
@@ -3264,7 +3192,7 @@
     "activo": true
   },
   {
-    "canal_num": 273,
+    "canal_num": 267,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹La 1  4k",
@@ -3276,7 +3204,7 @@
     "activo": true
   },
   {
-    "canal_num": 274,
+    "canal_num": 268,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "LA 1",
@@ -3288,7 +3216,7 @@
     "activo": true
   },
   {
-    "canal_num": 275,
+    "canal_num": 269,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹La 1",
@@ -3300,7 +3228,7 @@
     "activo": true
   },
   {
-    "canal_num": 276,
+    "canal_num": 270,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹La 1",
@@ -3312,7 +3240,7 @@
     "activo": true
   },
   {
-    "canal_num": 277,
+    "canal_num": 271,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "LA 2",
@@ -3324,7 +3252,7 @@
     "activo": true
   },
   {
-    "canal_num": 278,
+    "canal_num": 272,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "LA 2",
@@ -3336,7 +3264,7 @@
     "activo": true
   },
   {
-    "canal_num": 279,
+    "canal_num": 273,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹La 2",
@@ -3348,7 +3276,7 @@
     "activo": true
   },
   {
-    "canal_num": 280,
+    "canal_num": 274,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹La Sexta",
@@ -3360,7 +3288,7 @@
     "activo": true
   },
   {
-    "canal_num": 281,
+    "canal_num": 275,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹MTV",
@@ -3372,7 +3300,7 @@
     "activo": true
   },
   {
-    "canal_num": 282,
+    "canal_num": 276,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Neox",
@@ -3384,7 +3312,7 @@
     "activo": true
   },
   {
-    "canal_num": 283,
+    "canal_num": 277,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Nick Junior",
@@ -3396,7 +3324,7 @@
     "activo": true
   },
   {
-    "canal_num": 284,
+    "canal_num": 278,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Nickelodeon",
@@ -3408,7 +3336,7 @@
     "activo": true
   },
   {
-    "canal_num": 285,
+    "canal_num": 279,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Nova",
@@ -3420,7 +3348,7 @@
     "activo": true
   },
   {
-    "canal_num": 286,
+    "canal_num": 280,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Rtve 70 aniversario",
@@ -3432,7 +3360,7 @@
     "activo": true
   },
   {
-    "canal_num": 287,
+    "canal_num": 281,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "TELECINCO",
@@ -3444,7 +3372,7 @@
     "activo": true
   },
   {
-    "canal_num": 288,
+    "canal_num": 282,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Tr3ce Tv",
@@ -3456,7 +3384,7 @@
     "activo": true
   },
   {
-    "canal_num": 289,
+    "canal_num": 283,
     "codigo_lista": "2003",
     "manual": false,
     "canal_raw": "DAZN F1",
@@ -3468,7 +3396,7 @@
     "activo": true
   },
   {
-    "canal_num": 290,
+    "canal_num": 284,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Dazn F1",
@@ -3480,7 +3408,7 @@
     "activo": true
   },
   {
-    "canal_num": 291,
+    "canal_num": 285,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Dazn F1",
@@ -3492,7 +3420,7 @@
     "activo": true
   },
   {
-    "canal_num": 292,
+    "canal_num": 286,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🐸🐸🐸 DAZN F1 🐸🐸🐸",
@@ -3504,7 +3432,7 @@
     "activo": true
   },
   {
-    "canal_num": 293,
+    "canal_num": 287,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Dazn F1 [ Shickat ]",
@@ -3516,7 +3444,7 @@
     "activo": true
   },
   {
-    "canal_num": 294,
+    "canal_num": 288,
     "codigo_lista": "2011",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
@@ -3528,7 +3456,7 @@
     "activo": true
   },
   {
-    "canal_num": 295,
+    "canal_num": 289,
     "codigo_lista": "2011",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
@@ -3540,7 +3468,7 @@
     "activo": true
   },
   {
-    "canal_num": 296,
+    "canal_num": 290,
     "codigo_lista": "2011",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
@@ -3552,7 +3480,7 @@
     "activo": true
   },
   {
-    "canal_num": 297,
+    "canal_num": 291,
     "codigo_lista": "2011",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
@@ -3564,7 +3492,7 @@
     "activo": true
   },
   {
-    "canal_num": 298,
+    "canal_num": 292,
     "codigo_lista": "2011",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
@@ -3576,7 +3504,7 @@
     "activo": true
   },
   {
-    "canal_num": 299,
+    "canal_num": 293,
     "codigo_lista": "2011",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
@@ -3588,7 +3516,7 @@
     "activo": true
   },
   {
-    "canal_num": 300,
+    "canal_num": 294,
     "codigo_lista": "2011",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄵🄾🅁🄼🅄🄻🄰 1",
@@ -3600,7 +3528,7 @@
     "activo": true
   },
   {
-    "canal_num": 301,
+    "canal_num": 295,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "🔹Dazn Moto GP [ Shickat ]",
@@ -3612,7 +3540,7 @@
     "activo": true
   },
   {
-    "canal_num": 302,
+    "canal_num": 296,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Dazn MotoGP FHDp *",
@@ -3624,7 +3552,7 @@
     "activo": true
   },
   {
-    "canal_num": 303,
+    "canal_num": 297,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Dazn MotoGP FHDp *",
@@ -3636,7 +3564,7 @@
     "activo": true
   },
   {
-    "canal_num": 304,
+    "canal_num": 298,
     "codigo_lista": "2002",
     "manual": false,
     "canal_raw": "Dazn MotoGP FHDp **",
@@ -3648,7 +3576,7 @@
     "activo": true
   },
   {
-    "canal_num": 305,
+    "canal_num": 299,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "🏁🏁🏁DAZN MOTOGP🏁🏁🏁",
@@ -3660,7 +3588,7 @@
     "activo": true
   },
   {
-    "canal_num": 306,
+    "canal_num": 300,
     "codigo_lista": "2012",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
@@ -3672,7 +3600,7 @@
     "activo": true
   },
   {
-    "canal_num": 307,
+    "canal_num": 301,
     "codigo_lista": "2012",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
@@ -3684,7 +3612,7 @@
     "activo": true
   },
   {
-    "canal_num": 308,
+    "canal_num": 302,
     "codigo_lista": "2012",
     "manual": false,
     "canal_raw": "🄳🄰🅉🄽 🄼🄾🅃🄾🄶🄿",
@@ -3696,7 +3624,7 @@
     "activo": true
   },
   {
-    "canal_num": 309,
+    "canal_num": 303,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "💯💯💯SKY MOTO GP💯💯💯",
@@ -3708,7 +3636,7 @@
     "activo": true
   },
   {
-    "canal_num": 310,
+    "canal_num": 304,
     "codigo_lista": "2005",
     "manual": false,
     "canal_raw": "💯💯💯SKY SPORT F1💯💯💯",
@@ -3720,7 +3648,7 @@
     "activo": true
   },
   {
-    "canal_num": 311,
+    "canal_num": 305,
     "codigo_lista": "2004",
     "manual": false,
     "canal_raw": "♨️ Evento",
@@ -3732,37 +3660,339 @@
     "activo": true
   },
   {
+    "codigo_lista": "2001",
+    "canal_num": 306,
     "canal_raw": "M+ Vamos 1080p *",
     "canal_estandarizado": "M+ Vamos 1080",
     "group_title": "MOVISTAR DEPORTES",
     "logo": "",
     "acestream_id": "fa27fd3ba40af20d48b85f1c822a5c9f7dbdc7d7",
     "lista_origen": "2001 Elcano",
-    "codigo_lista": "2001",
-    "activo": true,
-    "canal_num": 312
+    "activo": true
   },
   {
+    "codigo_lista": "2001",
+    "canal_num": 307,
+    "canal_raw": "M+ Vamos 1080p **",
+    "canal_estandarizado": "M+ Vamos 1080",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "",
+    "acestream_id": "266cd93a10004f8ed2e3d47c1008eb91d62b8d74",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "codigo_lista": "2001",
+    "canal_num": 308,
     "canal_raw": "M+ VAMOS 2 720p *",
     "canal_estandarizado": "M+ VAMOS 2 720",
     "group_title": "MOVISTAR DEPORTES",
     "logo": "",
     "acestream_id": "d4fca51b321e41585a6b8d07e5776413d98e280f",
     "lista_origen": "2001 Elcano",
-    "codigo_lista": "2001",
-    "activo": true,
-    "canal_num": 313
+    "activo": true
   },
   {
+    "codigo_lista": "2001",
+    "canal_num": 309,
     "canal_raw": "NBA League Pass 720p *",
     "canal_estandarizado": "NBA League Pass 720",
     "group_title": "NBA",
     "logo": "",
     "acestream_id": "028d70c04683ddf083788ffdc7cfef47ca53f451",
     "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "codigo_lista": "2001",
+    "canal_num": 310,
+    "canal_raw": "NBA League Pass 720p **",
+    "canal_estandarizado": "NBA League Pass 720",
+    "group_title": "NBA",
+    "logo": "",
+    "acestream_id": "6fdabfaf819b87a3d74896801aefd50e67302c22",
+    "lista_origen": "2001 Elcano",
+    "activo": true
+  },
+  {
+    "canal_raw": "DAZN 4 1080p *",
+    "canal_estandarizado": "DAZN 4 1080",
+    "group_title": "DAZN",
+    "logo": "",
+    "acestream_id": "84d4a97e05e2bd5885eb9b0bc07aa95e8f4f079d",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "activo": true,
+    "canal_num": 311
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 720p *",
+    "canal_estandarizado": "M+ Liga de Campeones 720",
+    "group_title": "LIGA DE CAMPEONES",
+    "logo": "",
+    "acestream_id": "18acfc86dc9b66d3dff8062ccd42be4dd3a650ad",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "activo": true,
+    "canal_num": 312
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 720p **",
+    "canal_estandarizado": "M+ Liga de Campeones 720",
+    "group_title": "LIGA DE CAMPEONES",
+    "logo": "",
+    "acestream_id": "98b2139a0ffe1430e36832a32f27159c72c96450",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "activo": true,
+    "canal_num": 313
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 1080p **",
+    "canal_estandarizado": "M+ Liga de Campeones 1080",
+    "group_title": "LIGA DE CAMPEONES",
+    "logo": "",
+    "acestream_id": "1fd4a3eb4f466ff7d75553cb717953f89a7660f4",
+    "lista_origen": "2001 Elcano",
     "codigo_lista": "2001",
     "activo": true,
     "canal_num": 314
+  },
+  {
+    "canal_raw": "M+ Liga de Campeones 1080p **",
+    "canal_estandarizado": "M+ Liga de Campeones 1080",
+    "group_title": "LIGA DE CAMPEONES",
+    "logo": "",
+    "acestream_id": "7f64c3b4a2ac7368f7733225f489f88541a36be1",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "activo": true,
+    "canal_num": 315
+  },
+  {
+    "canal_raw": "Sky Sport Golf **",
+    "canal_estandarizado": "Sky Sport Golf",
+    "group_title": "GOLF",
+    "logo": "",
+    "acestream_id": "2fcbea1900c4a677381943169a28006823ce907a",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "activo": true,
+    "canal_num": 316
+  },
+  {
+    "canal_raw": "Sky Sport Golf **",
+    "canal_estandarizado": "Sky Sport Golf",
+    "group_title": "GOLF",
+    "logo": "",
+    "acestream_id": "954b8606e6ad31a6db7a978a852ee6d48d51c37d",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "activo": true,
+    "canal_num": 317
+  },
+  {
+    "canal_raw": "Sky Sports Golf 1080p *",
+    "canal_estandarizado": "Sky Sports Golf 1080",
+    "group_title": "GOLF",
+    "logo": "",
+    "acestream_id": "5a5ab4b83c31af20f5fc2a0db73912e1e56eadf6",
+    "lista_origen": "2001 Elcano",
+    "codigo_lista": "2001",
+    "activo": true,
+    "canal_num": 318
+  },
+  {
+    "canal_num": 63,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "DAZN Baloncesto 2 1080p **",
+    "canal_estandarizado": "DAZN Baloncesto 2 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
+    "acestream_id": "9e271b0a3c1da36bc510799c13af04793220d1f9",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 64,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "DAZN Baloncesto 2 1080p **",
+    "canal_estandarizado": "DAZN Baloncesto 2 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
+    "acestream_id": "7911c0b6a9742ca7eb0de95eb336ef34514028f6",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 67,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "DAZN Baloncesto 3 1080p **",
+    "canal_estandarizado": "DAZN Baloncesto 3 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
+    "acestream_id": "5a73d3adb05bf728ea7c0d7eaefeccd86e1cec47",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 69,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "DAZN Baloncesto 3 720p *",
+    "canal_estandarizado": "DAZN Baloncesto 3 720p 720",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
+    "acestream_id": "07660d9f2e89f29b61cdf48310b0c3ae6e6be734",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 72,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "DAZN Baloncesto 1080p **",
+    "canal_estandarizado": "DAZN Baloncesto 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7",
+    "acestream_id": "e5b2076aa993e2b52a05311fb06c72f398fa68e5",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 78,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ Baloncesto 2 1080p **",
+    "canal_estandarizado": "Movistar+ Baloncesto 2 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
+    "acestream_id": "48560b90a60b0824b9444d0e0d4f46f74dae1a08",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 80,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ Baloncesto 3 1080p *",
+    "canal_estandarizado": "Movistar+ Baloncesto 3 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mbam3.png?w=96&h=72&tok=d19e1f",
+    "acestream_id": "d3ef29903f8ec9e5c8b8d20243646be19f233089",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 81,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ Baloncesto 3 1080p **",
+    "canal_estandarizado": "Movistar+ Baloncesto 3 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mbam3.png?w=96&h=72&tok=d19e1f",
+    "acestream_id": "1afd8eab383acd24cb1f98bbd0c8d152474223e2",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 88,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ Baloncesto 1080p *",
+    "canal_estandarizado": "Movistar+ Baloncesto 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
+    "acestream_id": "3d4a0549e7812c22cedcb1d79a79064a17fb7636",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 89,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ Baloncesto 1080p **",
+    "canal_estandarizado": "Movistar+ Baloncesto 1080p 1080",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
+    "acestream_id": "e683ac498f7789208e498ddb1dfc7c43f3c850c9",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 93,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ Baloncesto 720p **",
+    "canal_estandarizado": "Movistar+ Baloncesto 720p 720",
+    "group_title": "BALONCESTO",
+    "logo": "https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad",
+    "acestream_id": "848adca707e7a8ff872a859d5e6766325230336d",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 115,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ VAMOS 2 1080p *",
+    "canal_estandarizado": "Movistar+ Vamos 2 1080p 1080",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
+    "acestream_id": "30b101b743caf453a9a8cec9da0f8c878a84dc78",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 116,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ VAMOS 2 1080p **",
+    "canal_estandarizado": "Movistar+ Vamos 2 1080p 1080",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
+    "acestream_id": "9482f207078a82ebe5244e5c3a146a358f06410c",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 117,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ VAMOS 2 1080p **",
+    "canal_estandarizado": "Movistar+ Vamos 2 1080p 1080",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
+    "acestream_id": "8913f856a230bc6a82571bc9c3687255dd98031e",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 125,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "M+ Vamos 720p **",
+    "canal_estandarizado": "Movistar+ Vamos 720p 720",
+    "group_title": "MOVISTAR DEPORTES",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png",
+    "acestream_id": "77cac9811ed3609961d324fdcd1e2bf484d6524b",
+    "lista_origen": "2001 Elcano",
+    "activo": false
+  },
+  {
+    "canal_num": 152,
+    "codigo_lista": "2001",
+    "manual": false,
+    "canal_raw": "Real Madrid TV 1080p **",
+    "canal_estandarizado": "Real Madrid TV 1080p 1080",
+    "group_title": "DEPORTES",
+    "logo": "",
+    "acestream_id": "3b8364bd98b5479b6583a5d7cec4723d2d3c33c8",
+    "lista_origen": "2001 Elcano",
+    "activo": false
   },
   {
     "canal_raw": "NBA League Pass 720p **",
@@ -3772,7 +4002,7 @@
     "acestream_id": "ae098a51e2a54ec5faecb2c763de50e2f9e4de2a",
     "lista_origen": "2001 Elcano",
     "codigo_lista": "2001",
-    "activo": true,
+    "activo": false,
     "canal_num": 315
   },
   {

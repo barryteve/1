@@ -171,6 +171,8 @@ acestream://0364449064d322a1bc0f97d568452053810ef8bc
 #EXTINF:-1 tvg-name="🔹Movistar Originales" group-title="MOVISTAR",🔹Movistar Originales
 acestream://60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
 #EXTINF:-1 tvg-name="🔹Movistar Plus" group-title="MOVISTAR",🔹Movistar Plus
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
+#EXTINF:-1 tvg-name="🔹Movistar Plus" group-title="MOVISTAR",🔹Movistar Plus
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 #EXTINF:-1 tvg-name="🔹Movistar Plus [ El Cano ]" group-title="MOVISTAR",🔹Movistar Plus [ El Cano ]
 acestream://527f92fd8a24ec6e3178eeb3f2b0d8b454c6fba9
@@ -226,8 +228,6 @@ acestream://724bd560abd94bae7cb31044c962b373df6a7097
 acestream://9a760acb2e2880b12e533e9121a86af715394bfe
 #EXTINF:-1 tvg-name="🔹Warner Tv" group-title="MOVISTAR",🔹Warner Tv
 acestream://b047cae03e6a2a9a1fe10d14a7b0aea7741d0f71
-#EXTINF:-1 tvg-name="23b457d4c63c686f1b30589487e47343a1ed9225" group-title="ТЕСТ",23b457d4c63c686f1b30589487e47343a1ed9225
-acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1 tvg-name="🔹Dazn 1" group-title="TODO_DAZN",🔹Dazn 1
 acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 #EXTINF:-1 tvg-name="🔹Dazn 1 [ El Cano ]" group-title="TODO_DAZN",🔹Dazn 1 [ El Cano ]
