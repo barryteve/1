@@ -1,6 +1,6 @@
 {
-  "name": "TEBASTV 3000 20/12/26 17:48",
-  "author": "Actualizada 20/12/26 17:48",
+  "name": "TEBASTV 3000 20/12/26 22:04",
+  "author": "Actualizada 20/12/26 22:04",
   "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
   "groups": [
     {
@@ -14,9 +14,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (37)",
+          "name": "Antiguas (38)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "3000_UNIFICADA · 2026-12-20 21:04 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-20_21-04-02.m3u",
+              "import": true
+            },
             {
               "name": "3000_UNIFICADA · 2026-12-20 16:48 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -254,9 +260,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (46)",
+          "name": "Antiguas (47)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2001_Elcano · 2026-12-20 21:04 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-20_21-04-02.m3u",
+              "import": true
+            },
             {
               "name": "2001_Elcano · 2026-12-20 16:48 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -548,9 +560,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (46)",
+          "name": "Antiguas (47)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2002_Mamandurrias · 2026-12-20 21:04 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-20_21-04-02.m3u",
+              "import": true
+            },
             {
               "name": "2002_Mamandurrias · 2026-12-20 16:48 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -896,9 +914,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (12)",
+          "name": "Antiguas (13)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2004_Ordóñez · 2026-12-20 21:04 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/2004_Ord%C3%B3%C3%B1ez_2026-12-20_21-04-02.m3u",
+              "import": true
+            },
             {
               "name": "2004_Ordóñez · 2026-12-20 11:36 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
@@ -1172,9 +1196,15 @@
           "import": true
         },
         {
-          "name": "Antiguas (46)",
+          "name": "Antiguas (47)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
+            {
+              "name": "2009_LucasTokyo_Unificado · 2026-12-20 21:04 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-20_21-04-02.m3u",
+              "import": true
+            },
             {
               "name": "2009_LucasTokyo_Unificado · 2026-12-20 16:48 (hoy)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
