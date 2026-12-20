@@ -1,6 +1,6 @@
 {
-  "name": "TEBASTV 3000 19/12/26 21:51",
-  "author": "Actualizada 19/12/26 21:51",
+  "name": "TEBASTV 3000 20/12/26 04:35",
+  "author": "Actualizada 20/12/26 04:35",
   "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
   "groups": [
     {
@@ -14,209 +14,215 @@
           "import": true
         },
         {
-          "name": "Antiguas (34)",
+          "name": "Antiguas (35)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "3000_UNIFICADA · 2026-12-19 20:51 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-20 03:35 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-20_03-35-48.m3u",
+              "import": true
+            },
+            {
+              "name": "3000_UNIFICADA · 2026-12-19 20:51 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_20-51-24.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 19:26 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 19:26 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_19-26-50.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 19:24 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 19:24 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_19-24-45.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 19:18 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 19:18 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_19-18-49.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 19:17 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 19:17 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_19-17-28.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 19:09 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 19:09 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_19-09-39.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 19:07 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 19:07 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_19-07-41.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 19:05 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 19:05 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_19-05-31.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 19:02 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 19:02 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_19-02-05.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 18:54 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 18:54 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_18-54-46.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 17:25 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 17:25 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_17-25-08.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 17:23 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 17:23 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_17-23-25.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 17:18 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 17:18 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_17-18-23.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 17:16 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 17:16 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_17-16-53.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 17:12 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 17:12 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_17-12-05.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:58 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:58 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-58-05.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:51 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:51 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-51-40.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:35 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:35 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-35-05.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:29 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:29 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-29-22.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:25 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:25 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-25-18.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:23 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:23 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-23-49.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:22 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:22 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-22-22.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:21 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:21 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-21-12.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 16:03 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 16:03 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_16-03-19.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 15:33 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 15:33 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_15-33-42.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 15:20 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 15:20 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_15-20-48.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 15:18 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 15:18 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_15-18-17.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 15:10 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 15:10 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_15-10-17.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 14:48 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 14:48 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_14-48-55.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 14:40 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 14:40 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_14-40-23.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 14:36 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 14:36 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_14-36-24.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 14:29 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 14:29 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_14-29-30.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 14:09 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 14:09 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_14-09-15.m3u",
               "import": true
             },
             {
-              "name": "3000_UNIFICADA · 2026-12-19 14:07 (hoy)",
+              "name": "3000_UNIFICADA · 2026-12-19 14:07 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/3000_UNIFICADA/3000_UNIFICADA_2026-12-19_14-07-54.m3u",
               "import": true
@@ -236,263 +242,269 @@
           "import": true
         },
         {
-          "name": "Antiguas (43)",
+          "name": "Antiguas (44)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2001_Elcano · 2026-12-19 20:51 (hoy)",
+              "name": "2001_Elcano · 2026-12-20 03:35 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-20_03-35-48.m3u",
+              "import": true
+            },
+            {
+              "name": "2001_Elcano · 2026-12-19 20:51 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_20-51-24.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 19:02 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 19:02 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_19-02-05.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 18:54 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 18:54 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_18-54-46.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 17:12 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 17:12 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_17-12-05.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 16:35 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 16:35 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_16-35-05.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 16:21 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 16:21 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_16-21-12.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 16:03 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 16:03 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_16-03-19.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 15:33 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 15:33 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_15-33-42.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 15:10 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 15:10 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_15-10-17.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 14:48 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 14:48 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_14-48-55.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 14:40 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 14:40 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_14-40-23.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 14:36 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 14:36 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_14-36-24.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 14:29 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 14:29 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_14-29-30.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 14:04 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 14:04 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_14-04-51.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 13:32 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 13:32 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_13-32-15.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 13:31 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 13:31 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_13-31-36.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 13:08 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 13:08 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_13-08-02.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 12:18 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 12:18 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_12-18-55.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 11:51 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 11:51 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_11-51-41.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 11:28 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 11:28 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_11-28-37.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-19 03:50 (hoy)",
+              "name": "2001_Elcano · 2026-12-19 03:50 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-19_03-50-09.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-18 21:34 (hace 1 día)",
+              "name": "2001_Elcano · 2026-12-18 21:34 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-18_21-34-44.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-18 17:32 (hace 1 día)",
+              "name": "2001_Elcano · 2026-12-18 17:32 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-18_17-32-58.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-18 11:57 (hace 1 día)",
+              "name": "2001_Elcano · 2026-12-18 11:57 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-18_11-57-53.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-18 03:54 (hace 1 día)",
+              "name": "2001_Elcano · 2026-12-18 03:54 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-18_03-54-17.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-17 21:46 (hace 2 días)",
+              "name": "2001_Elcano · 2026-12-17 21:46 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-17_21-46-14.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-17 17:34 (hace 2 días)",
+              "name": "2001_Elcano · 2026-12-17 17:34 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-17_17-34-07.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-17 17:29 (hace 2 días)",
+              "name": "2001_Elcano · 2026-12-17 17:29 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-17_17-29-14.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-17 12:21 (hace 2 días)",
+              "name": "2001_Elcano · 2026-12-17 12:21 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-17_12-21-11.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-17 04:38 (hace 2 días)",
+              "name": "2001_Elcano · 2026-12-17 04:38 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-17_04-38-06.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-17 01:26 (hace 2 días)",
+              "name": "2001_Elcano · 2026-12-17 01:26 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-17_01-26-14.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-16 02:43 (hace 3 días)",
+              "name": "2001_Elcano · 2026-12-16 02:43 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-16_02-43-48.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-16 02:38 (hace 3 días)",
+              "name": "2001_Elcano · 2026-12-16 02:38 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-16_02-38-03.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-16 02:28 (hace 3 días)",
+              "name": "2001_Elcano · 2026-12-16 02:28 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-16_02-28-00.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-16 02:07 (hace 3 días)",
+              "name": "2001_Elcano · 2026-12-16 02:07 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-16_02-07-36.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-16 02:07 (hace 3 días)",
+              "name": "2001_Elcano · 2026-12-16 02:07 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-16_02-07-22.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-16 01:33 (hace 3 días)",
+              "name": "2001_Elcano · 2026-12-16 01:33 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-16_01-33-01.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2001_Elcano · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2001_Elcano_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2001_Elcano · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/20261216_004955_2001_Elcano_681fc74c1833d17ffd9a9c59",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2001_Elcano · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/20261215_172004_2001_Elcano_681fc74c1833d17ffd9a9c59",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2001_Elcano · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/20261215_160912_2001_Elcano_681fc74c1833d17ffd9a9c59",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2001_Elcano · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/20261215_160910_2001_Elcano_681fc74c1833d17ffd9a9c59",
               "import": true
             },
             {
-              "name": "2001_Elcano · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2001_Elcano · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2001_Elcano/2026-12-15_16-05-33_2001_Elcano_681fc74c1833d17ffd9a9c59",
               "import": true
@@ -512,263 +524,269 @@
           "import": true
         },
         {
-          "name": "Antiguas (43)",
+          "name": "Antiguas (44)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2002_Mamandurrias · 2026-12-19 20:51 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-20 03:35 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-20_03-35-48.m3u",
+              "import": true
+            },
+            {
+              "name": "2002_Mamandurrias · 2026-12-19 20:51 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_20-51-24.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 19:02 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 19:02 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_19-02-05.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 18:54 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 18:54 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_18-54-46.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 17:12 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 17:12 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_17-12-05.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 16:35 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 16:35 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_16-35-05.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 16:21 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 16:21 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_16-21-12.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 16:03 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 16:03 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_16-03-19.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 15:33 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 15:33 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_15-33-42.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 15:10 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 15:10 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_15-10-17.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 14:48 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 14:48 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_14-48-55.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 14:40 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 14:40 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_14-40-23.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 14:36 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 14:36 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_14-36-24.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 14:29 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 14:29 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_14-29-30.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 14:04 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 14:04 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_14-04-51.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 13:32 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 13:32 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_13-32-15.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 13:31 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 13:31 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_13-31-36.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 13:08 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 13:08 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_13-08-02.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 12:18 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 12:18 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_12-18-55.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 11:51 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 11:51 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_11-51-41.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 11:28 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 11:28 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_11-28-37.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-19 03:50 (hoy)",
+              "name": "2002_Mamandurrias · 2026-12-19 03:50 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-19_03-50-09.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-18 21:34 (hace 1 día)",
+              "name": "2002_Mamandurrias · 2026-12-18 21:34 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-18_21-34-44.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-18 17:32 (hace 1 día)",
+              "name": "2002_Mamandurrias · 2026-12-18 17:32 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-18_17-32-58.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-18 11:57 (hace 1 día)",
+              "name": "2002_Mamandurrias · 2026-12-18 11:57 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-18_11-57-53.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-18 03:54 (hace 1 día)",
+              "name": "2002_Mamandurrias · 2026-12-18 03:54 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-18_03-54-17.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-17 21:46 (hace 2 días)",
+              "name": "2002_Mamandurrias · 2026-12-17 21:46 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-17_21-46-14.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-17 17:34 (hace 2 días)",
+              "name": "2002_Mamandurrias · 2026-12-17 17:34 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-17_17-34-07.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-17 17:29 (hace 2 días)",
+              "name": "2002_Mamandurrias · 2026-12-17 17:29 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-17_17-29-14.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-17 12:21 (hace 2 días)",
+              "name": "2002_Mamandurrias · 2026-12-17 12:21 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-17_12-21-11.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-17 04:38 (hace 2 días)",
+              "name": "2002_Mamandurrias · 2026-12-17 04:38 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-17_04-38-06.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-17 01:26 (hace 2 días)",
+              "name": "2002_Mamandurrias · 2026-12-17 01:26 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-17_01-26-14.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-16 02:43 (hace 3 días)",
+              "name": "2002_Mamandurrias · 2026-12-16 02:43 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-16_02-43-48.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-16 02:38 (hace 3 días)",
+              "name": "2002_Mamandurrias · 2026-12-16 02:38 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-16_02-38-03.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-16 02:28 (hace 3 días)",
+              "name": "2002_Mamandurrias · 2026-12-16 02:28 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-16_02-28-00.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-16 02:07 (hace 3 días)",
+              "name": "2002_Mamandurrias · 2026-12-16 02:07 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-16_02-07-36.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-16 02:07 (hace 3 días)",
+              "name": "2002_Mamandurrias · 2026-12-16 02:07 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-16_02-07-22.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-16 01:33 (hace 3 días)",
+              "name": "2002_Mamandurrias · 2026-12-16 01:33 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-16_01-33-01.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2002_Mamandurrias · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2002_Mamandurrias_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2002_Mamandurrias · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/20261216_004955_2002_Mamandurrias_682cb7103451b27a40bc9aa2",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2002_Mamandurrias · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/20261215_172004_2002_Mamandurrias_682cb7103451b27a40bc9aa2",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2002_Mamandurrias · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/20261215_160912_2002_Mamandurrias_682cb7103451b27a40bc9aa2",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2002_Mamandurrias · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/20261215_160910_2002_Mamandurrias_682cb7103451b27a40bc9aa2",
               "import": true
             },
             {
-              "name": "2002_Mamandurrias · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2002_Mamandurrias · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2002_Mamandurrias/2026-12-15_16-05-33_2002_Mamandurrias_682cb7103451b27a40bc9aa2",
               "import": true
@@ -792,37 +810,37 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2003_Shickat · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2003_Shickat · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2003_Shickat/2003_Shickat_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2003_Shickat · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2003_Shickat · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2003_Shickat/20261216_004955_2003_Shickat_68769ab93451b27a40bc9f6b",
               "import": true
             },
             {
-              "name": "2003_Shickat · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2003_Shickat · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2003_Shickat/20261215_172004_2003_Shickat_68769ab93451b27a40bc9f6b",
               "import": true
             },
             {
-              "name": "2003_Shickat · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2003_Shickat · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2003_Shickat/20261215_160912_2003_Shickat_68769ab93451b27a40bc9f6b",
               "import": true
             },
             {
-              "name": "2003_Shickat · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2003_Shickat · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2003_Shickat/20261215_160910_2003_Shickat_68769ab93451b27a40bc9f6b",
               "import": true
             },
             {
-              "name": "2003_Shickat · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2003_Shickat · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2003_Shickat/2026-12-15_16-05-33_2003_Shickat_68769ab93451b27a40bc9f6b",
               "import": true
@@ -846,67 +864,67 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2004_Ordóñez · 2026-12-19 11:28 (hoy)",
+              "name": "2004_Ordóñez · 2026-12-19 11:28 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/2004_Ord%C3%B3%C3%B1ez_2026-12-19_11-28-37.m3u",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-18 21:34 (hace 1 día)",
+              "name": "2004_Ordóñez · 2026-12-18 21:34 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/2004_Ord%C3%B3%C3%B1ez_2026-12-18_21-34-44.m3u",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-18 11:57 (hace 1 día)",
+              "name": "2004_Ordóñez · 2026-12-18 11:57 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/2004_Ord%C3%B3%C3%B1ez_2026-12-18_11-57-53.m3u",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-17 12:21 (hace 2 días)",
+              "name": "2004_Ordóñez · 2026-12-17 12:21 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/2004_Ord%C3%B3%C3%B1ez_2026-12-17_12-21-11.m3u",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-17 01:26 (hace 2 días)",
+              "name": "2004_Ordóñez · 2026-12-17 01:26 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/2004_Ord%C3%B3%C3%B1ez_2026-12-17_01-26-14.m3u",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2004_Ordóñez · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/2004_Ord%C3%B3%C3%B1ez_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2004_Ordóñez · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/20261216_004955_2004_Ord%C3%B3%C3%B1ez_694a9cd6d05ee80b5cd7eb19",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2004_Ordóñez · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/20261215_172004_2004_Ord%C3%B3%C3%B1ez_694a9cd6d05ee80b5cd7eb19",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2004_Ordóñez · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/20261215_160912_2004_Ord%C3%B3%C3%B1ez_694a9cd6d05ee80b5cd7eb19",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2004_Ordóñez · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/20261215_160910_2004_Ord%C3%B3%C3%B1ez_694a9cd6d05ee80b5cd7eb19",
               "import": true
             },
             {
-              "name": "2004_Ordóñez · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2004_Ordóñez · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2004_Ordóñez/2026-12-15_16-05-33_2004_Ord%C3%B3%C3%B1ez_694a9cd6d05ee80b5cd7eb19",
               "import": true
@@ -930,49 +948,49 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2005_Nanostreams · 2026-12-19 11:28 (hoy)",
+              "name": "2005_Nanostreams · 2026-12-19 11:28 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2005_Nanostreams/2005_Nanostreams_2026-12-19_11-28-37.m3u",
               "import": true
             },
             {
-              "name": "2005_Nanostreams · 2026-12-17 01:26 (hace 2 días)",
+              "name": "2005_Nanostreams · 2026-12-17 01:26 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2005_Nanostreams/2005_Nanostreams_2026-12-17_01-26-14.m3u",
               "import": true
             },
             {
-              "name": "2005_Nanostreams · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2005_Nanostreams · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2005_Nanostreams/2005_Nanostreams_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2005_Nanostreams · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2005_Nanostreams · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2005_Nanostreams/20261216_004955_2005_Nanostreams_68a975d43451b27a40bca0b3",
               "import": true
             },
             {
-              "name": "2005_Nanostreams · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2005_Nanostreams · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2005_Nanostreams/20261215_172004_2005_Nanostreams_68a975d43451b27a40bca0b3",
               "import": true
             },
             {
-              "name": "2005_Nanostreams · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2005_Nanostreams · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2005_Nanostreams/20261215_160912_2005_Nanostreams_68a975d43451b27a40bca0b3",
               "import": true
             },
             {
-              "name": "2005_Nanostreams · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2005_Nanostreams · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2005_Nanostreams/20261215_160910_2005_Nanostreams_68a975d43451b27a40bca0b3",
               "import": true
             },
             {
-              "name": "2005_Nanostreams · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2005_Nanostreams · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2005_Nanostreams/2026-12-15_16-05-33_2005_Nanostreams_68a975d43451b27a40bca0b3",
               "import": true
@@ -996,43 +1014,43 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2006_Euphorbia · 2026-12-17 21:46 (hace 2 días)",
+              "name": "2006_Euphorbia · 2026-12-17 21:46 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2006_Euphorbia/2006_Euphorbia_2026-12-17_21-46-14.m3u",
               "import": true
             },
             {
-              "name": "2006_Euphorbia · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2006_Euphorbia · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2006_Euphorbia/2006_Euphorbia_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2006_Euphorbia · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2006_Euphorbia · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2006_Euphorbia/20261216_004955_2006_Euphorbia_6983264cd05ee80b5cd83776",
               "import": true
             },
             {
-              "name": "2006_Euphorbia · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2006_Euphorbia · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2006_Euphorbia/20261215_172004_2006_Euphorbia_6983264cd05ee80b5cd83776",
               "import": true
             },
             {
-              "name": "2006_Euphorbia · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2006_Euphorbia · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2006_Euphorbia/20261215_160912_2006_Euphorbia_6983264cd05ee80b5cd83776",
               "import": true
             },
             {
-              "name": "2006_Euphorbia · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2006_Euphorbia · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2006_Euphorbia/20261215_160910_2006_Euphorbia_6983264cd05ee80b5cd83776",
               "import": true
             },
             {
-              "name": "2006_Euphorbia · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2006_Euphorbia · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2006_Euphorbia/2026-12-15_16-05-33_2006_Euphorbia_6983264cd05ee80b5cd83776",
               "import": true
@@ -1056,37 +1074,37 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2008_Matteo · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2008_Matteo · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2008_Matteo/2008_Matteo_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2008_Matteo · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2008_Matteo · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2008_Matteo/20261216_004955_2008_Matteo_68b1dfe33451b27a40bca11d",
               "import": true
             },
             {
-              "name": "2008_Matteo · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2008_Matteo · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2008_Matteo/20261215_172004_2008_Matteo_68b1dfe33451b27a40bca11d",
               "import": true
             },
             {
-              "name": "2008_Matteo · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2008_Matteo · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2008_Matteo/20261215_160912_2008_Matteo_68b1dfe33451b27a40bca11d",
               "import": true
             },
             {
-              "name": "2008_Matteo · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2008_Matteo · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2008_Matteo/20261215_160910_2008_Matteo_68b1dfe33451b27a40bca11d",
               "import": true
             },
             {
-              "name": "2008_Matteo · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2008_Matteo · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2008_Matteo/2026-12-15_16-05-33_2008_Matteo_68b1dfe33451b27a40bca11d",
               "import": true
@@ -1106,263 +1124,269 @@
           "import": true
         },
         {
-          "name": "Antiguas (43)",
+          "name": "Antiguas (44)",
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 20:51 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-20 03:35 (hoy)",
+              "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
+              "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-20_03-35-48.m3u",
+              "import": true
+            },
+            {
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 20:51 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_20-51-24.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 19:02 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 19:02 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_19-02-05.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 18:54 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 18:54 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_18-54-46.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 17:12 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 17:12 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_17-12-05.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 16:35 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 16:35 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_16-35-05.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 16:21 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 16:21 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_16-21-12.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 16:03 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 16:03 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_16-03-19.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 15:33 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 15:33 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_15-33-42.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 15:10 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 15:10 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_15-10-17.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:48 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:48 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_14-48-55.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:40 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:40 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_14-40-23.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:36 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:36 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_14-36-24.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:29 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:29 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_14-29-30.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:04 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 14:04 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_14-04-51.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 13:32 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 13:32 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_13-32-15.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 13:31 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 13:31 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_13-31-36.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 13:08 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 13:08 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_13-08-02.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 12:18 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 12:18 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_12-18-55.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 11:51 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 11:51 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_11-51-41.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 11:28 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 11:28 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_11-28-37.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-19 03:50 (hoy)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-19 03:50 (hace 1 día)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-19_03-50-09.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-18 21:34 (hace 1 día)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-18 21:34 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-18_21-34-44.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-18 17:32 (hace 1 día)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-18 17:32 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-18_17-32-58.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-18 11:57 (hace 1 día)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-18 11:57 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-18_11-57-53.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-18 03:54 (hace 1 día)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-18 03:54 (hace 2 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-18_03-54-17.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-17 21:46 (hace 2 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-17 21:46 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-17_21-46-14.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-17 17:34 (hace 2 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-17 17:34 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-17_17-34-07.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-17 17:29 (hace 2 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-17 17:29 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-17_17-29-14.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-17 12:21 (hace 2 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-17 12:21 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-17_12-21-11.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-17 04:38 (hace 2 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-17 04:38 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-17_04-38-06.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-17 01:26 (hace 2 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-17 01:26 (hace 3 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-17_01-26-14.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:43 (hace 3 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:43 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-16_02-43-48.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:38 (hace 3 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:38 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-16_02-38-03.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:28 (hace 3 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:28 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-16_02-28-00.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:07 (hace 3 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:07 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-16_02-07-36.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:07 (hace 3 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-16 02:07 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-16_02-07-22.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-16 01:33 (hace 3 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-16 01:33 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-16_01-33-01.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2009_LucasTokyo_Unificado_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/20261216_004955_2009_LucasTokyo_Unificado_695d5309d05ee80b5cd7efad",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/20261215_172004_2009_LucasTokyo_Unificado_695d5309d05ee80b5cd7efad",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/20261215_160912_2009_LucasTokyo_Unificado_695d5309d05ee80b5cd7efad",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/20261215_160910_2009_LucasTokyo_Unificado_695d5309d05ee80b5cd7efad",
               "import": true
             },
             {
-              "name": "2009_LucasTokyo_Unificado · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2009_LucasTokyo_Unificado · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2009_LucasTokyo_Unificado/2026-12-15_16-05-33_2009_LucasTokyo_Unificado_695d5309d05ee80b5cd7efad",
               "import": true
@@ -1386,37 +1410,37 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2010_Euphorbia_Champion · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2010_Euphorbia_Champion · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2010_Euphorbia_Champion/2010_Euphorbia_Champion_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2010_Euphorbia_Champion · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2010_Euphorbia_Champion · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2010_Euphorbia_Champion/20261216_004955_2010_Euphorbia_Champion_6a9fd362fa2693a3a8f5dcfd",
               "import": true
             },
             {
-              "name": "2010_Euphorbia_Champion · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2010_Euphorbia_Champion · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2010_Euphorbia_Champion/20261215_172004_2010_Euphorbia_Champion_6a9fd362fa2693a3a8f5dcfd",
               "import": true
             },
             {
-              "name": "2010_Euphorbia_Champion · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2010_Euphorbia_Champion · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2010_Euphorbia_Champion/20261215_160912_2010_Euphorbia_Champion_6a9fd362fa2693a3a8f5dcfd",
               "import": true
             },
             {
-              "name": "2010_Euphorbia_Champion · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2010_Euphorbia_Champion · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2010_Euphorbia_Champion/20261215_160910_2010_Euphorbia_Champion_6a9fd362fa2693a3a8f5dcfd",
               "import": true
             },
             {
-              "name": "2010_Euphorbia_Champion · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2010_Euphorbia_Champion · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2010_Euphorbia_Champion/2026-12-15_16-05-33_2010_Euphorbia_Champion_6a9fd362fa2693a3a8f5dcfd",
               "import": true
@@ -1440,37 +1464,37 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2011_Euphorbia_F1 · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2011_Euphorbia_F1 · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2011_Euphorbia_F1/2011_Euphorbia_F1_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2011_Euphorbia_F1 · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2011_Euphorbia_F1 · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2011_Euphorbia_F1/20261216_004955_2011_Euphorbia_F1_6aa3c781fa2693a3a8f5de17",
               "import": true
             },
             {
-              "name": "2011_Euphorbia_F1 · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2011_Euphorbia_F1 · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2011_Euphorbia_F1/20261215_172004_2011_Euphorbia_F1_6aa3c781fa2693a3a8f5de17",
               "import": true
             },
             {
-              "name": "2011_Euphorbia_F1 · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2011_Euphorbia_F1 · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2011_Euphorbia_F1/20261215_160912_2011_Euphorbia_F1_6aa3c781fa2693a3a8f5de17",
               "import": true
             },
             {
-              "name": "2011_Euphorbia_F1 · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2011_Euphorbia_F1 · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2011_Euphorbia_F1/20261215_160910_2011_Euphorbia_F1_6aa3c781fa2693a3a8f5de17",
               "import": true
             },
             {
-              "name": "2011_Euphorbia_F1 · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2011_Euphorbia_F1 · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2011_Euphorbia_F1/2026-12-15_16-05-33_2011_Euphorbia_F1_6aa3c781fa2693a3a8f5de17",
               "import": true
@@ -1494,37 +1518,37 @@
           "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
           "groups": [
             {
-              "name": "2012_Euphorbia_MotoGP · 2026-12-16 01:18 (hace 3 días)",
+              "name": "2012_Euphorbia_MotoGP · 2026-12-16 01:18 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2012_Euphorbia_MotoGP/2012_Euphorbia_MotoGP_2026-12-16_01-18-50.m3u",
               "import": true
             },
             {
-              "name": "2012_Euphorbia_MotoGP · 2026-12-16 00:49 (hace 3 días)",
+              "name": "2012_Euphorbia_MotoGP · 2026-12-16 00:49 (hace 4 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2012_Euphorbia_MotoGP/20261216_004955_2012_Euphorbia_MotoGP_6aa3b0eefa2693a3a8f5de10",
               "import": true
             },
             {
-              "name": "2012_Euphorbia_MotoGP · 2026-12-15 17:20 (hace 4 días)",
+              "name": "2012_Euphorbia_MotoGP · 2026-12-15 17:20 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2012_Euphorbia_MotoGP/20261215_172004_2012_Euphorbia_MotoGP_6aa3b0eefa2693a3a8f5de10",
               "import": true
             },
             {
-              "name": "2012_Euphorbia_MotoGP · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2012_Euphorbia_MotoGP · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2012_Euphorbia_MotoGP/20261215_160912_2012_Euphorbia_MotoGP_6aa3b0eefa2693a3a8f5de10",
               "import": true
             },
             {
-              "name": "2012_Euphorbia_MotoGP · 2026-12-15 16:09 (hace 4 días)",
+              "name": "2012_Euphorbia_MotoGP · 2026-12-15 16:09 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2012_Euphorbia_MotoGP/20261215_160910_2012_Euphorbia_MotoGP_6aa3b0eefa2693a3a8f5de10",
               "import": true
             },
             {
-              "name": "2012_Euphorbia_MotoGP · 2026-12-15 16:05 (hace 4 días)",
+              "name": "2012_Euphorbia_MotoGP · 2026-12-15 16:05 (hace 5 días)",
               "image": "https://www.softzone.es/app/uploads-softzone.es/2020/07/ace-stream.jpg",
               "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/snapshots/m3u/2012_Euphorbia_MotoGP/2026-12-15_16-05-33_2012_Euphorbia_MotoGP_6aa3b0eefa2693a3a8f5de10",
               "import": true

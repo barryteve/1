@@ -1,13 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 1 1080p 1080 49af
-acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 1 1080p 1080 c431
-acestream://4b934f173aa054ed2fb4774b273836625998c431
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2008" group-title="LA LIGA",DAZN LaLiga 1 FHD bdaa
 acestream://3b5692a70c0d0d1dd23fed31d7886b4aaa64bdaa
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 1 720p 720 2589
-acestream://f34330d75c0c85810b604e4ee4021dd501472589
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2003" group-title="LA LIGA",DAZN LaLiga 1 f4b1
 acestream://0e50439e68aa2435b38f0563bb2f2e98f32ff4b1
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2006" group-title="LA LIGA",DAZN LaLiga 1 496a
@@ -18,32 +12,26 @@ acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2004" group-title="LA LIGA",DAZN LaLiga 1 1ed7
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2004" group-title="LA LIGA",DAZN LaLiga 1 49af
+acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2004" group-title="LA LIGA",DAZN LaLiga 1 c999
 acestream://dd0310daedad5375ee19deb402eee47aedf2c999
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2004" group-title="LA LIGA",DAZN LaLiga 1 71cb
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 2 1080p 1080 db85
-acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 2 1080p 1080 5991
-acestream://5007b960a00fa6fac1bfd6bf56f3af0e8d755991
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2005" group-title="LA LIGA",DAZN LaLiga 2 1080p 1080 21a3
 acestream://b63fcadc2390455d8a328f6c16b8b0a9adec21a3
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 2 720p 720 3b76
-acestream://d5d25040064f8a50dfc732fd2a2a11ebbc073b76
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2003" group-title="LA LIGA",DAZN LaLiga 2 59c3
 acestream://5091ea94b75ba4b50b078b4102a3d0e158ef59c3
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2006" group-title="LA LIGA",DAZN LaLiga 2 33fe
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2006" group-title="LA LIGA",DAZN LaLiga 2 cb0c
 acestream://4ef8d5f781b709d479cfc3961de9c92f0f0dcb0c
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2005" group-title="LA LIGA",DAZN LaLiga 2 1080 33fe
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2004" group-title="LA LIGA",DAZN LaLiga 2 db85
+acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2004" group-title="LA LIGA",DAZN LaLiga 2 7882
 acestream://173578a13c94732e3ab2860cb1d4d31fef357882
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/47cefdd0ff29e5ea76dfa.jpg" origin-list="2004" group-title="LA LIGA",DAZN LaLiga 2 3941
 acestream://e548a0a080afc9cfe8cda616bdc33d11d2ec3941
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 4 720p 720 9e5f
-acestream://2d450118c9b3c5d9996a48d380d7b2f8bfd39e5f
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/ce066c11ff84d8e0a45c8.jpg" origin-list="2001" group-title="LA LIGA",DAZN LaLiga 5 1080p 1080 5b59
-acestream://404e290adeff0ff5829b40d35650ecd8b7275b59
 #EXTINF:-1 tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3ELA%20LIGA%20EN%20RUSO%3C/text%3E%3C/svg%3E" origin-list="2004" group-title="LA LIGA",LaLiga en Ruso 3f04
 acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 1 HDR 7b10
@@ -52,61 +40,27 @@ acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
 acestream://79c9dbec46dfa7de3acea6e5e05118e17dc0f065
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 1 HDR 0b98
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 1 1080p 1080 799b
-acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 1 1080p 1080 9c63
-acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 1 1080p 1080 69cd
-acestream://2aac40ea49f27285e810735b3a17c8fc8c4969cd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2005" group-title="LA LIGA",Movistar+ LaLiga 1 1080p 1080 c680
 acestream://623f9ce3c4adfcd9771da41a6cc433632cf2c680
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 1 720p 720 3a46
-acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 1 720p 720 874e
-acestream://ad0e71b61c642f5586edaac5310f73243b28874e
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 1 720p 720 9497
-acestream://b91951d96a8365cb27a6820f40987a381d409497
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 1 720p 720 b131
-acestream://9611fd404c286e79b8653961157989fbacb4b131
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2003" group-title="LA LIGA",Movistar+ LaLiga 1 f231
 acestream://107c3ce5a5d2527c9f06e4eab87477201791f231
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 1 799b
+acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 1 6b9b
 acestream://8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 2 1080p 1080 0513
-acestream://7da44cc7d644f136be3fcc616110d42d82e60513
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 2 1080p 1080 e332
-acestream://9ee719a317ed94d4b9cbc7fd70cf05fa479ae332
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 2 720p 720 9900
-acestream://b05ec4eb99bdbdeaaceace20a671f0f7af7e9900
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 2 12b7
 acestream://e600ebda205b2c651f36ce4646c3a6d784c712b7
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 3 1080p 1080 3e9c
-acestream://0e6efc661793f047df9cecf860bbb55b88923e9c
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 3 720p 720 0fcd
-acestream://4446cf1f02bb2f26cb6cacde0fa9c02eee7d0fcd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 3 2852
-acestream://fc0e4fbd8465d364f13461ab551c0fbb87052852
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 3 1846
 acestream://571ce113b9d600a145766443d7417eccab2e1846
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 4 1080p 1080 0a42
-acestream://bcb1fd32937fd165753d203c01c36b53915f0a42
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 4 1080p 1080 0a54
-acestream://ee793ce7075101090490b205de88f3f659ab0a54
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 4 720p 720 1b2a
-acestream://bab82b1b3213f55bb8a034824c41d4d130e01b2a
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 4 a6f1
 acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2004" group-title="LA LIGA",Movistar+ LaLiga 4 7b5b
 acestream://49958ec0244138d1262acd01fceb18ed20507b5b
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga 5 1080p 1080 3266
-acestream://5bfaac61cd5d2338b5a0b68d1652702165fc3266
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/laliga-tv-por-movistar-plus-es.png" origin-list="2001" group-title="LA LIGA",Movistar+ LaLiga Bar 1080p 1080 291e
-acestream://e0243fd200f6afefd835e68215d35f089960291e
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fu7UNH06SU4KsMM4ZGWr7wghkJYN75PNCEMxnIYULpA__VPg8zfEOYMIAhUaIdmZnqw&f=1&nofb=1&ipt=4e436ad6d60a953cda771b8cb650ecb129e4fa2f0a32e55d220486fc1c06acd3&ipo=images" origin-list="2004" group-title="LA LIGA",Sky Sports LaLiga 8a8d
 acestream://5b61283c238a08d0d8bd32970c4dfdbaf3848a8d
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" origin-list="2004" group-title="HYPERMOTION",LaLiga Hypermotion 1 0c0d
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
-#EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" origin-list="2005" group-title="HYPERMOTION",LaLiga Hypermotion 1 127c
+#EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" origin-list="2004" group-title="HYPERMOTION",LaLiga Hypermotion 1 127c
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
 #EXTINF:-1 tvg-logo="https://telegra.ph/file/b59e93c8d1d751deb72aa.jpg" origin-list="2004" group-title="HYPERMOTION",LaLiga Hypermotion 1 630f
 acestream://1f826485f9f3ec3ff9dc29e632f3eead8ef0630f
@@ -134,22 +88,12 @@ acestream://b40212c43e96e97542ea00f2129212a054853a57
 acestream://097ec613bbbb0fc753239f16af88d71fc1d4cf90
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" origin-list="2004" group-title="RFEF",Primera Federacion 05ed
 acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" origin-list="2001" group-title="RFEF",RFEF TV 1080p 1080 53e2
-acestream://d3a496789f9a468cbc5fa48c3cce54e5ff0553e2
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" origin-list="2001" group-title="RFEF",RFEF TV 1080p 1080 5af1
-acestream://7f555dd3f9b6eff41722476e8ad43b1753d75af1
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" origin-list="2002" group-title="RFEF",RFEF TV FHD 6455
 acestream://0664b139ecacfe236cab92ebbb26f2d5a6816455
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" origin-list="2002" group-title="RFEF",RFEF TV FHD d14e
 acestream://af565d3fa5193d629eaf01b4fe080b734170d14e
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnews-frontend.news.indazn.com%2F_next%2Fimage%3Furl%3Dhttps%3A%252F%252Fimages.daznservices.com%252Fdi%252Flibrary%252FDAZN_News%252F8%252Fc0%252Fprimera-federacion-rfef_1hlqdl3j4lvn1xl345qab5ycp.jpg%253Ft%253D-1780623952%26w%3D1200%26q%3D75&f=1&nofb=1&ipt=fb306055c9f27c7ced1d13a311c27f9f65f0c17f17bf7fac72b1e1f8bbd16168&ipo=images" origin-list="2002" group-title="RFEF",RFEF TV FHD e629
 acestream://eb1a92754ca21883e4473646eed3a5d69202e629
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" origin-list="2001" group-title="DAZN",DAZN 1 1080p 1080 3c2a
-acestream://a2a16e1c30c4e84ae4e32b301f2b0520d27f3c2a
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" origin-list="2001" group-title="DAZN",DAZN 1 720p 720 95ed
-acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" origin-list="2001" group-title="DAZN",DAZN 1 720p 720 dc9a
-acestream://ad1da06c1179a782387f49f48a1b8e30e51adc9a
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" origin-list="2003" group-title="DAZN",DAZN 1 f025
 acestream://b03f9310155cf3b4eafc1dfba763781abc3ff025
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" origin-list="2004" group-title="DAZN",DAZN 1 b151
@@ -158,10 +102,6 @@ acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 acestream://626f30abf7243049bbb9035218784265976d3108
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn01.png?w=96&h=72&tok=7b3e23" origin-list="2004" group-title="DAZN",DAZN 1 a5de
 acestream://8984eba370167ec1dbaf7e1a3625f7390a1fa5de
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" origin-list="2001" group-title="DAZN",DAZN 2 1080p 1080 9275
-acestream://9a7b56dbb2552601c57db8c7c5e31fd10a399275
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" origin-list="2001" group-title="DAZN",DAZN 2 1080p 1080 d765
-acestream://ff6cfe1350357c34c9356747b9adc692cac5d765
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" origin-list="2003" group-title="DAZN",DAZN 2 ff37
 acestream://43004e955731cd3afcc34d24e5178d4b427bff37
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" origin-list="2004" group-title="DAZN",DAZN 2 f516
@@ -170,8 +110,6 @@ acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
 acestream://1235f45fac2da318c556ac3a7aae44c018e6a2f3
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn02.png?w=96&h=72&tok=162495" origin-list="2004" group-title="DAZN",DAZN 2 f1e4
 acestream://53a19b9569bc86e3a596042ddd33c4a63605f1e4
-#EXTINF:-1 tvg-logo="https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75" origin-list="2001" group-title="DAZN",DAZN 3 1080p 1080 5653
-acestream://f4958817a6183f04b9471b646fe341cb20a75653
 #EXTINF:-1 tvg-logo="https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75" origin-list="2004" group-title="DAZN",DAZN 3 8df9
 acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
 #EXTINF:-1 tvg-logo="https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75" origin-list="2006" group-title="DAZN",DAZN 3 2bab
@@ -180,8 +118,6 @@ acestream://85fd2f5f6a38fead496a8e8697c874f459f92bab
 acestream://152223e19a6909d4877de2fc1566285e65fe7410
 #EXTINF:-1 tvg-logo="https://news-frontend.news.indazn.com/_next/image?url=https%3A%2F%2Fcms-images.acc.indazn.com%2Fdi%2Flibrary%2FDAZN_News%2Fb4%2F2b%2Fdazn3png_skcdr48v74dk1nl177kdr06xf.png%3Ft%3D-1096919656%26quality%3D75%26w%3D760%26h%3D428&w=1200&q=75" origin-list="2004" group-title="DAZN",DAZN 3 d873
 acestream://1a8dec8296b7811b96d8890ab58d50999544d873
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn04.png?w=96&h=72&tok=fc8f17" origin-list="2001" group-title="DAZN",DAZN 4 9998
-acestream://a980db50775dde211934cb7420465305bb7d9998
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn04.png?w=96&h=72&tok=fc8f17" origin-list="2004" group-title="DAZN",DAZN 4 a3b8
 acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/dazn04.png?w=96&h=72&tok=fc8f17" origin-list="2004" group-title="DAZN",DAZN 4 29de
@@ -200,8 +136,12 @@ acestream://d20221c109bb12a97d8041f3a6d98e2e1b89a179
 acestream://5a73d3adb05bf728ea7c0d7eaefeccd86e1cec47
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7" origin-list="2001" group-title="BALONCESTO",DAZN Baloncesto 3 720p 720 d46a
 acestream://a8e0be22fe3d0bdd10747fae4ad24022c1efd46a
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7" origin-list="2001" group-title="BALONCESTO",DAZN Baloncesto 3 720p 720 e734
+acestream://07660d9f2e89f29b61cdf48310b0c3ae6e6be734
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7" origin-list="2004" group-title="BALONCESTO",DAZN Baloncesto 3 22cb
 acestream://4934dddd75745bbf6b429eebecc31ba4d76622cb
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7" origin-list="2001" group-title="BALONCESTO",DAZN Baloncesto 1080p 1080 bdde
+acestream://0aebb24ca675189761f41f7b53a8fc02a0c5bdde
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7" origin-list="2001" group-title="BALONCESTO",DAZN Baloncesto 1080p 1080 68e5
 acestream://e5b2076aa993e2b52a05311fb06c72f398fa68e5
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/d/daznb01.png?w=96&h=72&tok=23ffb7" origin-list="2002" group-title="BALONCESTO",DAZN Baloncesto FHD ae2b
@@ -232,12 +172,12 @@ acestream://47bbf754f2e3bf618a59470cb416c1c4899e6b82
 acestream://5da012a77ff98d29c65fada9c69b83479adb5637
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" origin-list="2001" group-title="BALONCESTO",Movistar+ Baloncesto 5 1080p 1080 a112
 acestream://48bce686e397a14f85fccd4429f235743500a112
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" origin-list="2001" group-title="BALONCESTO",Movistar+ Baloncesto 5 1080p 1080 cf9f
-acestream://ae233126733d737170f119fb71a75cfe0e58cf9f
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" origin-list="2004" group-title="BALONCESTO",Movistar+ Baloncesto 5 f41b
 acestream://d0d480f81c3f83c9aa7d23c9ea845e54989cf41b
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" origin-list="2001" group-title="BALONCESTO",Movistar+ Baloncesto 1080p 1080 7636
 acestream://3d4a0549e7812c22cedcb1d79a79064a17fb7636
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" origin-list="2001" group-title="BALONCESTO",Movistar+ Baloncesto 1080p 1080 50c9
+acestream://e683ac498f7789208e498ddb1dfc7c43f3c850c9
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" origin-list="2002" group-title="BALONCESTO",Movistar+ Baloncesto FHD 3e2f
 acestream://be93edb36056187656714f66c84026662f483e2f
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/m/mba.png?w=96&h=72&tok=d4fbad" origin-list="2002" group-title="BALONCESTO",Movistar+ Baloncesto FHD 49b0
@@ -252,18 +192,12 @@ acestream://d0631ff508811ffc285c4e6e15facc3ad235d2bc
 acestream://e72d03fb9694164317260f684470be9ab781ed95
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw7.pngwing.com%2Fpngs%2F709%2F787%2Fpng-transparent-national-basketball-association-nba-logo.png&f=1&nofb=1&ipt=ae19ed9298c5be3737cc45ec0cd3635117f59defe3ae12f93370e3988a5b4a88&ipo=images" origin-list="2002" group-title="BALONCESTO",NBA League Pass FHD e1ff
 acestream://2eedcbcc7173d3622804609460687d3e5a19e1ff
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2001" group-title="GOLF",Movistar+ Golf 2 1080p 1080 9ec1
-acestream://a79daea45bdd414c5519469067a271a64b6c9ec1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2002" group-title="GOLF",Movistar+ Golf 2 FHD f782
 acestream://8c22182e8ebe7320c97d87d030a6b5741c84f782
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2001" group-title="GOLF",Movistar+ Golf 1080p 1080 9e74
-acestream://38ec6e05e29f817cf84d224e3341cb8e6c459e74
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2002" group-title="GOLF",Movistar+ Golf FHD a90e
 acestream://f96a97afa44dd515c09eb6e7863f6cd465c8a90e
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2002" group-title="GOLF",Movistar+ Golf FHD e2e9
 acestream://c499ba98f4b0d78804ef5aa64e5d1f4d44f7e2e9
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2001" group-title="GOLF",Movistar+ Golf 720p 720 fd90
-acestream://c22bf52b7f9bd552e3b8b440ca0856080687fd90
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2003" group-title="GOLF",Movistar+ Golf 37f2
 acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2004" group-title="GOLF",Movistar+ Golf 9afb
@@ -272,42 +206,18 @@ acestream://872608e734992db636eb79426802cd08f4029afb
 acestream://a0be4c8e580f963568b83537b73f36ef9f98a690
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/golf-por-movistar-plus-es.png" origin-list="2002" group-title="GOLF",Movistar+ Golf e89a
 acestream://c50eeeff75b016cc115842cd2db4e80c5615e89a
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fu7UNH06SU4KsMM4ZGWr7wghkJYN75PNCEMxnIYULpA__VPg8zfEOYMIAhUaIdmZnqw&f=1&nofb=1&ipt=4e436ad6d60a953cda771b8cb650ecb129e4fa2f0a32e55d220486fc1c06acd3&ipo=images" origin-list="2001" group-title="GOLF",Sky Sports Golf 720p 720 8613
-acestream://448d8fe214dbde2cc0bec9ea9b1ecebd95198613
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 2 1080p 1080 db8b
-acestream://5ba3eb9d873cad5844a730fd315c02937431db8b
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 2 720p 720 a50a
-acestream://d66de097c63538e30eae6d6259d0ac321ab3a50a
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 2 720p 720 2a7c
-acestream://1daeec8c5b593e4e24ea91207846e1ab036a2a7c
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2003" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 2 5a61
 acestream://73d38feaa770d788848ec098470e32670fe55a61
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2004" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 2 52b5
 acestream://3afe1af18f8ff78e9946856911b00c67477052b5
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 3 1080p 1080 685d
-acestream://775d2eb40c33d063fcb588f15cdb3ed7151f685d
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 3 720p 720 dbd8
-acestream://b75b55a47dd8557c6e7e6dbdd4dc7e93096cdbd8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 3 720p 720 3bb2
-acestream://355b6e30b60882faff8c799f5a41194a3bec3bb2
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2004" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 3 5ed0
 acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 4 1080p 1080 0c42
-acestream://d1e1efee994b9f6eb6fecd8232ab9e3762230c42
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 4 720p 720 4946
-acestream://23c2cac31d62c5d22f6cb10af993648963154946
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2004" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 4 3869
 acestream://8b5f9d967384afab226dd759e6e9dfaee9993869
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 5 1080p 1080 53c3
-acestream://20f736947e14d71f46d971b8a076adb86d5553c3
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2004" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 5 7a90
 acestream://3230cdca852a10325222e3c546e499e31d547a90
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 6 1080p 1080 92db
-acestream://efc4960e2db6c451893cfd159779a32e944392db
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2004" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 6 0f7c
 acestream://8f982a0d6e3196c12d0034142b65008321150f7c
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 7 1080p 1080 946c
-acestream://565803e1a40fe6d5589996acb9bbf16597d0946c
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2002" group-title="MOVISTAR DEPORTES",Movistar+ DEPORTES 8 365b
 acestream://29b1e1f1009f52d5adf95e4d6089154d8ec0365b
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png" origin-list="2003" group-title="MOVISTAR DEPORTES",Movistar+ Deportes 9359
@@ -318,18 +228,18 @@ acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
 acestream://af393f93814d03160d48d2730759593b7bea5b47
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2003" group-title="MOVISTAR DEPORTES",Movistar+ Ellas Vamos c285
 acestream://594b59d435527327c9b6965f247995b907bfc285
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 2 1080p 1080 dc78
+acestream://30b101b743caf453a9a8cec9da0f8c878a84dc78
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 2 1080p 1080 410c
 acestream://9482f207078a82ebe5244e5c3a146a358f06410c
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 2 1080p 1080 031e
+acestream://8913f856a230bc6a82571bc9c3687255dd98031e
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2004" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 2 df4d
 acestream://f0967542e51b0aef673faa78ecc7a4dfc20fdf4d
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2004" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 2 0e41
 acestream://07abea1a96c10672093f09d849c41b8801b50e41
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2006" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 2 4344
 acestream://8fd3ab88c95744e502aca1cdb369e07941914344
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 3 1080p 1080 a66d
-acestream://b4244c59eea2241746ae6c5b6a968d8dc4cea66d
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 3 1080p 1080 89a3
-acestream://10e6c3dc7b33be2d3141b7b875d2793b580189a3
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 3 720p 720 5028
 acestream://3b9aa94815ac84a43dc3d613ed7b897e6fa25028
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2004" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 3 25f4
@@ -338,6 +248,8 @@ acestream://46eb90714b463fa91d155530e3605a47a9ee25f4
 acestream://8d752ceceaa26b063d8edfa9c70352ada62c424d
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 720p 720 dd91
 acestream://d1a9a189464dcfe3db3677444e4992397d90dd91
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2001" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 720p 720 524b
+acestream://77cac9811ed3609961d324fdcd1e2bf484d6524b
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2002" group-title="MOVISTAR DEPORTES",Movistar+ Vamos 58b4
 acestream://9311a4590f5966acbb77e4c2d13e1be17fd258b4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/vamos-por-movistar-plus-es.png" origin-list="2002" group-title="MOVISTAR DEPORTES",Movistar+ Vamos ca57
@@ -364,16 +276,10 @@ acestream://e7e9364228f5a79cfdd1de105fc494abebab5861
 acestream://7ac2d74ef6df9d15012992d7e0e635a95f58c652
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2004" group-title="DEPORTES",Esport 3 b71c
 acestream://a76e54c2e2e04efb9720f93fb434a07ece1bb71c
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2001" group-title="DEPORTES",Esport3 1080p 1080 a275
-acestream://86d5dd535f3bceb1ee1417d53f677e301321a275
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2002" group-title="DEPORTES",Esport3 FHD f3a4
 acestream://720111bc8ab44e425e24b93785f06ba3184ef3a4
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2002" group-title="DEPORTES",Esport3 FHD 97b4
 acestream://1aacd162a6e6fcd06216da5a39ebe335ad2a97b4
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2001" group-title="DEPORTES",Esport3 720p 720 19f8
-acestream://626112bf0100f347ce0408ccd019648c577b19f8
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2001" group-title="DEPORTES",Esport3 720p 720 57f1
-acestream://1e3d6b39f4f288da3d32c7aa21e6280444a457f1
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2002" group-title="DEPORTES",Esport3 9b7b
 acestream://1c2b17f41b46cabbc60c64d500fd4a07b1089b7b
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2002" group-title="DEPORTES",Esport3 93d0
@@ -414,10 +320,6 @@ acestream://9379b31e3ef03dd8062723fb4f3e1874b1b3910d
 acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FEsport3.svg%2F960px-Esport3.svg.png%3F_%3D20221011185328&f=1&nofb=1&ipt=a8d0d9ead7e0848ec4af6f1bb215c454878db501a9b2396c10dc93d22cd271c7&ipo=images" origin-list="2002" group-title="DEPORTES",SPORT TV3 91de
 acestream://909856c82facbcf43f3526c1b209183dd5dd91de
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" origin-list="2001" group-title="DEPORTES",Teledeporte 1080p 1080 fe6f
-acestream://7707d15c118931476263fe5e0c2431afa27afe6f
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" origin-list="2001" group-title="DEPORTES",Teledeporte 1080p 1080 e080
-acestream://4915307f3573752faf2a7390cee9dda8a48be080
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" origin-list="2004" group-title="DEPORTES",Teledeporte cb48
 acestream://285cef3fd38897effbb649df459bc56ef013cb48
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ficonape.com%2Fwp-content%2Fpng_logo_vector%2Fteledeporte-2.png&f=1&nofb=1&ipt=90c10c53d1b8edc6e39f9d26d3e457d3faba5f07fe72769ed76f47d499964761&ipo=images" origin-list="2004" group-title="DEPORTES",Teledeporte 704a
@@ -426,12 +328,6 @@ acestream://491a83f7e52cecab268e3b9adbcf845846ba704a
 acestream://724bd560abd94bae7cb31044c962b373df6a7097
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn-1.webcatalog.io%2Fcatalog%2Fufc-fight-pass%2Fufc-fight-pass-social-preview.png%3Fv%3D1721207106554&f=1&nofb=1&ipt=c02be32d1d8d30b2ed6aed78af84b435670c781518d786bd4e530a78eb50a249&ipo=images" origin-list="2005" group-title="DEPORTES",UFC FIGHT PASS 3fce
 acestream://31b39590a7c8e5925b58672eee5b796022f13fce
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2001" group-title="EUROSPORT",Eurosport 1 1080p 1080 bcbf
-acestream://8d1dc57716dc46438dd8d682238082634278bcbf
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2001" group-title="EUROSPORT",Eurosport 1 1080p 1080 b30a
-acestream://6c186bf86da1d4b062bc379935500cefb6c2b30a
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2001" group-title="EUROSPORT",Eurosport 1 720p 720 5bd2
-acestream://de4a93a020fabc14be573881a7de101c1f645bd2
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2003" group-title="EUROSPORT",Eurosport 1 126a
 acestream://ef2abf419586d9876370be127ad592dbb41b126a
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2004" group-title="EUROSPORT",Eurosport 1 cb4a
@@ -442,20 +338,18 @@ acestream://b8cad4710b1c3b2b84a82c1ece40c08517b8f766
 acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2005" group-title="EUROSPORT",Eurosport 1 127f
 acestream://314eb626864faf52e01624361bd6906b5406127f
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2004" group-title="EUROSPORT",Eurosport 1 bcbf
+acestream://8d1dc57716dc46438dd8d682238082634278bcbf
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es.png?w=96&h=72&tok=6ab23c" origin-list="2004" group-title="EUROSPORT",Eurosport 1 3484
 acestream://4c07ff1d1b205dd5a84ee5348cf2fea8adb73484
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" origin-list="2001" group-title="EUROSPORT",Eurosport 2 1080p 1080 1a16
-acestream://5d6ec861f0d762ea0bdc1a76a392c240f2c41a16
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" origin-list="2001" group-title="EUROSPORT",Eurosport 2 1080p 1080 d4f2
-acestream://95b4a701f6744315668812c6a212499edeffd4f2
-#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" origin-list="2001" group-title="EUROSPORT",Eurosport 2 720p 720 3501
-acestream://728d01273d964f0ee3eae01b7605b0308f883501
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" origin-list="2004" group-title="EUROSPORT",Eurosport 2 8727
 acestream://12a4595f177744ff0d7312c411db81893bc78727
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" origin-list="2004" group-title="EUROSPORT",Eurosport 2 32c6
 acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" origin-list="2004" group-title="EUROSPORT",Eurosport 2 b8e0
 acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
+#EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" origin-list="2004" group-title="EUROSPORT",Eurosport 2 1a16
+acestream://5d6ec861f0d762ea0bdc1a76a392c240f2c41a16
 #EXTINF:-1 tvg-logo="https://wiki.mundoplus.tv/_media/logos/e/es2.png?w=96&h=72&tok=5df2d6" origin-list="2004" group-title="EUROSPORT",Eurosport 2 df85
 acestream://6c40db4a124582e3ef9b6417873a20a509aadf85
 #EXTINF:-1 origin-list="2005" group-title="OTROS",Canal 0502
@@ -536,10 +430,6 @@ acestream://bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
 acestream://29244ad44da06fb203df1545a7a80f91d4d7c8f1
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2008" group-title="LA LIGA DE CAMPEONES",M. Liga de Liga de Liga de Liga de Campeones f370
 acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png" origin-list="2001" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Campeones 2 1080p 1080 15a3
-acestream://92a5b8f28a3f38854337473f2503ebcc827e15a3
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yY9bDhLr/Liga-de-Campeones-3-por-Movistar-Plus-2022-logo.png" origin-list="2001" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Campeones 3 1080p 1080 b246
-acestream://ffd12a1bc30f87c13cd65d53094af861cd39b246
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png" origin-list="2003" group-title="LA LIGA DE CAMPEONES",Movistar+ Liga de Liga de Liga de Liga de Campeones a052
 acestream://0f7842f8b6c26571e5a974407b61623e56e6a052
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" origin-list="2004" group-title="Cine y Series",23b457d4c63c686f1b30589487e47343a1ed9225 9225
@@ -602,13 +492,11 @@ acestream://096b817fcc836535f608facb15fca6408fae3162
 acestream://0364449064d322a1bc0f97d568452053810ef8bc
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" origin-list="2004" group-title="Cine y Series",Movistar+ Originales c1ce
 acestream://60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" origin-list="2001" group-title="Cine y Series",Movistar+ Plus 1080p 1080 c79d
-acestream://9affe5bf38477aadbdf86e79ce983de39191c79d
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" origin-list="2003" group-title="Cine y Series",Movistar+ Plus 9b99
 acestream://199190e3f28c1de0be34bccf0d3568dc65209b99
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" origin-list="2004" group-title="Cine y Series",Movistar+ Plus 0056
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" origin-list="2005" group-title="Cine y Series",Movistar+ Plus 4ec9
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" origin-list="2004" group-title="Cine y Series",Movistar+ Plus 4ec9
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/movistar-plus-es.png" origin-list="2004" group-title="Cine y Series",Movistar+ Plus fba9
 acestream://527f92fd8a24ec6e3178eeb3f2b0d8b454c6fba9
@@ -626,14 +514,10 @@ acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
 acestream://004556418b644afb93952ffab1a7e17fb3bbda6f
 #EXTINF:-1 origin-list="2004" group-title="Cine y Series",Warner Tv 0f71
 acestream://b047cae03e6a2a9a1fe10d14a7b0aea7741d0f71
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fu7UNH06SU4KsMM4ZGWr7wghkJYN75PNCEMxnIYULpA__VPg8zfEOYMIAhUaIdmZnqw&f=1&nofb=1&ipt=4e436ad6d60a953cda771b8cb650ecb129e4fa2f0a32e55d220486fc1c06acd3&ipo=images" origin-list="2001" group-title="TENNIS",Sky Sport Tennis 1080p 1080 ee34
-acestream://04bba15a94e731212dd414aa5c50ca3c208aee34
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fu7UNH06SU4KsMM4ZGWr7wghkJYN75PNCEMxnIYULpA__VPg8zfEOYMIAhUaIdmZnqw&f=1&nofb=1&ipt=4e436ad6d60a953cda771b8cb650ecb129e4fa2f0a32e55d220486fc1c06acd3&ipo=images" origin-list="2002" group-title="TENNIS",Sky Sport Tennis FHD 1d78
 acestream://1694a82acf03948111efa7b30765eee5c7091d78
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fu7UNH06SU4KsMM4ZGWr7wghkJYN75PNCEMxnIYULpA__VPg8zfEOYMIAhUaIdmZnqw&f=1&nofb=1&ipt=4e436ad6d60a953cda771b8cb650ecb129e4fa2f0a32e55d220486fc1c06acd3&ipo=images" origin-list="2002" group-title="TENNIS",Sky Sport Tennis FHD 5c1a
 acestream://9074d0586cce4f2be3d8966555fc3bf3f3795c1a
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftennisconnected.com%2Fwp-content%2Fuploads%2F2017%2F08%2FTennisChannelIdent.png&f=1&nofb=1&ipt=40a47958582d0e6b8ab953eb0836a516d0b827a8c9a13f43a36f3ddc193a76b2&ipo=images" origin-list="2001" group-title="TENNIS",Tennis Channel 1080p 1080 92af
-acestream://562823f8a419e42aa0f1356e87f4b56bb45992af
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftennisconnected.com%2Fwp-content%2Fuploads%2F2017%2F08%2FTennisChannelIdent.png&f=1&nofb=1&ipt=40a47958582d0e6b8ab953eb0836a516d0b827a8c9a13f43a36f3ddc193a76b2&ipo=images" origin-list="2002" group-title="TENNIS",TENNIS CHANNEL 8b09
 acestream://6945bf402126a38905b2645d61f9915a3b5a8b09
 #EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftennisconnected.com%2Fwp-content%2Fuploads%2F2017%2F08%2FTennisChannelIdent.png&f=1&nofb=1&ipt=40a47958582d0e6b8ab953eb0836a516d0b827a8c9a13f43a36f3ddc193a76b2&ipo=images" origin-list="2002" group-title="TENNIS",TENNIS CHANNEL 9474
@@ -738,3 +622,11 @@ acestream://342ca6975a4884d81f9fec5c4085a47060bd2028
 acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
 #EXTINF:-1 tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2296%22%3E%3Crect%20width%3D%22240%22%20height%3D%2296%22%20rx%3D%2212%22%20fill%3D%22%231e293b%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2254%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20fill%3D%22%23f8fafc%22%20text-anchor%3D%22middle%22%3EEVENTO%3C/text%3E%3C/svg%3E" origin-list="2004" group-title="DIRECTOS EVENTOS",Evento eb05
 acestream://4228faa494bcc8c5f6549bce4bdfe6f6d6abeb05
+#EXTINF:-1 origin-list="2001" group-title="MOVISTAR DEPORTES",M+ Vamos 1080 c7d7
+acestream://fa27fd3ba40af20d48b85f1c822a5c9f7dbdc7d7
+#EXTINF:-1 origin-list="2001" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 720 280f
+acestream://d4fca51b321e41585a6b8d07e5776413d98e280f
+#EXTINF:-1 origin-list="2001" group-title="NBA",NBA League Pass 720 f451
+acestream://028d70c04683ddf083788ffdc7cfef47ca53f451
+#EXTINF:-1 origin-list="2001" group-title="NBA",NBA League Pass 720 de2a
+acestream://ae098a51e2a54ec5faecb2c763de50e2f9e4de2a
