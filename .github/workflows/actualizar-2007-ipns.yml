@@ -1,0 +1,45 @@
+name: Actualizar 2007 IPNS cada 6 horas
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar-2007:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Descargar y validar lista 2007 IPNS
+        id: descargas
+        run: |
+          set +e
+          python listas/script/actualizar_2007_ipns.py
+          code=$?
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Commit y push si hay cambios
+        if: steps.descargas.outputs.exit_code == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add listas/vigentes/2007_IPNS_Hashes_ipns_hashes
+          if git diff --staged --quiet; then
+            echo "Sin cambios para commitear."
+            exit 0
+          fi
+          git commit -m "Actualizar listas/vigentes/2007_IPNS_Hashes_ipns_hashes"
+          git push origin main
