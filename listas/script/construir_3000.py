@@ -32,6 +32,14 @@ RAW_BASE_REPO = "https://raw.githubusercontent.com/barryteve/1/main"
 GRUPO_POR_DEFECTO = "GENERAL"
 BASE_MYLINKPASTE = "https://test.bytokyo.dpdns.org"
 
+IPNS_KEY_2007 = "k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr"
+URLS_2007_IPNS = [
+    f"https://{IPNS_KEY_2007}.ipns.dweb.link/hashes_acestream.m3u",
+    f"https://ipfs.io/ipns/{IPNS_KEY_2007}/hashes_acestream.m3u",
+    f"https://trustless-gateway.link/ipns/{IPNS_KEY_2007}/hashes_acestream.m3u",
+    f"https://{IPNS_KEY_2007}.ipns.inbrowser.link/hashes_acestream.m3u",
+]
+
 LISTAS_CONFIG = [
     {"id": "2001", "nombre": "Elcano", "carpeta": "2001_Elcano", "code": "681fc74c1833d17ffd9a9c59"},
     {"id": "2002", "nombre": "Mamandurrias", "carpeta": "2002_Mamandurrias", "code": "682cb7103451b27a40bc9aa2"},
@@ -39,6 +47,13 @@ LISTAS_CONFIG = [
     {"id": "2004", "nombre": "Ordóñez", "carpeta": "2004_Ordóñez", "code": "694a9cd6d05ee80b5cd7eb19"},
     {"id": "2005", "nombre": "Nanostreams", "carpeta": "2005_Nanostreams", "code": "68a975d43451b27a40bca0b3"},
     {"id": "2006", "nombre": "Euphorbia", "carpeta": "2006_Euphorbia", "code": "6983264cd05ee80b5cd83776"},
+    {
+        "id": "2007",
+        "nombre": "IPNS Hashes",
+        "carpeta": "2007_IPNS_Hashes",
+        "code": "ipns_hashes",
+        "urls": URLS_2007_IPNS,
+    },
     {"id": "2008", "nombre": "Matteo", "carpeta": "2008_Matteo", "code": "68b1dfe33451b27a40bca11d"},
     {"id": "2009", "nombre": "LucasTokyo Unificado", "carpeta": "2009_LucasTokyo_Unificado", "code": "695d5309d05ee80b5cd7efad"},
     {"id": "2010", "nombre": "Euphorbia Champion", "carpeta": "2010_Euphorbia_Champion", "code": "6a9fd362fa2693a3a8f5dcfd"},
@@ -166,7 +181,6 @@ def sugerir_nombre_estandar(raw: str) -> str:
     """Sugiere un nombre base estándar conservando 720, 1080, FHD, HDR."""
     base = limpiar_nombre_estandar(raw)
     calidades = extraer_calidades_raw(raw)
-    # Quitar calidades ya presentes si quedaron pegadas al final
     base_sin_cal = re.sub(r"\b(4K|UHD|FHDP?|FHD|1080P?|720P?|HDR|HD)\b", " ", base, flags=re.IGNORECASE)
     base_sin_cal = re.sub(r"\s+", " ", base_sin_cal).strip() or base
     if calidades:
@@ -200,7 +214,6 @@ def formar_nombre_final(nombre_base: str, raw: str = "", ace_id: str = "") -> st
     if not base_limpio:
         base_limpio = sugerir_nombre_estandar(raw)
 
-    # Asegurar que las calidades del raw (720, 1080, FHD, HDR) se respetan si no están ya en base_limpio
     calidades_raw = extraer_calidades_raw(raw)
     base_upper = f" {base_limpio.upper()} "
     faltantes = [c for c in calidades_raw if f" {c} " not in base_upper]
@@ -520,42 +533,89 @@ def _deduplicar_canales(canales: list[dict]) -> list[dict]:
     return unicos
 
 
-def descargar_lista_web(codigo: str) -> tuple[list[dict], object | None]:
-    urls = [
-        f"{BASE_MYLINKPASTE}/resolve/{codigo}",
-        f"{BASE_MYLINKPASTE}/?code={codigo}",
-    ]
+def _es_html_consentimiento_o_banner(texto: str) -> bool:
+    muestra = texto[:4000].lower()
+    if "<html" in muestra or "<!doctype html" in muestra:
+        if "#extm3u" not in muestra and "#extinf" not in muestra:
+            return True
+    return False
+
+
+def _parsear_contenido_descargado(cuerpo: str) -> tuple[list[dict], object | None]:
+    texto = str(cuerpo or "").strip()
+    if not texto or _es_html_consentimiento_o_banner(texto):
+        return [], None
+
+    try:
+        parsed = json.loads(texto)
+        extraidos = _extraer_desde_estructura_json(parsed, "")
+        if extraidos:
+            return _deduplicar_canales(extraidos), parsed
+    except Exception:
+        pass
+
+    if "#EXTM3U" in texto or "#EXTINF" in texto or "acestream://" in texto:
+        extraidos_m3u = parsear_m3u_bruto(texto, "")
+        if extraidos_m3u:
+            return _deduplicar_canales(extraidos_m3u), texto
+
+    return [], None
+
+
+def descargar_lista_web(codigo_o_cfg: str | dict) -> tuple[list[dict], object | None]:
     headers = {
         "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
         "Accept": "application/json, text/plain, text/html;q=0.9, */*;q=0.8",
         "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
     }
 
+    if isinstance(codigo_o_cfg, dict):
+        etiqueta = str(codigo_o_cfg.get("id") or codigo_o_cfg.get("code") or "lista").strip()
+        urls_directas: list[str] = []
+        if isinstance(codigo_o_cfg.get("urls"), list):
+            urls_directas.extend(str(u).strip() for u in codigo_o_cfg["urls"] if str(u).strip())
+        if codigo_o_cfg.get("url"):
+            u_single = str(codigo_o_cfg["url"]).strip()
+            if u_single and u_single not in urls_directas:
+                urls_directas.append(u_single)
+
+        if urls_directas:
+            for url_directa in urls_directas:
+                try:
+                    req = urllib.request.Request(url_directa, headers=headers)
+                    with urllib.request.urlopen(req, timeout=30) as resp:
+                        cuerpo = resp.read().decode("utf-8", errors="replace")
+                        if _es_html_consentimiento_o_banner(cuerpo):
+                            print(f"  [AVISO {etiqueta}] Gateway devolvió HTML/banner en {url_directa}")
+                            continue
+                        canales, payload = _parsear_contenido_descargado(cuerpo)
+                        if canales:
+                            return canales, payload
+                except Exception as e:
+                    print(f"  [AVISO {etiqueta}] Error consultando {url_directa}: {e}")
+            return [], None
+
+        codigo = str(codigo_o_cfg.get("code") or "").strip()
+    else:
+        codigo = str(codigo_o_cfg or "").strip()
+
+    urls = [
+        f"{BASE_MYLINKPASTE}/resolve/{codigo}",
+        f"{BASE_MYLINKPASTE}/?code={codigo}",
+    ]
+
     for url in urls:
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=25) as resp:
-                cuerpo = resp.read().decode("utf-8", errors="replace").strip()
-                if not cuerpo:
-                    continue
-
-                try:
-                    parsed = json.loads(cuerpo)
-                    extraidos = _extraer_desde_estructura_json(parsed, "")
-                    if extraidos:
-                        return _deduplicar_canales(extraidos), parsed
-                except Exception:
-                    pass
-
-                if "#EXTM3U" in cuerpo or "#EXTINF" in cuerpo or "acestream://" in cuerpo:
-                    extraidos_m3u = parsear_m3u_bruto(cuerpo, "")
-                    if extraidos_m3u:
-                        return _deduplicar_canales(extraidos_m3u), cuerpo
+                cuerpo = resp.read().decode("utf-8", errors="replace")
+                canales, payload = _parsear_contenido_descargado(cuerpo)
+                if canales:
+                    return canales, payload
         except Exception as e:
             print(f"  [AVISO {codigo}] Error consultando {url}: {e}")
 
     return [], None
-
 
 
 def cargar_orden_grupos(ruta: Path = ARCHIVO_ORDEN_GRUPOS) -> list[str]:
@@ -572,6 +632,7 @@ def cargar_orden_grupos(ruta: Path = ARCHIVO_ORDEN_GRUPOS) -> list[str]:
 
 def _norm_grupo_key(g: str) -> str:
     return re.sub(r"[\s_]+", " ", limpiar_emoticonos(str(g or "")).strip().lower())
+
 
 def cargar_logos_json(ruta: Path = ARCHIVO_LOGOS) -> list[dict]:
     if not ruta.is_file():
@@ -919,7 +980,7 @@ def main() -> None:
         codigo = cfg["code"]
         etiqueta_lista = f"{lid} {nombre}"
 
-        canales_lista, payload_original = descargar_lista_web(codigo)
+        canales_lista, payload_original = descargar_lista_web(cfg)
         print(f"[{etiqueta_lista}] -> {len(canales_lista)} canales")
 
         if not canales_lista:
