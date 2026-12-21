@@ -1,6 +1,7 @@
 import datetime
 from zoneinfo import ZoneInfo
 import json
+import os
 import re
 import unicodedata
 import urllib.parse
@@ -34,11 +35,14 @@ BASE_MYLINKPASTE = "https://test.bytokyo.dpdns.org"
 
 IPNS_KEY_2007 = "k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr"
 URLS_2007_IPNS = [
-    f"https://{IPNS_KEY_2007}.ipns.dweb.link/hashes_acestream.m3u",
+    f"https://ipfs.io/ipns/{IPNS_KEY_2007}/",
     f"https://ipfs.io/ipns/{IPNS_KEY_2007}/hashes_acestream.m3u",
-    f"https://trustless-gateway.link/ipns/{IPNS_KEY_2007}/hashes_acestream.m3u",
+    f"https://{IPNS_KEY_2007}.ipns.dweb.link/hashes_acestream.m3u",
     f"https://{IPNS_KEY_2007}.ipns.inbrowser.link/hashes_acestream.m3u",
 ]
+ARCHIVO_LOCAL_2007 = Path(
+    os.environ.get("IPNS_2007_FILE", str(CARPETA_LISTAS / "entradas" / "2007_manual.m3u"))
+)
 
 LISTAS_CONFIG = [
     {"id": "2001", "nombre": "Elcano", "carpeta": "2001_Elcano", "code": "681fc74c1833d17ffd9a9c59"},
@@ -53,6 +57,7 @@ LISTAS_CONFIG = [
         "carpeta": "2007_IPNS_Hashes",
         "code": "ipns_hashes",
         "urls": URLS_2007_IPNS,
+        "local_fallback": ARCHIVO_LOCAL_2007,
     },
     {"id": "2008", "nombre": "Matteo", "carpeta": "2008_Matteo", "code": "68b1dfe33451b27a40bca11d"},
     {"id": "2009", "nombre": "LucasTokyo Unificado", "carpeta": "2009_LucasTokyo_Unificado", "code": "695d5309d05ee80b5cd7efad"},
@@ -593,6 +598,20 @@ def descargar_lista_web(codigo_o_cfg: str | dict) -> tuple[list[dict], object | 
                             return canales, payload
                 except Exception as e:
                     print(f"  [AVISO {etiqueta}] Error consultando {url_directa}: {e}")
+
+            local_fb = codigo_o_cfg.get("local_fallback")
+            if local_fb:
+                ruta_fb = Path(local_fb)
+                if ruta_fb.is_file():
+                    try:
+                        cuerpo_fb = ruta_fb.read_text(encoding="utf-8", errors="replace")
+                        canales, payload = _parsear_contenido_descargado(cuerpo_fb)
+                        if canales:
+                            print(f"  [INFO {etiqueta}] Usando respaldo local '{ruta_fb}'.")
+                            return canales, payload
+                    except Exception as e:
+                        print(f"  [AVISO {etiqueta}] Error leyendo respaldo local '{ruta_fb}': {e}")
+
             return [], None
 
         codigo = str(codigo_o_cfg.get("code") or "").strip()
