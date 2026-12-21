@@ -51,12 +51,11 @@ LISTAS_CONFIG = [
     {"id": "2004", "nombre": "Ordóñez", "carpeta": "2004_Ordóñez", "code": "694a9cd6d05ee80b5cd7eb19"},
     {"id": "2005", "nombre": "Nanostreams", "carpeta": "2005_Nanostreams", "code": "68a975d43451b27a40bca0b3"},
     {"id": "2006", "nombre": "Euphorbia", "carpeta": "2006_Euphorbia", "code": "6983264cd05ee80b5cd83776"},
-    {
+   {
         "id": "2007",
         "nombre": "IPNS Hashes",
         "carpeta": "2007_IPNS_Hashes",
         "code": "ipns_hashes",
-        "urls": URLS_2007_IPNS,
         "local_fallback": ARCHIVO_LOCAL_2007,
     },
     {"id": "2008", "nombre": "Matteo", "carpeta": "2008_Matteo", "code": "68b1dfe33451b27a40bca11d"},
