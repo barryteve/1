@@ -6,13 +6,18 @@
   "image": "https://c.tenor.com/q80_DoRce1MAAAAd/tv-no-signal.gif",
   "groups": [
 
-
     {
-      "name": "🏴‍☠️ AceSport",
+      "name": "🏴‍☠️ TEBASTV",
       "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
-      "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000",
+      "url": "https://raw.githubusercontent.com/barryteve/1/refs/heads/main/listas/vigentes/2007_IPNS",
       "import": true
     },
+    #{
+    #  "name": "🏴‍☠️ AceSport ",
+    #  "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
+    #  "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000",
+    #  "import": true
+    #},
 
     {
       "name": "🏴‍☠️ TDT",
