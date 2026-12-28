@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Iterable
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/"
-DEFAULT_OUT = "listas/vigentes/4001"
+DEFAULT_OUT = "listas/vigentes/4001.m3u"
 HASH_RE = re.compile(r"^[a-f0-9]{40}$", re.I)
 HEX40_ANYWHERE_RE = re.compile(r"(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])", re.I)
 
@@ -293,7 +293,7 @@ def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkE
                 pass
         # Intento 2: pares cercanos "name"/"title" + hash de 40 hex en JS/JSON
         for m in re.finditer(
-            r'["']?(?:name|title|canal|channel|label)["']?\s*[:=]\s*["']([^"']{2,120})["'].{0,400}?([a-f0-9]{40})',
+            r"""["\']?(?:name|title|canal|channel|label)["\']?\s*[:=]\s*["\']([^"\']{2,120})["\'].{0,400}?([a-f0-9]{40})""",
             blob,
             re.I | re.S,
         ):
