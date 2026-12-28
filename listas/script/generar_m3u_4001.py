@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Renderiza https://gabriel-acestream.pages.dev/ con Playwright y genera
-listas/vigentes/4001 con diagnóstico de conteo.
+listas/vigentes/4001 con enlaces acestream://<hash>.
 """
 
 from __future__ import annotations
@@ -136,14 +136,14 @@ def sanitize_attr(value: str) -> str:
 
 
 def parse_args() -> argparse.Namespace:
-    p = argparse.ArgumentParser(description="Genera lista M3U 4001 desde AceStream.")
+    p = argparse.ArgumentParser(description="Genera lista M3U AceStream desde la web.")
     p.add_argument("--url", default=os.getenv("ACE_SOURCE_URL", DEFAULT_URL))
     p.add_argument("--out", default=os.getenv("ACE_OUTPUT_M3U", DEFAULT_OUT))
     p.add_argument(
         "--stream-template",
         default=os.getenv(
             "ACE_STREAM_TEMPLATE",
-            "http://127.0.0.1:4001/ace/getstream?id={id}",
+            "acestream://{id}",
         ),
     )
     p.add_argument("--max-rounds", type=int, default=int(os.getenv("ACE_SCROLL_ROUNDS", "25")))
