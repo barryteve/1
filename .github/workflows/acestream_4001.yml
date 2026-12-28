@@ -30,7 +30,7 @@ jobs:
         env:
           ACE_SOURCE_URL: "https://gabriel-acestream.pages.dev/"
           ACE_OUTPUT_M3U: "listas/vigentes/4001"
-          ACE_STREAM_TEMPLATE: "http://127.0.0.1:4001/ace/getstream?id={id}"
+          ACE_STREAM_TEMPLATE: "acestream://{id}"
         run: |
           python3 listas/script/generar_m3u_4001.py
 
