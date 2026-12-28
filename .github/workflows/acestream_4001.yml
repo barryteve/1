@@ -23,7 +23,7 @@ jobs:
       - name: Generar lista M3U 4001 en listas/vigentes
         env:
           ACE_SOURCE_URL: "https://gabriel-acestream.pages.dev/"
-          ACE_OUTPUT_M3U: "listas/vigentes/acestream_4001.m3u"
+          ACE_OUTPUT_M3U: "listas/vigentes/4001"
           ACE_OUTPUT_JSON: "listas/vigentes/acestream_ids.json"
           ACE_STREAM_TEMPLATE: "http://127.0.0.1:4001/ace/getstream?id={id}"
         run: |
