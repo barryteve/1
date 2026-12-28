@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Iterable
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/"
-DEFAULT_OUT = "listas/vigentes/4001.m3u"
+DEFAULT_OUT = "listas/vigentes/4001"
 HASH_RE = re.compile(r"^[a-f0-9]{40}$", re.I)
 HEX40_ANYWHERE_RE = re.compile(r"(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])", re.I)
 
