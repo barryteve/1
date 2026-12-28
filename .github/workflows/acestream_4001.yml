@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generar listas/vigentes/4001.m3u
+      - name: Generar listas/vigentes/4001
         env:
           ACE_SOURCE_URL: "https://gabriel-acestream.pages.dev/"
           ACE_OUTPUT_M3U: "listas/vigentes/4001"
