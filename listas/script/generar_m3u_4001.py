@@ -1,240 +1,159 @@
 #!/usr/bin/env python3
 """
-Extrae canales, grupos, calidades y hashes de AceStream desde
-https://gabriel-acestream.pages.dev/ y genera listas/vigentes/4001.m3u.
+Renderiza https://gabriel-acestream.pages.dev/ con Playwright (misma lógica
+que el snippet de consola) y genera listas/vigentes/4001.m3u.
 """
 
 from __future__ import annotations
 
 import argparse
-import html
 import os
 import re
 import sys
-import urllib.error
-import urllib.request
-from dataclasses import dataclass
-from html.parser import HTMLParser
 from pathlib import Path
-from typing import Iterable
+
+from playwright.sync_api import sync_playwright
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/"
 DEFAULT_OUT = "listas/vigentes/4001"
 HASH_RE = re.compile(r"^[a-f0-9]{40}$", re.I)
-HEX40_ANYWHERE_RE = re.compile(r"(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])", re.I)
+
+EXTRACT_JS = """
+() => {
+  const hashRe = /^[a-f0-9]{40}$/i;
+  const rows = [];
+
+  for (const section of document.querySelectorAll('section.group-section')) {
+    const grupo = section.querySelector('.group-title > span:first-child')?.textContent.trim() || 'General';
+
+    for (const card of section.querySelectorAll('article.card')) {
+      const canal = card.querySelector('.channel-name')?.textContent.trim() || '';
+      const idCanal = card.dataset.id || '';
+      const seen = new Set();
+      const enlaces = [];
+
+      const addLink = ({ hash, etiqueta = '', calidad = '', titulo = '' }) => {
+        const clean = (hash || '').trim().toLowerCase();
+        if (!hashRe.test(clean) || seen.has(clean)) return;
+        seen.add(clean);
+        enlaces.push({
+          etiqueta: etiqueta.trim(),
+          calidad: calidad.trim(),
+          id: clean,
+          titulo: titulo.trim()
+        });
+      };
+
+      for (const chip of card.querySelectorAll('.chips .chip')) {
+        addLink({
+          hash: chip.dataset.ratingHash,
+          etiqueta: chip.querySelector('.chip-label')?.textContent || '',
+          calidad: chip.querySelector('.badge:not(.badge-new)')?.textContent || '',
+          titulo: chip.title || ''
+        });
+      }
+
+      if (enlaces.length === 0) {
+        const playHref = card.querySelector('.btn-play')?.getAttribute('href') || '';
+        const copyHash = card.querySelector('.btn-copy-id')?.dataset.hash || '';
+        const badgeHash = card.querySelector('.badges[data-rating-hash]')?.dataset.ratingHash || '';
+        const fromHref = playHref.replace(/^acestream:\/\//i, '');
+        addLink({ hash: copyHash || badgeHash || fromHref, etiqueta: 'Enlace 1' });
+      }
+
+      for (const enlace of enlaces) {
+        rows.push({
+          grupo,
+          canal,
+          idCanal,
+          etiqueta: enlace.etiqueta,
+          calidad: enlace.calidad,
+          hash: enlace.id,
+          titulo: enlace.titulo
+        });
+      }
+    }
+  }
+
+  return rows;
+}
+"""
 
 
-@dataclass
-class LinkEntry:
-    grupo: str
-    canal: str
-    id_canal: str
-    etiqueta: str
-    calidad: str
-    hash_id: str
-    titulo: str
+def sanitize_attr(value: str) -> str:
+    return value.replace('"', "").replace("\n", " ").replace("\r", " ").strip()
 
 
-class AceHtmlParser(HTMLParser):
-    def __init__(self) -> None:
-        super().__init__()
-        self.entries: list[LinkEntry] = []
-        self._grupo = ""
-        self._in_group_span = False
-        self._card_id = ""
-        self._in_card = False
-        self._canal = ""
-        self._in_canal = False
-        self._chip_hash = ""
-        self._chip_title = ""
-        self._chip_label = ""
-        self._chip_quality = ""
-        self._in_chip = False
-        self._in_chip_label = False
-        self._in_badge = False
-        self._seen_in_card: set[str] = set()
-        self._fallback_hashes: list[str] = []
-        self._buf: list[str] = []
-
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        a = {k.lower(): (v or "") for k, v in attrs}
-        classes = set(a.get("class", "").split())
-
-        if tag == "section" and "group-section" in classes:
-            self._grupo = ""
-            self._in_group_span = False
-        elif tag == "span" and not self._grupo and not self._in_card:
-            self._in_group_span = True
-            self._buf = []
-        elif tag == "article" and "card" in classes:
-            self._in_card = True
-            self._card_id = a.get("data-id", "").strip()
-            self._canal = ""
-            self._seen_in_card = set()
-            self._fallback_hashes = []
-        elif self._in_card and "channel-name" in classes:
-            self._in_canal = True
-            self._buf = []
-        elif self._in_card and tag == "button" and "chip" in classes:
-            self._in_chip = True
-            self._chip_hash = a.get("data-rating-hash", "").strip().lower()
-            self._chip_title = html.unescape(a.get("title", "")).strip()
-            self._chip_label = ""
-            self._chip_quality = ""
-        elif self._in_chip and "chip-label" in classes:
-            self._in_chip_label = True
-            self._buf = []
-        elif self._in_chip and "badge" in classes and "badge-new" not in classes:
-            self._in_badge = True
-            self._buf = []
-        elif self._in_card:
-            href = a.get("href", "")
-            if "btn-play" in classes and href.lower().startswith("acestream://"):
-                self._fallback_hashes.append(href.split("://", 1)[1].strip().lower())
-            if "btn-copy-id" in classes and a.get("data-hash"):
-                self._fallback_hashes.append(a["data-hash"].strip().lower())
-            if "badges" in classes and a.get("data-rating-hash"):
-                self._fallback_hashes.append(a["data-rating-hash"].strip().lower())
-
-    def handle_data(self, data: str) -> None:
-        if self._in_group_span or self._in_canal or self._in_chip_label or self._in_badge:
-            self._buf.append(data)
-
-    def _emit(self, hash_id: str, etiqueta: str, calidad: str, titulo: str) -> None:
-        h = (hash_id or "").strip().lower()
-        if not HASH_RE.match(h) or h in self._seen_in_card:
-            return
-        self._seen_in_card.add(h)
-        self.entries.append(
-            LinkEntry(
-                grupo=self._grupo or "Sin grupo",
-                canal=self._canal or "",
-                id_canal=self._card_id,
-                etiqueta=etiqueta.strip(),
-                calidad=calidad.strip(),
-                hash_id=h,
-                titulo=titulo.strip(),
-            )
-        )
-
-    def handle_endtag(self, tag: str) -> None:
-        text = html.unescape("".join(self._buf)).strip()
-        if self._in_group_span and tag == "span":
-            if text:
-                self._grupo = text
-            self._in_group_span = False
-        elif self._in_canal and tag == "div":
-            self._canal = text
-            self._in_canal = False
-        elif self._in_chip_label and tag == "span":
-            self._chip_label = text
-            self._in_chip_label = False
-        elif self._in_badge and tag == "span":
-            if not self._chip_quality:
-                self._chip_quality = text
-            self._in_badge = False
-        elif self._in_chip and tag == "button":
-            self._emit(self._chip_hash, self._chip_label, self._chip_quality, self._chip_title)
-            self._in_chip = False
-        elif self._in_card and tag == "article":
-            if not self._seen_in_card:
-                for idx, h in enumerate(self._fallback_hashes, 1):
-                    self._emit(h, f"Enlace {idx}", "", "")
-            self._in_card = False
-
-
-def fetch_text(url: str, timeout: int = 30) -> str:
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": (
-                "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-                "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-            ),
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        },
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description="Genera lista M3U 4001 desde AceStream.")
+    p.add_argument("--url", default=os.getenv("ACE_SOURCE_URL", DEFAULT_URL))
+    p.add_argument("--out", default=os.getenv("ACE_OUTPUT_M3U", DEFAULT_OUT))
+    p.add_argument(
+        "--stream-template",
+        default=os.getenv(
+            "ACE_STREAM_TEMPLATE",
+            "http://127.0.0.1:4001/ace/getstream?id={id}",
+        ),
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        raw = resp.read()
-        charset = resp.headers.get_content_charset() or "utf-8"
-        return raw.decode(charset, errors="replace")
+    p.add_argument("--wait-ms", type=int, default=int(os.getenv("ACE_WAIT_MS", "2500")))
+    return p.parse_args()
 
 
-def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkEntry]:
-    parser = AceHtmlParser()
-    parser.feed(raw_content)
-    named_entries = [e for e in parser.entries if e.canal]
-    if named_entries:
-        return named_entries
+def main() -> int:
+    args = parse_args()
 
-    script_srcs = re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', raw_content, re.I)
-    candidates: list[str] = [raw_content]
-    for src in script_srcs:
-        if src.startswith(("http://", "https://")):
-            full = src
-        elif src.startswith("/"):
-            full = base_url.rstrip("/") + src
-        else:
-            full = base_url.rstrip("/") + "/" + src.lstrip("./")
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+        page.goto(args.url, wait_until="networkidle", timeout=60000)
         try:
-            candidates.append(fetch_text(full, timeout=20))
+            page.wait_for_selector("article.card", timeout=20000)
         except Exception:
+            pass
+        page.wait_for_timeout(args.wait_ms)
+        rows = page.evaluate(EXTRACT_JS)
+        browser.close()
+
+    lines = ["#EXTM3U"]
+    count = 0
+
+    for r in rows:
+        h = (r.get("hash") or "").strip().lower()
+        if not HASH_RE.match(h):
             continue
 
-    found: list[LinkEntry] = []
-    seen: set[str] = set()
-    for blob in candidates:
-        for m in re.finditer(
-            r'["\']?(?:name|title|canal|channel|label)["\']?\s*[:=]\s*["\']([^"\']{2,120})["\'].{0,400}?([a-f0-9]{40})',
-            blob,
-            re.I | re.S,
-        ):
-            nombre = html.unescape(m.group(1)).strip()
-            h = m.group(2).lower()
-            if nombre.lower() in {"acestream", "hash", "id", "stream", "link"}:
-                continue
-            key = f"{nombre}|{h}"
-            if key in seen:
-                continue
-            seen.add(key)
-            found.append(
-                LinkEntry(
-                    grupo="General",
-                    canal=nombre,
-                    id_canal="",
-                    etiqueta="Enlace 1",
-                    calidad="",
-                    hash_id=h,
-                    titulo="",
-                )
-            )
+        canal = (r.get("canal") or "").strip() or f"Canal {h[:8]}"
+        grupo = (r.get("grupo") or "").strip() or "General"
+        etiqueta = (r.get("etiqueta") or "").strip()
+        calidad = (r.get("calidad") or "").strip()
+        id_canal = (r.get("idCanal") or "").strip() or h[:12]
 
-    if found:
-        return found
+        partes = [canal]
+        if etiqueta and etiqueta != "Enlace 1":
+            partes.append(f"[{etiqueta}]")
+        if calidad:
+            partes.append(f"({calidad})")
+        display_name = " ".join(partes)
 
-    if parser.entries:
-        return parser.entries
-
-    seen_h: set[str] = set()
-    fallback: list[LinkEntry] = []
-    for match in HEX40_ANYWHERE_RE.finditer(raw_content):
-        h = match.group(0).lower()
-        if h in seen_h:
-            continue
-        seen_h.add(h)
-        fallback.append(
-            LinkEntry(
-                grupo="General",
-                canal=f"AceStream {h[:8]}",
-                id_canal="",
-                etiqueta="Enlace 1",
-                calidad="",
-                hash_id=h,
-                titulo="",
-            )
+        url = args.stream_template.replace("{id}", h).replace("{hash}", h)
+        lines.append(
+            f'#EXTINF:-1 tvg-id="{sanitize_attr(id_canal)}" '
+            f'tvg-name="{sanitize_attr(canal)}" '
+            f'group-title="{sanitize_attr(grupo)}",{display_name}'
         )
-    return fallback
+        lines.append(url)
+        count += 1
+
+    if count == 0:
+        print("AVISO: No se encontraron enlaces tras renderizar la página.", file=sys.stderr)
+        return 2
+
+    out_path = Path(args.out)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"OK: {count} entradas guardadas en {out_path}")
+    return 0
 
 
-def build_stream_url(template: str, hash_id: str) -> str:
-    return template.replace("{id}", hash_id).replace("{hash}", hash_id)
+if __name__ == "__main__":
+    raise SystemExit(main())
