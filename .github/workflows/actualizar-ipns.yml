@@ -12,13 +12,11 @@ jobs:
   actualizar-ipns:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repositorio
-        uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Checkout
+        uses: actions/checkout@v7
 
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - name: Set up Python
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -28,7 +26,13 @@ jobs:
           set +e
           python listas/script/actualizar_ipns.py
           code=$?
-          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"- name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
           exit 0
 
       - name: Commit y push si hay cambios
