@@ -1,4 +1,4 @@
-name: Actualizar 2007, 2013 y 2014 IPNS cada 6 horas
+name: Actualizar IPNS (2007, 2013 y 2014)
 
 on:
   schedule:
@@ -13,37 +13,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
-      - name: Descargar y validar listas 2007, 2013 y unificada 2014 IPNS
-        id: descargas
+      - name: Instalar dependencias
         run: |
-          set +e
-          python listas/script/actualizar_ipns.py
-          code=$?
-          echo "exit_code=$code" >> "$GITHUB_OUTPUT"- name: Checkout
-        uses: actions/checkout@v7
+          python -m pip install --upgrade pip
+          pip install requests
 
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-          exit 0
+      - name: Ejecutar actualizador IPNS
+        run: python listas/script/actualizar_ipns.py
 
-      - name: Commit y push si hay cambios
-        if: steps.descargas.outputs.exit_code == '0'
+      - name: Subir cambios a GitHub
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add listas/vigentes/2007_IPNS_Hashes_ipns_hashes listas/vigentes/2013_IPNS_Hashes_ipns_hashes listas/vigentes/2014_IPNS_Hashes_ipns_hashes
-          if git diff --staged --quiet; then
-            echo "Sin cambios para commitear."
-            exit 0
+          git add listas/vigentes/2007_IPNS listas/vigentes/2013_IPNS listas/vigentes/2014_IPNS || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Actualizar listas IPNS (2007, 2013 y 2014)"
+            git push
+          else
+            echo "Sin cambios en las listas IPNS."
           fi
-          git commit -m "Actualizar listas/vigentes 2007, 2013 y 2014 IPNS"
-          git push origin main
