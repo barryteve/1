@@ -20,19 +20,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Instalar dependencias
+      - name: Verificar script en el repositorio
         run: |
-          python -m pip install --upgrade pip
-          pip install requests
+          ls -la listas/script/actualizar_ipns.py
 
       - name: Ejecutar actualizador IPNS
-        run: python listas/script/actualizar_ipns.py
+        run: python -u listas/script/actualizar_ipns.py
 
       - name: Subir cambios a GitHub
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add listas/vigentes/2007_IPNS listas/vigentes/2013_IPNS listas/vigentes/2014_IPNS || true
+          mkdir -p listas/vigentes
+          git add -f listas/vigentes/2007_IPNS listas/vigentes/2013_IPNS listas/vigentes/2014_IPNS || true
           if ! git diff --staged --quiet; then
             git commit -m "Actualizar listas IPNS (2007, 2013 y 2014)"
             git push
