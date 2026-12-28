@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Iterable
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/"
-DEFAULT_OUT = "listas/vigentes/4001"
+DEFAULT_OUT = "listas/vigentes/4001.m3u"
 HASH_RE = re.compile(r"^[a-f0-9]{40}$", re.I)
 HEX40_ANYWHERE_RE = re.compile(r"(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])", re.I)
 
@@ -267,7 +267,7 @@ def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkE
         return named_entries
 
     # Si el HTML es una SPA (ej. Vite/React en Cloudflare Pages), buscar scripts/JSON con nombres y hashes
-        script_srcs = re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', raw_content, re.I)
+    script_srcs = re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', raw_content, re.I)
     candidates: list[str] = [raw_content]
     for src in script_srcs:
         if src.startswith(("http://", "https://")):
