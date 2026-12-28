@@ -110,7 +110,7 @@ class AceHtmlParser(HTMLParser):
         self.entries.append(
             LinkEntry(
                 grupo=self._grupo or "Sin grupo",
-                canal=self._canal or "",
+                canal=clean_channel_name(self._canal) if self._canal else "",
                 id_canal=self._card_id,
                 etiqueta=etiqueta.strip(),
                 calidad=calidad.strip(),
@@ -288,6 +288,9 @@ def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkE
         if stripped.startswith(("{", "[")):
             try:
                 parsed = json.loads(stripped)
+                enlaces_entries = extract_enlaces_json(parsed)
+                if enlaces_entries:
+                    return enlaces_entries
                 json_entries.extend(_extract_from_json_obj(parsed))
             except Exception:
                 pass
@@ -340,6 +343,59 @@ def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkE
     return fallback
 
 
+
+BALL_EMOJIS_RE = re.compile(r"[⚽🏀🏈⚾🎾🏐🏉🎱🏓🏸🥊⛳🏏🏒🏑🥍🥌]+")
+TRAILING_META_RE = re.compile(
+    r"\s*(?:[-–—|]+\s*)?(?:enl(?:ace)?\.?\s*\d+|ch\.?\s*\d+|link\s*\d+)\b.*$",
+    re.I,
+)
+QUALITY_SUFFIX_RE = re.compile(
+    r"\s*(?:\(?\s*(?:4k|uhd|fhd|hd|sd|1080p?|720p?|540p?|480p?)\s*\)?\s*)+$",
+    re.I,
+)
+
+def clean_channel_name(raw_name: str, etiqueta: str = "", calidad: str = "") -> str:
+    name = html.unescape(raw_name or "").strip()
+    name = BALL_EMOJIS_RE.sub(" ", name)
+    name = re.sub(r"\s+", " ", name).strip(" -–—|")
+    return name or "Canal AceStream"
+
+def extract_enlaces_json(obj: object) -> list[LinkEntry]:
+    if not isinstance(obj, dict):
+        return []
+    enlaces = obj.get("enlaces")
+    if not isinstance(enlaces, list):
+        return []
+    entries: list[LinkEntry] = []
+    for idx, item in enumerate(enlaces, 1):
+        if not isinstance(item, dict):
+            continue
+        grupo = str(item.get("grupo") or item.get("group") or item.get("categoria") or "General").strip() or "General"
+        canal_raw = str(item.get("canal") or item.get("nombre") or item.get("name") or item.get("title") or "").strip()
+        etiqueta = str(item.get("etiqueta") or item.get("label") or "").strip()
+        calidad = str(item.get("calidad") or item.get("quality") or "").strip()
+        titulo = str(item.get("titulo") or item.get("title") or "").strip()
+        id_canal = str(item.get("id") or item.get("id_canal") or "").strip()
+        hash_raw = str(item.get("hash") or item.get("infohash") or item.get("acestream_id") or item.get("url") or "").strip()
+        m = HEX40_ANYWHERE_RE.search(hash_raw)
+        if not m:
+            continue
+        h = m.group(0).lower()
+        canal = clean_channel_name(canal_raw or titulo or f"AceStream {h[:8]}", etiqueta, calidad)
+        entries.append(
+            LinkEntry(
+                grupo=grupo,
+                canal=canal,
+                id_canal=id_canal,
+                etiqueta=etiqueta,
+                calidad=calidad,
+                hash_id=h,
+                titulo=titulo,
+            )
+        )
+    return entries
+
+
 def build_stream_url(template: str, hash_id: str) -> str:
     return template.replace("{id}", hash_id).replace("{hash}", hash_id)
 
@@ -361,7 +417,7 @@ def build_m3u(
             continue
         seen_global.add(entry.hash_id)
 
-        canal = entry.canal or f"AceStream {entry.hash_id[:8]}"
+        canal = clean_channel_name(entry.canal or f"AceStream {entry.hash_id[:8]}")
         partes_nombre = [canal]
         if entry.etiqueta and entry.etiqueta != "Enlace 1":
             partes_nombre.append(f"[{entry.etiqueta}]")
