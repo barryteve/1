@@ -20,17 +20,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Instalar Playwright y Chromium
-        run: |
-          python3 -m pip install --upgrade pip
-          python3 -m pip install playwright
-          python3 -m playwright install --with-deps chromium
-
-      - name: Generar listas/vigentes/4001
+      - name: Generar listas/vigentes/4001.m3u
         env:
-          ACE_SOURCE_URL: "https://gabriel-acestream.pages.dev/"
-          ACE_OUTPUT_M3U: "listas/vigentes/4001"
-          ACE_STREAM_TEMPLATE: "acestream://{id}"
+          ACE_SOURCE_URL: "https://gabriel-acestream.pages.dev/acestream_ids.json"
+          ACE_OUTPUT_M3U: "listas/vigentes/4001.m3u"
+          ACE_OUTPUT_JSON: "listas/vigentes/4001.json"
+          ACE_STREAM_TEMPLATE: "http://127.0.0.1:4001/ace/getstream?id={id}"
+          ACE_DEDUPE_GLOBAL: "false"
         run: |
           python3 listas/script/generar_m3u_4001.py
 
@@ -38,10 +34,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add listas/vigentes/4001
+          git add listas/vigentes/4001.m3u listas/vigentes/4001.json
           if git diff --staged --quiet; then
-            echo "Sin cambios en la lista."
+            echo "Sin cambios en las listas."
           else
-            git commit -m "chore: actualizar listas/vigentes/4001"
+            git commit -m "chore: actualizar listas/vigentes/4001.m3u"
             git push
           fi
