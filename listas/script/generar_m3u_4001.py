@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
 """
-Extrae hashes/IDs de AceStream desde https://gabriel-acestream.pages.dev/
-y genera una lista M3U para servicio 4001 (ace stream proxy / Enigma2).
-Salida por defecto pensada para publicarse en listas/vigentes/acestream_4001.m3u.
+Extrae canales, grupos, calidades y hashes de AceStream desde
+https://gabriel-acestream.pages.dev/ y genera listas/vigentes/4001.m3u.
 """
 
 from __future__ import annotations
 
 import argparse
 import html
-import json
 import os
 import re
 import sys
@@ -21,7 +19,7 @@ from pathlib import Path
 from typing import Iterable
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/"
-DEFAULT_OUT = "listas/vigentes/acestream_4001.m3u"
+DEFAULT_OUT = "listas/vigentes/4001.m3u"
 HASH_RE = re.compile(r"^[a-f0-9]{40}$", re.I)
 HEX40_ANYWHERE_RE = re.compile(r"(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])", re.I)
 
@@ -110,7 +108,7 @@ class AceHtmlParser(HTMLParser):
         self.entries.append(
             LinkEntry(
                 grupo=self._grupo or "Sin grupo",
-                canal=self._canal or f"Canal {self._card_id or h[:8]}",
+                canal=self._canal or "",
                 id_canal=self._card_id,
                 etiqueta=etiqueta.strip(),
                 calidad=calidad.strip(),
@@ -145,7 +143,7 @@ class AceHtmlParser(HTMLParser):
             self._in_card = False
 
 
-def fetch_html(url: str, timeout: int = 30) -> str:
+def fetch_text(url: str, timeout: int = 30) -> str:
     req = urllib.request.Request(
         url,
         headers={
@@ -162,20 +160,69 @@ def fetch_html(url: str, timeout: int = 30) -> str:
         return raw.decode(charset, errors="replace")
 
 
-def extract_entries(raw_html: str) -> list[LinkEntry]:
+def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkEntry]:
     parser = AceHtmlParser()
-    parser.feed(raw_html)
+    parser.feed(raw_content)
+    named_entries = [e for e in parser.entries if e.canal]
+    if named_entries:
+        return named_entries
+
+    script_srcs = re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', raw_content, re.I)
+    candidates: list[str] = [raw_content]
+    for src in script_srcs:
+        if src.startswith(("http://", "https://")):
+            full = src
+        elif src.startswith("/"):
+            full = base_url.rstrip("/") + src
+        else:
+            full = base_url.rstrip("/") + "/" + src.lstrip("./")
+        try:
+            candidates.append(fetch_text(full, timeout=20))
+        except Exception:
+            continue
+
+    found: list[LinkEntry] = []
+    seen: set[str] = set()
+    for blob in candidates:
+        for m in re.finditer(
+            r'["\']?(?:name|title|canal|channel|label)["\']?\s*[:=]\s*["\']([^"\']{2,120})["\'].{0,400}?([a-f0-9]{40})',
+            blob,
+            re.I | re.S,
+        ):
+            nombre = html.unescape(m.group(1)).strip()
+            h = m.group(2).lower()
+            if nombre.lower() in {"acestream", "hash", "id", "stream", "link"}:
+                continue
+            key = f"{nombre}|{h}"
+            if key in seen:
+                continue
+            seen.add(key)
+            found.append(
+                LinkEntry(
+                    grupo="General",
+                    canal=nombre,
+                    id_canal="",
+                    etiqueta="Enlace 1",
+                    calidad="",
+                    hash_id=h,
+                    titulo="",
+                )
+            )
+
+    if found:
+        return found
+
     if parser.entries:
         return parser.entries
 
-    seen: set[str] = set()
-    entries: list[LinkEntry] = []
-    for match in HEX40_ANYWHERE_RE.finditer(raw_html):
+    seen_h: set[str] = set()
+    fallback: list[LinkEntry] = []
+    for match in HEX40_ANYWHERE_RE.finditer(raw_content):
         h = match.group(0).lower()
-        if h in seen:
+        if h in seen_h:
             continue
-        seen.add(h)
-        entries.append(
+        seen_h.add(h)
+        fallback.append(
             LinkEntry(
                 grupo="General",
                 canal=f"AceStream {h[:8]}",
@@ -186,118 +233,8 @@ def extract_entries(raw_html: str) -> list[LinkEntry]:
                 titulo="",
             )
         )
-    return entries
+    return fallback
 
 
 def build_stream_url(template: str, hash_id: str) -> str:
     return template.replace("{id}", hash_id).replace("{hash}", hash_id)
-
-
-def sanitize_m3u_attr(value: str) -> str:
-    return value.replace('"', "").replace("\n", " ").replace("\r", " ").strip()
-
-
-def build_m3u(
-    entries: Iterable[LinkEntry],
-    url_template: str,
-    dedupe_global: bool = False,
-) -> str:
-    lines = ["#EXTM3U"]
-    seen_global: set[str] = set()
-
-    for entry in entries:
-        if dedupe_global and entry.hash_id in seen_global:
-            continue
-        seen_global.add(entry.hash_id)
-
-        partes_nombre = [entry.canal]
-        if entry.etiqueta:
-            partes_nombre.append(f"[{entry.etiqueta}]")
-        if entry.calidad:
-            partes_nombre.append(f"({entry.calidad})")
-        display_name = " ".join(p for p in partes_nombre if p).strip()
-
-        tvg_id = sanitize_m3u_attr(entry.id_canal or entry.hash_id[:12])
-        tvg_name = sanitize_m3u_attr(entry.canal)
-        group_title = sanitize_m3u_attr(entry.grupo)
-
-        lines.append(
-            f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_name}" group-title="{group_title}",{display_name}'
-        )
-        lines.append(build_stream_url(url_template, entry.hash_id))
-
-    return "\n".join(lines) + "\n"
-
-
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Genera lista M3U 4001 desde AceStream.")
-    parser.add_argument("--url", default=os.getenv("ACE_SOURCE_URL", DEFAULT_URL))
-    parser.add_argument("--html-file", default=os.getenv("ACE_HTML_FILE", ""))
-    parser.add_argument("--out", default=os.getenv("ACE_OUTPUT_M3U", DEFAULT_OUT))
-    parser.add_argument("--json-out", default=os.getenv("ACE_OUTPUT_JSON", ""))
-    parser.add_argument(
-        "--stream-template",
-        default=os.getenv(
-            "ACE_STREAM_TEMPLATE",
-            "http://127.0.0.1:4001/ace/getstream?id={id}",
-        ),
-        help=(
-            "Plantilla de URL para el servicio 4001. "
-            "Ej: http://127.0.0.1:4001/ace/getstream?id={id} o "
-            "http://127.0.0.1:4001/play/{id}"
-        ),
-    )
-    parser.add_argument(
-        "--dedupe-global",
-        action="store_true",
-        default=os.getenv("ACE_DEDUPE_GLOBAL", "").lower() in {"1", "true", "yes"},
-    )
-    return parser.parse_args()
-
-
-def main() -> int:
-    args = parse_args()
-
-    try:
-        if args.html_file:
-            raw_html = Path(args.html_file).read_text(encoding="utf-8", errors="replace")
-        else:
-            raw_html = fetch_html(args.url)
-    except (urllib.error.URLError, TimeoutError, OSError) as exc:
-        print(f"ERROR al obtener el HTML: {exc}", file=sys.stderr)
-        return 1
-
-    entries = extract_entries(raw_html)
-    if not entries:
-        print("AVISO: No se encontraron hashes de AceStream en el HTML.", file=sys.stderr)
-        return 2
-
-    m3u_content = build_m3u(entries, args.stream_template, dedupe_global=args.dedupe_global)
-    out_path = Path(args.out)
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(m3u_content, encoding="utf-8")
-
-    if args.json_out:
-        json_path = Path(args.json_out)
-        json_path.parent.mkdir(parents=True, exist_ok=True)
-        payload = [
-            {
-                "grupo": e.grupo,
-                "canal": e.canal,
-                "id_canal": e.id_canal,
-                "etiqueta": e.etiqueta,
-                "calidad": e.calidad,
-                "hash": e.hash_id,
-                "url": build_stream_url(args.stream_template, e.hash_id),
-                "titulo": e.titulo,
-            }
-            for e in entries
-        ]
-        json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    print(f"OK: {len(entries)} entradas guardadas en {out_path}")
-    return 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
