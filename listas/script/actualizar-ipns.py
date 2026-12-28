@@ -25,6 +25,7 @@ class FuenteIPNS:
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 RUTA_ARCHIVO = "hashes_acestream.m3u"
+SALIDA_2014 = REPO_ROOT / "listas" / "vigentes" / "2014_IPNS_Hashes_ipns_hashes"
 
 FUENTES: tuple[FuenteIPNS, ...] = (
     FuenteIPNS(
@@ -85,29 +86,54 @@ def descargar_m3u(fuente: FuenteIPNS) -> str | None:
     return None
 
 
-def actualizar_fuente(fuente: FuenteIPNS) -> bool:
+def actualizar_fuente(fuente: FuenteIPNS) -> str | None:
     contenido = descargar_m3u(fuente)
     if not contenido:
         print(
             f"[ERROR] [{fuente.clave}] No se pudo obtener un M3U válido desde los gateways IPNS "
             "(probable bloqueo Cloudflare/TOS)."
         )
-        return False
+        return None
 
     salida = REPO_ROOT / fuente.salida_relativa
     salida.parent.mkdir(parents=True, exist_ok=True)
     if salida.exists() and salida.read_text(encoding="utf-8", errors="replace") == contenido:
         print(f"[OK] [{fuente.clave}] Sin cambios en {fuente.salida_relativa}.")
-        return True
+        return contenido
 
     salida.write_text(contenido, encoding="utf-8")
     print(f"[OK] [{fuente.clave}] Actualizado: {salida}")
-    return True
+    return contenido
+
+
+def construir_unificada_2014(contenidos: list[str]) -> str:
+    lineas: list[str] = ["#EXTM3U"]
+    for bloque in contenidos:
+        for linea in bloque.splitlines():
+            limpia = linea.strip()
+            if not limpia or limpia.upper() == "#EXTM3U":
+                continue
+            lineas.append(linea)
+    return "\n".join(lineas) + "\n"
 
 
 def main() -> int:
-    resultados = [actualizar_fuente(fuente) for fuente in FUENTES]
-    return 0 if all(resultados) else 1
+    contenidos: list[str] = []
+    for fuente in FUENTES:
+        contenido = actualizar_fuente(fuente)
+        if not contenido:
+            return 1
+        contenidos.append(contenido)
+
+    unificada = construir_unificada_2014(contenidos)
+    SALIDA_2014.parent.mkdir(parents=True, exist_ok=True)
+    if SALIDA_2014.exists() and SALIDA_2014.read_text(encoding="utf-8", errors="replace") == unificada:
+        print("[OK] [2014] Sin cambios en listas/vigentes/2014_IPNS_Hashes_ipns_hashes.")
+        return 0
+
+    SALIDA_2014.write_text(unificada, encoding="utf-8")
+    print(f"[OK] [2014] Actualizado: {SALIDA_2014}")
+    return 0
 
 
 if __name__ == "__main__":
