@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Iterable
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/acestream_ids.json"
-DEFAULT_OUT = "listas/vigentes/4001"
+DEFAULT_OUT = "listas/vigentes/4001.m3u"
 HASH_RE = re.compile(r"^[a-f0-9]{40}$", re.I)
 HEX40_ANYWHERE_RE = re.compile(r"(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])", re.I)
 BALL_EMOJIS_RE = re.compile(r"[⚽🏀🏈⚾🎾🏐🏉🎱🏓🏸🥊⛳🏏🏒🏑🥍🥌]+")
@@ -184,6 +184,7 @@ def fetch_text(url: str, timeout: int = 30) -> str:
                 "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
             ),
             "Accept": "application/json,text/html,application/xhtml+xml,*/*;q=0.8",
+            "Cache-Control": "no-cache",
         },
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -192,93 +193,95 @@ def fetch_text(url: str, timeout: int = 30) -> str:
         return raw.decode(charset, errors="replace")
 
 
-def extract_from_json_channels(obj: object) -> list[LinkEntry]:
-    """Soporta tanto una lista raíz de canales con 'enlaces' como {'enlaces': [...]}."""
-    items: list[object] = []
-    if isinstance(obj, list):
-        items = obj
-    elif isinstance(obj, dict):
-        if isinstance(obj.get("canales"), list):
-            items = obj["canales"]
-        elif isinstance(obj.get("channels"), list):
-            items = obj["channels"]
-        elif (
-            isinstance(obj.get("enlaces"), list)
-            and obj["enlaces"]
-            and isinstance(obj["enlaces"][0], dict)
-            and "enlaces" in obj["enlaces"][0]
-        ):
-            items = obj["enlaces"]
-        elif isinstance(obj.get("enlaces"), list):
-            entries: list[LinkEntry] = []
-            for item in obj["enlaces"]:
-                if not isinstance(item, dict):
-                    continue
-                grupo = (
-                    str(item.get("grupo") or item.get("group") or item.get("categoria") or "General").strip()
-                    or "General"
-                )
-                canal = clean_channel_name(
-                    str(item.get("canal") or item.get("nombre") or item.get("name") or item.get("title") or "")
-                )
-                etiqueta = str(item.get("etiqueta") or item.get("label") or "").strip()
-                calidad = str(item.get("calidad") or item.get("quality") or "").strip()
-                titulo = str(item.get("titulo") or item.get("title") or "").strip()
-                id_canal = str(item.get("idCanal") or item.get("id_canal") or item.get("id") or "").strip()
-                hash_raw = str(
-                    item.get("hash") or item.get("acestream") or item.get("id") or item.get("url") or ""
-                ).strip()
-                m = HEX40_ANYWHERE_RE.search(hash_raw)
-                if not m:
-                    continue
-                entries.append(
-                    LinkEntry(
-                        grupo=grupo,
-                        canal=canal,
-                        id_canal=id_canal,
-                        etiqueta=etiqueta,
-                        calidad=calidad,
-                        hash_id=m.group(0).lower(),
-                        titulo=titulo,
-                    )
-                )
-            return entries
+def _extract_hash_from_dict(d: dict) -> str:
+    for hk in ("id", "hash", "infohash", "acestream_id", "acestream", "url", "stream"):
+        val = d.get(hk)
+        if isinstance(val, str):
+            m = HEX40_ANYWHERE_RE.search(val)
+            if m:
+                return m.group(0).lower()
+    return ""
 
+
+def extract_from_json_channels(obj: object, current_group: str = "") -> list[LinkEntry]:
+    """Extrae entradas de múltiples estructuras JSON (lista raíz, dicts anidados, enlaces planos)."""
     entries: list[LinkEntry] = []
-    for ch in items:
-        if not isinstance(ch, dict):
-            continue
-        grupo = (
-            str(ch.get("grupo") or ch.get("group") or ch.get("categoria") or "General").strip()
+
+    def walk(node: object, grp: str) -> None:
+        if isinstance(node, list):
+            for item in node:
+                walk(item, grp)
+            return
+        if not isinstance(node, dict):
+            return
+
+        next_grp = (
+            str(node.get("grupo") or node.get("group") or node.get("categoria") or node.get("section") or grp or "General").strip()
             or "General"
         )
-        canal = clean_channel_name(
-            str(ch.get("canal") or ch.get("nombre") or ch.get("name") or ch.get("title") or "")
-        )
-        id_canal = str(ch.get("idCanal") or ch.get("id_canal") or ch.get("id") or "").strip()
-        sub_enlaces = ch.get("enlaces")
-        if isinstance(sub_enlaces, list) and sub_enlaces:
-            for idx, en in enumerate(sub_enlaces, 1):
-                if not isinstance(en, dict):
-                    continue
-                etiqueta = str(en.get("etiqueta") or en.get("label") or f"Enlace {idx}").strip()
-                calidad = str(en.get("calidad") or en.get("quality") or "").strip()
-                titulo = str(en.get("titulo") or en.get("title") or "").strip()
-                raw_h = str(en.get("id") or en.get("hash") or en.get("acestream") or en.get("url") or "").strip()
-                m = HEX40_ANYWHERE_RE.search(raw_h)
-                if not m:
-                    continue
+        canal_raw = str(node.get("canal") or node.get("nombre") or node.get("name") or node.get("title") or "").strip()
+        id_canal = str(node.get("idCanal") or node.get("id_canal") or node.get("id") or "").strip()
+
+        sub_lists_found = False
+        for sk in ("enlaces", "streams", "links", "chips", "sources", "items", "channels", "canales"):
+            sub = node.get(sk)
+            if isinstance(sub, list) and sub:
+                sub_lists_found = True
+                for idx, en in enumerate(sub, 1):
+                    if isinstance(en, dict):
+                        if any(k in en for k in ("enlaces", "streams", "links", "channels", "canales")):
+                            walk(en, next_grp)
+                            continue
+                        h = _extract_hash_from_dict(en)
+                        if not h:
+                            continue
+                        en_canal = str(en.get("canal") or en.get("nombre") or en.get("name") or canal_raw or "").strip()
+                        etiqueta = str(en.get("etiqueta") or en.get("label") or f"Enlace {idx}").strip()
+                        calidad = str(en.get("calidad") or en.get("quality") or "").strip()
+                        titulo = str(en.get("titulo") or en.get("title") or "").strip()
+                        entries.append(
+                            LinkEntry(
+                                grupo=next_grp,
+                                canal=clean_channel_name(en_canal or titulo or f"AceStream {h[:8]}"),
+                                id_canal=id_canal,
+                                etiqueta=etiqueta,
+                                calidad=calidad,
+                                hash_id=h,
+                                titulo=titulo,
+                            )
+                        )
+                    elif isinstance(en, str):
+                        m = HEX40_ANYWHERE_RE.search(en)
+                        if m:
+                            h = m.group(0).lower()
+                            entries.append(
+                                LinkEntry(
+                                    grupo=next_grp,
+                                    canal=clean_channel_name(canal_raw or f"AceStream {h[:8]}"),
+                                    id_canal=id_canal,
+                                    etiqueta=f"Enlace {idx}",
+                                    calidad="",
+                                    hash_id=h,
+                                    titulo="",
+                                )
+                            )
+
+        if not sub_lists_found:
+            h = _extract_hash_from_dict(node)
+            if h and (canal_raw or "etiqueta" in node or "calidad" in node or "acestream" in node):
                 entries.append(
                     LinkEntry(
-                        grupo=grupo,
-                        canal=canal,
+                        grupo=next_grp,
+                        canal=clean_channel_name(canal_raw or str(node.get("titulo") or "") or f"AceStream {h[:8]}"),
                         id_canal=id_canal,
-                        etiqueta=etiqueta,
-                        calidad=calidad,
-                        hash_id=m.group(0).lower(),
-                        titulo=titulo,
+                        etiqueta=str(node.get("etiqueta") or node.get("label") or "Enlace 1").strip(),
+                        calidad=str(node.get("calidad") or node.get("quality") or "").strip(),
+                        hash_id=h,
+                        titulo=str(node.get("titulo") or node.get("title") or "").strip(),
                     )
                 )
+
+    walk(obj, current_group)
     return entries
 
 
@@ -317,7 +320,26 @@ def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkE
         except Exception:
             continue
 
-    return parser.entries
+    # Fallback final: hashes sueltos de 40 hex si existe algún JSON/JS no estructurado
+    seen_h: set[str] = set()
+    fallback: list[LinkEntry] = []
+    for match in HEX40_ANYWHERE_RE.finditer(raw_content):
+        h = match.group(0).lower()
+        if h in seen_h:
+            continue
+        seen_h.add(h)
+        fallback.append(
+            LinkEntry(
+                grupo="General",
+                canal=f"AceStream {h[:8]}",
+                id_canal="",
+                etiqueta="Enlace 1",
+                calidad="",
+                hash_id=h,
+                titulo="",
+            )
+        )
+    return fallback
 
 
 def build_stream_url(template: str, hash_id: str) -> str:
@@ -374,8 +396,24 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def _candidate_urls(url: str) -> list[str]:
+    urls = [url]
+    base = url.rsplit("/", 1)[0] if "/" in url else url
+    for candidate in (
+        "https://gabriel-acestream.pages.dev/acestream_ids.json",
+        f"{base.rstrip('/')}/acestream_ids.json",
+        "https://gabriel-acestream.pages.dev/",
+    ):
+        if candidate not in urls:
+            urls.append(candidate)
+    return urls
+
+
 def main() -> int:
     args = parse_args()
+
+    raw_content = ""
+    last_err: Exception | None = None
 
     try:
         if args.json_file:
@@ -383,20 +421,30 @@ def main() -> int:
         elif args.html_file:
             raw_content = Path(args.html_file).read_text(encoding="utf-8", errors="replace")
         else:
-            raw_content = fetch_text(args.url)
-            if not raw_content.strip().startswith(("{", "[")) and "acestream_ids.json" not in args.url:
-                json_url = args.url.rstrip("/") + "/acestream_ids.json"
+            for candidate_url in _candidate_urls(args.url):
                 try:
-                    raw_content = fetch_text(json_url, timeout=15)
-                except Exception:
-                    pass
+                    txt = fetch_text(candidate_url, timeout=25)
+                    if txt.strip():
+                        raw_content = txt
+                        if extract_entries(raw_content, base_url=candidate_url):
+                            break
+                except Exception as exc:
+                    last_err = exc
+                    continue
     except (urllib.error.URLError, TimeoutError, OSError) as exc:
         print(f"ERROR al obtener el contenido: {exc}", file=sys.stderr)
         return 1
 
+    if not raw_content:
+        print(f"ERROR al obtener el contenido: {last_err}", file=sys.stderr)
+        return 1
+
     entries = extract_entries(raw_content, base_url=args.url)
     if not entries:
-        print("AVISO: No se encontraron hashes de AceStream.", file=sys.stderr)
+        print(
+            f"AVISO: No se encontraron hashes de AceStream (longitud={len(raw_content)}, inicio={raw_content[:120]!r}).",
+            file=sys.stderr,
+        )
         return 2
 
     m3u_content = build_m3u(entries, args.stream_template, dedupe_global=args.dedupe_global)
