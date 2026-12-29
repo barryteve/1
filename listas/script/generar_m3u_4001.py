@@ -448,7 +448,7 @@ def parse_args() -> argparse.Namespace:
         "--stream-template",
         default=os.getenv(
             "ACE_STREAM_TEMPLATE",
-            "http://127.0.0.1:4001/ace/getstream?id={id}",
+            "acestream://{id}",
         ),
     )
     parser.add_argument(
