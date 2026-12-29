@@ -2,7 +2,7 @@ name: Generar lista AceStream 4001 M3U
 
 on:
   schedule:
-    - cron: "0 */1 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -20,12 +20,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generar listas/vigentes/4001.m3u
+      - name: Generar listas/vigentes/4001
         env:
           ACE_SOURCE_URL: "https://gabriel-acestream.pages.dev/acestream_ids.json"
           ACE_OUTPUT_M3U: "listas/vigentes/4001"
           ACE_OUTPUT_JSON: "listas/vigentes/4001.json"
-          ACE_STREAM_TEMPLATE: "http://127.0.0.1:4001/ace/getstream?id={id}"
+          ACE_STREAM_TEMPLATE: "acestream://{id}"
           ACE_DEDUPE_GLOBAL: "false"
         run: |
           python3 listas/script/generar_m3u_4001.py
