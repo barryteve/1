@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Iterable
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/acestream_ids.json"
-DEFAULT_OUT = "listas/vigentes/4001.m3u"
+DEFAULT_OUT = "listas/vigentes/4001"
 HASH_RE = re.compile(r"^[a-f0-9]{40}$", re.I)
 HEX40_ANYWHERE_RE = re.compile(r"(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])", re.I)
 BALL_EMOJIS_RE = re.compile(r"[⚽🏀🏈⚾🎾🏐🏉🎱🏓🏸🥊⛳🏏🏒🏑🥍🥌]+")
@@ -64,6 +64,9 @@ def build_display_name(entry: LinkEntry) -> str:
     cal = (entry.calidad or "").strip()
     if cal:
         partes.append(cal)
+    last4 = (entry.hash_id or "").strip()[-4:]
+    if last4:
+        partes.append(last4)
     return " ".join(partes).strip()
 
 
