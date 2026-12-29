@@ -317,6 +317,53 @@ def _looks_like_html_document(raw_content: str) -> bool:
     return s.startswith(("<!doctype html", "<html", "<head", "<body", "<script"))
 
 
+def _extract_from_html_loose(raw_content: str) -> list[LinkEntry]:
+    """Fallback estructurado para HTML grande: busca hashes acestream:// o data-hash/data-rating-hash cerca de nombres/grupos."""
+    entries: list[LinkEntry] = []
+    seen: set[str] = set()
+
+    # Detectar secciones o encabezados de grupo
+    group_matches = list(re.finditer(r'<(?:h[1-6]|div|span|section)[^>]*(?:group|section|title|header)[^>]*>(.*?)</(?:h[1-6]|div|span|section)>', raw_content, re.S | re.I))
+    groups = [(m.start(), clean_group_name(re.sub(r"<[^>]+>", " ", m.group(1)))) for m in group_matches]
+
+    def nearest_group(pos: int) -> str:
+        cur = "General"
+        for gpos, gname in groups:
+            if gpos <= pos and gname:
+                cur = gname
+            elif gpos > pos:
+                break
+        return cur
+
+    # Buscar bloques con acestream:// o atributos hash
+    for m in re.finditer(r'(?:acestream://|data-(?:rating-hash|hash|acestream)=["\x27]?)([a-f0-9]{40})', raw_content, re.I):
+        h = m.group(1).lower()
+        if h in seen:
+            continue
+        seen.add(h)
+        start = max(0, m.start() - 600)
+        window = raw_content[start:m.end() + 200]
+        # Intentar extraer nombre de canal cercano
+        name_m = re.search(r'(?:channel-name|card-title|canal|nombre)[^>]*>([^<]{2,80})<', window, re.I)
+        canal = clean_channel_name(name_m.group(1)) if name_m else f"AceStream {h[:8]}"
+        qual_m = re.search(r'\b(4K|2160p|1080p|720p|540p|480p|HD|FHD|SD)\b', window, re.I)
+        calidad = qual_m.group(1) if qual_m else ""
+        enl_m = re.search(r'\b(?:Enlace|Enl)\s*(\d+)\b', window, re.I)
+        etiqueta = f"Enlace {enl_m.group(1)}" if enl_m else "Enlace 1"
+        entries.append(
+            LinkEntry(
+                grupo=nearest_group(m.start()),
+                canal=canal,
+                id_canal=h[:12],
+                etiqueta=etiqueta,
+                calidad=calidad,
+                hash_id=h,
+                titulo="",
+            )
+        )
+    return entries
+
+
 def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkEntry]:
     parsed = _parse_json_lenient(raw_content)
     if parsed is not None:
@@ -348,8 +395,10 @@ def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkE
         except Exception:
             continue
 
-    # Si es HTML/SPA sin datos parseados, NO caer en fallback de hashes sueltos sin grupo ni canal
     if _looks_like_html_document(raw_content):
+        loose = _extract_from_html_loose(raw_content)
+        if loose:
+            return loose
         return []
 
     return []
