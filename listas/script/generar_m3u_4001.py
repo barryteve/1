@@ -93,11 +93,6 @@ def _extract_hash_from_dict(d: dict) -> str:
 
 
 def extract_from_json_channels(obj: object, current_group: str = "") -> list[LinkEntry]:
-    """
-    Soporta tanto el JSON exportado por el snippet del navegador:
-      [{"grupo": "FÚTBOL | LALIGA", "canal": "⚽ DAZN LaLiga", "idCanal": "...", "enlaces": [{"etiqueta": "Enlace 1", "calidad": "1080p", "id": "..."}]}]
-    como estructuras anidadas o filas planas.
-    """
     entries: list[LinkEntry] = []
 
     def walk(node: object, grp: str) -> None:
@@ -177,8 +172,6 @@ def extract_from_json_channels(obj: object, current_group: str = "") -> list[Lin
 
 
 class AceHtmlParser(HTMLParser):
-    """Replica exactamente la estructura del DOM: section.group-section > .group-title > span, article.card > .channel-name, .chips .chip."""
-
     def __init__(self) -> None:
         super().__init__()
         self.entries: list[LinkEntry] = []
