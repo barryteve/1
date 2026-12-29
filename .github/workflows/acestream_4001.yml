@@ -1,18 +1,20 @@
-name: Generar lista AceStream 4001 M3U
+name: Generar lista M3U 4001
 
 on:
-  schedule:
-    - cron: "0 */1 * * *"
-  workflow_dispatch: {}
+  push:
+    paths:
+      - "listas/acestream_ids.json"
+      - "listas/script/generar_m3u_4001.py"
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-m3u:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repositorio
+      - name: Descargar repositorio
         uses: actions/checkout@v4
 
       - name: Configurar Python
@@ -20,24 +22,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generar listas/vigentes/4001
-        env:
-          ACE_SOURCE_URL: "https://gabriel-acestream.pages.dev/acestream_ids.json"
-          ACE_OUTPUT_M3U: "listas/vigentes/4001"
-          ACE_OUTPUT_JSON: "listas/vigentes/4001.json"
-          ACE_STREAM_TEMPLATE: "acestream://{id}"
-          ACE_DEDUPE_GLOBAL: "false"
+      - name: Generar M3U
         run: |
-          python3 listas/script/generar_m3u_4001.py
+          python3 listas/script/generar_m3u_4001.py \
+            --json-file listas/acestream_ids.json \
+            --out listas/vigentes/4001
 
-      - name: Commit y push si hay cambios
+      - name: Guardar cambios en el repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add listas/vigentes/4001 listas/vigentes/4001.json
-          if git diff --staged --quiet; then
-            echo "Sin cambios en las listas."
-          else
-            git commit -m "chore: actualizar listas/vigentes/4001"
+          git add listas/vigentes/4001
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: actualizar lista 4001"
             git push
           fi
