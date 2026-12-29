@@ -57,37 +57,10 @@ JS_EXTRACTOR = r"""
 }
 """
 
-JS_LIST_FILTERS = r"""
-() => {
-  const candidates = [];
-  const selectors = [
-    'nav button', 'nav a', '.tabs button', '.tab', '.filter-btn',
-    '.filters button', '.group-nav button', '.category-btn',
-    '[role="tab"]', '[data-group]', '[data-category]'
-  ];
-  const seen = new Set();
-  for (const sel of selectors) {
-    for (const el of document.querySelectorAll(sel)) {
-      const text = (el.textContent || '').trim();
-      const key = `${el.tagName}|${text}|${el.dataset.group || ''}|${el.dataset.category || ''}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      candidates.push({
-        tag: el.tagName,
-        text: text.slice(0, 60),
-        group: el.dataset.group || '',
-        category: el.dataset.category || ''
-      });
-    }
-  }
-  return candidates;
-}
-"""
-
 
 def merge_rows(target: dict, new_rows: list):
     for r in new_rows:
-        key = r.get("idCanal") or f"{r.get('grupo','')}::{r.get('canal','')}"
+        key = r.get("idCanal") or f"{r.get('grupo', '')}::{r.get('canal', '')}"
         if key not in target:
             target[key] = {
                 "grupo": r.get("grupo", ""),
@@ -120,7 +93,6 @@ def main():
 
         merge_rows(collected, page.evaluate(JS_EXTRACTOR))
 
-        # 1) Si hay un <select> de grupos/categorías, recorre todas sus opciones
         selects = page.locator("select")
         for s_idx in range(selects.count()):
             sel = selects.nth(s_idx)
@@ -135,7 +107,6 @@ def main():
                     except Exception:
                         pass
 
-        # 2) Recorre pestañas / botones de filtro visibles
         filter_locators = page.locator(
             'button, [role="tab"], .chip-filter, .filter-chip, .nav-pill, .tab-btn'
         )
@@ -154,19 +125,22 @@ def main():
             except Exception:
                 pass
 
-        candidates = page.evaluate(JS_LIST_FILTERS)
         browser.close()
 
     rows = list(collected.values())
     total_ids = sum(len(r.get("enlaces") or []) for r in rows)
-    grupos = sorted({r.get("grupo", "") for r in rows})
+    grupos = []
+    for r in rows:
+        g = r.get("grupo", "")
+        if g not in grupos:
+            grupos.append(g)
+
     print(f"Canales acumulados: {len(rows)} | IDs: {total_ids} | Grupos: {len(grupos)}")
-    print("Grupos:", grupos)
 
     debug_path = Path(args.debug)
     debug_path.parent.mkdir(parents=True, exist_ok=True)
     debug_path.write_text(
-        json.dumps({"rows_count": len(rows), "grupos": grupos, "candidates": candidates[:40]}, ensure_ascii=False, indent=2),
+        json.dumps({"rows_count": len(rows), "grupos": grupos, "rows": rows}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
 
