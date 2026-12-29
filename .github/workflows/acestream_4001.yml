@@ -1,10 +1,8 @@
-name: Generar lista M3U 4001
+name: Actualizar 4001 desde URL
 
 on:
-  push:
-    paths:
-      - "listas/acestream_ids.json"
-      - "listas/script/generar_m3u_4001.py"
+  schedule:
+    - cron: "0 */6 * * *"   # cada 6 horas
   workflow_dispatch:
 
 permissions:
@@ -14,26 +12,31 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Generar M3U
+      - name: Descargar JSON
+        run: |
+          mkdir -p listas
+          curl -fsSL "$JSON_URL" -o listas/acestream_ids.json
+        env:
+          JSON_URL: ${{ vars.ACESTREAM_JSON_URL }}
+
+      - name: Generar 4001
         run: |
           python3 listas/script/generar_m3u_4001.py \
             --json-file listas/acestream_ids.json \
             --out listas/vigentes/4001
 
-      - name: Guardar cambios en el repo
+      - name: Commit si hay cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add listas/vigentes/4001
+          git add listas/acestream_ids.json listas/vigentes/4001
           if ! git diff --staged --quiet; then
-            git commit -m "chore: actualizar lista 4001"
+            git commit -m "chore: actualizar json y lista 4001"
             git push
           fi
