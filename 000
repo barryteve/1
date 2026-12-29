@@ -1,47 +1,23 @@
 {
   "name": "Mi TV 📺🏴‍☠️ 31/12/26",
-  "author": "Actualizada 21/12/26",
+  "author": "Actualizada 31/12/26",
   "url": "https://raw.githubusercontent.com/barryteve/1/main/000",
   "info": "This list does not host its own content, it just collects existing links. No video files are stored in this repository. The repository simply contains user-submitted links to publicly available video stream URLs, which to the best of our knowledge have been intentionally made publicly by the copyright holders. If any links in these playlists infringe on your rights as a copyright holder, they may be removed by sending a pull request or opening an issue. However, note that we have no control over the destination of the link, and just removing the link from the playlist will not remove its contents from the web. Note that linking does not directly infringe copyright because no copy is made on the site providing the link.To remove this content from the web, you should contact the web host that's actually hosting the content (not the maintainers of this repository).",
   "image": "https://c.tenor.com/q80_DoRce1MAAAAd/tv-no-signal.gif",
   "groups": [
     {
-      "name": "🏴‍☠️ TEBASTV",
+      "name": "🏴‍☠️ TEBASTV IPNS",
       "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
       "url": "https://raw.githubusercontent.com/barryteve/1/refs/heads/main/listas/vigentes/2014_IPNS",
       "import": true
     },
     {
-      "name": "🏴‍☠️ TEBASTV 2",
+      "name": "🏴‍☠️ TEBASTV GABRIEL",
       "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
       "url": "https://raw.githubusercontent.com/barryteve/1/refs/heads/main/listas/vigentes/4001",
       "import": true
     },
-    #{
-    #  "name": "🏴‍☠️ TEBASTV",
-    #  "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
-    #  "url": "https://raw.githubusercontent.com/barryteve/1/refs/heads/main/listas/vigentes/2007_IPNS",
-    #  "import": true
-    #},
-    #{
-    #  "name": "🏴‍☠️ TEBASTV2",
-    #  "image": "https://sports.inquirer.net/files/2021/05/2021-05-14T134828Z_1_LYNXMPEH4D0S9_RTROPTP_4_SOCCER-SPAIN-ESPN-scaled.jpg",
-    #  "url": "https://raw.githubusercontent.com/barryteve/1/refs/heads/main/listas/vigentes/2013_IPNS",
-    #  "import": true
-    #},
-    {
-      "name": "🏴‍☠️ AceSport",
-      "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
-      "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/3000",
-      "import": true
-    },
-    #{
-    #  "name": "🏴‍☠️ AceSport 2",
-    #  "image": "https://www.technipages.com/wp-content/uploads/2020/01/Ace-Stream-600x360.jpg",
-    #  "url": "https://raw.githubusercontent.com/barryteve/1/main/listas/vigentes/2000",
-    #  "import": true
-    #},
-
+    
     {
       "name": "🏴‍☠️ TDT",
       "image": "https://t3.ftcdn.net/jpg/07/14/25/68/360_F_714256825_TrkwFJPhnoW0e0Lhk1fcGtso154dnDbj.jpg",
