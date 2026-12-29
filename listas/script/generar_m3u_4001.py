@@ -318,11 +318,11 @@ def _looks_like_html_document(raw_content: str) -> bool:
 
 
 def _extract_from_html_loose(raw_content: str) -> list[LinkEntry]:
-    """Extrae entradas de HTML cuando no coincide el parser estricto, buscando nombre de canal y grupo reales."""
+    """Extrae entradas de HTML buscando el bloque/tarjeta real de cada hash para no reutilizar el título de sección."""
     entries: list[LinkEntry] = []
     seen: set[str] = set()
 
-    # Detectar encabezados de grupo (excluyendo contenedores genéricos con mucho HTML)
+    # Encabezados de grupo reales
     group_matches = list(
         re.finditer(
             r'<(?:h[1-6]|div|span|section)[^>]*(?:group[-_ ]?(?:header|title|name)|section[-_ ]?title)[^>]*>(.*?)</(?:h[1-6]|div|span|section)>',
@@ -332,12 +332,9 @@ def _extract_from_html_loose(raw_content: str) -> list[LinkEntry]:
     )
     groups: list[tuple[int, str]] = []
     for m in group_matches:
-        txt = re.sub(r"<[^>]+>", " ", m.group(1))
-        txt = html.unescape(txt).strip()
-        if 1 < len(txt) <= 90:
-            gname = clean_group_name(txt)
-            if gname:
-                groups.append((m.start(), gname))
+        txt = clean_group_name(re.sub(r"<[^>]+>", " ", m.group(1)))
+        if txt and 1 < len(txt) <= 90:
+            groups.append((m.start(), txt))
 
     def nearest_group(pos: int) -> str:
         cur = "General"
@@ -347,6 +344,19 @@ def _extract_from_html_loose(raw_content: str) -> list[LinkEntry]:
             else:
                 break
         return cur
+
+    # Dividir por tarjetas/artículos si existen para aislar el nombre de cada canal
+    card_spans: list[tuple[int, int, str]] = []
+    for cm in re.finditer(r'<(?:article|div|li)[^>]*(?:card|channel|item|row)[^>]*>(.*?)</(?:article|div|li)>', raw_content, re.S | re.I):
+        block = cm.group(1)
+        if "acestream://" in block or "data-hash" in block or "data-rating-hash" in block:
+            card_spans.append((cm.start(), cm.end(), block))
+
+    def block_for_pos(pos: int, fallback_start: int, fallback_end: int) -> str:
+        for s, e, b in card_spans:
+            if s <= pos <= e and len(b) < 6000:
+                return b
+        return raw_content[fallback_start:fallback_end]
 
     for m in re.finditer(
         r'(?:acestream://|data-(?:rating-hash|hash|acestream)=["\x27]?)([a-f0-9]{40})',
@@ -358,34 +368,37 @@ def _extract_from_html_loose(raw_content: str) -> list[LinkEntry]:
             continue
         seen.add(h)
 
-        start = max(0, m.start() - 900)
-        end = min(len(raw_content), m.end() + 300)
-        window = raw_content[start:end]
+        grp = nearest_group(m.start())
+        blk = block_for_pos(m.start(), max(0, m.start() - 600), min(len(raw_content), m.end() + 250))
 
-        # Intentar extraer nombre real del canal desde atributos o elementos cercanos
         canal = ""
         for pat in (
             r'data-(?:channel|canal|name|nombre)=["\x27]([^"\x27]{2,80})["\x27]',
             r'(?:channel[-_ ]?name|card[-_ ]?title|canal[-_ ]?nombre|nombre[-_ ]?canal)[^>]*>\s*([^<]{2,80})<',
             r'<h[2-6][^>]*>\s*([^<]{2,80})</h[2-6]>',
-            r'aria-label=["\x27]([^"\x27]{2,80})["\x27]',
+            r'title=["\x27]([^"\x27]{2,80})["\x27]',
         ):
-            nm = re.search(pat, window, re.I)
+            nm = re.search(pat, blk, re.I)
             if nm:
                 cand = clean_channel_name(nm.group(1))
-                if cand and not cand.lower().startswith(("enlace", "enl", "ver ", "copiar", "acestream ")):
+                low = cand.lower()
+                if (
+                    cand
+                    and low != grp.lower()
+                    and not low.startswith(("enlace", "enl", "ver ", "copiar", "acestream ", "nuevos enlaces"))
+                ):
                     canal = cand
                     break
 
-        qual_m = re.search(r"\b(4K|2160p|1080p|720p|540p|480p|HD|FHD|SD)\b", window, re.I)
+        qual_m = re.search(r"\b(4K|2160p|1080p|720p|540p|480p|HD|FHD|SD)\b", blk, re.I)
         calidad = qual_m.group(1) if qual_m else ""
 
-        enl_m = re.search(r"\b(?:Enlace|Enl)\s*(\d+)\b", window, re.I)
+        enl_m = re.search(r"\b(?:Enlace|Enl)\s*(\d+)\b", blk, re.I)
         etiqueta = f"Enlace {enl_m.group(1)}" if enl_m else "Enlace 1"
 
         entries.append(
             LinkEntry(
-                grupo=nearest_group(m.start()),
+                grupo=grp,
                 canal=canal or f"AceStream {h[:8]}",
                 id_canal=h[:12],
                 etiqueta=etiqueta,
