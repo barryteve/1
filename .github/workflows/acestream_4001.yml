@@ -2,7 +2,7 @@ name: Generar lista AceStream 4001 M3U
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 */1 * * *"
   workflow_dispatch: {}
 
 permissions:
