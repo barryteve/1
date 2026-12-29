@@ -1,8 +1,8 @@
-name: Actualizar 4001 desde URL
+name: Extraer JSON con Playwright y generar 4001
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # cada 6 horas
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,12 +18,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Descargar JSON
+      - name: Instalar Playwright
         run: |
-          mkdir -p listas
-          curl -fsSL "$JSON_URL" -o listas/acestream_ids.json
-        env:
-          JSON_URL: ${{ vars.ACESTREAM_JSON_URL }}
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Extraer JSON
+        run: python3 listas/script/extraer_json.py --out listas/acestream_ids.json
 
       - name: Generar 4001
         run: |
