@@ -1,0 +1,597 @@
+[
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "⚽ DAZN LaLiga",
+    "idCanal": "futbol laliga::dazn laliga",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "3097d7e7ff0fe414711ee067a841168b6f5671cb",
+        "acestream": "acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "3b3634a62aefad855c4ef988797430e11792e551",
+        "acestream": "acestream://3b3634a62aefad855c4ef988797430e11792e551",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+        "acestream": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 3 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8",
+        "acestream": "acestream://6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "d617b21308586dd2e7519d100908373e016d10d6",
+        "acestream": "acestream://d617b21308586dd2e7519d100908373e016d10d6",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "819b5627494a7830591ed7b995268315edcc7d0a",
+        "acestream": "acestream://819b5627494a7830591ed7b995268315edcc7d0a",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p ** · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "720p",
+        "id": "6e77ccae02c587835822318eb4a7ea18e80d9cd5",
+        "acestream": "acestream://6e77ccae02c587835822318eb4a7ea18e80d9cd5",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p ** · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "7f11f3366b520f71adedddf6ff1ad70362cc6a65",
+        "acestream": "acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p * · Enlace 8"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "1080p",
+        "id": "ff0999e4e6bfed81fc236b2a8283be63a0ba03f6",
+        "acestream": "acestream://ff0999e4e6bfed81fc236b2a8283be63a0ba03f6",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 9"
+      },
+      {
+        "etiqueta": "Enlace 10",
+        "calidad": "1080p",
+        "id": "330f62a0032b8fa6de9c4ff10ec307f3c9a64bba",
+        "acestream": "acestream://330f62a0032b8fa6de9c4ff10ec307f3c9a64bba",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 10"
+      },
+      {
+        "etiqueta": "Enlace 11",
+        "calidad": "720p",
+        "id": "7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f",
+        "acestream": "acestream://7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p · Enlace 11"
+      },
+      {
+        "etiqueta": "Enlace 12",
+        "calidad": "720p",
+        "id": "474c09e3e2f551d97b6da4f08ba903799cf7e8e2",
+        "acestream": "acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p · Enlace 12"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "⚽ M+ LaLiga",
+    "idCanal": "futbol laliga::m+ laliga",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+        "acestream": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "4d5be4a9ac0640abdaae6055e95733c7b21b799b",
+        "acestream": "acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "bd49245aabf870196425d318f2df3a08ab1fee95",
+        "acestream": "acestream://bd49245aabf870196425d318f2df3a08ab1fee95",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "d303159b5547a464ed870d881a37c90fac96d764",
+        "acestream": "acestream://d303159b5547a464ed870d881a37c90fac96d764",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "f660e3a54a5430377416880af26cb820c806a030",
+        "acestream": "acestream://f660e3a54a5430377416880af26cb820c806a030",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "ad0e71b61c642f5586edaac5310f73243b28874e",
+        "acestream": "acestream://ad0e71b61c642f5586edaac5310f73243b28874e",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "076fcd76a8a57177547bc34f949a161f541168c6",
+        "acestream": "acestream://076fcd76a8a57177547bc34f949a161f541168c6",
+        "titulo": "⚽ M+ LaLiga · 1080p · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "a037fc909bdc14f3741e8e357ab255c5eb50db3c",
+        "acestream": "acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 8"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "1080p",
+        "id": "a0b794839c3d095ad594139b0b349169b7ea9e19",
+        "acestream": "acestream://a0b794839c3d095ad594139b0b349169b7ea9e19",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 9 · Estella"
+      },
+      {
+        "etiqueta": "Enlace 10",
+        "calidad": "720p",
+        "id": "9a38eeaf69cbb004ec09583cbea626f326f49f49",
+        "acestream": "acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 10"
+      },
+      {
+        "etiqueta": "Enlace 11",
+        "calidad": "720p",
+        "id": "18b5d3d96b259a772d2ef4817fe6983e111ae6a9",
+        "acestream": "acestream://18b5d3d96b259a772d2ef4817fe6983e111ae6a9",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 11"
+      },
+      {
+        "etiqueta": "Enlace 12",
+        "calidad": "720p",
+        "id": "045fd3d76dfd193437543d8104d04d868d29bb41",
+        "acestream": "acestream://045fd3d76dfd193437543d8104d04d868d29bb41",
+        "titulo": "⚽ M+ LaLiga · 720p ** · Enlace 12"
+      },
+      {
+        "etiqueta": "Enlace 13",
+        "calidad": "1080p",
+        "id": "2c90acc97a9d80dbaa5c13efaff0967a57aa31bd",
+        "acestream": "acestream://2c90acc97a9d80dbaa5c13efaff0967a57aa31bd",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 13"
+      },
+      {
+        "etiqueta": "Enlace 14",
+        "calidad": "1080p",
+        "id": "a6c284e70d65e82171536ba58d8457e2c6fe6ff2",
+        "acestream": "acestream://a6c284e70d65e82171536ba58d8457e2c6fe6ff2",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 14"
+      },
+      {
+        "etiqueta": "Enlace 15",
+        "calidad": "1080p",
+        "id": "aa1e23b2456bcee1eebaae19dc222fe8827375f7",
+        "acestream": "acestream://aa1e23b2456bcee1eebaae19dc222fe8827375f7",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 15"
+      },
+      {
+        "etiqueta": "Enlace 16",
+        "calidad": "1080p",
+        "id": "ed7e13883118caa91c23dd8778f0afe826e9de3e",
+        "acestream": "acestream://ed7e13883118caa91c23dd8778f0afe826e9de3e",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 16"
+      },
+      {
+        "etiqueta": "Enlace 17",
+        "calidad": "720p",
+        "id": "882fd5082c2848801d964b76174c8bfdc571e6f5",
+        "acestream": "acestream://882fd5082c2848801d964b76174c8bfdc571e6f5",
+        "titulo": "⚽ M+ LaLiga · 720p · Enlace 17"
+      },
+      {
+        "etiqueta": "Enlace 18",
+        "calidad": "720p",
+        "id": "1e55e58ae8e246fb7ea7129e23d4b1c190c2293b",
+        "acestream": "acestream://1e55e58ae8e246fb7ea7129e23d4b1c190c2293b",
+        "titulo": "⚽ M+ LaLiga · 720p · Enlace 18"
+      },
+      {
+        "etiqueta": "Enlace 19",
+        "calidad": "720p",
+        "id": "e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+        "acestream": "acestream://e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+        "titulo": "⚽ M+ LaLiga · 720p · Enlace 19"
+      },
+      {
+        "etiqueta": "Enlace 20",
+        "calidad": "720p",
+        "id": "a813d64c9d87f01a6760974af9059c2a07ee5958",
+        "acestream": "acestream://a813d64c9d87f01a6760974af9059c2a07ee5958",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 20"
+      },
+      {
+        "etiqueta": "Enlace 21",
+        "calidad": "720p",
+        "id": "534ee35c8ffe884019803794315312bc6dbb6984",
+        "acestream": "acestream://534ee35c8ffe884019803794315312bc6dbb6984",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 21"
+      },
+      {
+        "etiqueta": "Enlace 22",
+        "calidad": "1080p",
+        "id": "8447a80157b7127bac855d6da9ba67e6477b2efd",
+        "acestream": "acestream://8447a80157b7127bac855d6da9ba67e6477b2efd",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 22"
+      },
+      {
+        "etiqueta": "Enlace 23",
+        "calidad": "1080p",
+        "id": "a9c1c281f7968ad258de289ab2e26ef76f16991a",
+        "acestream": "acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 23"
+      },
+      {
+        "etiqueta": "Enlace 24",
+        "calidad": "1080p",
+        "id": "6b6deddb4cefe778f9246610765f089b7b691591",
+        "acestream": "acestream://6b6deddb4cefe778f9246610765f089b7b691591",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 24"
+      },
+      {
+        "etiqueta": "Enlace 25",
+        "calidad": "1080p",
+        "id": "cd101f9de15832fe55317a092fc3d1644e4ff291",
+        "acestream": "acestream://cd101f9de15832fe55317a092fc3d1644e4ff291",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 25"
+      },
+      {
+        "etiqueta": "Enlace 26",
+        "calidad": "720p",
+        "id": "8022aea582b70f26965f9f4f1dc362d97e7abe53",
+        "acestream": "acestream://8022aea582b70f26965f9f4f1dc362d97e7abe53",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 26"
+      },
+      {
+        "etiqueta": "Enlace 27",
+        "calidad": "720p",
+        "id": "2fa11516a9bc385069a1ba4fe508ef5968ad4c0c",
+        "acestream": "acestream://2fa11516a9bc385069a1ba4fe508ef5968ad4c0c",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 27"
+      },
+      {
+        "etiqueta": "Enlace 28",
+        "calidad": "720p",
+        "id": "8f92dfb2ad3623a1da2a15a8ce52358d60fa7a43",
+        "acestream": "acestream://8f92dfb2ad3623a1da2a15a8ce52358d60fa7a43",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 28"
+      },
+      {
+        "etiqueta": "Enlace 29",
+        "calidad": "1080p",
+        "id": "caf6b1aac4235890e27879f26896ee0ce62a031f",
+        "acestream": "acestream://caf6b1aac4235890e27879f26896ee0ce62a031f",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 29"
+      },
+      {
+        "etiqueta": "Enlace 30",
+        "calidad": "1080p",
+        "id": "8e9b38c4e2ccea42100f8f59e7ca25b58e584310",
+        "acestream": "acestream://8e9b38c4e2ccea42100f8f59e7ca25b58e584310",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 30"
+      },
+      {
+        "etiqueta": "Enlace 31",
+        "calidad": "720p",
+        "id": "15852cecf1e0876f66d3c0de79781cf0739071f0",
+        "acestream": "acestream://15852cecf1e0876f66d3c0de79781cf0739071f0",
+        "titulo": "⚽ M+ LaLiga · 720p ** · Enlace 31"
+      },
+      {
+        "etiqueta": "Enlace 32",
+        "calidad": "720p",
+        "id": "2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46",
+        "acestream": "acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 32"
+      },
+      {
+        "etiqueta": "Enlace 33",
+        "calidad": "720p",
+        "id": "b91951d96a8365cb27a6820f40987a381d409497",
+        "acestream": "acestream://b91951d96a8365cb27a6820f40987a381d409497",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 33"
+      },
+      {
+        "etiqueta": "Enlace 34",
+        "calidad": "1080p",
+        "id": "e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
+        "acestream": "acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 34"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "⚽ Sky Sports LaLiga",
+    "idCanal": "futbol laliga::sky sports laliga",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "645dc3b0e135e5e0a354d81f7f6faaf32561700b",
+        "acestream": "acestream://645dc3b0e135e5e0a354d81f7f6faaf32561700b",
+        "titulo": "⚽ Sky Sports LaLiga · 1080p · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "3f3a445cb430731b4b2ed64f5b8836d9e1efab89",
+        "acestream": "acestream://3f3a445cb430731b4b2ed64f5b8836d9e1efab89",
+        "titulo": "⚽ Sky Sports LaLiga · 720p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "1fa594e33630eb69d67c4351704f74f91e4b5c3a",
+        "acestream": "acestream://1fa594e33630eb69d67c4351704f74f91e4b5c3a",
+        "titulo": "⚽ Sky Sports LaLiga · 1080p * · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "⚽ DAZN LaLiga 2",
+    "idCanal": "futbol laliga::dazn laliga 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "ed8ddc50935a8455f87feacd05f77aa3ebc47841",
+        "acestream": "acestream://ed8ddc50935a8455f87feacd05f77aa3ebc47841",
+        "titulo": "⚽ DAZN LaLiga 2 · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "b8c98547f69c38b81533fbe495398709500bd958",
+        "acestream": "acestream://b8c98547f69c38b81533fbe495398709500bd958",
+        "titulo": "⚽ DAZN LaLiga 2 · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "3bfecb2b7552ad6956bf9f2e489d7dbb58f149af",
+        "acestream": "acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af",
+        "titulo": "⚽ DAZN LaLiga 2 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85",
+        "acestream": "acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85",
+        "titulo": "⚽ DAZN LaLiga 2 · 1080p * · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "720p",
+        "id": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+        "acestream": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+        "titulo": "⚽ DAZN LaLiga 2 · 720p · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "62b8ef3fae89fbd7fe0b83955e491467bbed4066",
+        "acestream": "acestream://62b8ef3fae89fbd7fe0b83955e491467bbed4066",
+        "titulo": "⚽ DAZN LaLiga 2 · 720p * · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "1a3cdaede8067701ef0ced9b09112f72d8e1ba82",
+        "acestream": "acestream://1a3cdaede8067701ef0ced9b09112f72d8e1ba82",
+        "titulo": "⚽ DAZN LaLiga 2 · 1080p * · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "bef4ed0208f8b6da99ca37ed30285a5dfda459c8",
+        "acestream": "acestream://bef4ed0208f8b6da99ca37ed30285a5dfda459c8",
+        "titulo": "⚽ DAZN LaLiga 2 · 1080p ** · Enlace 8"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "⚽ M+ LaLiga 2",
+    "idCanal": "futbol laliga::m+ laliga 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "10f8b302cc3b2eb96ee53130286988f07845467a",
+        "acestream": "acestream://10f8b302cc3b2eb96ee53130286988f07845467a",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
+        "acestream": "acestream://b8eb9c9868d487402569bba2d97a8af113d033fe",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "7da44cc7d644f136be3fcc616110d42d82e60513",
+        "acestream": "acestream://7da44cc7d644f136be3fcc616110d42d82e60513",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "0450cfe843d17850f0f007935f622ab5e367dbf8",
+        "acestream": "acestream://0450cfe843d17850f0f007935f622ab5e367dbf8",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "242980457bacfb9ac430557c7d7a21dbf492aa74",
+        "acestream": "acestream://242980457bacfb9ac430557c7d7a21dbf492aa74",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ? · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "1e5d8d31adec1ec4483d549ed0d082a3bab91499",
+        "acestream": "acestream://1e5d8d31adec1ec4483d549ed0d082a3bab91499",
+        "titulo": "⚽ M+ LaLiga 2 · 720p ? · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "2e487067be226a8e299c16882fd95fdc49b963b8",
+        "acestream": "acestream://2e487067be226a8e299c16882fd95fdc49b963b8",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ? · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "42c89fd560083de889fa3569f19a3cbd67abbf55",
+        "acestream": "acestream://42c89fd560083de889fa3569f19a3cbd67abbf55",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ? · Enlace 8"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "⚽ M+ LaLiga 3",
+    "idCanal": "futbol laliga::m+ laliga 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "0f7f38b18839697ff23a3a50b692a37c7b20527a",
+        "acestream": "acestream://0f7f38b18839697ff23a3a50b692a37c7b20527a",
+        "titulo": "⚽ M+ LaLiga 3 · 720p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9",
+        "acestream": "acestream://ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9",
+        "titulo": "⚽ M+ LaLiga 3 · 1080p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "571ce113b9d600a145766443d7417eccab2e1846",
+        "acestream": "acestream://571ce113b9d600a145766443d7417eccab2e1846",
+        "titulo": "⚽ M+ LaLiga 3 · 1080p · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "2480f58444c930657635c2303ca48afc14ee82a1",
+        "acestream": "acestream://2480f58444c930657635c2303ca48afc14ee82a1",
+        "titulo": "⚽ M+ LaLiga 3 · 720p ? · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "469d921f4452a279b76dc4df1d3146dfba900a35",
+        "acestream": "acestream://469d921f4452a279b76dc4df1d3146dfba900a35",
+        "titulo": "⚽ M+ LaLiga 3 · 1080p ? · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "43d5330ee399cbd02d2ec5ea1a89bee2f093158c",
+        "acestream": "acestream://43d5330ee399cbd02d2ec5ea1a89bee2f093158c",
+        "titulo": "⚽ M+ LaLiga 3 · 1080p ** · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "",
+        "id": "2a882697c1122e0b96e7d8751ead9c3633bee2da",
+        "acestream": "acestream://2a882697c1122e0b96e7d8751ead9c3633bee2da",
+        "titulo": "⚽ M+ LaLiga 3 · ** · Enlace 7"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "⚽ M+ LaLiga 4",
+    "idCanal": "futbol laliga::m+ laliga 4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "22178d72e0f255dedd7e56f9474fea879289a6f1",
+        "acestream": "acestream://22178d72e0f255dedd7e56f9474fea879289a6f1",
+        "titulo": "⚽ M+ LaLiga 4 · 1080p · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "284158b884b91cc476a34cd49568adbd37741eb8",
+        "acestream": "acestream://284158b884b91cc476a34cd49568adbd37741eb8",
+        "titulo": "⚽ M+ LaLiga 4 · 1080p · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1",
+        "acestream": "acestream://7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1",
+        "titulo": "⚽ M+ LaLiga 4 · 1080p · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "3787f543a05d3cf04053c6998c5c1d98b917fe1a",
+        "acestream": "acestream://3787f543a05d3cf04053c6998c5c1d98b917fe1a",
+        "titulo": "⚽ M+ LaLiga 4 · 720p · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "720p",
+        "id": "03ca98771e5977e4e2336a446755b78bc758fd95",
+        "acestream": "acestream://03ca98771e5977e4e2336a446755b78bc758fd95",
+        "titulo": "⚽ M+ LaLiga 4 · 720p ? · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "bcb1fd32937fd165753d203c01c36b53915f0a42",
+        "acestream": "acestream://bcb1fd32937fd165753d203c01c36b53915f0a42",
+        "titulo": "⚽ M+ LaLiga 4 · 1080p * · Enlace 6"
+      }
+    ]
+  }
+]
