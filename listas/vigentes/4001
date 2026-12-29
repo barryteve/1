@@ -1,10 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="futbol laliga::dazn laliga" tvg-name="DAZN LaLiga" group-title="FÚTBOL | LALIGA",DAZN LaLiga Enl1 1080p 71cb
-acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
-#EXTINF:-1 tvg-id="futbol laliga::dazn laliga" tvg-name="DAZN LaLiga" group-title="FÚTBOL | LALIGA",DAZN LaLiga Enl2 1080p e551
-acestream://3b3634a62aefad855c4ef988797430e11792e551
-#EXTINF:-1 tvg-id="futbol laliga::dazn laliga" tvg-name="DAZN LaLiga" group-title="FÚTBOL | LALIGA",DAZN LaLiga Enl3 1080p 496a
+#EXTINF:-1 tvg-id="futbol laliga::dazn laliga" tvg-name="DAZN LaLiga" group-title="FÚTBOL | LALIGA",DAZN LaLiga Enl1 1080p 496a
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+#EXTINF:-1 tvg-id="futbol laliga::dazn laliga" tvg-name="DAZN LaLiga" group-title="FÚTBOL | LALIGA",DAZN LaLiga Enl2 1080p 71cb
+acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-id="futbol laliga::dazn laliga" tvg-name="DAZN LaLiga" group-title="FÚTBOL | LALIGA",DAZN LaLiga Enl3 1080p e551
+acestream://3b3634a62aefad855c4ef988797430e11792e551
 #EXTINF:-1 tvg-id="futbol laliga::dazn laliga" tvg-name="DAZN LaLiga" group-title="FÚTBOL | LALIGA",DAZN LaLiga Enl4 720p 54a8
 acestream://6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8
 #EXTINF:-1 tvg-id="futbol laliga::dazn laliga" tvg-name="DAZN LaLiga" group-title="FÚTBOL | LALIGA",DAZN LaLiga Enl5 1080p 10d6
@@ -237,7 +237,7 @@ acestream://c16b4fab1f724c94cad92081cbb7fc7c6fe8a2cc
 acestream://778f08cbae9596ed9e8b2ae0af33ee7a6fe24c6a
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones" tvg-name="M+ Liga de Campeones" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones Enl11 e9b6
 acestream://3a3858cae88f14bbe00f54ba6c9ebf7b1de1e9b6
-#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones" tvg-name="M+ Liga de Campeones" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones Enl14 6920
+#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones" tvg-name="M+ Liga de Campeones" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones Enl12 6920
 acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 2" tvg-name="M+ Liga de Campeones 2" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 2 Enl1 1080p 107c
 acestream://935afe310d3d04e88eafbb279cc6e2739140107c
@@ -287,13 +287,13 @@ acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
 acestream://860392c455d7cd2b1664ed6c95a8aa22ee869023
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 5" tvg-name="M+ Liga de Campeones 5" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 5 Enl2 SD 7561
 acestream://67b353ab1c4c2f6396b3ca5c4b45023bd9927561
-#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 5" tvg-name="M+ Liga de Campeones 5" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 5 Enl4 1080p 7076
+#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 5" tvg-name="M+ Liga de Campeones 5" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 5 Enl3 1080p 7076
 acestream://42464375d3070ef1cbba2e7b2106bf8c80037076
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 6" tvg-name="M+ Liga de Campeones 6" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 6 Enl1 1080p fd3d
 acestream://95d4e79a6e558c14cae4c3fe1dd4c3ad8804fd3d
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 6" tvg-name="M+ Liga de Campeones 6" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 6 Enl2 SD 67cd
 acestream://fdda1f0dd8c33fbdc5a66ab98e291f570cae67cd
-#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 6" tvg-name="M+ Liga de Campeones 6" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 6 Enl4 1080p 9beb
+#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 6" tvg-name="M+ Liga de Campeones 6" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 6 Enl3 1080p 9beb
 acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 7" tvg-name="M+ Liga de Campeones 7" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 7 Enl1 1080p 67f4
 acestream://93402a76024868654e2c7ba5e7d2b376721767f4
@@ -301,23 +301,23 @@ acestream://93402a76024868654e2c7ba5e7d2b376721767f4
 acestream://d3d4b18229abe086af08097a250615458a04e95e
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 7" tvg-name="M+ Liga de Campeones 7" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 7 Enl3 SD 4049
 acestream://b7f47db93dced60f54e8f89e2366ed061b534049
-#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 7" tvg-name="M+ Liga de Campeones 7" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 7 Enl5 1080p aa8a
+#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 7" tvg-name="M+ Liga de Campeones 7" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 7 Enl4 1080p aa8a
 acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 8" tvg-name="M+ Liga de Campeones 8" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 8 Enl1 1080p 20a7
 acestream://f57b01f2507e4ec4fad3cd81aece503d185120a7
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 8" tvg-name="M+ Liga de Campeones 8" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 8 Enl2 SD 58d0
 acestream://fdd9e3660059051660dbd7857443c2b807f258d0
-#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 8" tvg-name="M+ Liga de Campeones 8" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 8 Enl4 1080p 9990
+#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 8" tvg-name="M+ Liga de Campeones 8" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 8 Enl3 1080p 9990
 acestream://9732997a3f8e243f8a4b2bb780892909b32f9990
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 9" tvg-name="M+ Liga de Campeones 9" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 9 Enl1 1080p 7442
 acestream://1f528ed789f615ceccb4f878634ea2b767ec7442
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 9" tvg-name="M+ Liga de Campeones 9" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 9 Enl2 SD a17f
 acestream://69c95dc47b35dde559a6ef025c1b91c89646a17f
-#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 9" tvg-name="M+ Liga de Campeones 9" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 9 Enl4 1080p ea63
+#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 9" tvg-name="M+ Liga de Campeones 9" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 9 Enl3 1080p ea63
 acestream://7bd9eb646507e01086eb535511f378a75b8bea63
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 10" tvg-name="M+ Liga de Campeones 10" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 10 Enl1 SD e676
 acestream://df67afe5c5f5e82a3ae629d126727b006b65e676
-#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 10" tvg-name="M+ Liga de Campeones 10" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 10 Enl3 1080p 488f
+#EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 10" tvg-name="M+ Liga de Campeones 10" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 10 Enl2 1080p 488f
 acestream://927ddafbf6c37881023b3a9dec3c4a26480d488f
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 11" tvg-name="M+ Liga de Campeones 11" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 11 Enl1 1277
 acestream://57e284a3c13100baeff7a88dc50949585c9f1277
@@ -487,12 +487,36 @@ acestream://0f32c0131a2d9444996410801f4e18b04384db98
 acestream://4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a
 #EXTINF:-1 tvg-id="deportes internacional::eleven sports 6 be" tvg-name="Eleven Sports 6 [BE]" group-title="DEPORTES | INTERNACIONAL",Eleven Sports 6 [BE] Enl1 4a80
 acestream://50b6d2b5fd59fefb9f4fd2176994d418f2b94a80
+#EXTINF:-1 tvg-id="deportes internacional::espn2 us" tvg-name="ESPN2 [US]" group-title="DEPORTES | INTERNACIONAL",ESPN2 [US] Enl1 8394
+acestream://664eb5fe460b96941aed633959a845b185cd8394
 #EXTINF:-1 tvg-id="deportes internacional::espn 2 be" tvg-name="ESPN 2 [BE]" group-title="DEPORTES | INTERNACIONAL",ESPN 2 [BE] Enl1 7e63
 acestream://3e0ba6867173f345d482d80c771f1a5dc3b37e63
 #EXTINF:-1 tvg-id="deportes internacional::espn 4 be" tvg-name="ESPN 4 [BE]" group-title="DEPORTES | INTERNACIONAL",ESPN 4 [BE] Enl1 687a
 acestream://5f9b19c57195cc28ab81e0ec8cad03b55118687a
 #EXTINF:-1 tvg-id="deportes internacional::espn be" tvg-name="ESPN [BE]" group-title="DEPORTES | INTERNACIONAL",ESPN [BE] Enl1 edab
 acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
+#EXTINF:-1 tvg-id="deportes internacional::espn hd us" tvg-name="ESPN HD [US]" group-title="DEPORTES | INTERNACIONAL",ESPN HD [US] Enl1 f442
+acestream://4b4907de51ec11087d4bed5876f2a0c68264f442
+#EXTINF:-1 tvg-id="deportes internacional::eurosport 1 hd ru" tvg-name="Eurosport 1 HD [RU]" group-title="DEPORTES | INTERNACIONAL",Eurosport 1 HD [RU] Enl1 0a62
+acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62
+#EXTINF:-1 tvg-id="deportes internacional::eurosport 2 hd ru" tvg-name="Eurosport 2 HD [RU]" group-title="DEPORTES | INTERNACIONAL",Eurosport 2 HD [RU] Enl1 b8e0
+acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
+#EXTINF:-1 tvg-id="deportes internacional::fast funbox hd ru" tvg-name="Fast&Funbox HD [RU]" group-title="DEPORTES | INTERNACIONAL",Fast&Funbox HD [RU] Enl1 3d18
+acestream://c811cde690d467a2e45d3c263c4f0960a3933d18
+#EXTINF:-1 tvg-id="deportes internacional::fox sports 1 us" tvg-name="FOX Sports 1 [US]" group-title="DEPORTES | INTERNACIONAL",FOX Sports 1 [US] Enl1 0898
+acestream://c9c062941fbecb16ce29437f346ea7177d720898
+#EXTINF:-1 tvg-id="deportes internacional::fox sports 2 us" tvg-name="FOX Sports 2 [US]" group-title="DEPORTES | INTERNACIONAL",FOX Sports 2 [US] Enl1 03b7
+acestream://cba8d369eac629b577750edb90370cd1c5fb03b7
+#EXTINF:-1 tvg-id="deportes internacional::premier sports 1 uk" tvg-name="Premier Sports 1 [UK]" group-title="DEPORTES | INTERNACIONAL",Premier Sports 1 [UK] Enl1 3565
+acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
+#EXTINF:-1 tvg-id="deportes internacional::premier sports 2 uk" tvg-name="Premier Sports 2 UK" group-title="DEPORTES | INTERNACIONAL",Premier Sports 2 UK Enl1 9537
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1 tvg-id="deportes internacional::setanta live 1 ru" tvg-name="Setanta Live 1 [RU]" group-title="DEPORTES | INTERNACIONAL",Setanta Live 1 [RU] Enl1 e707
+acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 tvg-id="deportes internacional::setanta live 2 ru" tvg-name="Setanta Live 2 [RU]" group-title="DEPORTES | INTERNACIONAL",Setanta Live 2 [RU] Enl1 880c
+acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c
+#EXTINF:-1 tvg-id="deportes internacional::sky sports arena uk" tvg-name="Sky Sports Arena [UK]" group-title="DEPORTES | INTERNACIONAL",Sky Sports Arena [UK] Enl1 b79c
+acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c
 #EXTINF:-1 tvg-id="deportes movistar::m+ deportes" tvg-name="M+ Deportes" group-title="DEPORTES | MOVISTAR",M+ Deportes Enl1 720p 660a
 acestream://41446170bcb67823481f395a55ac89eab981660a
 #EXTINF:-1 tvg-id="deportes movistar::m+ deportes" tvg-name="M+ Deportes" group-title="DEPORTES | MOVISTAR",M+ Deportes Enl2 720p be9b
@@ -577,12 +601,12 @@ acestream://c7e20411cecda0cafad50aef6d91822ebc8b9f10
 acestream://a0adfe52f8a9275067d559debe17523c655975e5
 #EXTINF:-1 tvg-id="deportes tenis::supertennis" tvg-name="SuperTennis" group-title="DEPORTES | TENIS",SuperTennis Enl1 30ee
 acestream://b58dbf92765976b308695f62dea94b00b40730ee
-#EXTINF:-1 tvg-id="deportes tenis::tennis channel" tvg-name="Tennis Channel" group-title="DEPORTES | TENIS",Tennis Channel Enl1 1080p 6ebc
+#EXTINF:-1 tvg-id="deportes tenis::tennis channel" tvg-name="Tennis Channel" group-title="DEPORTES | TENIS",Tennis Channel Enlace 1 · Opción 1 720p 23ac
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-id="deportes tenis::tennis channel" tvg-name="Tennis Channel" group-title="DEPORTES | TENIS",Tennis Channel Enlace 1 · Opción 2 1080p 6ebc
 acestream://f96f1d150f2005c5040c2c08a31d8d2483c96ebc
 #EXTINF:-1 tvg-id="deportes tenis::tennis channel" tvg-name="Tennis Channel" group-title="DEPORTES | TENIS",Tennis Channel Enl2 1080p 4faf
 acestream://1e6f2808b5604164736b8cf597744e8ddd4c4faf
-#EXTINF:-1 tvg-id="deportes tenis::tennis channel" tvg-name="Tennis Channel" group-title="DEPORTES | TENIS",Tennis Channel Enl3 720p 23ac
-acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
 #EXTINF:-1 tvg-id="deportes toros::onetoro tv" tvg-name="Onetoro TV" group-title="DEPORTES | TOROS",Onetoro TV Enl1 7f7f
 acestream://4077be033f5adcd1786ea37aeae7ad77b4697f7f
 #EXTINF:-1 tvg-id="deportes ufc::paramount+ ufc" tvg-name="Paramount+ UFC" group-title="DEPORTES | UFC",Paramount+ UFC Enl1 c41c
