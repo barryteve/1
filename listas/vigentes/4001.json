@@ -6,7 +6,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7d898e9c227d706e5479b9b523ad615847825d14",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7d898e9c227d706e5479b9b523ad615847825d14",
+    "url": "acestream://7d898e9c227d706e5479b9b523ad615847825d14",
     "titulo": ""
   },
   {
@@ -16,7 +16,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "529f5abd2c87209f69c0727ade740ff6f160be88",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=529f5abd2c87209f69c0727ade740ff6f160be88",
+    "url": "acestream://529f5abd2c87209f69c0727ade740ff6f160be88",
     "titulo": ""
   },
   {
@@ -26,7 +26,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "5bf898b0ffc2ca662b898a424a988a922ab88abd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=5bf898b0ffc2ca662b898a424a988a922ab88abd",
+    "url": "acestream://5bf898b0ffc2ca662b898a424a988a922ab88abd",
     "titulo": ""
   },
   {
@@ -36,7 +36,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+    "url": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
     "titulo": ""
   },
   {
@@ -46,7 +46,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "599fb52eba4bd937b2029210bdeca9f1a34a32da",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=599fb52eba4bd937b2029210bdeca9f1a34a32da",
+    "url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
     "titulo": ""
   },
   {
@@ -56,7 +56,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e1825dc2deae9f24ef55e6ff11fe780201ae758d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e1825dc2deae9f24ef55e6ff11fe780201ae758d",
+    "url": "acestream://e1825dc2deae9f24ef55e6ff11fe780201ae758d",
     "titulo": ""
   },
   {
@@ -66,7 +66,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
+    "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
     "titulo": ""
   },
   {
@@ -76,7 +76,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "69f76f6516620d91612e7509077b5ac3bb4d3c0b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=69f76f6516620d91612e7509077b5ac3bb4d3c0b",
+    "url": "acestream://69f76f6516620d91612e7509077b5ac3bb4d3c0b",
     "titulo": ""
   },
   {
@@ -86,7 +86,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
+    "url": "acestream://aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
     "titulo": ""
   },
   {
@@ -96,7 +96,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3d4c3b9d44af0658a9ec6b29c92033f732b65422",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3d4c3b9d44af0658a9ec6b29c92033f732b65422",
+    "url": "acestream://3d4c3b9d44af0658a9ec6b29c92033f732b65422",
     "titulo": ""
   },
   {
@@ -106,7 +106,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+    "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
     "titulo": ""
   },
   {
@@ -116,7 +116,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
+    "url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
     "titulo": ""
   },
   {
@@ -126,7 +126,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e26e32779e026f1c51353b8fca92860765cf8e3c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e26e32779e026f1c51353b8fca92860765cf8e3c",
+    "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
     "titulo": ""
   },
   {
@@ -136,7 +136,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4c8107cd9165bafd80ad21a71e8285a9a4c990df",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4c8107cd9165bafd80ad21a71e8285a9a4c990df",
+    "url": "acestream://4c8107cd9165bafd80ad21a71e8285a9a4c990df",
     "titulo": ""
   },
   {
@@ -146,7 +146,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
+    "url": "acestream://1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
     "titulo": ""
   },
   {
@@ -156,7 +156,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7a949c4fcdb7031281a7bb69b2227945854bfb37",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7a949c4fcdb7031281a7bb69b2227945854bfb37",
+    "url": "acestream://7a949c4fcdb7031281a7bb69b2227945854bfb37",
     "titulo": ""
   },
   {
@@ -166,7 +166,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "9743a3b8d01520ec383434fd829340c9d53a7077",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=9743a3b8d01520ec383434fd829340c9d53a7077",
+    "url": "acestream://9743a3b8d01520ec383434fd829340c9d53a7077",
     "titulo": ""
   },
   {
@@ -176,7 +176,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "0c523db5b8218e64acebe9daf6ad4bff0835fc20",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=0c523db5b8218e64acebe9daf6ad4bff0835fc20",
+    "url": "acestream://0c523db5b8218e64acebe9daf6ad4bff0835fc20",
     "titulo": ""
   },
   {
@@ -186,7 +186,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a19cada553b895e719796741d9d86785c986fce0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a19cada553b895e719796741d9d86785c986fce0",
+    "url": "acestream://a19cada553b895e719796741d9d86785c986fce0",
     "titulo": ""
   },
   {
@@ -196,7 +196,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "de00099a1fc928f292bb92d62a0841ac7104e31c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=de00099a1fc928f292bb92d62a0841ac7104e31c",
+    "url": "acestream://de00099a1fc928f292bb92d62a0841ac7104e31c",
     "titulo": ""
   },
   {
@@ -206,7 +206,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c0a65c43437197b24b216c44de4276a17a468554",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c0a65c43437197b24b216c44de4276a17a468554",
+    "url": "acestream://c0a65c43437197b24b216c44de4276a17a468554",
     "titulo": ""
   },
   {
@@ -216,7 +216,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
+    "url": "acestream://e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
     "titulo": ""
   },
   {
@@ -226,7 +226,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
+    "url": "acestream://bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
     "titulo": ""
   },
   {
@@ -236,7 +236,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "95df96f9b2a4f41526e90acda27deb456d66e999",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=95df96f9b2a4f41526e90acda27deb456d66e999",
+    "url": "acestream://95df96f9b2a4f41526e90acda27deb456d66e999",
     "titulo": ""
   },
   {
@@ -246,7 +246,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=07413e8e25d03d5a775dd058ff9447eab16c5de6",
+    "url": "acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6",
     "titulo": ""
   },
   {
@@ -256,7 +256,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45f160e173eb93dfdc37ca14b95ab1e6869868e0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45f160e173eb93dfdc37ca14b95ab1e6869868e0",
+    "url": "acestream://45f160e173eb93dfdc37ca14b95ab1e6869868e0",
     "titulo": ""
   },
   {
@@ -266,7 +266,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
+    "url": "acestream://f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
     "titulo": ""
   },
   {
@@ -276,7 +276,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
+    "url": "acestream://8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
     "titulo": ""
   },
   {
@@ -286,7 +286,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "76f0f810b6f72d5e98d188689526a052b0900ac5",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=76f0f810b6f72d5e98d188689526a052b0900ac5",
+    "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
     "titulo": ""
   },
   {
@@ -296,7 +296,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "231a1698890b6d930fc678ce8189bc7034ea2cda",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=231a1698890b6d930fc678ce8189bc7034ea2cda",
+    "url": "acestream://231a1698890b6d930fc678ce8189bc7034ea2cda",
     "titulo": ""
   },
   {
@@ -306,7 +306,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1856a9959619954e02edf1a36fcaca159fde257f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1856a9959619954e02edf1a36fcaca159fde257f",
+    "url": "acestream://1856a9959619954e02edf1a36fcaca159fde257f",
     "titulo": ""
   },
   {
@@ -316,7 +316,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "040cedb1ed1f571b6b2c87c078d3a24b47d19925",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=040cedb1ed1f571b6b2c87c078d3a24b47d19925",
+    "url": "acestream://040cedb1ed1f571b6b2c87c078d3a24b47d19925",
     "titulo": ""
   },
   {
@@ -326,7 +326,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1f740f14c7a5c02b6c6e64f089b6005498bfd217",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1f740f14c7a5c02b6c6e64f089b6005498bfd217",
+    "url": "acestream://1f740f14c7a5c02b6c6e64f089b6005498bfd217",
     "titulo": ""
   },
   {
@@ -336,7 +336,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "df5cc2ad032952b5ea9730eb943892a3f72b1478",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=df5cc2ad032952b5ea9730eb943892a3f72b1478",
+    "url": "acestream://df5cc2ad032952b5ea9730eb943892a3f72b1478",
     "titulo": ""
   },
   {
@@ -346,7 +346,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
+    "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
     "titulo": ""
   },
   {
@@ -356,7 +356,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e9391650a52a1fd103935e8969c2da2fdc348fbb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e9391650a52a1fd103935e8969c2da2fdc348fbb",
+    "url": "acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb",
     "titulo": ""
   },
   {
@@ -366,7 +366,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c4a98d1e73080b06e23ca17e504724c1c973bcf3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c4a98d1e73080b06e23ca17e504724c1c973bcf3",
+    "url": "acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3",
     "titulo": ""
   },
   {
@@ -376,7 +376,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "d0b3e6728c08ff648cad74021c36a7410069160f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=d0b3e6728c08ff648cad74021c36a7410069160f",
+    "url": "acestream://d0b3e6728c08ff648cad74021c36a7410069160f",
     "titulo": ""
   },
   {
@@ -386,7 +386,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "050f7e3264a12faedaa8108384170725e06e129d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=050f7e3264a12faedaa8108384170725e06e129d",
+    "url": "acestream://050f7e3264a12faedaa8108384170725e06e129d",
     "titulo": ""
   },
   {
@@ -396,7 +396,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
+    "url": "acestream://ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
     "titulo": ""
   },
   {
@@ -406,7 +406,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
+    "url": "acestream://e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
     "titulo": ""
   },
   {
@@ -416,7 +416,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
+    "url": "acestream://2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
     "titulo": ""
   },
   {
@@ -426,7 +426,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3a7dc12a37229e29861b826f7935b2d7804b817b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3a7dc12a37229e29861b826f7935b2d7804b817b",
+    "url": "acestream://3a7dc12a37229e29861b826f7935b2d7804b817b",
     "titulo": ""
   },
   {
@@ -436,7 +436,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aa3168cd64fa1cea8409dcd1ceb294659de70c00",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aa3168cd64fa1cea8409dcd1ceb294659de70c00",
+    "url": "acestream://aa3168cd64fa1cea8409dcd1ceb294659de70c00",
     "titulo": ""
   },
   {
@@ -446,7 +446,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45450f4522fc4ec373feac3bcab581c0a5877a16",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45450f4522fc4ec373feac3bcab581c0a5877a16",
+    "url": "acestream://45450f4522fc4ec373feac3bcab581c0a5877a16",
     "titulo": ""
   },
   {
@@ -456,7 +456,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+    "url": "acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
     "titulo": ""
   },
   {
@@ -466,7 +466,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "6f9f2661c77e3d6fefcc59aa4354eafce7711903",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=6f9f2661c77e3d6fefcc59aa4354eafce7711903",
+    "url": "acestream://6f9f2661c77e3d6fefcc59aa4354eafce7711903",
     "titulo": ""
   },
   {
@@ -476,7 +476,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "909856c82facbcf43f3526c1b209183dd5dd91de",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=909856c82facbcf43f3526c1b209183dd5dd91de",
+    "url": "acestream://909856c82facbcf43f3526c1b209183dd5dd91de",
     "titulo": ""
   },
   {
@@ -486,7 +486,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e39c5d28437407c7c0b3efb97634b2a877c820bb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e39c5d28437407c7c0b3efb97634b2a877c820bb",
+    "url": "acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb",
     "titulo": ""
   },
   {
@@ -496,7 +496,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
+    "url": "acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
     "titulo": ""
   },
   {
@@ -506,7 +506,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ba4bff3d47cb79e9046e9f4bb465992716964cd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ba4bff3d47cb79e9046e9f4bb465992716964cd",
+    "url": "acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd",
     "titulo": ""
   },
   {
@@ -516,7 +516,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7d898e9c227d706e5479b9b523ad615847825d14",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7d898e9c227d706e5479b9b523ad615847825d14",
+    "url": "acestream://7d898e9c227d706e5479b9b523ad615847825d14",
     "titulo": ""
   },
   {
@@ -526,7 +526,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "529f5abd2c87209f69c0727ade740ff6f160be88",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=529f5abd2c87209f69c0727ade740ff6f160be88",
+    "url": "acestream://529f5abd2c87209f69c0727ade740ff6f160be88",
     "titulo": ""
   },
   {
@@ -536,7 +536,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "5bf898b0ffc2ca662b898a424a988a922ab88abd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=5bf898b0ffc2ca662b898a424a988a922ab88abd",
+    "url": "acestream://5bf898b0ffc2ca662b898a424a988a922ab88abd",
     "titulo": ""
   },
   {
@@ -546,7 +546,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+    "url": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
     "titulo": ""
   },
   {
@@ -556,7 +556,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "599fb52eba4bd937b2029210bdeca9f1a34a32da",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=599fb52eba4bd937b2029210bdeca9f1a34a32da",
+    "url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
     "titulo": ""
   },
   {
@@ -566,7 +566,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e1825dc2deae9f24ef55e6ff11fe780201ae758d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e1825dc2deae9f24ef55e6ff11fe780201ae758d",
+    "url": "acestream://e1825dc2deae9f24ef55e6ff11fe780201ae758d",
     "titulo": ""
   },
   {
@@ -576,7 +576,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
+    "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
     "titulo": ""
   },
   {
@@ -586,7 +586,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "69f76f6516620d91612e7509077b5ac3bb4d3c0b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=69f76f6516620d91612e7509077b5ac3bb4d3c0b",
+    "url": "acestream://69f76f6516620d91612e7509077b5ac3bb4d3c0b",
     "titulo": ""
   },
   {
@@ -596,7 +596,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
+    "url": "acestream://aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
     "titulo": ""
   },
   {
@@ -606,7 +606,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3d4c3b9d44af0658a9ec6b29c92033f732b65422",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3d4c3b9d44af0658a9ec6b29c92033f732b65422",
+    "url": "acestream://3d4c3b9d44af0658a9ec6b29c92033f732b65422",
     "titulo": ""
   },
   {
@@ -616,7 +616,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+    "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
     "titulo": ""
   },
   {
@@ -626,7 +626,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
+    "url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
     "titulo": ""
   },
   {
@@ -636,7 +636,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e26e32779e026f1c51353b8fca92860765cf8e3c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e26e32779e026f1c51353b8fca92860765cf8e3c",
+    "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
     "titulo": ""
   },
   {
@@ -646,7 +646,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4c8107cd9165bafd80ad21a71e8285a9a4c990df",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4c8107cd9165bafd80ad21a71e8285a9a4c990df",
+    "url": "acestream://4c8107cd9165bafd80ad21a71e8285a9a4c990df",
     "titulo": ""
   },
   {
@@ -656,7 +656,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
+    "url": "acestream://1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
     "titulo": ""
   },
   {
@@ -666,7 +666,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7a949c4fcdb7031281a7bb69b2227945854bfb37",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7a949c4fcdb7031281a7bb69b2227945854bfb37",
+    "url": "acestream://7a949c4fcdb7031281a7bb69b2227945854bfb37",
     "titulo": ""
   },
   {
@@ -676,7 +676,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "9743a3b8d01520ec383434fd829340c9d53a7077",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=9743a3b8d01520ec383434fd829340c9d53a7077",
+    "url": "acestream://9743a3b8d01520ec383434fd829340c9d53a7077",
     "titulo": ""
   },
   {
@@ -686,7 +686,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "0c523db5b8218e64acebe9daf6ad4bff0835fc20",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=0c523db5b8218e64acebe9daf6ad4bff0835fc20",
+    "url": "acestream://0c523db5b8218e64acebe9daf6ad4bff0835fc20",
     "titulo": ""
   },
   {
@@ -696,7 +696,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a19cada553b895e719796741d9d86785c986fce0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a19cada553b895e719796741d9d86785c986fce0",
+    "url": "acestream://a19cada553b895e719796741d9d86785c986fce0",
     "titulo": ""
   },
   {
@@ -706,7 +706,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "de00099a1fc928f292bb92d62a0841ac7104e31c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=de00099a1fc928f292bb92d62a0841ac7104e31c",
+    "url": "acestream://de00099a1fc928f292bb92d62a0841ac7104e31c",
     "titulo": ""
   },
   {
@@ -716,7 +716,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c0a65c43437197b24b216c44de4276a17a468554",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c0a65c43437197b24b216c44de4276a17a468554",
+    "url": "acestream://c0a65c43437197b24b216c44de4276a17a468554",
     "titulo": ""
   },
   {
@@ -726,7 +726,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
+    "url": "acestream://e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
     "titulo": ""
   },
   {
@@ -736,7 +736,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
+    "url": "acestream://bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
     "titulo": ""
   },
   {
@@ -746,7 +746,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "95df96f9b2a4f41526e90acda27deb456d66e999",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=95df96f9b2a4f41526e90acda27deb456d66e999",
+    "url": "acestream://95df96f9b2a4f41526e90acda27deb456d66e999",
     "titulo": ""
   },
   {
@@ -756,7 +756,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=07413e8e25d03d5a775dd058ff9447eab16c5de6",
+    "url": "acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6",
     "titulo": ""
   },
   {
@@ -766,7 +766,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45f160e173eb93dfdc37ca14b95ab1e6869868e0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45f160e173eb93dfdc37ca14b95ab1e6869868e0",
+    "url": "acestream://45f160e173eb93dfdc37ca14b95ab1e6869868e0",
     "titulo": ""
   },
   {
@@ -776,7 +776,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
+    "url": "acestream://f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
     "titulo": ""
   },
   {
@@ -786,7 +786,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
+    "url": "acestream://8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
     "titulo": ""
   },
   {
@@ -796,7 +796,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "76f0f810b6f72d5e98d188689526a052b0900ac5",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=76f0f810b6f72d5e98d188689526a052b0900ac5",
+    "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
     "titulo": ""
   },
   {
@@ -806,7 +806,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "231a1698890b6d930fc678ce8189bc7034ea2cda",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=231a1698890b6d930fc678ce8189bc7034ea2cda",
+    "url": "acestream://231a1698890b6d930fc678ce8189bc7034ea2cda",
     "titulo": ""
   },
   {
@@ -816,7 +816,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1856a9959619954e02edf1a36fcaca159fde257f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1856a9959619954e02edf1a36fcaca159fde257f",
+    "url": "acestream://1856a9959619954e02edf1a36fcaca159fde257f",
     "titulo": ""
   },
   {
@@ -826,7 +826,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "040cedb1ed1f571b6b2c87c078d3a24b47d19925",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=040cedb1ed1f571b6b2c87c078d3a24b47d19925",
+    "url": "acestream://040cedb1ed1f571b6b2c87c078d3a24b47d19925",
     "titulo": ""
   },
   {
@@ -836,7 +836,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1f740f14c7a5c02b6c6e64f089b6005498bfd217",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1f740f14c7a5c02b6c6e64f089b6005498bfd217",
+    "url": "acestream://1f740f14c7a5c02b6c6e64f089b6005498bfd217",
     "titulo": ""
   },
   {
@@ -846,7 +846,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "df5cc2ad032952b5ea9730eb943892a3f72b1478",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=df5cc2ad032952b5ea9730eb943892a3f72b1478",
+    "url": "acestream://df5cc2ad032952b5ea9730eb943892a3f72b1478",
     "titulo": ""
   },
   {
@@ -856,7 +856,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
+    "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
     "titulo": ""
   },
   {
@@ -866,7 +866,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e9391650a52a1fd103935e8969c2da2fdc348fbb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e9391650a52a1fd103935e8969c2da2fdc348fbb",
+    "url": "acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb",
     "titulo": ""
   },
   {
@@ -876,7 +876,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c4a98d1e73080b06e23ca17e504724c1c973bcf3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c4a98d1e73080b06e23ca17e504724c1c973bcf3",
+    "url": "acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3",
     "titulo": ""
   },
   {
@@ -886,7 +886,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "d0b3e6728c08ff648cad74021c36a7410069160f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=d0b3e6728c08ff648cad74021c36a7410069160f",
+    "url": "acestream://d0b3e6728c08ff648cad74021c36a7410069160f",
     "titulo": ""
   },
   {
@@ -896,7 +896,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "050f7e3264a12faedaa8108384170725e06e129d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=050f7e3264a12faedaa8108384170725e06e129d",
+    "url": "acestream://050f7e3264a12faedaa8108384170725e06e129d",
     "titulo": ""
   },
   {
@@ -906,7 +906,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
+    "url": "acestream://ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
     "titulo": ""
   },
   {
@@ -916,7 +916,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
+    "url": "acestream://e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
     "titulo": ""
   },
   {
@@ -926,7 +926,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
+    "url": "acestream://2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
     "titulo": ""
   },
   {
@@ -936,7 +936,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3a7dc12a37229e29861b826f7935b2d7804b817b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3a7dc12a37229e29861b826f7935b2d7804b817b",
+    "url": "acestream://3a7dc12a37229e29861b826f7935b2d7804b817b",
     "titulo": ""
   },
   {
@@ -946,7 +946,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aa3168cd64fa1cea8409dcd1ceb294659de70c00",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aa3168cd64fa1cea8409dcd1ceb294659de70c00",
+    "url": "acestream://aa3168cd64fa1cea8409dcd1ceb294659de70c00",
     "titulo": ""
   },
   {
@@ -956,7 +956,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45450f4522fc4ec373feac3bcab581c0a5877a16",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45450f4522fc4ec373feac3bcab581c0a5877a16",
+    "url": "acestream://45450f4522fc4ec373feac3bcab581c0a5877a16",
     "titulo": ""
   },
   {
@@ -966,7 +966,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+    "url": "acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
     "titulo": ""
   },
   {
@@ -976,7 +976,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "6f9f2661c77e3d6fefcc59aa4354eafce7711903",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=6f9f2661c77e3d6fefcc59aa4354eafce7711903",
+    "url": "acestream://6f9f2661c77e3d6fefcc59aa4354eafce7711903",
     "titulo": ""
   },
   {
@@ -986,7 +986,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "909856c82facbcf43f3526c1b209183dd5dd91de",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=909856c82facbcf43f3526c1b209183dd5dd91de",
+    "url": "acestream://909856c82facbcf43f3526c1b209183dd5dd91de",
     "titulo": ""
   },
   {
@@ -996,7 +996,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e39c5d28437407c7c0b3efb97634b2a877c820bb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e39c5d28437407c7c0b3efb97634b2a877c820bb",
+    "url": "acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb",
     "titulo": ""
   },
   {
@@ -1006,7 +1006,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
+    "url": "acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
     "titulo": ""
   },
   {
@@ -1016,7 +1016,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ba4bff3d47cb79e9046e9f4bb465992716964cd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ba4bff3d47cb79e9046e9f4bb465992716964cd",
+    "url": "acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd",
     "titulo": ""
   },
   {
@@ -1026,7 +1026,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7d898e9c227d706e5479b9b523ad615847825d14",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7d898e9c227d706e5479b9b523ad615847825d14",
+    "url": "acestream://7d898e9c227d706e5479b9b523ad615847825d14",
     "titulo": ""
   },
   {
@@ -1036,7 +1036,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "529f5abd2c87209f69c0727ade740ff6f160be88",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=529f5abd2c87209f69c0727ade740ff6f160be88",
+    "url": "acestream://529f5abd2c87209f69c0727ade740ff6f160be88",
     "titulo": ""
   },
   {
@@ -1046,7 +1046,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "5bf898b0ffc2ca662b898a424a988a922ab88abd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=5bf898b0ffc2ca662b898a424a988a922ab88abd",
+    "url": "acestream://5bf898b0ffc2ca662b898a424a988a922ab88abd",
     "titulo": ""
   },
   {
@@ -1056,7 +1056,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+    "url": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
     "titulo": ""
   },
   {
@@ -1066,7 +1066,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "599fb52eba4bd937b2029210bdeca9f1a34a32da",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=599fb52eba4bd937b2029210bdeca9f1a34a32da",
+    "url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
     "titulo": ""
   },
   {
@@ -1076,7 +1076,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e1825dc2deae9f24ef55e6ff11fe780201ae758d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e1825dc2deae9f24ef55e6ff11fe780201ae758d",
+    "url": "acestream://e1825dc2deae9f24ef55e6ff11fe780201ae758d",
     "titulo": ""
   },
   {
@@ -1086,7 +1086,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
+    "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
     "titulo": ""
   },
   {
@@ -1096,7 +1096,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "69f76f6516620d91612e7509077b5ac3bb4d3c0b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=69f76f6516620d91612e7509077b5ac3bb4d3c0b",
+    "url": "acestream://69f76f6516620d91612e7509077b5ac3bb4d3c0b",
     "titulo": ""
   },
   {
@@ -1106,7 +1106,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
+    "url": "acestream://aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
     "titulo": ""
   },
   {
@@ -1116,7 +1116,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3d4c3b9d44af0658a9ec6b29c92033f732b65422",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3d4c3b9d44af0658a9ec6b29c92033f732b65422",
+    "url": "acestream://3d4c3b9d44af0658a9ec6b29c92033f732b65422",
     "titulo": ""
   },
   {
@@ -1126,7 +1126,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+    "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
     "titulo": ""
   },
   {
@@ -1136,7 +1136,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
+    "url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
     "titulo": ""
   },
   {
@@ -1146,7 +1146,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e26e32779e026f1c51353b8fca92860765cf8e3c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e26e32779e026f1c51353b8fca92860765cf8e3c",
+    "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
     "titulo": ""
   },
   {
@@ -1156,7 +1156,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4c8107cd9165bafd80ad21a71e8285a9a4c990df",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4c8107cd9165bafd80ad21a71e8285a9a4c990df",
+    "url": "acestream://4c8107cd9165bafd80ad21a71e8285a9a4c990df",
     "titulo": ""
   },
   {
@@ -1166,7 +1166,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
+    "url": "acestream://1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
     "titulo": ""
   },
   {
@@ -1176,7 +1176,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7a949c4fcdb7031281a7bb69b2227945854bfb37",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7a949c4fcdb7031281a7bb69b2227945854bfb37",
+    "url": "acestream://7a949c4fcdb7031281a7bb69b2227945854bfb37",
     "titulo": ""
   },
   {
@@ -1186,7 +1186,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "9743a3b8d01520ec383434fd829340c9d53a7077",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=9743a3b8d01520ec383434fd829340c9d53a7077",
+    "url": "acestream://9743a3b8d01520ec383434fd829340c9d53a7077",
     "titulo": ""
   },
   {
@@ -1196,7 +1196,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "0c523db5b8218e64acebe9daf6ad4bff0835fc20",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=0c523db5b8218e64acebe9daf6ad4bff0835fc20",
+    "url": "acestream://0c523db5b8218e64acebe9daf6ad4bff0835fc20",
     "titulo": ""
   },
   {
@@ -1206,7 +1206,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a19cada553b895e719796741d9d86785c986fce0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a19cada553b895e719796741d9d86785c986fce0",
+    "url": "acestream://a19cada553b895e719796741d9d86785c986fce0",
     "titulo": ""
   },
   {
@@ -1216,7 +1216,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "de00099a1fc928f292bb92d62a0841ac7104e31c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=de00099a1fc928f292bb92d62a0841ac7104e31c",
+    "url": "acestream://de00099a1fc928f292bb92d62a0841ac7104e31c",
     "titulo": ""
   },
   {
@@ -1226,7 +1226,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c0a65c43437197b24b216c44de4276a17a468554",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c0a65c43437197b24b216c44de4276a17a468554",
+    "url": "acestream://c0a65c43437197b24b216c44de4276a17a468554",
     "titulo": ""
   },
   {
@@ -1236,7 +1236,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
+    "url": "acestream://e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
     "titulo": ""
   },
   {
@@ -1246,7 +1246,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
+    "url": "acestream://bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
     "titulo": ""
   },
   {
@@ -1256,7 +1256,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "95df96f9b2a4f41526e90acda27deb456d66e999",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=95df96f9b2a4f41526e90acda27deb456d66e999",
+    "url": "acestream://95df96f9b2a4f41526e90acda27deb456d66e999",
     "titulo": ""
   },
   {
@@ -1266,7 +1266,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=07413e8e25d03d5a775dd058ff9447eab16c5de6",
+    "url": "acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6",
     "titulo": ""
   },
   {
@@ -1276,7 +1276,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45f160e173eb93dfdc37ca14b95ab1e6869868e0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45f160e173eb93dfdc37ca14b95ab1e6869868e0",
+    "url": "acestream://45f160e173eb93dfdc37ca14b95ab1e6869868e0",
     "titulo": ""
   },
   {
@@ -1286,7 +1286,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
+    "url": "acestream://f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
     "titulo": ""
   },
   {
@@ -1296,7 +1296,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
+    "url": "acestream://8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
     "titulo": ""
   },
   {
@@ -1306,7 +1306,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "76f0f810b6f72d5e98d188689526a052b0900ac5",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=76f0f810b6f72d5e98d188689526a052b0900ac5",
+    "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
     "titulo": ""
   },
   {
@@ -1316,7 +1316,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "231a1698890b6d930fc678ce8189bc7034ea2cda",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=231a1698890b6d930fc678ce8189bc7034ea2cda",
+    "url": "acestream://231a1698890b6d930fc678ce8189bc7034ea2cda",
     "titulo": ""
   },
   {
@@ -1326,7 +1326,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1856a9959619954e02edf1a36fcaca159fde257f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1856a9959619954e02edf1a36fcaca159fde257f",
+    "url": "acestream://1856a9959619954e02edf1a36fcaca159fde257f",
     "titulo": ""
   },
   {
@@ -1336,7 +1336,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "040cedb1ed1f571b6b2c87c078d3a24b47d19925",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=040cedb1ed1f571b6b2c87c078d3a24b47d19925",
+    "url": "acestream://040cedb1ed1f571b6b2c87c078d3a24b47d19925",
     "titulo": ""
   },
   {
@@ -1346,7 +1346,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1f740f14c7a5c02b6c6e64f089b6005498bfd217",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1f740f14c7a5c02b6c6e64f089b6005498bfd217",
+    "url": "acestream://1f740f14c7a5c02b6c6e64f089b6005498bfd217",
     "titulo": ""
   },
   {
@@ -1356,7 +1356,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "df5cc2ad032952b5ea9730eb943892a3f72b1478",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=df5cc2ad032952b5ea9730eb943892a3f72b1478",
+    "url": "acestream://df5cc2ad032952b5ea9730eb943892a3f72b1478",
     "titulo": ""
   },
   {
@@ -1366,7 +1366,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
+    "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
     "titulo": ""
   },
   {
@@ -1376,7 +1376,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e9391650a52a1fd103935e8969c2da2fdc348fbb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e9391650a52a1fd103935e8969c2da2fdc348fbb",
+    "url": "acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb",
     "titulo": ""
   },
   {
@@ -1386,7 +1386,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c4a98d1e73080b06e23ca17e504724c1c973bcf3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c4a98d1e73080b06e23ca17e504724c1c973bcf3",
+    "url": "acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3",
     "titulo": ""
   },
   {
@@ -1396,7 +1396,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "d0b3e6728c08ff648cad74021c36a7410069160f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=d0b3e6728c08ff648cad74021c36a7410069160f",
+    "url": "acestream://d0b3e6728c08ff648cad74021c36a7410069160f",
     "titulo": ""
   },
   {
@@ -1406,7 +1406,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "050f7e3264a12faedaa8108384170725e06e129d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=050f7e3264a12faedaa8108384170725e06e129d",
+    "url": "acestream://050f7e3264a12faedaa8108384170725e06e129d",
     "titulo": ""
   },
   {
@@ -1416,7 +1416,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
+    "url": "acestream://ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
     "titulo": ""
   },
   {
@@ -1426,7 +1426,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
+    "url": "acestream://e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
     "titulo": ""
   },
   {
@@ -1436,7 +1436,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
+    "url": "acestream://2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
     "titulo": ""
   },
   {
@@ -1446,7 +1446,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3a7dc12a37229e29861b826f7935b2d7804b817b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3a7dc12a37229e29861b826f7935b2d7804b817b",
+    "url": "acestream://3a7dc12a37229e29861b826f7935b2d7804b817b",
     "titulo": ""
   },
   {
@@ -1456,7 +1456,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aa3168cd64fa1cea8409dcd1ceb294659de70c00",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aa3168cd64fa1cea8409dcd1ceb294659de70c00",
+    "url": "acestream://aa3168cd64fa1cea8409dcd1ceb294659de70c00",
     "titulo": ""
   },
   {
@@ -1466,7 +1466,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45450f4522fc4ec373feac3bcab581c0a5877a16",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45450f4522fc4ec373feac3bcab581c0a5877a16",
+    "url": "acestream://45450f4522fc4ec373feac3bcab581c0a5877a16",
     "titulo": ""
   },
   {
@@ -1476,7 +1476,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+    "url": "acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
     "titulo": ""
   },
   {
@@ -1486,7 +1486,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "6f9f2661c77e3d6fefcc59aa4354eafce7711903",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=6f9f2661c77e3d6fefcc59aa4354eafce7711903",
+    "url": "acestream://6f9f2661c77e3d6fefcc59aa4354eafce7711903",
     "titulo": ""
   },
   {
@@ -1496,7 +1496,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "909856c82facbcf43f3526c1b209183dd5dd91de",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=909856c82facbcf43f3526c1b209183dd5dd91de",
+    "url": "acestream://909856c82facbcf43f3526c1b209183dd5dd91de",
     "titulo": ""
   },
   {
@@ -1506,7 +1506,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e39c5d28437407c7c0b3efb97634b2a877c820bb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e39c5d28437407c7c0b3efb97634b2a877c820bb",
+    "url": "acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb",
     "titulo": ""
   },
   {
@@ -1516,7 +1516,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
+    "url": "acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
     "titulo": ""
   },
   {
@@ -1526,7 +1526,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ba4bff3d47cb79e9046e9f4bb465992716964cd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ba4bff3d47cb79e9046e9f4bb465992716964cd",
+    "url": "acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd",
     "titulo": ""
   },
   {
@@ -1536,7 +1536,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7d898e9c227d706e5479b9b523ad615847825d14",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7d898e9c227d706e5479b9b523ad615847825d14",
+    "url": "acestream://7d898e9c227d706e5479b9b523ad615847825d14",
     "titulo": ""
   },
   {
@@ -1546,7 +1546,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "529f5abd2c87209f69c0727ade740ff6f160be88",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=529f5abd2c87209f69c0727ade740ff6f160be88",
+    "url": "acestream://529f5abd2c87209f69c0727ade740ff6f160be88",
     "titulo": ""
   },
   {
@@ -1556,7 +1556,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "5bf898b0ffc2ca662b898a424a988a922ab88abd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=5bf898b0ffc2ca662b898a424a988a922ab88abd",
+    "url": "acestream://5bf898b0ffc2ca662b898a424a988a922ab88abd",
     "titulo": ""
   },
   {
@@ -1566,7 +1566,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+    "url": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
     "titulo": ""
   },
   {
@@ -1576,7 +1576,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "599fb52eba4bd937b2029210bdeca9f1a34a32da",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=599fb52eba4bd937b2029210bdeca9f1a34a32da",
+    "url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
     "titulo": ""
   },
   {
@@ -1586,7 +1586,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e1825dc2deae9f24ef55e6ff11fe780201ae758d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e1825dc2deae9f24ef55e6ff11fe780201ae758d",
+    "url": "acestream://e1825dc2deae9f24ef55e6ff11fe780201ae758d",
     "titulo": ""
   },
   {
@@ -1596,7 +1596,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
+    "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
     "titulo": ""
   },
   {
@@ -1606,7 +1606,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "69f76f6516620d91612e7509077b5ac3bb4d3c0b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=69f76f6516620d91612e7509077b5ac3bb4d3c0b",
+    "url": "acestream://69f76f6516620d91612e7509077b5ac3bb4d3c0b",
     "titulo": ""
   },
   {
@@ -1616,7 +1616,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
+    "url": "acestream://aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
     "titulo": ""
   },
   {
@@ -1626,7 +1626,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3d4c3b9d44af0658a9ec6b29c92033f732b65422",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3d4c3b9d44af0658a9ec6b29c92033f732b65422",
+    "url": "acestream://3d4c3b9d44af0658a9ec6b29c92033f732b65422",
     "titulo": ""
   },
   {
@@ -1636,7 +1636,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+    "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
     "titulo": ""
   },
   {
@@ -1646,7 +1646,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
+    "url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
     "titulo": ""
   },
   {
@@ -1656,7 +1656,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e26e32779e026f1c51353b8fca92860765cf8e3c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e26e32779e026f1c51353b8fca92860765cf8e3c",
+    "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
     "titulo": ""
   },
   {
@@ -1666,7 +1666,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4c8107cd9165bafd80ad21a71e8285a9a4c990df",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4c8107cd9165bafd80ad21a71e8285a9a4c990df",
+    "url": "acestream://4c8107cd9165bafd80ad21a71e8285a9a4c990df",
     "titulo": ""
   },
   {
@@ -1676,7 +1676,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
+    "url": "acestream://1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
     "titulo": ""
   },
   {
@@ -1686,7 +1686,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7a949c4fcdb7031281a7bb69b2227945854bfb37",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7a949c4fcdb7031281a7bb69b2227945854bfb37",
+    "url": "acestream://7a949c4fcdb7031281a7bb69b2227945854bfb37",
     "titulo": ""
   },
   {
@@ -1696,7 +1696,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "9743a3b8d01520ec383434fd829340c9d53a7077",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=9743a3b8d01520ec383434fd829340c9d53a7077",
+    "url": "acestream://9743a3b8d01520ec383434fd829340c9d53a7077",
     "titulo": ""
   },
   {
@@ -1706,7 +1706,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "0c523db5b8218e64acebe9daf6ad4bff0835fc20",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=0c523db5b8218e64acebe9daf6ad4bff0835fc20",
+    "url": "acestream://0c523db5b8218e64acebe9daf6ad4bff0835fc20",
     "titulo": ""
   },
   {
@@ -1716,7 +1716,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a19cada553b895e719796741d9d86785c986fce0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a19cada553b895e719796741d9d86785c986fce0",
+    "url": "acestream://a19cada553b895e719796741d9d86785c986fce0",
     "titulo": ""
   },
   {
@@ -1726,7 +1726,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "de00099a1fc928f292bb92d62a0841ac7104e31c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=de00099a1fc928f292bb92d62a0841ac7104e31c",
+    "url": "acestream://de00099a1fc928f292bb92d62a0841ac7104e31c",
     "titulo": ""
   },
   {
@@ -1736,7 +1736,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c0a65c43437197b24b216c44de4276a17a468554",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c0a65c43437197b24b216c44de4276a17a468554",
+    "url": "acestream://c0a65c43437197b24b216c44de4276a17a468554",
     "titulo": ""
   },
   {
@@ -1746,7 +1746,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
+    "url": "acestream://e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
     "titulo": ""
   },
   {
@@ -1756,7 +1756,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
+    "url": "acestream://bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
     "titulo": ""
   },
   {
@@ -1766,7 +1766,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "95df96f9b2a4f41526e90acda27deb456d66e999",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=95df96f9b2a4f41526e90acda27deb456d66e999",
+    "url": "acestream://95df96f9b2a4f41526e90acda27deb456d66e999",
     "titulo": ""
   },
   {
@@ -1776,7 +1776,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=07413e8e25d03d5a775dd058ff9447eab16c5de6",
+    "url": "acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6",
     "titulo": ""
   },
   {
@@ -1786,7 +1786,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45f160e173eb93dfdc37ca14b95ab1e6869868e0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45f160e173eb93dfdc37ca14b95ab1e6869868e0",
+    "url": "acestream://45f160e173eb93dfdc37ca14b95ab1e6869868e0",
     "titulo": ""
   },
   {
@@ -1796,7 +1796,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
+    "url": "acestream://f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
     "titulo": ""
   },
   {
@@ -1806,7 +1806,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
+    "url": "acestream://8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
     "titulo": ""
   },
   {
@@ -1816,7 +1816,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "76f0f810b6f72d5e98d188689526a052b0900ac5",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=76f0f810b6f72d5e98d188689526a052b0900ac5",
+    "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
     "titulo": ""
   },
   {
@@ -1826,7 +1826,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "231a1698890b6d930fc678ce8189bc7034ea2cda",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=231a1698890b6d930fc678ce8189bc7034ea2cda",
+    "url": "acestream://231a1698890b6d930fc678ce8189bc7034ea2cda",
     "titulo": ""
   },
   {
@@ -1836,7 +1836,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1856a9959619954e02edf1a36fcaca159fde257f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1856a9959619954e02edf1a36fcaca159fde257f",
+    "url": "acestream://1856a9959619954e02edf1a36fcaca159fde257f",
     "titulo": ""
   },
   {
@@ -1846,7 +1846,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "040cedb1ed1f571b6b2c87c078d3a24b47d19925",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=040cedb1ed1f571b6b2c87c078d3a24b47d19925",
+    "url": "acestream://040cedb1ed1f571b6b2c87c078d3a24b47d19925",
     "titulo": ""
   },
   {
@@ -1856,7 +1856,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1f740f14c7a5c02b6c6e64f089b6005498bfd217",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1f740f14c7a5c02b6c6e64f089b6005498bfd217",
+    "url": "acestream://1f740f14c7a5c02b6c6e64f089b6005498bfd217",
     "titulo": ""
   },
   {
@@ -1866,7 +1866,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "df5cc2ad032952b5ea9730eb943892a3f72b1478",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=df5cc2ad032952b5ea9730eb943892a3f72b1478",
+    "url": "acestream://df5cc2ad032952b5ea9730eb943892a3f72b1478",
     "titulo": ""
   },
   {
@@ -1876,7 +1876,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
+    "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
     "titulo": ""
   },
   {
@@ -1886,7 +1886,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e9391650a52a1fd103935e8969c2da2fdc348fbb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e9391650a52a1fd103935e8969c2da2fdc348fbb",
+    "url": "acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb",
     "titulo": ""
   },
   {
@@ -1896,7 +1896,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c4a98d1e73080b06e23ca17e504724c1c973bcf3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c4a98d1e73080b06e23ca17e504724c1c973bcf3",
+    "url": "acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3",
     "titulo": ""
   },
   {
@@ -1906,7 +1906,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "d0b3e6728c08ff648cad74021c36a7410069160f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=d0b3e6728c08ff648cad74021c36a7410069160f",
+    "url": "acestream://d0b3e6728c08ff648cad74021c36a7410069160f",
     "titulo": ""
   },
   {
@@ -1916,7 +1916,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "050f7e3264a12faedaa8108384170725e06e129d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=050f7e3264a12faedaa8108384170725e06e129d",
+    "url": "acestream://050f7e3264a12faedaa8108384170725e06e129d",
     "titulo": ""
   },
   {
@@ -1926,7 +1926,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
+    "url": "acestream://ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
     "titulo": ""
   },
   {
@@ -1936,7 +1936,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
+    "url": "acestream://e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
     "titulo": ""
   },
   {
@@ -1946,7 +1946,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
+    "url": "acestream://2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
     "titulo": ""
   },
   {
@@ -1956,7 +1956,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3a7dc12a37229e29861b826f7935b2d7804b817b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3a7dc12a37229e29861b826f7935b2d7804b817b",
+    "url": "acestream://3a7dc12a37229e29861b826f7935b2d7804b817b",
     "titulo": ""
   },
   {
@@ -1966,7 +1966,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aa3168cd64fa1cea8409dcd1ceb294659de70c00",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aa3168cd64fa1cea8409dcd1ceb294659de70c00",
+    "url": "acestream://aa3168cd64fa1cea8409dcd1ceb294659de70c00",
     "titulo": ""
   },
   {
@@ -1976,7 +1976,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45450f4522fc4ec373feac3bcab581c0a5877a16",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45450f4522fc4ec373feac3bcab581c0a5877a16",
+    "url": "acestream://45450f4522fc4ec373feac3bcab581c0a5877a16",
     "titulo": ""
   },
   {
@@ -1986,7 +1986,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+    "url": "acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
     "titulo": ""
   },
   {
@@ -1996,7 +1996,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "6f9f2661c77e3d6fefcc59aa4354eafce7711903",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=6f9f2661c77e3d6fefcc59aa4354eafce7711903",
+    "url": "acestream://6f9f2661c77e3d6fefcc59aa4354eafce7711903",
     "titulo": ""
   },
   {
@@ -2006,7 +2006,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "909856c82facbcf43f3526c1b209183dd5dd91de",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=909856c82facbcf43f3526c1b209183dd5dd91de",
+    "url": "acestream://909856c82facbcf43f3526c1b209183dd5dd91de",
     "titulo": ""
   },
   {
@@ -2016,7 +2016,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e39c5d28437407c7c0b3efb97634b2a877c820bb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e39c5d28437407c7c0b3efb97634b2a877c820bb",
+    "url": "acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb",
     "titulo": ""
   },
   {
@@ -2026,7 +2026,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
+    "url": "acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
     "titulo": ""
   },
   {
@@ -2036,7 +2036,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ba4bff3d47cb79e9046e9f4bb465992716964cd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ba4bff3d47cb79e9046e9f4bb465992716964cd",
+    "url": "acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd",
     "titulo": ""
   },
   {
@@ -2046,7 +2046,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7d898e9c227d706e5479b9b523ad615847825d14",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7d898e9c227d706e5479b9b523ad615847825d14",
+    "url": "acestream://7d898e9c227d706e5479b9b523ad615847825d14",
     "titulo": ""
   },
   {
@@ -2056,7 +2056,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "529f5abd2c87209f69c0727ade740ff6f160be88",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=529f5abd2c87209f69c0727ade740ff6f160be88",
+    "url": "acestream://529f5abd2c87209f69c0727ade740ff6f160be88",
     "titulo": ""
   },
   {
@@ -2066,7 +2066,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "5bf898b0ffc2ca662b898a424a988a922ab88abd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=5bf898b0ffc2ca662b898a424a988a922ab88abd",
+    "url": "acestream://5bf898b0ffc2ca662b898a424a988a922ab88abd",
     "titulo": ""
   },
   {
@@ -2076,7 +2076,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+    "url": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
     "titulo": ""
   },
   {
@@ -2086,7 +2086,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "599fb52eba4bd937b2029210bdeca9f1a34a32da",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=599fb52eba4bd937b2029210bdeca9f1a34a32da",
+    "url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
     "titulo": ""
   },
   {
@@ -2096,7 +2096,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e1825dc2deae9f24ef55e6ff11fe780201ae758d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e1825dc2deae9f24ef55e6ff11fe780201ae758d",
+    "url": "acestream://e1825dc2deae9f24ef55e6ff11fe780201ae758d",
     "titulo": ""
   },
   {
@@ -2106,7 +2106,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
+    "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
     "titulo": ""
   },
   {
@@ -2116,7 +2116,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "69f76f6516620d91612e7509077b5ac3bb4d3c0b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=69f76f6516620d91612e7509077b5ac3bb4d3c0b",
+    "url": "acestream://69f76f6516620d91612e7509077b5ac3bb4d3c0b",
     "titulo": ""
   },
   {
@@ -2126,7 +2126,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
+    "url": "acestream://aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
     "titulo": ""
   },
   {
@@ -2136,7 +2136,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3d4c3b9d44af0658a9ec6b29c92033f732b65422",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3d4c3b9d44af0658a9ec6b29c92033f732b65422",
+    "url": "acestream://3d4c3b9d44af0658a9ec6b29c92033f732b65422",
     "titulo": ""
   },
   {
@@ -2146,7 +2146,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+    "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
     "titulo": ""
   },
   {
@@ -2156,7 +2156,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
+    "url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
     "titulo": ""
   },
   {
@@ -2166,7 +2166,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e26e32779e026f1c51353b8fca92860765cf8e3c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e26e32779e026f1c51353b8fca92860765cf8e3c",
+    "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
     "titulo": ""
   },
   {
@@ -2176,7 +2176,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4c8107cd9165bafd80ad21a71e8285a9a4c990df",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4c8107cd9165bafd80ad21a71e8285a9a4c990df",
+    "url": "acestream://4c8107cd9165bafd80ad21a71e8285a9a4c990df",
     "titulo": ""
   },
   {
@@ -2186,7 +2186,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
+    "url": "acestream://1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
     "titulo": ""
   },
   {
@@ -2196,7 +2196,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7a949c4fcdb7031281a7bb69b2227945854bfb37",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7a949c4fcdb7031281a7bb69b2227945854bfb37",
+    "url": "acestream://7a949c4fcdb7031281a7bb69b2227945854bfb37",
     "titulo": ""
   },
   {
@@ -2206,7 +2206,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "9743a3b8d01520ec383434fd829340c9d53a7077",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=9743a3b8d01520ec383434fd829340c9d53a7077",
+    "url": "acestream://9743a3b8d01520ec383434fd829340c9d53a7077",
     "titulo": ""
   },
   {
@@ -2216,7 +2216,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "0c523db5b8218e64acebe9daf6ad4bff0835fc20",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=0c523db5b8218e64acebe9daf6ad4bff0835fc20",
+    "url": "acestream://0c523db5b8218e64acebe9daf6ad4bff0835fc20",
     "titulo": ""
   },
   {
@@ -2226,7 +2226,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a19cada553b895e719796741d9d86785c986fce0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a19cada553b895e719796741d9d86785c986fce0",
+    "url": "acestream://a19cada553b895e719796741d9d86785c986fce0",
     "titulo": ""
   },
   {
@@ -2236,7 +2236,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "de00099a1fc928f292bb92d62a0841ac7104e31c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=de00099a1fc928f292bb92d62a0841ac7104e31c",
+    "url": "acestream://de00099a1fc928f292bb92d62a0841ac7104e31c",
     "titulo": ""
   },
   {
@@ -2246,7 +2246,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c0a65c43437197b24b216c44de4276a17a468554",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c0a65c43437197b24b216c44de4276a17a468554",
+    "url": "acestream://c0a65c43437197b24b216c44de4276a17a468554",
     "titulo": ""
   },
   {
@@ -2256,7 +2256,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
+    "url": "acestream://e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
     "titulo": ""
   },
   {
@@ -2266,7 +2266,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
+    "url": "acestream://bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
     "titulo": ""
   },
   {
@@ -2276,7 +2276,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "95df96f9b2a4f41526e90acda27deb456d66e999",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=95df96f9b2a4f41526e90acda27deb456d66e999",
+    "url": "acestream://95df96f9b2a4f41526e90acda27deb456d66e999",
     "titulo": ""
   },
   {
@@ -2286,7 +2286,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=07413e8e25d03d5a775dd058ff9447eab16c5de6",
+    "url": "acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6",
     "titulo": ""
   },
   {
@@ -2296,7 +2296,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45f160e173eb93dfdc37ca14b95ab1e6869868e0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45f160e173eb93dfdc37ca14b95ab1e6869868e0",
+    "url": "acestream://45f160e173eb93dfdc37ca14b95ab1e6869868e0",
     "titulo": ""
   },
   {
@@ -2306,7 +2306,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
+    "url": "acestream://f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
     "titulo": ""
   },
   {
@@ -2316,7 +2316,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
+    "url": "acestream://8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
     "titulo": ""
   },
   {
@@ -2326,7 +2326,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "76f0f810b6f72d5e98d188689526a052b0900ac5",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=76f0f810b6f72d5e98d188689526a052b0900ac5",
+    "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
     "titulo": ""
   },
   {
@@ -2336,7 +2336,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "231a1698890b6d930fc678ce8189bc7034ea2cda",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=231a1698890b6d930fc678ce8189bc7034ea2cda",
+    "url": "acestream://231a1698890b6d930fc678ce8189bc7034ea2cda",
     "titulo": ""
   },
   {
@@ -2346,7 +2346,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1856a9959619954e02edf1a36fcaca159fde257f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1856a9959619954e02edf1a36fcaca159fde257f",
+    "url": "acestream://1856a9959619954e02edf1a36fcaca159fde257f",
     "titulo": ""
   },
   {
@@ -2356,7 +2356,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "040cedb1ed1f571b6b2c87c078d3a24b47d19925",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=040cedb1ed1f571b6b2c87c078d3a24b47d19925",
+    "url": "acestream://040cedb1ed1f571b6b2c87c078d3a24b47d19925",
     "titulo": ""
   },
   {
@@ -2366,7 +2366,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1f740f14c7a5c02b6c6e64f089b6005498bfd217",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1f740f14c7a5c02b6c6e64f089b6005498bfd217",
+    "url": "acestream://1f740f14c7a5c02b6c6e64f089b6005498bfd217",
     "titulo": ""
   },
   {
@@ -2376,7 +2376,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "df5cc2ad032952b5ea9730eb943892a3f72b1478",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=df5cc2ad032952b5ea9730eb943892a3f72b1478",
+    "url": "acestream://df5cc2ad032952b5ea9730eb943892a3f72b1478",
     "titulo": ""
   },
   {
@@ -2386,7 +2386,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
+    "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
     "titulo": ""
   },
   {
@@ -2396,7 +2396,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e9391650a52a1fd103935e8969c2da2fdc348fbb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e9391650a52a1fd103935e8969c2da2fdc348fbb",
+    "url": "acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb",
     "titulo": ""
   },
   {
@@ -2406,7 +2406,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c4a98d1e73080b06e23ca17e504724c1c973bcf3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c4a98d1e73080b06e23ca17e504724c1c973bcf3",
+    "url": "acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3",
     "titulo": ""
   },
   {
@@ -2416,7 +2416,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "d0b3e6728c08ff648cad74021c36a7410069160f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=d0b3e6728c08ff648cad74021c36a7410069160f",
+    "url": "acestream://d0b3e6728c08ff648cad74021c36a7410069160f",
     "titulo": ""
   },
   {
@@ -2426,7 +2426,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "050f7e3264a12faedaa8108384170725e06e129d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=050f7e3264a12faedaa8108384170725e06e129d",
+    "url": "acestream://050f7e3264a12faedaa8108384170725e06e129d",
     "titulo": ""
   },
   {
@@ -2436,7 +2436,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
+    "url": "acestream://ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
     "titulo": ""
   },
   {
@@ -2446,7 +2446,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
+    "url": "acestream://e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
     "titulo": ""
   },
   {
@@ -2456,7 +2456,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
+    "url": "acestream://2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
     "titulo": ""
   },
   {
@@ -2466,7 +2466,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3a7dc12a37229e29861b826f7935b2d7804b817b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3a7dc12a37229e29861b826f7935b2d7804b817b",
+    "url": "acestream://3a7dc12a37229e29861b826f7935b2d7804b817b",
     "titulo": ""
   },
   {
@@ -2476,7 +2476,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aa3168cd64fa1cea8409dcd1ceb294659de70c00",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aa3168cd64fa1cea8409dcd1ceb294659de70c00",
+    "url": "acestream://aa3168cd64fa1cea8409dcd1ceb294659de70c00",
     "titulo": ""
   },
   {
@@ -2486,7 +2486,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45450f4522fc4ec373feac3bcab581c0a5877a16",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45450f4522fc4ec373feac3bcab581c0a5877a16",
+    "url": "acestream://45450f4522fc4ec373feac3bcab581c0a5877a16",
     "titulo": ""
   },
   {
@@ -2496,7 +2496,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+    "url": "acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
     "titulo": ""
   },
   {
@@ -2506,7 +2506,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "6f9f2661c77e3d6fefcc59aa4354eafce7711903",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=6f9f2661c77e3d6fefcc59aa4354eafce7711903",
+    "url": "acestream://6f9f2661c77e3d6fefcc59aa4354eafce7711903",
     "titulo": ""
   },
   {
@@ -2516,7 +2516,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "909856c82facbcf43f3526c1b209183dd5dd91de",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=909856c82facbcf43f3526c1b209183dd5dd91de",
+    "url": "acestream://909856c82facbcf43f3526c1b209183dd5dd91de",
     "titulo": ""
   },
   {
@@ -2526,7 +2526,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e39c5d28437407c7c0b3efb97634b2a877c820bb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e39c5d28437407c7c0b3efb97634b2a877c820bb",
+    "url": "acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb",
     "titulo": ""
   },
   {
@@ -2536,7 +2536,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
+    "url": "acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
     "titulo": ""
   },
   {
@@ -2546,7 +2546,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ba4bff3d47cb79e9046e9f4bb465992716964cd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ba4bff3d47cb79e9046e9f4bb465992716964cd",
+    "url": "acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd",
     "titulo": ""
   },
   {
@@ -2556,7 +2556,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7d898e9c227d706e5479b9b523ad615847825d14",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7d898e9c227d706e5479b9b523ad615847825d14",
+    "url": "acestream://7d898e9c227d706e5479b9b523ad615847825d14",
     "titulo": ""
   },
   {
@@ -2566,7 +2566,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "529f5abd2c87209f69c0727ade740ff6f160be88",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=529f5abd2c87209f69c0727ade740ff6f160be88",
+    "url": "acestream://529f5abd2c87209f69c0727ade740ff6f160be88",
     "titulo": ""
   },
   {
@@ -2576,7 +2576,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "5bf898b0ffc2ca662b898a424a988a922ab88abd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=5bf898b0ffc2ca662b898a424a988a922ab88abd",
+    "url": "acestream://5bf898b0ffc2ca662b898a424a988a922ab88abd",
     "titulo": ""
   },
   {
@@ -2586,7 +2586,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+    "url": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
     "titulo": ""
   },
   {
@@ -2596,7 +2596,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "599fb52eba4bd937b2029210bdeca9f1a34a32da",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=599fb52eba4bd937b2029210bdeca9f1a34a32da",
+    "url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
     "titulo": ""
   },
   {
@@ -2606,7 +2606,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e1825dc2deae9f24ef55e6ff11fe780201ae758d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e1825dc2deae9f24ef55e6ff11fe780201ae758d",
+    "url": "acestream://e1825dc2deae9f24ef55e6ff11fe780201ae758d",
     "titulo": ""
   },
   {
@@ -2616,7 +2616,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
+    "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
     "titulo": ""
   },
   {
@@ -2626,7 +2626,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "69f76f6516620d91612e7509077b5ac3bb4d3c0b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=69f76f6516620d91612e7509077b5ac3bb4d3c0b",
+    "url": "acestream://69f76f6516620d91612e7509077b5ac3bb4d3c0b",
     "titulo": ""
   },
   {
@@ -2636,7 +2636,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
+    "url": "acestream://aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
     "titulo": ""
   },
   {
@@ -2646,7 +2646,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3d4c3b9d44af0658a9ec6b29c92033f732b65422",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3d4c3b9d44af0658a9ec6b29c92033f732b65422",
+    "url": "acestream://3d4c3b9d44af0658a9ec6b29c92033f732b65422",
     "titulo": ""
   },
   {
@@ -2656,7 +2656,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+    "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
     "titulo": ""
   },
   {
@@ -2666,7 +2666,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
+    "url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
     "titulo": ""
   },
   {
@@ -2676,7 +2676,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e26e32779e026f1c51353b8fca92860765cf8e3c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e26e32779e026f1c51353b8fca92860765cf8e3c",
+    "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
     "titulo": ""
   },
   {
@@ -2686,7 +2686,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4c8107cd9165bafd80ad21a71e8285a9a4c990df",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4c8107cd9165bafd80ad21a71e8285a9a4c990df",
+    "url": "acestream://4c8107cd9165bafd80ad21a71e8285a9a4c990df",
     "titulo": ""
   },
   {
@@ -2696,7 +2696,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
+    "url": "acestream://1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
     "titulo": ""
   },
   {
@@ -2706,7 +2706,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7a949c4fcdb7031281a7bb69b2227945854bfb37",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7a949c4fcdb7031281a7bb69b2227945854bfb37",
+    "url": "acestream://7a949c4fcdb7031281a7bb69b2227945854bfb37",
     "titulo": ""
   },
   {
@@ -2716,7 +2716,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "9743a3b8d01520ec383434fd829340c9d53a7077",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=9743a3b8d01520ec383434fd829340c9d53a7077",
+    "url": "acestream://9743a3b8d01520ec383434fd829340c9d53a7077",
     "titulo": ""
   },
   {
@@ -2726,7 +2726,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "0c523db5b8218e64acebe9daf6ad4bff0835fc20",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=0c523db5b8218e64acebe9daf6ad4bff0835fc20",
+    "url": "acestream://0c523db5b8218e64acebe9daf6ad4bff0835fc20",
     "titulo": ""
   },
   {
@@ -2736,7 +2736,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a19cada553b895e719796741d9d86785c986fce0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a19cada553b895e719796741d9d86785c986fce0",
+    "url": "acestream://a19cada553b895e719796741d9d86785c986fce0",
     "titulo": ""
   },
   {
@@ -2746,7 +2746,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "de00099a1fc928f292bb92d62a0841ac7104e31c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=de00099a1fc928f292bb92d62a0841ac7104e31c",
+    "url": "acestream://de00099a1fc928f292bb92d62a0841ac7104e31c",
     "titulo": ""
   },
   {
@@ -2756,7 +2756,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c0a65c43437197b24b216c44de4276a17a468554",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c0a65c43437197b24b216c44de4276a17a468554",
+    "url": "acestream://c0a65c43437197b24b216c44de4276a17a468554",
     "titulo": ""
   },
   {
@@ -2766,7 +2766,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
+    "url": "acestream://e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
     "titulo": ""
   },
   {
@@ -2776,7 +2776,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
+    "url": "acestream://bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
     "titulo": ""
   },
   {
@@ -2786,7 +2786,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "95df96f9b2a4f41526e90acda27deb456d66e999",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=95df96f9b2a4f41526e90acda27deb456d66e999",
+    "url": "acestream://95df96f9b2a4f41526e90acda27deb456d66e999",
     "titulo": ""
   },
   {
@@ -2796,7 +2796,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=07413e8e25d03d5a775dd058ff9447eab16c5de6",
+    "url": "acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6",
     "titulo": ""
   },
   {
@@ -2806,7 +2806,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45f160e173eb93dfdc37ca14b95ab1e6869868e0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45f160e173eb93dfdc37ca14b95ab1e6869868e0",
+    "url": "acestream://45f160e173eb93dfdc37ca14b95ab1e6869868e0",
     "titulo": ""
   },
   {
@@ -2816,7 +2816,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
+    "url": "acestream://f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
     "titulo": ""
   },
   {
@@ -2826,7 +2826,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
+    "url": "acestream://8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
     "titulo": ""
   },
   {
@@ -2836,7 +2836,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "76f0f810b6f72d5e98d188689526a052b0900ac5",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=76f0f810b6f72d5e98d188689526a052b0900ac5",
+    "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
     "titulo": ""
   },
   {
@@ -2846,7 +2846,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "231a1698890b6d930fc678ce8189bc7034ea2cda",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=231a1698890b6d930fc678ce8189bc7034ea2cda",
+    "url": "acestream://231a1698890b6d930fc678ce8189bc7034ea2cda",
     "titulo": ""
   },
   {
@@ -2856,7 +2856,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1856a9959619954e02edf1a36fcaca159fde257f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1856a9959619954e02edf1a36fcaca159fde257f",
+    "url": "acestream://1856a9959619954e02edf1a36fcaca159fde257f",
     "titulo": ""
   },
   {
@@ -2866,7 +2866,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "040cedb1ed1f571b6b2c87c078d3a24b47d19925",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=040cedb1ed1f571b6b2c87c078d3a24b47d19925",
+    "url": "acestream://040cedb1ed1f571b6b2c87c078d3a24b47d19925",
     "titulo": ""
   },
   {
@@ -2876,7 +2876,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1f740f14c7a5c02b6c6e64f089b6005498bfd217",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1f740f14c7a5c02b6c6e64f089b6005498bfd217",
+    "url": "acestream://1f740f14c7a5c02b6c6e64f089b6005498bfd217",
     "titulo": ""
   },
   {
@@ -2886,7 +2886,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "df5cc2ad032952b5ea9730eb943892a3f72b1478",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=df5cc2ad032952b5ea9730eb943892a3f72b1478",
+    "url": "acestream://df5cc2ad032952b5ea9730eb943892a3f72b1478",
     "titulo": ""
   },
   {
@@ -2896,7 +2896,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
+    "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
     "titulo": ""
   },
   {
@@ -2906,7 +2906,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e9391650a52a1fd103935e8969c2da2fdc348fbb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e9391650a52a1fd103935e8969c2da2fdc348fbb",
+    "url": "acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb",
     "titulo": ""
   },
   {
@@ -2916,7 +2916,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c4a98d1e73080b06e23ca17e504724c1c973bcf3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c4a98d1e73080b06e23ca17e504724c1c973bcf3",
+    "url": "acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3",
     "titulo": ""
   },
   {
@@ -2926,7 +2926,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "d0b3e6728c08ff648cad74021c36a7410069160f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=d0b3e6728c08ff648cad74021c36a7410069160f",
+    "url": "acestream://d0b3e6728c08ff648cad74021c36a7410069160f",
     "titulo": ""
   },
   {
@@ -2936,7 +2936,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "050f7e3264a12faedaa8108384170725e06e129d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=050f7e3264a12faedaa8108384170725e06e129d",
+    "url": "acestream://050f7e3264a12faedaa8108384170725e06e129d",
     "titulo": ""
   },
   {
@@ -2946,7 +2946,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
+    "url": "acestream://ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
     "titulo": ""
   },
   {
@@ -2956,7 +2956,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
+    "url": "acestream://e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
     "titulo": ""
   },
   {
@@ -2966,7 +2966,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
+    "url": "acestream://2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
     "titulo": ""
   },
   {
@@ -2976,7 +2976,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3a7dc12a37229e29861b826f7935b2d7804b817b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3a7dc12a37229e29861b826f7935b2d7804b817b",
+    "url": "acestream://3a7dc12a37229e29861b826f7935b2d7804b817b",
     "titulo": ""
   },
   {
@@ -2986,7 +2986,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aa3168cd64fa1cea8409dcd1ceb294659de70c00",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aa3168cd64fa1cea8409dcd1ceb294659de70c00",
+    "url": "acestream://aa3168cd64fa1cea8409dcd1ceb294659de70c00",
     "titulo": ""
   },
   {
@@ -2996,7 +2996,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45450f4522fc4ec373feac3bcab581c0a5877a16",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45450f4522fc4ec373feac3bcab581c0a5877a16",
+    "url": "acestream://45450f4522fc4ec373feac3bcab581c0a5877a16",
     "titulo": ""
   },
   {
@@ -3006,7 +3006,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+    "url": "acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
     "titulo": ""
   },
   {
@@ -3016,7 +3016,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "6f9f2661c77e3d6fefcc59aa4354eafce7711903",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=6f9f2661c77e3d6fefcc59aa4354eafce7711903",
+    "url": "acestream://6f9f2661c77e3d6fefcc59aa4354eafce7711903",
     "titulo": ""
   },
   {
@@ -3026,7 +3026,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "909856c82facbcf43f3526c1b209183dd5dd91de",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=909856c82facbcf43f3526c1b209183dd5dd91de",
+    "url": "acestream://909856c82facbcf43f3526c1b209183dd5dd91de",
     "titulo": ""
   },
   {
@@ -3036,7 +3036,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e39c5d28437407c7c0b3efb97634b2a877c820bb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e39c5d28437407c7c0b3efb97634b2a877c820bb",
+    "url": "acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb",
     "titulo": ""
   },
   {
@@ -3046,7 +3046,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
+    "url": "acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
     "titulo": ""
   },
   {
@@ -3056,7 +3056,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ba4bff3d47cb79e9046e9f4bb465992716964cd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ba4bff3d47cb79e9046e9f4bb465992716964cd",
+    "url": "acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd",
     "titulo": ""
   },
   {
@@ -3066,7 +3066,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7d898e9c227d706e5479b9b523ad615847825d14",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7d898e9c227d706e5479b9b523ad615847825d14",
+    "url": "acestream://7d898e9c227d706e5479b9b523ad615847825d14",
     "titulo": ""
   },
   {
@@ -3076,7 +3076,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "529f5abd2c87209f69c0727ade740ff6f160be88",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=529f5abd2c87209f69c0727ade740ff6f160be88",
+    "url": "acestream://529f5abd2c87209f69c0727ade740ff6f160be88",
     "titulo": ""
   },
   {
@@ -3086,7 +3086,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "5bf898b0ffc2ca662b898a424a988a922ab88abd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=5bf898b0ffc2ca662b898a424a988a922ab88abd",
+    "url": "acestream://5bf898b0ffc2ca662b898a424a988a922ab88abd",
     "titulo": ""
   },
   {
@@ -3096,7 +3096,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+    "url": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
     "titulo": ""
   },
   {
@@ -3106,7 +3106,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "599fb52eba4bd937b2029210bdeca9f1a34a32da",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=599fb52eba4bd937b2029210bdeca9f1a34a32da",
+    "url": "acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da",
     "titulo": ""
   },
   {
@@ -3116,7 +3116,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e1825dc2deae9f24ef55e6ff11fe780201ae758d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e1825dc2deae9f24ef55e6ff11fe780201ae758d",
+    "url": "acestream://e1825dc2deae9f24ef55e6ff11fe780201ae758d",
     "titulo": ""
   },
   {
@@ -3126,7 +3126,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
+    "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
     "titulo": ""
   },
   {
@@ -3136,7 +3136,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "69f76f6516620d91612e7509077b5ac3bb4d3c0b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=69f76f6516620d91612e7509077b5ac3bb4d3c0b",
+    "url": "acestream://69f76f6516620d91612e7509077b5ac3bb4d3c0b",
     "titulo": ""
   },
   {
@@ -3146,7 +3146,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
+    "url": "acestream://aae8bcb9b00c4505ccfa5981b860da012e8cf23e",
     "titulo": ""
   },
   {
@@ -3156,7 +3156,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3d4c3b9d44af0658a9ec6b29c92033f732b65422",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3d4c3b9d44af0658a9ec6b29c92033f732b65422",
+    "url": "acestream://3d4c3b9d44af0658a9ec6b29c92033f732b65422",
     "titulo": ""
   },
   {
@@ -3166,7 +3166,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+    "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
     "titulo": ""
   },
   {
@@ -3176,7 +3176,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
+    "url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
     "titulo": ""
   },
   {
@@ -3186,7 +3186,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e26e32779e026f1c51353b8fca92860765cf8e3c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e26e32779e026f1c51353b8fca92860765cf8e3c",
+    "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
     "titulo": ""
   },
   {
@@ -3196,7 +3196,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "4c8107cd9165bafd80ad21a71e8285a9a4c990df",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=4c8107cd9165bafd80ad21a71e8285a9a4c990df",
+    "url": "acestream://4c8107cd9165bafd80ad21a71e8285a9a4c990df",
     "titulo": ""
   },
   {
@@ -3206,7 +3206,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
+    "url": "acestream://1b449fcf682ca2980e91371dd9b76f65f40c8b7a",
     "titulo": ""
   },
   {
@@ -3216,7 +3216,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "7a949c4fcdb7031281a7bb69b2227945854bfb37",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=7a949c4fcdb7031281a7bb69b2227945854bfb37",
+    "url": "acestream://7a949c4fcdb7031281a7bb69b2227945854bfb37",
     "titulo": ""
   },
   {
@@ -3226,7 +3226,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "9743a3b8d01520ec383434fd829340c9d53a7077",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=9743a3b8d01520ec383434fd829340c9d53a7077",
+    "url": "acestream://9743a3b8d01520ec383434fd829340c9d53a7077",
     "titulo": ""
   },
   {
@@ -3236,7 +3236,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "0c523db5b8218e64acebe9daf6ad4bff0835fc20",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=0c523db5b8218e64acebe9daf6ad4bff0835fc20",
+    "url": "acestream://0c523db5b8218e64acebe9daf6ad4bff0835fc20",
     "titulo": ""
   },
   {
@@ -3246,7 +3246,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a19cada553b895e719796741d9d86785c986fce0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a19cada553b895e719796741d9d86785c986fce0",
+    "url": "acestream://a19cada553b895e719796741d9d86785c986fce0",
     "titulo": ""
   },
   {
@@ -3256,7 +3256,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "de00099a1fc928f292bb92d62a0841ac7104e31c",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=de00099a1fc928f292bb92d62a0841ac7104e31c",
+    "url": "acestream://de00099a1fc928f292bb92d62a0841ac7104e31c",
     "titulo": ""
   },
   {
@@ -3266,7 +3266,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c0a65c43437197b24b216c44de4276a17a468554",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c0a65c43437197b24b216c44de4276a17a468554",
+    "url": "acestream://c0a65c43437197b24b216c44de4276a17a468554",
     "titulo": ""
   },
   {
@@ -3276,7 +3276,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
+    "url": "acestream://e3138f1a8f174892b7b7f3af6daf7ee3a15888c6",
     "titulo": ""
   },
   {
@@ -3286,7 +3286,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
+    "url": "acestream://bf511b771c3f2e3cc81fbf9d6c70935fc6eb5fdb",
     "titulo": ""
   },
   {
@@ -3296,7 +3296,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "95df96f9b2a4f41526e90acda27deb456d66e999",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=95df96f9b2a4f41526e90acda27deb456d66e999",
+    "url": "acestream://95df96f9b2a4f41526e90acda27deb456d66e999",
     "titulo": ""
   },
   {
@@ -3306,7 +3306,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "07413e8e25d03d5a775dd058ff9447eab16c5de6",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=07413e8e25d03d5a775dd058ff9447eab16c5de6",
+    "url": "acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6",
     "titulo": ""
   },
   {
@@ -3316,7 +3316,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45f160e173eb93dfdc37ca14b95ab1e6869868e0",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45f160e173eb93dfdc37ca14b95ab1e6869868e0",
+    "url": "acestream://45f160e173eb93dfdc37ca14b95ab1e6869868e0",
     "titulo": ""
   },
   {
@@ -3326,7 +3326,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
+    "url": "acestream://f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
     "titulo": ""
   },
   {
@@ -3336,7 +3336,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
+    "url": "acestream://8ce3c02c950c857a1a258493bf2fb4628c1b48fd",
     "titulo": ""
   },
   {
@@ -3346,7 +3346,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "76f0f810b6f72d5e98d188689526a052b0900ac5",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=76f0f810b6f72d5e98d188689526a052b0900ac5",
+    "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
     "titulo": ""
   },
   {
@@ -3356,7 +3356,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "231a1698890b6d930fc678ce8189bc7034ea2cda",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=231a1698890b6d930fc678ce8189bc7034ea2cda",
+    "url": "acestream://231a1698890b6d930fc678ce8189bc7034ea2cda",
     "titulo": ""
   },
   {
@@ -3366,7 +3366,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1856a9959619954e02edf1a36fcaca159fde257f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1856a9959619954e02edf1a36fcaca159fde257f",
+    "url": "acestream://1856a9959619954e02edf1a36fcaca159fde257f",
     "titulo": ""
   },
   {
@@ -3376,7 +3376,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "040cedb1ed1f571b6b2c87c078d3a24b47d19925",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=040cedb1ed1f571b6b2c87c078d3a24b47d19925",
+    "url": "acestream://040cedb1ed1f571b6b2c87c078d3a24b47d19925",
     "titulo": ""
   },
   {
@@ -3386,7 +3386,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "1f740f14c7a5c02b6c6e64f089b6005498bfd217",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=1f740f14c7a5c02b6c6e64f089b6005498bfd217",
+    "url": "acestream://1f740f14c7a5c02b6c6e64f089b6005498bfd217",
     "titulo": ""
   },
   {
@@ -3396,7 +3396,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "df5cc2ad032952b5ea9730eb943892a3f72b1478",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=df5cc2ad032952b5ea9730eb943892a3f72b1478",
+    "url": "acestream://df5cc2ad032952b5ea9730eb943892a3f72b1478",
     "titulo": ""
   },
   {
@@ -3406,7 +3406,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
+    "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
     "titulo": ""
   },
   {
@@ -3416,7 +3416,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e9391650a52a1fd103935e8969c2da2fdc348fbb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e9391650a52a1fd103935e8969c2da2fdc348fbb",
+    "url": "acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb",
     "titulo": ""
   },
   {
@@ -3426,7 +3426,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "c4a98d1e73080b06e23ca17e504724c1c973bcf3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=c4a98d1e73080b06e23ca17e504724c1c973bcf3",
+    "url": "acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3",
     "titulo": ""
   },
   {
@@ -3436,7 +3436,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "d0b3e6728c08ff648cad74021c36a7410069160f",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=d0b3e6728c08ff648cad74021c36a7410069160f",
+    "url": "acestream://d0b3e6728c08ff648cad74021c36a7410069160f",
     "titulo": ""
   },
   {
@@ -3446,7 +3446,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "050f7e3264a12faedaa8108384170725e06e129d",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=050f7e3264a12faedaa8108384170725e06e129d",
+    "url": "acestream://050f7e3264a12faedaa8108384170725e06e129d",
     "titulo": ""
   },
   {
@@ -3456,7 +3456,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
+    "url": "acestream://ca5dc251a58084fb9b9b4b1cc41cbf9768d28c1a",
     "titulo": ""
   },
   {
@@ -3466,7 +3466,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
+    "url": "acestream://e6449eaf0b1e3d22e2cf8967a24a76eca4386e80",
     "titulo": ""
   },
   {
@@ -3476,7 +3476,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
+    "url": "acestream://2d2bd9bef1ddf8443c414cda886cc7a282d8fd15",
     "titulo": ""
   },
   {
@@ -3486,7 +3486,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "3a7dc12a37229e29861b826f7935b2d7804b817b",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=3a7dc12a37229e29861b826f7935b2d7804b817b",
+    "url": "acestream://3a7dc12a37229e29861b826f7935b2d7804b817b",
     "titulo": ""
   },
   {
@@ -3496,7 +3496,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "aa3168cd64fa1cea8409dcd1ceb294659de70c00",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=aa3168cd64fa1cea8409dcd1ceb294659de70c00",
+    "url": "acestream://aa3168cd64fa1cea8409dcd1ceb294659de70c00",
     "titulo": ""
   },
   {
@@ -3506,7 +3506,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "45450f4522fc4ec373feac3bcab581c0a5877a16",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=45450f4522fc4ec373feac3bcab581c0a5877a16",
+    "url": "acestream://45450f4522fc4ec373feac3bcab581c0a5877a16",
     "titulo": ""
   },
   {
@@ -3516,7 +3516,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+    "url": "acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
     "titulo": ""
   },
   {
@@ -3526,7 +3526,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "6f9f2661c77e3d6fefcc59aa4354eafce7711903",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=6f9f2661c77e3d6fefcc59aa4354eafce7711903",
+    "url": "acestream://6f9f2661c77e3d6fefcc59aa4354eafce7711903",
     "titulo": ""
   },
   {
@@ -3536,7 +3536,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "909856c82facbcf43f3526c1b209183dd5dd91de",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=909856c82facbcf43f3526c1b209183dd5dd91de",
+    "url": "acestream://909856c82facbcf43f3526c1b209183dd5dd91de",
     "titulo": ""
   },
   {
@@ -3546,7 +3546,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "e39c5d28437407c7c0b3efb97634b2a877c820bb",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=e39c5d28437407c7c0b3efb97634b2a877c820bb",
+    "url": "acestream://e39c5d28437407c7c0b3efb97634b2a877c820bb",
     "titulo": ""
   },
   {
@@ -3556,7 +3556,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
+    "url": "acestream://58aa5c9ef0c976b07a2ea2a8cb56647dd6c822b3",
     "titulo": ""
   },
   {
@@ -3566,7 +3566,7 @@
     "etiqueta": "Enlace 1",
     "calidad": "",
     "hash": "8ba4bff3d47cb79e9046e9f4bb465992716964cd",
-    "url": "http://127.0.0.1:4001/ace/getstream?id=8ba4bff3d47cb79e9046e9f4bb465992716964cd",
+    "url": "acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd",
     "titulo": ""
   }
 ]
