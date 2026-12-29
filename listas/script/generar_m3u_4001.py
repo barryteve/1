@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """
-Extrae canales, grupos, calidades y hashes de AceStream desde
-https://gabriel-acestream.pages.dev/ (o acestream_ids.json / HTML embebido)
-y genera una lista M3U en listas/vigentes/4001 con enlaces acestream://
-respetando grupos y construyendo el nombre:
-  {canal sin logos} {Enl#} {calidad} {ultimos 4 digitos hash}
+Extrae canales, grupos, calidades y hashes de AceStream desde un JSON
+(p. ej. acestream_ids.json exportado desde el navegador) o HTML con tarjetas
+y genera una lista M3U en listas/vigentes/4001 con enlaces acestream://.
 """
 
 from __future__ import annotations
@@ -48,13 +46,11 @@ def strip_logos(text: str) -> str:
 
 
 def clean_channel_name(raw_name: str) -> str:
-    name = strip_logos(raw_name)
-    return name or "Canal AceStream"
+    return strip_logos(raw_name) or "Canal AceStream"
 
 
 def clean_group_name(raw_group: str) -> str:
-    grp = strip_logos(raw_group)
-    return grp or "General"
+    return strip_logos(raw_group) or "General"
 
 
 def format_etiqueta_short(etiqueta: str) -> str:
@@ -103,10 +99,28 @@ def extract_from_json_channels(obj: object, current_group: str = "") -> list[Lin
         if not isinstance(node, dict):
             return
 
-        raw_grp = node.get("grupo") or node.get("group") or node.get("categoria") or node.get("section") or grp or "General"
+        raw_grp = (
+            node.get("grupo")
+            or node.get("group")
+            or node.get("categoria")
+            or node.get("section")
+            or grp
+            or "General"
+        )
         next_grp = clean_group_name(str(raw_grp))
-        canal_raw = str(node.get("canal") or node.get("nombre") or node.get("name") or node.get("title") or "").strip()
-        id_canal = str(node.get("idCanal") or node.get("id_canal") or node.get("id") or "").strip()
+        canal_raw = str(
+            node.get("canal")
+            or node.get("nombre")
+            or node.get("name")
+            or node.get("title")
+            or ""
+        ).strip()
+        id_canal = str(
+            node.get("idCanal")
+            or node.get("id_canal")
+            or node.get("id")
+            or ""
+        ).strip()
 
         sub_lists_found = False
         for sk in ("enlaces", "streams", "links", "chips", "sources", "items", "channels", "canales"):
@@ -121,8 +135,19 @@ def extract_from_json_channels(obj: object, current_group: str = "") -> list[Lin
                         h = _extract_hash_from_dict(en)
                         if not h:
                             continue
-                        en_canal = str(en.get("canal") or en.get("nombre") or en.get("name") or canal_raw or "").strip()
-                        etiqueta = str(en.get("etiqueta") or en.get("enlace") or en.get("label") or f"Enlace {idx}").strip()
+                        en_canal = str(
+                            en.get("canal")
+                            or en.get("nombre")
+                            or en.get("name")
+                            or canal_raw
+                            or ""
+                        ).strip()
+                        etiqueta = str(
+                            en.get("etiqueta")
+                            or en.get("enlace")
+                            or en.get("label")
+                            or f"Enlace {idx}"
+                        ).strip()
                         calidad = str(en.get("calidad") or en.get("quality") or "").strip()
                         titulo = str(en.get("titulo") or en.get("title") or "").strip()
                         entries.append(
@@ -421,6 +446,11 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         default=os.getenv("ACE_DEDUPE_GLOBAL", "").lower() in {"1", "true", "yes"},
     )
+    parser.add_argument(
+        "--allow-empty",
+        action="store_true",
+        default=os.getenv("ACE_ALLOW_EMPTY", "").lower() in {"1", "true", "yes"},
+    )
     return parser.parse_args()
 
 
@@ -472,11 +502,14 @@ def main() -> int:
         return 1
 
     if not entries:
-        print(
-            f"AVISO: No se encontraron entradas estructuradas de AceStream (longitud={len(raw_content)}, inicio={raw_content[:120]!r}).",
-            file=sys.stderr,
+        msg = (
+            f"AVISO: No se encontraron entradas estructuradas de AceStream "
+            f"(longitud={len(raw_content)}, inicio={raw_content[:120]!r})."
         )
-        return 2
+        if not args.allow_empty:
+            print(msg, file=sys.stderr)
+            return 2
+        print(msg, file=sys.stderr)
 
     m3u_content = build_m3u(entries, args.stream_template, dedupe_global=args.dedupe_global)
     out_path = Path(args.out)
