@@ -203,6 +203,24 @@ def _extract_hash_from_dict(d: dict) -> str:
     return ""
 
 
+def _parse_json_lenient(raw_content: str) -> object | None:
+    stripped = raw_content.strip()
+    if not stripped:
+        return None
+    if stripped.startswith(("{", "[")):
+        try:
+            return json.loads(stripped)
+        except Exception:
+            pass
+    # Buscar JSON embebido en JS/HTML (ej. window.__DATA__ = [...] o const data = {...})
+    for m in re.finditer(r"(?:const|let|var|window\.[A-Za-z0-9_]+)\s+[A-Za-z0-9_]*\s*=\s*(\[.*?\]|\{.*?\})\s*;", raw_content, re.S):
+        try:
+            return json.loads(m.group(1))
+        except Exception:
+            continue
+    return None
+
+
 def extract_from_json_channels(obj: object, current_group: str = "") -> list[LinkEntry]:
     """Extrae entradas de múltiples estructuras JSON (lista raíz, dicts anidados, enlaces planos)."""
     entries: list[LinkEntry] = []
@@ -285,16 +303,17 @@ def extract_from_json_channels(obj: object, current_group: str = "") -> list[Lin
     return entries
 
 
+def _looks_like_html_document(raw_content: str) -> bool:
+    s = raw_content.lstrip().lower()
+    return s.startswith(("<!doctype html", "<html", "<head", "<body", "<script"))
+
+
 def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkEntry]:
-    stripped = raw_content.strip()
-    if stripped.startswith(("{", "[")):
-        try:
-            parsed = json.loads(stripped)
-            entries = extract_from_json_channels(parsed)
-            if entries:
-                return entries
-        except Exception:
-            pass
+    parsed = _parse_json_lenient(raw_content)
+    if parsed is not None:
+        entries = extract_from_json_channels(parsed)
+        if entries:
+            return entries
 
     parser = AceHtmlParser()
     parser.feed(raw_content)
@@ -311,35 +330,20 @@ def extract_entries(raw_content: str, base_url: str = DEFAULT_URL) -> list[LinkE
         else:
             full = base_url.rstrip("/") + "/" + src.lstrip("./")
         try:
-            blob = fetch_text(full, timeout=20).strip()
-            if blob.startswith(("{", "[")):
-                parsed = json.loads(blob)
-                entries = extract_from_json_channels(parsed)
+            blob = fetch_text(full, timeout=20)
+            p_blob = _parse_json_lenient(blob)
+            if p_blob is not None:
+                entries = extract_from_json_channels(p_blob)
                 if entries:
                     return entries
         except Exception:
             continue
 
-    # Fallback final: hashes sueltos de 40 hex si existe algún JSON/JS no estructurado
-    seen_h: set[str] = set()
-    fallback: list[LinkEntry] = []
-    for match in HEX40_ANYWHERE_RE.finditer(raw_content):
-        h = match.group(0).lower()
-        if h in seen_h:
-            continue
-        seen_h.add(h)
-        fallback.append(
-            LinkEntry(
-                grupo="General",
-                canal=f"AceStream {h[:8]}",
-                id_canal="",
-                etiqueta="Enlace 1",
-                calidad="",
-                hash_id=h,
-                titulo="",
-            )
-        )
-    return fallback
+    # Si es HTML/SPA sin datos parseados, NO caer en fallback de hashes sueltos sin grupo ni canal
+    if _looks_like_html_document(raw_content):
+        return []
+
+    return []
 
 
 def build_stream_url(template: str, hash_id: str) -> str:
@@ -414,19 +418,24 @@ def main() -> int:
 
     raw_content = ""
     last_err: Exception | None = None
+    entries: list[LinkEntry] = []
 
     try:
         if args.json_file:
             raw_content = Path(args.json_file).read_text(encoding="utf-8", errors="replace")
+            entries = extract_entries(raw_content, base_url=args.url)
         elif args.html_file:
             raw_content = Path(args.html_file).read_text(encoding="utf-8", errors="replace")
+            entries = extract_entries(raw_content, base_url=args.url)
         else:
             for candidate_url in _candidate_urls(args.url):
                 try:
                     txt = fetch_text(candidate_url, timeout=25)
                     if txt.strip():
                         raw_content = txt
-                        if extract_entries(raw_content, base_url=candidate_url):
+                        found = extract_entries(raw_content, base_url=candidate_url)
+                        if found:
+                            entries = found
                             break
                 except Exception as exc:
                     last_err = exc
@@ -439,10 +448,9 @@ def main() -> int:
         print(f"ERROR al obtener el contenido: {last_err}", file=sys.stderr)
         return 1
 
-    entries = extract_entries(raw_content, base_url=args.url)
     if not entries:
         print(
-            f"AVISO: No se encontraron hashes de AceStream (longitud={len(raw_content)}, inicio={raw_content[:120]!r}).",
+            f"AVISO: No se encontraron entradas estructuradas de AceStream (longitud={len(raw_content)}, inicio={raw_content[:120]!r}).",
             file=sys.stderr,
         )
         return 2
