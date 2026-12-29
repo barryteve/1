@@ -6,6 +6,23 @@ from playwright.sync_api import sync_playwright
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/"
 
+JS_EXPAND_AND_COUNT = r"""
+async () => {
+  // Intenta abrir botones típicos de "ver más" / "mostrar todos" sin romper navegación
+  for (const el of document.querySelectorAll('button, [role="button"]')) {
+    const txt = (el.textContent || '').trim().toLowerCase();
+    if (/ver\s+todo|mostrar\s+todo|cargar\s+m[aá]s|expandir|all/.test(txt) && txt.length < 40) {
+      try { el.click(); } catch (_) {}
+    }
+  }
+  return {
+    sections: document.querySelectorAll('section.group-section').length,
+    cards: document.querySelectorAll('article.card').length,
+    chips: document.querySelectorAll('article.card .chips .chip').length,
+  };
+}
+"""
+
 JS_EXTRACTOR = r"""
 () => {
   const hashRe = /^[a-f0-9]{40}$/i;
@@ -57,30 +74,53 @@ JS_EXTRACTOR = r"""
 }
 """
 
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", default=DEFAULT_URL)
     parser.add_argument("--out", required=True)
     args = parser.parse_args()
 
+    json_responses = []
+
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        page.goto(args.url, wait_until="networkidle", timeout=60000)
-        # Espera breve por si las tarjetas se pintan tras fetch/JS
+        page = browser.new_page(viewport={"width": 1440, "height": 900})
+
+        def on_response(resp):
+            ct = (resp.headers.get("content-type") or "").lower()
+            if "json" in ct or resp.url.endswith(".json"):
+                json_responses.append((resp.status, resp.url))
+
+        page.on("response", on_response)
+        page.goto(args.url, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_selector("article.card", timeout=30000)
+
+        # Scroll progresivo hasta que deje de crecer el número de chips/cards
+        prev_chips = -1
+        for _ in range(25):
+            stats = page.evaluate(JS_EXPAND_AND_COUNT)
+            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+            page.wait_for_timeout(600)
+            if stats["chips"] == prev_chips and stats["chips"] > 0:
+                break
+            prev_chips = stats["chips"]
+
+        print("Stats finales DOM:", stats)
+        print("Respuestas JSON detectadas:", json_responses[:15])
+
         rows = page.evaluate(JS_EXTRACTOR)
         browser.close()
 
-    if not isinstance(rows, list) or len(rows) == 0:
-        raise RuntimeError("No se extrajeron canales (rows vacío)")
+    if not rows:
+        raise RuntimeError("No se extrajeron canales")
 
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
-
     total_ids = sum(len(r.get("enlaces") or []) for r in rows)
     print(f"Canales: {len(rows)} | IDs: {total_ids} -> {out_path}")
+
 
 if __name__ == "__main__":
     try:
