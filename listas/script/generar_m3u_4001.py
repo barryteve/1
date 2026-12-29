@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Iterable
 
 DEFAULT_URL = "https://gabriel-acestream.pages.dev/acestream_ids.json"
-DEFAULT_OUT = "listas/vigentes/4001"
+DEFAULT_OUT = "listas/vigentes/4001.m3u"
 HASH_RE = re.compile(r"^[a-f0-9]{40}$", re.I)
 HEX40_ANYWHERE_RE = re.compile(r"(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])", re.I)
 BALL_EMOJIS_RE = re.compile(r"[⚽🏀🏈⚾🎾🏐🏉🎱🏓🏸🥊⛳🏏🏒🏑🥍🥌]+")
@@ -68,6 +68,12 @@ def build_display_name(entry: LinkEntry) -> str:
     if last4:
         partes.append(last4)
     return " ".join(partes).strip()
+
+
+def clean_group_name(raw_group: str) -> str:
+    grp = re.sub(r"[\U0001F1E6-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]+", " ", html.unescape(raw_group or "").strip())
+    grp = re.sub(r"\s+", " ", grp).strip(" -–—|·")
+    return grp or "General"
 
 
 class AceHtmlParser(HTMLParser):
