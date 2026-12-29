@@ -335,33 +335,39 @@ acestream://36820e768af871a66048cd702f8f3988683f6242
 acestream://b6e789be7b85bc63b7508cbe01a78c3722ec7aff
 #EXTINF:-1 tvg-id="futbol clubes::real madrid tv" tvg-name="Real Madrid TV" group-title="FÚTBOL | CLUBES",Real Madrid TV Enl2 1080p e3c5
 acestream://c077065de8837b84c0caec11f67ee7ad7141e3c5
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl1 720p 8ba4
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl1 22bb
+acestream://a0d5be039ed15c6212adc34c9258f3139efa22bb
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl2 720p 8ba4
 acestream://81726596472933c3dfc9b3cd31fef7d0716c8ba4
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl2 1080p 3027
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl3 1080p 3027
 acestream://e1e543b882178ea985f27285ec87c698d6553027
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl3 1080p 6bdb
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl4 1080p 6bdb
 acestream://44ec6bd666d3e040b20aa38368767fdf6da66bdb
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl4 1080p 3846
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl5 1080p 3846
 acestream://ceb3f44085baf9920961583ad01fe4a9f9cb3846
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl5 1080p 25f3
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl6 1080p 25f3
 acestream://197bc4543a34b3667c4bd0ae5756fdd0b1c525f3
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl6 720p c7b9
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl7 720p c7b9
 acestream://dd23f050bfa06aa868adbead83abbde73d1bc7b9
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl7 720p d679
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl8 720p d679
 acestream://8033aae52386138bac76bd7a16b8c1ab67bcd679
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl8 1080p 2d5d
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl9 1080p 2d5d
 acestream://f460b9c1b77222ac21b0e148f2b2c07791ce2d5d
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl9 1080p ae2b
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto" tvg-name="DAZN Baloncesto" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto Enl10 1080p ae2b
 acestream://e5b57c3919b1714f01cb6e5f1812d22aa87bae2b
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 2 Enl1 720p 5bf7
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 2 Enl1 c8ba
+acestream://aa9dff1aa53ad31d892559bd594c8d89aaadc8ba
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 2 Enl2 720p 5bf7
 acestream://0ddecad49d6b1d9546dd599514e9ccf9deb95bf7
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 2 Enl2 1080p 9018
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 2 Enl3 1080p 9018
 acestream://5bcde9c87de5db0614a77281d6ed437de27a9018
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 2 Enl3 720p e273
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 2 Enl4 720p e273
 acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 3" tvg-name="DAZN Baloncesto 3" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 3 Enl1 720p 965e
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 3" tvg-name="DAZN Baloncesto 3" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 3 Enl1 c9c1
+acestream://5e3c3a2c9e16e04a4ef26a1aad509e709d73c9c1
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 3" tvg-name="DAZN Baloncesto 3" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 3 Enl2 720p 965e
 acestream://9a55697bb16e7b5352e7a82456e4e67a5690965e
-#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 3" tvg-name="DAZN Baloncesto 3" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 3 Enl2 1080p 977c
+#EXTINF:-1 tvg-id="deportes baloncesto::dazn baloncesto 3" tvg-name="DAZN Baloncesto 3" group-title="DEPORTES | BALONCESTO",DAZN Baloncesto 3 Enl3 1080p 977c
 acestream://e4cc41e787e3f44bb766520a3b4b64e2baa5977c
 #EXTINF:-1 tvg-id="deportes baloncesto::m+ baloncesto" tvg-name="M+ Baloncesto" group-title="DEPORTES | BALONCESTO",M+ Baloncesto Enl1 1080p 0056
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
@@ -515,8 +521,8 @@ acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
 acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
 #EXTINF:-1 tvg-id="deportes internacional::setanta live 2 ru" tvg-name="Setanta Live 2 [RU]" group-title="DEPORTES | INTERNACIONAL",Setanta Live 2 [RU] Enl1 880c
 acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c
-#EXTINF:-1 tvg-id="deportes internacional::sky sports arena uk" tvg-name="Sky Sports Arena [UK]" group-title="DEPORTES | INTERNACIONAL",Sky Sports Arena [UK] Enl1 b79c
-acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c
+#EXTINF:-1 tvg-id="deportes internacional::sky darts" tvg-name="Sky Darts" group-title="DEPORTES | INTERNACIONAL",Sky Darts Enl1 0b6d
+acestream://52fe6fd8dc7046432aea1e85353a2fb0096d0b6d
 #EXTINF:-1 tvg-id="deportes movistar::m+ deportes" tvg-name="M+ Deportes" group-title="DEPORTES | MOVISTAR",M+ Deportes Enl1 720p 660a
 acestream://41446170bcb67823481f395a55ac89eab981660a
 #EXTINF:-1 tvg-id="deportes movistar::m+ deportes" tvg-name="M+ Deportes" group-title="DEPORTES | MOVISTAR",M+ Deportes Enl2 720p be9b

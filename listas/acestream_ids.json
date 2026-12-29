@@ -1,29 +1,29 @@
 [
   {
     "grupo": "FÚTBOL | LALIGA",
-    "canal": "⚽ DAZN LaLiga",
+    "canal": "DAZN LaLiga",
     "idCanal": "futbol laliga::dazn laliga",
     "enlaces": [
       {
         "etiqueta": "Enlace 1",
         "calidad": "1080p",
-        "id": "3097d7e7ff0fe414711ee067a841168b6f5671cb",
-        "acestream": "acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb",
-        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 1"
+        "id": "dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+        "acestream": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 1 ⭐"
       },
       {
         "etiqueta": "Enlace 2",
         "calidad": "1080p",
-        "id": "3b3634a62aefad855c4ef988797430e11792e551",
-        "acestream": "acestream://3b3634a62aefad855c4ef988797430e11792e551",
-        "titulo": "⚽ DAZN LaLiga 1 · 1080p ** · Enlace 2"
+        "id": "3097d7e7ff0fe414711ee067a841168b6f5671cb",
+        "acestream": "acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 2"
       },
       {
         "etiqueta": "Enlace 3",
         "calidad": "1080p",
-        "id": "dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
-        "acestream": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
-        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 3 ⭐"
+        "id": "3b3634a62aefad855c4ef988797430e11792e551",
+        "acestream": "acestream://3b3634a62aefad855c4ef988797430e11792e551",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p ** · Enlace 3"
       },
       {
         "etiqueta": "Enlace 4",
@@ -92,7 +92,7 @@
   },
   {
     "grupo": "FÚTBOL | LALIGA",
-    "canal": "⚽ M+ LaLiga",
+    "canal": "M+ LaLiga",
     "idCanal": "futbol laliga::m+ laliga",
     "enlaces": [
       {
@@ -337,7 +337,7 @@
   },
   {
     "grupo": "FÚTBOL | LALIGA",
-    "canal": "⚽ Sky Sports LaLiga",
+    "canal": "Sky Sports LaLiga",
     "idCanal": "futbol laliga::sky sports laliga",
     "enlaces": [
       {
@@ -365,7 +365,7 @@
   },
   {
     "grupo": "FÚTBOL | LALIGA",
-    "canal": "⚽ DAZN LaLiga 2",
+    "canal": "DAZN LaLiga 2",
     "idCanal": "futbol laliga::dazn laliga 2",
     "enlaces": [
       {
@@ -428,7 +428,7 @@
   },
   {
     "grupo": "FÚTBOL | LALIGA",
-    "canal": "⚽ M+ LaLiga 2",
+    "canal": "M+ LaLiga 2",
     "idCanal": "futbol laliga::m+ laliga 2",
     "enlaces": [
       {
@@ -491,7 +491,7 @@
   },
   {
     "grupo": "FÚTBOL | LALIGA",
-    "canal": "⚽ M+ LaLiga 3",
+    "canal": "M+ LaLiga 3",
     "idCanal": "futbol laliga::m+ laliga 3",
     "enlaces": [
       {
@@ -547,7 +547,7 @@
   },
   {
     "grupo": "FÚTBOL | LALIGA",
-    "canal": "⚽ M+ LaLiga 4",
+    "canal": "M+ LaLiga 4",
     "idCanal": "futbol laliga::m+ laliga 4",
     "enlaces": [
       {
@@ -596,7 +596,7 @@
   },
   {
     "grupo": "FÚTBOL | HYPERMOTION",
-    "canal": "⚽ LaLiga TV Hypermotion",
+    "canal": "LaLiga TV Hypermotion",
     "idCanal": "futbol hypermotion::laliga tv hypermotion",
     "enlaces": [
       {
@@ -666,7 +666,7 @@
   },
   {
     "grupo": "FÚTBOL | HYPERMOTION",
-    "canal": "⚽ LaLiga TV Hypermotion 2",
+    "canal": "LaLiga TV Hypermotion 2",
     "idCanal": "futbol hypermotion::laliga tv hypermotion 2",
     "enlaces": [
       {
@@ -694,7 +694,7 @@
   },
   {
     "grupo": "FÚTBOL | HYPERMOTION",
-    "canal": "⚽ LaLiga TV Hypermotion 3",
+    "canal": "LaLiga TV Hypermotion 3",
     "idCanal": "futbol hypermotion::laliga tv hypermotion 3",
     "enlaces": [
       {
@@ -708,7 +708,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ SkySP PL [UK]",
+    "canal": "SkySP PL [UK]",
     "idCanal": "futbol internacional::skysp pl uk",
     "enlaces": [
       {
@@ -722,7 +722,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ Sky Sports Football [UK]",
+    "canal": "Sky Sports Football [UK]",
     "idCanal": "futbol internacional::sky sports football uk",
     "enlaces": [
       {
@@ -736,7 +736,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ Sky Sports Main Event [UK]",
+    "canal": "Sky Sports Main Event [UK]",
     "idCanal": "futbol internacional::sky sports main event uk",
     "enlaces": [
       {
@@ -750,7 +750,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "🏆 DAZN 1 Portugal",
+    "canal": "DAZN 1 Portugal",
     "idCanal": "futbol internacional::dazn 1 portugal",
     "enlaces": [
       {
@@ -764,7 +764,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ DAZN 2 Portugal",
+    "canal": "DAZN 2 Portugal",
     "idCanal": "futbol internacional::dazn 2 portugal",
     "enlaces": [
       {
@@ -778,7 +778,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ DAZN 1 Alemania",
+    "canal": "DAZN 1 Alemania",
     "idCanal": "futbol internacional::dazn 1 alemania",
     "enlaces": [
       {
@@ -792,7 +792,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ Матч! Футбол 1 ( original ) [RU]",
+    "canal": "Матч! Футбол 1 ( original ) [RU]",
     "idCanal": "futbol internacional::матч футбол 1 original ru",
     "enlaces": [
       {
@@ -806,7 +806,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ MATCH! Football 2",
+    "canal": "MATCH! Football 2",
     "idCanal": "futbol internacional::match football 2",
     "enlaces": [
       {
@@ -820,7 +820,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ MATCH! Football 2 (HD)",
+    "canal": "MATCH! Football 2 (HD)",
     "idCanal": "futbol internacional::match football 2 hd",
     "enlaces": [
       {
@@ -834,7 +834,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ Матч! Футбол 3 ( original ) [RU]",
+    "canal": "Матч! Футбол 3 ( original ) [RU]",
     "idCanal": "futbol internacional::матч футбол 3 original ru",
     "enlaces": [
       {
@@ -848,7 +848,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ beIN SPORTS HD 1 [TR]",
+    "canal": "beIN SPORTS HD 1 [TR]",
     "idCanal": "futbol internacional::bein sports hd 1 tr",
     "enlaces": [
       {
@@ -862,7 +862,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ beIN Sports 3 TR",
+    "canal": "beIN Sports 3 TR",
     "idCanal": "futbol internacional::bein sports 3 tr",
     "enlaces": [
       {
@@ -876,7 +876,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ Polsat Sport",
+    "canal": "Polsat Sport",
     "idCanal": "futbol internacional::polsat sport",
     "enlaces": [
       {
@@ -890,7 +890,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ Polsat Sport Premium 2 PL",
+    "canal": "Polsat Sport Premium 2 PL",
     "idCanal": "futbol internacional::polsat sport premium 2 pl",
     "enlaces": [
       {
@@ -904,7 +904,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ Athletic Eleven Sports 2",
+    "canal": "Athletic Eleven Sports 2",
     "idCanal": "futbol internacional::athletic eleven sports 2",
     "enlaces": [
       {
@@ -918,7 +918,7 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "⚽ Okko",
+    "canal": "Okko",
     "idCanal": "futbol internacional::okko",
     "enlaces": [
       {
@@ -939,7 +939,7 @@
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones",
+    "canal": "M+ Liga de Campeones",
     "idCanal": "futbol liga de campeones::m+ liga de campeones",
     "enlaces": [
       {
@@ -1020,17 +1020,17 @@
         "titulo": "⚽ M+ Liga de Campeones · Enlace 11"
       },
       {
-        "etiqueta": "Enlace 14",
+        "etiqueta": "Enlace 12",
         "calidad": "",
         "id": "91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920",
         "acestream": "acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920",
-        "titulo": "⚽ M+ Liga de Campeones · Enlace 14"
+        "titulo": "⚽ M+ Liga de Campeones · Enlace 12"
       }
     ]
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 2",
+    "canal": "M+ Liga de Campeones 2",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 2",
     "enlaces": [
       {
@@ -1114,7 +1114,7 @@
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 3",
+    "canal": "M+ Liga de Campeones 3",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 3",
     "enlaces": [
       {
@@ -1177,7 +1177,7 @@
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 4",
+    "canal": "M+ Liga de Campeones 4",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 4",
     "enlaces": [
       {
@@ -1205,7 +1205,7 @@
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 5",
+    "canal": "M+ Liga de Campeones 5",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 5",
     "enlaces": [
       {
@@ -1223,17 +1223,17 @@
         "titulo": "⚽ M+ Liga de Campeones 5 · SD · Enlace 2"
       },
       {
-        "etiqueta": "Enlace 4",
+        "etiqueta": "Enlace 3",
         "calidad": "1080p",
         "id": "42464375d3070ef1cbba2e7b2106bf8c80037076",
         "acestream": "acestream://42464375d3070ef1cbba2e7b2106bf8c80037076",
-        "titulo": "⚽ M+ Liga de Campeones 5 · 1080p · Enlace 4"
+        "titulo": "⚽ M+ Liga de Campeones 5 · 1080p · Enlace 3"
       }
     ]
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 6",
+    "canal": "M+ Liga de Campeones 6",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 6",
     "enlaces": [
       {
@@ -1251,17 +1251,17 @@
         "titulo": "⚽ M+ Liga de Campeones 6 · SD · Enlace 2"
       },
       {
-        "etiqueta": "Enlace 4",
+        "etiqueta": "Enlace 3",
         "calidad": "1080p",
         "id": "062d160d570b01bcb2b3fb033a0ae5977bbb9beb",
         "acestream": "acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb",
-        "titulo": "⚽ M+ Liga de Campeones 6 · 1080p · Enlace 4"
+        "titulo": "⚽ M+ Liga de Campeones 6 · 1080p · Enlace 3"
       }
     ]
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 7",
+    "canal": "M+ Liga de Campeones 7",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 7",
     "enlaces": [
       {
@@ -1286,17 +1286,17 @@
         "titulo": "⚽ M+ Liga de Campeones 7 · SD · Enlace 3"
       },
       {
-        "etiqueta": "Enlace 5",
+        "etiqueta": "Enlace 4",
         "calidad": "1080p",
         "id": "57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a",
         "acestream": "acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a",
-        "titulo": "⚽ M+ Liga de Campeones 7 · 1080p · Enlace 5"
+        "titulo": "⚽ M+ Liga de Campeones 7 · 1080p · Enlace 4"
       }
     ]
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 8",
+    "canal": "M+ Liga de Campeones 8",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 8",
     "enlaces": [
       {
@@ -1314,17 +1314,17 @@
         "titulo": "⚽ M+ Liga de Campeones 8 · SD · Enlace 2"
       },
       {
-        "etiqueta": "Enlace 4",
+        "etiqueta": "Enlace 3",
         "calidad": "1080p",
         "id": "9732997a3f8e243f8a4b2bb780892909b32f9990",
         "acestream": "acestream://9732997a3f8e243f8a4b2bb780892909b32f9990",
-        "titulo": "⚽ M+ Liga de Campeones 8 · 1080p · Enlace 4"
+        "titulo": "⚽ M+ Liga de Campeones 8 · 1080p · Enlace 3"
       }
     ]
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 9",
+    "canal": "M+ Liga de Campeones 9",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 9",
     "enlaces": [
       {
@@ -1342,17 +1342,17 @@
         "titulo": "⚽ M+ Liga de Campeones 9 · SD · Enlace 2"
       },
       {
-        "etiqueta": "Enlace 4",
+        "etiqueta": "Enlace 3",
         "calidad": "1080p",
         "id": "7bd9eb646507e01086eb535511f378a75b8bea63",
         "acestream": "acestream://7bd9eb646507e01086eb535511f378a75b8bea63",
-        "titulo": "⚽ M+ Liga de Campeones 9 · 1080p · Enlace 4"
+        "titulo": "⚽ M+ Liga de Campeones 9 · 1080p · Enlace 3"
       }
     ]
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 10",
+    "canal": "M+ Liga de Campeones 10",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 10",
     "enlaces": [
       {
@@ -1363,17 +1363,17 @@
         "titulo": "⚽ M+ Liga de Campeones 10 · SD · Enlace 1"
       },
       {
-        "etiqueta": "Enlace 3",
+        "etiqueta": "Enlace 2",
         "calidad": "1080p",
         "id": "927ddafbf6c37881023b3a9dec3c4a26480d488f",
         "acestream": "acestream://927ddafbf6c37881023b3a9dec3c4a26480d488f",
-        "titulo": "⚽ M+ Liga de Campeones 10 · 1080p · Enlace 3"
+        "titulo": "⚽ M+ Liga de Campeones 10 · 1080p · Enlace 2"
       }
     ]
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 11",
+    "canal": "M+ Liga de Campeones 11",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 11",
     "enlaces": [
       {
@@ -1387,7 +1387,7 @@
   },
   {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
-    "canal": "⚽ M+ Liga de Campeones 12",
+    "canal": "M+ Liga de Campeones 12",
     "idCanal": "futbol liga de campeones::m+ liga de campeones 12",
     "enlaces": [
       {
@@ -1401,7 +1401,7 @@
   },
   {
     "grupo": "FÚTBOL | RFEF",
-    "canal": "⚽ RFEF TV",
+    "canal": "RFEF TV",
     "idCanal": "futbol rfef::rfef tv",
     "enlaces": [
       {
@@ -1436,7 +1436,7 @@
   },
   {
     "grupo": "FÚTBOL | CLUBES",
-    "canal": "⚽ Real Madrid TV",
+    "canal": "Real Madrid TV",
     "idCanal": "futbol clubes::real madrid tv",
     "enlaces": [
       {
@@ -1457,67 +1457,74 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 DAZN Baloncesto",
+    "canal": "DAZN Baloncesto",
     "idCanal": "deportes baloncesto::dazn baloncesto",
     "enlaces": [
       {
         "etiqueta": "Enlace 1",
-        "calidad": "720p",
-        "id": "81726596472933c3dfc9b3cd31fef7d0716c8ba4",
-        "acestream": "acestream://81726596472933c3dfc9b3cd31fef7d0716c8ba4",
-        "titulo": "🏀 DAZN Baloncesto · 720p ** · Enlace 1"
+        "calidad": "",
+        "id": "a0d5be039ed15c6212adc34c9258f3139efa22bb",
+        "acestream": "acestream://a0d5be039ed15c6212adc34c9258f3139efa22bb",
+        "titulo": "🏀 DAZN Baloncesto · Enlace 1 ⭐"
       },
       {
         "etiqueta": "Enlace 2",
-        "calidad": "1080p",
-        "id": "e1e543b882178ea985f27285ec87c698d6553027",
-        "acestream": "acestream://e1e543b882178ea985f27285ec87c698d6553027",
-        "titulo": "🏀 DAZN Baloncesto · 1080p ** · Enlace 2"
+        "calidad": "720p",
+        "id": "81726596472933c3dfc9b3cd31fef7d0716c8ba4",
+        "acestream": "acestream://81726596472933c3dfc9b3cd31fef7d0716c8ba4",
+        "titulo": "🏀 DAZN Baloncesto · 720p ** · Enlace 2"
       },
       {
         "etiqueta": "Enlace 3",
         "calidad": "1080p",
-        "id": "44ec6bd666d3e040b20aa38368767fdf6da66bdb",
-        "acestream": "acestream://44ec6bd666d3e040b20aa38368767fdf6da66bdb",
-        "titulo": "🏀 DAZN Baloncesto · 1080p · Enlace 3"
+        "id": "e1e543b882178ea985f27285ec87c698d6553027",
+        "acestream": "acestream://e1e543b882178ea985f27285ec87c698d6553027",
+        "titulo": "🏀 DAZN Baloncesto · 1080p ** · Enlace 3"
       },
       {
         "etiqueta": "Enlace 4",
         "calidad": "1080p",
-        "id": "ceb3f44085baf9920961583ad01fe4a9f9cb3846",
-        "acestream": "acestream://ceb3f44085baf9920961583ad01fe4a9f9cb3846",
+        "id": "44ec6bd666d3e040b20aa38368767fdf6da66bdb",
+        "acestream": "acestream://44ec6bd666d3e040b20aa38368767fdf6da66bdb",
         "titulo": "🏀 DAZN Baloncesto · 1080p · Enlace 4"
       },
       {
         "etiqueta": "Enlace 5",
         "calidad": "1080p",
-        "id": "197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
-        "acestream": "acestream://197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+        "id": "ceb3f44085baf9920961583ad01fe4a9f9cb3846",
+        "acestream": "acestream://ceb3f44085baf9920961583ad01fe4a9f9cb3846",
         "titulo": "🏀 DAZN Baloncesto · 1080p · Enlace 5"
       },
       {
         "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+        "acestream": "acestream://197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+        "titulo": "🏀 DAZN Baloncesto · 1080p · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
         "calidad": "720p",
         "id": "dd23f050bfa06aa868adbead83abbde73d1bc7b9",
         "acestream": "acestream://dd23f050bfa06aa868adbead83abbde73d1bc7b9",
         "titulo": "🏀 DAZN Baloncesto · 720p * · Enlace adicional 🆕 NEW"
       },
       {
-        "etiqueta": "Enlace 7",
+        "etiqueta": "Enlace 8",
         "calidad": "720p",
         "id": "8033aae52386138bac76bd7a16b8c1ab67bcd679",
         "acestream": "acestream://8033aae52386138bac76bd7a16b8c1ab67bcd679",
         "titulo": "🏀 DAZN Baloncesto · 720p ** · Enlace adicional 🆕 NEW"
       },
       {
-        "etiqueta": "Enlace 8",
+        "etiqueta": "Enlace 9",
         "calidad": "1080p",
         "id": "f460b9c1b77222ac21b0e148f2b2c07791ce2d5d",
         "acestream": "acestream://f460b9c1b77222ac21b0e148f2b2c07791ce2d5d",
         "titulo": "🏀 DAZN Baloncesto · 1080p ** · Enlace adicional 1 🆕 NEW"
       },
       {
-        "etiqueta": "Enlace 9",
+        "etiqueta": "Enlace 10",
         "calidad": "1080p",
         "id": "e5b57c3919b1714f01cb6e5f1812d22aa87bae2b",
         "acestream": "acestream://e5b57c3919b1714f01cb6e5f1812d22aa87bae2b",
@@ -1527,7 +1534,7 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 M+ Baloncesto",
+    "canal": "M+ Baloncesto",
     "idCanal": "deportes baloncesto::m+ baloncesto",
     "enlaces": [
       {
@@ -1548,25 +1555,32 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 DAZN Baloncesto 2",
+    "canal": "DAZN Baloncesto 2",
     "idCanal": "deportes baloncesto::dazn baloncesto 2",
     "enlaces": [
       {
         "etiqueta": "Enlace 1",
-        "calidad": "720p",
-        "id": "0ddecad49d6b1d9546dd599514e9ccf9deb95bf7",
-        "acestream": "acestream://0ddecad49d6b1d9546dd599514e9ccf9deb95bf7",
-        "titulo": "🏀 DAZN Baloncesto 2 · 720p * · Enlace 1 🆕 NEW"
+        "calidad": "",
+        "id": "aa9dff1aa53ad31d892559bd594c8d89aaadc8ba",
+        "acestream": "acestream://aa9dff1aa53ad31d892559bd594c8d89aaadc8ba",
+        "titulo": "🏀 DAZN Baloncesto 2 · Enlace 1 ⭐"
       },
       {
         "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "0ddecad49d6b1d9546dd599514e9ccf9deb95bf7",
+        "acestream": "acestream://0ddecad49d6b1d9546dd599514e9ccf9deb95bf7",
+        "titulo": "🏀 DAZN Baloncesto 2 · 720p * · Enlace 2 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 3",
         "calidad": "1080p",
         "id": "5bcde9c87de5db0614a77281d6ed437de27a9018",
         "acestream": "acestream://5bcde9c87de5db0614a77281d6ed437de27a9018",
         "titulo": "🏀 DAZN Baloncesto 2 · 1080p ** · Enlace adicional 🆕 NEW"
       },
       {
-        "etiqueta": "Enlace 3",
+        "etiqueta": "Enlace 4",
         "calidad": "720p",
         "id": "09ee8afc1d9b468d3b470c682cfcacd58a95e273",
         "acestream": "acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273",
@@ -1576,28 +1590,35 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 DAZN Baloncesto 3",
+    "canal": "DAZN Baloncesto 3",
     "idCanal": "deportes baloncesto::dazn baloncesto 3",
     "enlaces": [
       {
         "etiqueta": "Enlace 1",
-        "calidad": "720p",
-        "id": "9a55697bb16e7b5352e7a82456e4e67a5690965e",
-        "acestream": "acestream://9a55697bb16e7b5352e7a82456e4e67a5690965e",
-        "titulo": "🏀 DAZN Baloncesto 3 · 720p * · Enlace 1"
+        "calidad": "",
+        "id": "5e3c3a2c9e16e04a4ef26a1aad509e709d73c9c1",
+        "acestream": "acestream://5e3c3a2c9e16e04a4ef26a1aad509e709d73c9c1",
+        "titulo": "🏀 DAZN Baloncesto 3 · Enlace 1 ⭐"
       },
       {
         "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "9a55697bb16e7b5352e7a82456e4e67a5690965e",
+        "acestream": "acestream://9a55697bb16e7b5352e7a82456e4e67a5690965e",
+        "titulo": "🏀 DAZN Baloncesto 3 · 720p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
         "calidad": "1080p",
         "id": "e4cc41e787e3f44bb766520a3b4b64e2baa5977c",
         "acestream": "acestream://e4cc41e787e3f44bb766520a3b4b64e2baa5977c",
-        "titulo": "🏀 DAZN Baloncesto 3 · 1080p ** · Enlace 2"
+        "titulo": "🏀 DAZN Baloncesto 3 · 1080p ** · Enlace 3"
       }
     ]
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 M+ Baloncesto 2",
+    "canal": "M+ Baloncesto 2",
     "idCanal": "deportes baloncesto::m+ baloncesto 2",
     "enlaces": [
       {
@@ -1618,7 +1639,7 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 M+ Baloncesto 3",
+    "canal": "M+ Baloncesto 3",
     "idCanal": "deportes baloncesto::m+ baloncesto 3",
     "enlaces": [
       {
@@ -1639,7 +1660,7 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 M+ Baloncesto 4",
+    "canal": "M+ Baloncesto 4",
     "idCanal": "deportes baloncesto::m+ baloncesto 4",
     "enlaces": [
       {
@@ -1660,7 +1681,7 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 NBA ESPN",
+    "canal": "NBA ESPN",
     "idCanal": "deportes baloncesto::nba espn",
     "enlaces": [
       {
@@ -1681,7 +1702,7 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 NBA League Pass",
+    "canal": "NBA League Pass",
     "idCanal": "deportes baloncesto::nba league pass",
     "enlaces": [
       {
@@ -1730,7 +1751,7 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 NBA TV [US]",
+    "canal": "NBA TV [US]",
     "idCanal": "deportes baloncesto::nba tv us",
     "enlaces": [
       {
@@ -1744,7 +1765,7 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
-    "canal": "🏀 Мир Баскетбола [RU]",
+    "canal": "Мир Баскетбола [RU]",
     "idCanal": "deportes baloncesto::мир баскетбола ru",
     "enlaces": [
       {
@@ -1758,7 +1779,7 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "⚽ DAZN 1 Alemania",
+    "canal": "DAZN 1 Alemania",
     "idCanal": "deportes dazn::dazn 1 alemania",
     "enlaces": [
       {
@@ -1772,7 +1793,7 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "🏆 DAZN 1",
+    "canal": "DAZN 1",
     "idCanal": "deportes dazn::dazn 1",
     "enlaces": [
       {
@@ -1807,7 +1828,7 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "🏆 DAZN 1 Portugal",
+    "canal": "DAZN 1 Portugal",
     "idCanal": "deportes dazn::dazn 1 portugal",
     "enlaces": [
       {
@@ -1821,7 +1842,7 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "🏆 DAZN 2",
+    "canal": "DAZN 2",
     "idCanal": "deportes dazn::dazn 2",
     "enlaces": [
       {
@@ -1849,7 +1870,7 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "🏆 DAZN 2 Portugal",
+    "canal": "DAZN 2 Portugal",
     "idCanal": "deportes dazn::dazn 2 portugal",
     "enlaces": [
       {
@@ -1863,7 +1884,7 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "🏆 DAZN 3",
+    "canal": "DAZN 3",
     "idCanal": "deportes dazn::dazn 3",
     "enlaces": [
       {
@@ -1877,7 +1898,7 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "🏆 DAZN 4",
+    "canal": "DAZN 4",
     "idCanal": "deportes dazn::dazn 4",
     "enlaces": [
       {
@@ -1933,7 +1954,7 @@
   },
   {
     "grupo": "DEPORTES | EUROSPORT",
-    "canal": "🏆 Eurosport 1",
+    "canal": "Eurosport 1",
     "idCanal": "deportes eurosport::eurosport 1",
     "enlaces": [
       {
@@ -1941,14 +1962,14 @@
         "calidad": "1080p",
         "id": "8d1dc57716dc46438dd8d682238082634278bcbf",
         "acestream": "acestream://8d1dc57716dc46438dd8d682238082634278bcbf",
-        "titulo": "🏆 Eurosport 1 · 1080p * · Enlace 1 ⭐"
+        "titulo": "🏆 Eurosport 1 · 1080p * · Enlace 1"
       },
       {
         "etiqueta": "Enlace 2",
         "calidad": "1080p",
         "id": "ec6fde2395a9f3a20fa5a5259da880050a445f2a",
         "acestream": "acestream://ec6fde2395a9f3a20fa5a5259da880050a445f2a",
-        "titulo": "🏆 Eurosport 1 · 1080p ** · Enlace 2 ⭐"
+        "titulo": "🏆 Eurosport 1 · 1080p ** · Enlace 2"
       },
       {
         "etiqueta": "Enlace 3",
@@ -1975,7 +1996,7 @@
   },
   {
     "grupo": "DEPORTES | EUROSPORT",
-    "canal": "🏆 Eurosport 2",
+    "canal": "Eurosport 2",
     "idCanal": "deportes eurosport::eurosport 2",
     "enlaces": [
       {
@@ -1989,7 +2010,7 @@
   },
   {
     "grupo": "DEPORTES | GOLF",
-    "canal": "⛳ M. Golf",
+    "canal": "M. Golf",
     "idCanal": "deportes golf::m golf",
     "enlaces": [
       {
@@ -2003,7 +2024,7 @@
   },
   {
     "grupo": "DEPORTES | GOLF",
-    "canal": "⛳ M+ Golf",
+    "canal": "M+ Golf",
     "idCanal": "deportes golf::m+ golf",
     "enlaces": [
       {
@@ -2031,7 +2052,7 @@
   },
   {
     "grupo": "DEPORTES | GOLF",
-    "canal": "⛳ M+ Golf 2",
+    "canal": "M+ Golf 2",
     "idCanal": "deportes golf::m+ golf 2",
     "enlaces": [
       {
@@ -2052,7 +2073,21 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 AMAZON PRIME VIDEO 6 HD [BE]",
+    "canal": "Sky Darts",
+    "idCanal": "deportes internacional::sky darts",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "52fe6fd8dc7046432aea1e85353a2fb0096d0b6d",
+        "acestream": "acestream://52fe6fd8dc7046432aea1e85353a2fb0096d0b6d",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "AMAZON PRIME VIDEO 6 HD [BE]",
     "idCanal": "deportes internacional::amazon prime video 6 hd be",
     "enlaces": [
       {
@@ -2066,7 +2101,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 beIN Sports 1 [BE]",
+    "canal": "beIN Sports 1 [BE]",
     "idCanal": "deportes internacional::bein sports 1 be",
     "enlaces": [
       {
@@ -2080,7 +2115,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 beIN Sports 2 [BE]",
+    "canal": "beIN Sports 2 [BE]",
     "idCanal": "deportes internacional::bein sports 2 be",
     "enlaces": [
       {
@@ -2094,7 +2129,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 beIN Sports 3 [BE]",
+    "canal": "beIN Sports 3 [BE]",
     "idCanal": "deportes internacional::bein sports 3 be",
     "enlaces": [
       {
@@ -2108,7 +2143,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 beIN Sports TR",
+    "canal": "beIN Sports TR",
     "idCanal": "deportes internacional::bein sports tr",
     "enlaces": [
       {
@@ -2122,7 +2157,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 BT Sport / ESPN [UK]",
+    "canal": "BT Sport / ESPN [UK]",
     "idCanal": "deportes internacional::bt sport espn uk",
     "enlaces": [
       {
@@ -2136,7 +2171,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 BT Sport 1 [UK]",
+    "canal": "BT Sport 1 [UK]",
     "idCanal": "deportes internacional::bt sport 1 uk",
     "enlaces": [
       {
@@ -2150,7 +2185,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 BT Sport 3 [UK]",
+    "canal": "BT Sport 3 [UK]",
     "idCanal": "deportes internacional::bt sport 3 uk",
     "enlaces": [
       {
@@ -2164,7 +2199,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 DAZN 1 POR",
+    "canal": "DAZN 1 POR",
     "idCanal": "deportes internacional::dazn 1 por",
     "enlaces": [
       {
@@ -2178,7 +2213,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 DAZN 2 Portugal",
+    "canal": "DAZN 2 Portugal",
     "idCanal": "deportes internacional::dazn 2 portugal",
     "enlaces": [
       {
@@ -2192,7 +2227,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 DAZN2",
+    "canal": "DAZN2",
     "idCanal": "deportes internacional::dazn2",
     "enlaces": [
       {
@@ -2206,7 +2241,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 DAZN3",
+    "canal": "DAZN3",
     "idCanal": "deportes internacional::dazn3",
     "enlaces": [
       {
@@ -2220,7 +2255,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 DAZN4",
+    "canal": "DAZN4",
     "idCanal": "deportes internacional::dazn4",
     "enlaces": [
       {
@@ -2234,7 +2269,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 Eleven Sports 3 [BE]",
+    "canal": "Eleven Sports 3 [BE]",
     "idCanal": "deportes internacional::eleven sports 3 be",
     "enlaces": [
       {
@@ -2248,7 +2283,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 Eleven Sports 4 [BE]",
+    "canal": "Eleven Sports 4 [BE]",
     "idCanal": "deportes internacional::eleven sports 4 be",
     "enlaces": [
       {
@@ -2262,7 +2297,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 Eleven Sports 5 [BE]",
+    "canal": "Eleven Sports 5 [BE]",
     "idCanal": "deportes internacional::eleven sports 5 be",
     "enlaces": [
       {
@@ -2276,7 +2311,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 Eleven Sports 6 [BE]",
+    "canal": "Eleven Sports 6 [BE]",
     "idCanal": "deportes internacional::eleven sports 6 be",
     "enlaces": [
       {
@@ -2290,7 +2325,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 ESPN [BE]",
+    "canal": "ESPN [BE]",
     "idCanal": "deportes internacional::espn be",
     "enlaces": [
       {
@@ -2304,7 +2339,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 ESPN 2 [BE]",
+    "canal": "ESPN 2 [BE]",
     "idCanal": "deportes internacional::espn 2 be",
     "enlaces": [
       {
@@ -2318,7 +2353,7 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "🏆 ESPN 4 [BE]",
+    "canal": "ESPN 4 [BE]",
     "idCanal": "deportes internacional::espn 4 be",
     "enlaces": [
       {
@@ -2331,8 +2366,162 @@
     ]
   },
   {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "ESPN HD [US]",
+    "idCanal": "deportes internacional::espn hd us",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "4b4907de51ec11087d4bed5876f2a0c68264f442",
+        "acestream": "acestream://4b4907de51ec11087d4bed5876f2a0c68264f442",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "ESPN2 [US]",
+    "idCanal": "deportes internacional::espn2 us",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "664eb5fe460b96941aed633959a845b185cd8394",
+        "acestream": "acestream://664eb5fe460b96941aed633959a845b185cd8394",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Eurosport 1 HD [RU]",
+    "idCanal": "deportes internacional::eurosport 1 hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "acestream": "acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Eurosport 2 HD [RU]",
+    "idCanal": "deportes internacional::eurosport 2 hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "acestream": "acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Fast&Funbox HD [RU]",
+    "idCanal": "deportes internacional::fast funbox hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "c811cde690d467a2e45d3c263c4f0960a3933d18",
+        "acestream": "acestream://c811cde690d467a2e45d3c263c4f0960a3933d18",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "FOX Sports 1 [US]",
+    "idCanal": "deportes internacional::fox sports 1 us",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "c9c062941fbecb16ce29437f346ea7177d720898",
+        "acestream": "acestream://c9c062941fbecb16ce29437f346ea7177d720898",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "FOX Sports 2 [US]",
+    "idCanal": "deportes internacional::fox sports 2 us",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "cba8d369eac629b577750edb90370cd1c5fb03b7",
+        "acestream": "acestream://cba8d369eac629b577750edb90370cd1c5fb03b7",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Premier Sports 1 [UK]",
+    "idCanal": "deportes internacional::premier sports 1 uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "acestream": "acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Premier Sports 2 UK",
+    "idCanal": "deportes internacional::premier sports 2 uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "acestream": "acestream://4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Setanta Live 1 [RU]",
+    "idCanal": "deportes internacional::setanta live 1 ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "acestream": "acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Setanta Live 2 [RU]",
+    "idCanal": "deportes internacional::setanta live 2 ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "acestream": "acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "titulo": ""
+      }
+    ]
+  },
+  {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M. Deportes",
+    "canal": "M. Deportes",
     "idCanal": "deportes movistar::m deportes",
     "enlaces": [
       {
@@ -2346,7 +2535,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M. Deportes 2",
+    "canal": "M. Deportes 2",
     "idCanal": "deportes movistar::m deportes 2",
     "enlaces": [
       {
@@ -2360,7 +2549,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M. Deportes 3",
+    "canal": "M. Deportes 3",
     "idCanal": "deportes movistar::m deportes 3",
     "enlaces": [
       {
@@ -2374,7 +2563,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M. Deportes 4",
+    "canal": "M. Deportes 4",
     "idCanal": "deportes movistar::m deportes 4",
     "enlaces": [
       {
@@ -2388,7 +2577,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M. Deportes 5",
+    "canal": "M. Deportes 5",
     "idCanal": "deportes movistar::m deportes 5",
     "enlaces": [
       {
@@ -2402,7 +2591,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M. Deportes 6",
+    "canal": "M. Deportes 6",
     "idCanal": "deportes movistar::m deportes 6",
     "enlaces": [
       {
@@ -2416,7 +2605,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Deportes",
+    "canal": "M+ Deportes",
     "idCanal": "deportes movistar::m+ deportes",
     "enlaces": [
       {
@@ -2451,7 +2640,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Deportes 2",
+    "canal": "M+ Deportes 2",
     "idCanal": "deportes movistar::m+ deportes 2",
     "enlaces": [
       {
@@ -2486,7 +2675,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Deportes 3",
+    "canal": "M+ Deportes 3",
     "idCanal": "deportes movistar::m+ deportes 3",
     "enlaces": [
       {
@@ -2514,7 +2703,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Deportes 4",
+    "canal": "M+ Deportes 4",
     "idCanal": "deportes movistar::m+ deportes 4",
     "enlaces": [
       {
@@ -2528,7 +2717,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Deportes 5",
+    "canal": "M+ Deportes 5",
     "idCanal": "deportes movistar::m+ deportes 5",
     "enlaces": [
       {
@@ -2549,7 +2738,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Deportes 6",
+    "canal": "M+ Deportes 6",
     "idCanal": "deportes movistar::m+ deportes 6",
     "enlaces": [
       {
@@ -2570,7 +2759,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Deportes 7",
+    "canal": "M+ Deportes 7",
     "idCanal": "deportes movistar::m+ deportes 7",
     "enlaces": [
       {
@@ -2598,7 +2787,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Deportes 8",
+    "canal": "M+ Deportes 8",
     "idCanal": "deportes movistar::m+ deportes 8",
     "enlaces": [
       {
@@ -2612,7 +2801,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Vamos",
+    "canal": "M+ Vamos",
     "idCanal": "deportes movistar::m+ vamos",
     "enlaces": [
       {
@@ -2640,7 +2829,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Vamos 2",
+    "canal": "M+ Vamos 2",
     "idCanal": "deportes movistar::m+ vamos 2",
     "enlaces": [
       {
@@ -2675,7 +2864,7 @@
   },
   {
     "grupo": "DEPORTES | MOVISTAR",
-    "canal": "🏆 M+ Vamos 3",
+    "canal": "M+ Vamos 3",
     "idCanal": "deportes movistar::m+ vamos 3",
     "enlaces": [
       {
@@ -2710,7 +2899,7 @@
   },
   {
     "grupo": "DEPORTES | TELEDEPORTE",
-    "canal": "🏆 Teledeporte",
+    "canal": "Teledeporte",
     "idCanal": "deportes teledeporte::teledeporte",
     "enlaces": [
       {
@@ -2731,7 +2920,7 @@
   },
   {
     "grupo": "DEPORTES | TENIS",
-    "canal": "🎾 Sky Sport Tennis",
+    "canal": "Sky Sport Tennis",
     "idCanal": "deportes tenis::sky sport tennis",
     "enlaces": [
       {
@@ -2752,7 +2941,7 @@
   },
   {
     "grupo": "DEPORTES | TENIS",
-    "canal": "🎾 SuperTennis",
+    "canal": "SuperTennis",
     "idCanal": "deportes tenis::supertennis",
     "enlaces": [
       {
@@ -2766,11 +2955,18 @@
   },
   {
     "grupo": "DEPORTES | TENIS",
-    "canal": "🎾 Tennis Channel",
+    "canal": "Tennis Channel",
     "idCanal": "deportes tenis::tennis channel",
     "enlaces": [
       {
-        "etiqueta": "Enlace 1",
+        "etiqueta": "Enlace 1 · Opción 1",
+        "calidad": "720p",
+        "id": "039fae21c9e7e5214d3d898cba80863e37e623ac",
+        "acestream": "acestream://039fae21c9e7e5214d3d898cba80863e37e623ac",
+        "titulo": "🎾 Tennis Channel HD · Enlace adicional ⭐"
+      },
+      {
+        "etiqueta": "Enlace 1 · Opción 2",
         "calidad": "1080p",
         "id": "f96f1d150f2005c5040c2c08a31d8d2483c96ebc",
         "acestream": "acestream://f96f1d150f2005c5040c2c08a31d8d2483c96ebc",
@@ -2782,19 +2978,12 @@
         "id": "1e6f2808b5604164736b8cf597744e8ddd4c4faf",
         "acestream": "acestream://1e6f2808b5604164736b8cf597744e8ddd4c4faf",
         "titulo": "🎾 Tennis Channel · 1080p ** · Enlace 2"
-      },
-      {
-        "etiqueta": "Enlace 3",
-        "calidad": "720p",
-        "id": "039fae21c9e7e5214d3d898cba80863e37e623ac",
-        "acestream": "acestream://039fae21c9e7e5214d3d898cba80863e37e623ac",
-        "titulo": "🎾 Tennis Channel HD · Enlace adicional ⭐"
       }
     ]
   },
   {
     "grupo": "DEPORTES | TOROS",
-    "canal": "🐂 Onetoro TV",
+    "canal": "Onetoro TV",
     "idCanal": "deportes toros::onetoro tv",
     "enlaces": [
       {
@@ -2808,7 +2997,7 @@
   },
   {
     "grupo": "DEPORTES | UFC",
-    "canal": "🥊 Paramount+ UFC",
+    "canal": "Paramount+ UFC",
     "idCanal": "deportes ufc::paramount+ ufc",
     "enlaces": [
       {
@@ -2850,7 +3039,7 @@
   },
   {
     "grupo": "DEPORTES | UFC",
-    "canal": "🥊 UFC HD [RU]",
+    "canal": "UFC HD [RU]",
     "idCanal": "deportes ufc::ufc hd ru",
     "enlaces": [
       {
@@ -2864,7 +3053,7 @@
   },
   {
     "grupo": "MOTOR | FÓRMULA 1",
-    "canal": "🏁 DAZN F1",
+    "canal": "DAZN F1",
     "idCanal": "motor formula 1::dazn f1",
     "enlaces": [
       {
@@ -2934,7 +3123,7 @@
   },
   {
     "grupo": "MOTOR | FÓRMULA 1",
-    "canal": "🏁 Sky Sport F1 [DE]",
+    "canal": "Sky Sport F1 [DE]",
     "idCanal": "motor formula 1::sky sport f1 de",
     "enlaces": [
       {
@@ -2948,7 +3137,7 @@
   },
   {
     "grupo": "MOTOR | MOTOGP",
-    "canal": "🏁 DAZN MotoGP",
+    "canal": "DAZN MotoGP",
     "idCanal": "motor motogp::dazn motogp",
     "enlaces": [
       {
@@ -3025,7 +3214,7 @@
   },
   {
     "grupo": "MOTOR | MOTOGP",
-    "canal": "🏁 Sky Sport MotoGP",
+    "canal": "Sky Sport MotoGP",
     "idCanal": "motor motogp::sky sport motogp",
     "enlaces": [
       {
@@ -3039,7 +3228,7 @@
   },
   {
     "grupo": "MOTOR | RALLYS",
-    "canal": "🏁 RALLY TV",
+    "canal": "RALLY TV",
     "idCanal": "motor rallys::rally tv",
     "enlaces": [
       {
@@ -3060,7 +3249,7 @@
   },
   {
     "grupo": "TELEVISIÓN | TDT",
-    "canal": "📺 Cuatro",
+    "canal": "Cuatro",
     "idCanal": "television tdt::cuatro",
     "enlaces": [
       {
@@ -3074,7 +3263,7 @@
   },
   {
     "grupo": "TELEVISIÓN | TDT",
-    "canal": "📺 La 1 TVE",
+    "canal": "La 1 TVE",
     "idCanal": "television tdt::la 1 tve",
     "enlaces": [
       {
@@ -3116,7 +3305,7 @@
   },
   {
     "grupo": "TELEVISIÓN | TDT",
-    "canal": "📺 La 2 TVE",
+    "canal": "La 2 TVE",
     "idCanal": "television tdt::la 2 tve",
     "enlaces": [
       {
@@ -3137,7 +3326,7 @@
   },
   {
     "grupo": "TELEVISIÓN | TDT",
-    "canal": "📺 Telecinco",
+    "canal": "Telecinco",
     "idCanal": "television tdt::telecinco",
     "enlaces": [
       {
@@ -3151,7 +3340,7 @@
   },
   {
     "grupo": "TELEVISIÓN | AUTONÓMICAS",
-    "canal": "📺 A Punt",
+    "canal": "A Punt",
     "idCanal": "television autonomicas::a punt",
     "enlaces": [
       {
@@ -3186,7 +3375,7 @@
   },
   {
     "grupo": "TELEVISIÓN | AUTONÓMICAS",
-    "canal": "📺 Esport3",
+    "canal": "Esport3",
     "idCanal": "television autonomicas::esport3",
     "enlaces": [
       {
@@ -3221,7 +3410,7 @@
   },
   {
     "grupo": "MOVISTAR | GENERAL",
-    "canal": "📺 M+ 0",
+    "canal": "M+ 0",
     "idCanal": "movistar general::m+ 0",
     "enlaces": [
       {
@@ -3235,7 +3424,7 @@
   },
   {
     "grupo": "MOVISTAR | GENERAL",
-    "canal": "📺 Movistar Plus+",
+    "canal": "Movistar Plus+",
     "idCanal": "movistar general::movistar plus+",
     "enlaces": [
       {
@@ -3284,7 +3473,7 @@
   },
   {
     "grupo": "DEPORTES | COMBATE",
-    "canal": "🥊 FightBox HD [RU]",
+    "canal": "FightBox HD [RU]",
     "idCanal": "deportes combate::fightbox hd ru",
     "enlaces": [
       {
@@ -3298,7 +3487,7 @@
   },
   {
     "grupo": "DEPORTES | COMBATE",
-    "canal": "🥊 M-1 Global [RU]",
+    "canal": "M-1 Global [RU]",
     "idCanal": "deportes combate::m 1 global ru",
     "enlaces": [
       {
@@ -3312,7 +3501,7 @@
   },
   {
     "grupo": "DEPORTES | COMBATE",
-    "canal": "🥊 Бокс ТВ [RU]",
+    "canal": "Бокс ТВ [RU]",
     "idCanal": "deportes combate::бокс тв ru",
     "enlaces": [
       {
@@ -3326,7 +3515,7 @@
   },
   {
     "grupo": "DEPORTES | COMBATE",
-    "canal": "🥊 Матч! Боец [RU]",
+    "canal": "Матч! Боец [RU]",
     "idCanal": "deportes combate::матч боец ru",
     "enlaces": [
       {
@@ -3340,7 +3529,7 @@
   },
   {
     "grupo": "DEPORTES | HOCKEY",
-    "canal": "🏒 КХЛ HD [RU]",
+    "canal": "КХЛ HD [RU]",
     "idCanal": "deportes hockey::кхл hd ru",
     "enlaces": [
       {
@@ -3354,7 +3543,7 @@
   },
   {
     "grupo": "DEPORTES | HOCKEY",
-    "canal": "🏒 КХЛ ТВ [RU]",
+    "canal": "КХЛ ТВ [RU]",
     "idCanal": "deportes hockey::кхл тв ru",
     "enlaces": [
       {
@@ -3368,7 +3557,7 @@
   },
   {
     "grupo": "DEPORTES | HOCKEY",
-    "canal": "🏒 Хоккейный HD [RU]",
+    "canal": "Хоккейный HD [RU]",
     "idCanal": "deportes hockey::хоккеиныи hd ru",
     "enlaces": [
       {
@@ -3382,7 +3571,7 @@
   },
   {
     "grupo": "DEPORTES | HÍPICA",
-    "canal": "🏇 Конный мир HD [RU]",
+    "canal": "Конный мир HD [RU]",
     "idCanal": "deportes hipica::конныи мир hd ru",
     "enlaces": [
       {
@@ -3396,7 +3585,7 @@
   },
   {
     "grupo": "DEPORTES | CRICKET",
-    "canal": "🏏 Sky Sports Cricket [UK]",
+    "canal": "Sky Sports Cricket [UK]",
     "idCanal": "deportes cricket::sky sports cricket uk",
     "enlaces": [
       {
