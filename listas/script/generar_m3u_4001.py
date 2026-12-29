@@ -318,42 +318,75 @@ def _looks_like_html_document(raw_content: str) -> bool:
 
 
 def _extract_from_html_loose(raw_content: str) -> list[LinkEntry]:
-    """Fallback estructurado para HTML grande: busca hashes acestream:// o data-hash/data-rating-hash cerca de nombres/grupos."""
+    """Extrae entradas de HTML cuando no coincide el parser estricto, buscando nombre de canal y grupo reales."""
     entries: list[LinkEntry] = []
     seen: set[str] = set()
 
-    # Detectar secciones o encabezados de grupo
-    group_matches = list(re.finditer(r'<(?:h[1-6]|div|span|section)[^>]*(?:group|section|title|header)[^>]*>(.*?)</(?:h[1-6]|div|span|section)>', raw_content, re.S | re.I))
-    groups = [(m.start(), clean_group_name(re.sub(r"<[^>]+>", " ", m.group(1)))) for m in group_matches]
+    # Detectar encabezados de grupo (excluyendo contenedores genéricos con mucho HTML)
+    group_matches = list(
+        re.finditer(
+            r'<(?:h[1-6]|div|span|section)[^>]*(?:group[-_ ]?(?:header|title|name)|section[-_ ]?title)[^>]*>(.*?)</(?:h[1-6]|div|span|section)>',
+            raw_content,
+            re.S | re.I,
+        )
+    )
+    groups: list[tuple[int, str]] = []
+    for m in group_matches:
+        txt = re.sub(r"<[^>]+>", " ", m.group(1))
+        txt = html.unescape(txt).strip()
+        if 1 < len(txt) <= 90:
+            gname = clean_group_name(txt)
+            if gname:
+                groups.append((m.start(), gname))
 
     def nearest_group(pos: int) -> str:
         cur = "General"
         for gpos, gname in groups:
-            if gpos <= pos and gname:
+            if gpos <= pos:
                 cur = gname
-            elif gpos > pos:
+            else:
                 break
         return cur
 
-    # Buscar bloques con acestream:// o atributos hash
-    for m in re.finditer(r'(?:acestream://|data-(?:rating-hash|hash|acestream)=["\x27]?)([a-f0-9]{40})', raw_content, re.I):
+    for m in re.finditer(
+        r'(?:acestream://|data-(?:rating-hash|hash|acestream)=["\x27]?)([a-f0-9]{40})',
+        raw_content,
+        re.I,
+    ):
         h = m.group(1).lower()
         if h in seen:
             continue
         seen.add(h)
-        start = max(0, m.start() - 600)
-        window = raw_content[start:m.end() + 200]
-        # Intentar extraer nombre de canal cercano
-        name_m = re.search(r'(?:channel-name|card-title|canal|nombre)[^>]*>([^<]{2,80})<', window, re.I)
-        canal = clean_channel_name(name_m.group(1)) if name_m else f"AceStream {h[:8]}"
-        qual_m = re.search(r'\b(4K|2160p|1080p|720p|540p|480p|HD|FHD|SD)\b', window, re.I)
+
+        start = max(0, m.start() - 900)
+        end = min(len(raw_content), m.end() + 300)
+        window = raw_content[start:end]
+
+        # Intentar extraer nombre real del canal desde atributos o elementos cercanos
+        canal = ""
+        for pat in (
+            r'data-(?:channel|canal|name|nombre)=["\x27]([^"\x27]{2,80})["\x27]',
+            r'(?:channel[-_ ]?name|card[-_ ]?title|canal[-_ ]?nombre|nombre[-_ ]?canal)[^>]*>\s*([^<]{2,80})<',
+            r'<h[2-6][^>]*>\s*([^<]{2,80})</h[2-6]>',
+            r'aria-label=["\x27]([^"\x27]{2,80})["\x27]',
+        ):
+            nm = re.search(pat, window, re.I)
+            if nm:
+                cand = clean_channel_name(nm.group(1))
+                if cand and not cand.lower().startswith(("enlace", "enl", "ver ", "copiar", "acestream ")):
+                    canal = cand
+                    break
+
+        qual_m = re.search(r"\b(4K|2160p|1080p|720p|540p|480p|HD|FHD|SD)\b", window, re.I)
         calidad = qual_m.group(1) if qual_m else ""
-        enl_m = re.search(r'\b(?:Enlace|Enl)\s*(\d+)\b', window, re.I)
+
+        enl_m = re.search(r"\b(?:Enlace|Enl)\s*(\d+)\b", window, re.I)
         etiqueta = f"Enlace {enl_m.group(1)}" if enl_m else "Enlace 1"
+
         entries.append(
             LinkEntry(
                 grupo=nearest_group(m.start()),
-                canal=canal,
+                canal=canal or f"AceStream {h[:8]}",
                 id_canal=h[:12],
                 etiqueta=etiqueta,
                 calidad=calidad,
