@@ -432,14 +432,13 @@ def parse_args() -> argparse.Namespace:
 
 
 def _candidate_urls(url: str) -> list[str]:
-    urls = [url]
-    base = url.rsplit("/", 1)[0] if "/" in url else url
+    urls = []
     for candidate in (
+        url,
         "https://gabriel-acestream.pages.dev/acestream_ids.json",
-        f"{base.rstrip('/')}/acestream_ids.json",
         "https://gabriel-acestream.pages.dev/",
     ):
-        if candidate not in urls:
+        if candidate and candidate not in urls:
             urls.append(candidate)
     return urls
 
