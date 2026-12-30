@@ -1022,6 +1022,174 @@
     ]
   },
   {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "MATCH! Football 2 (HD)",
+    "idCanal": "futbol internacional::match football 2 hd",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "acestream": "acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Футбол 3 ( original ) [RU]",
+    "idCanal": "futbol internacional::матч футбол 3 original ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "b6baa046075d82da300fc1b16de96067a8b9540e",
+        "acestream": "acestream://b6baa046075d82da300fc1b16de96067a8b9540e",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "МАТЧ! Планета [RU]",
+    "idCanal": "deportes internacional::матч планета ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "106c8656fca0ca91a696110467788d202d7111af",
+        "acestream": "acestream://106c8656fca0ca91a696110467788d202d7111af",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Арена HD [RU]",
+    "idCanal": "deportes internacional::матч арена hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "acestream": "acestream://a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Игра HD [RU]",
+    "idCanal": "deportes internacional::матч игра hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "acestream": "acestream://762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Премьер HD [RU]",
+    "idCanal": "deportes internacional::матч премьер hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
+        "acestream": "acestream://4b7c5f21b435d79c823e47572655a9c157a3ba12",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Страна [RU]",
+    "idCanal": "deportes internacional::матч страна ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+        "acestream": "acestream://ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Футбол HD [RU]",
+    "idCanal": "deportes internacional::футбол hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+        "acestream": "acestream://fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Футбольный HD [RU]",
+    "idCanal": "deportes internacional::футбольныи hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "92f8939c7bff6bcb7e6da39379bb3d7a6a76693f",
+        "acestream": "acestream://92f8939c7bff6bcb7e6da39379bb3d7a6a76693f",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "beIN SPORTS HD 1 [TR]",
+    "idCanal": "futbol internacional::bein sports hd 1 tr",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "118416583faa3fb4f03800173429b6b844b43a52",
+        "acestream": "acestream://118416583faa3fb4f03800173429b6b844b43a52",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "beIN Sports 3 TR",
+    "idCanal": "futbol internacional::bein sports 3 tr",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+        "acestream": "acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "beIN Sports 1 [BE]",
+    "idCanal": "deportes internacional::bein sports 1 be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "acestream": "acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "titulo": ""
+      }
+    ]
+  },
+  {
     "grupo": "FÚTBOL | LIGA DE CAMPEONES",
     "canal": "M+ Liga de Campeones",
     "idCanal": "futbol liga de campeones::m+ liga de campeones",
@@ -1765,6 +1933,34 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
+    "canal": "M+ Baloncesto 5",
+    "idCanal": "deportes baloncesto::m+ baloncesto 5",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d846180d0f999ca2bb44986d97574a50cebe90e6",
+        "acestream": "acestream://d846180d0f999ca2bb44986d97574a50cebe90e6",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "",
+        "id": "c79d5de9b633a9a8625cb3730743a224bba6fe30",
+        "acestream": "acestream://c79d5de9b633a9a8625cb3730743a224bba6fe30",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 2 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "",
+        "id": "2035b897d5f6b7d9a1ba87f307f1d0cd8673f16b",
+        "acestream": "acestream://2035b897d5f6b7d9a1ba87f307f1d0cd8673f16b",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
     "canal": "NBA ESPN",
     "idCanal": "deportes baloncesto::nba espn",
     "enlaces": [
@@ -2095,20 +2291,6 @@
         "calidad": "",
         "id": "26e31f091414fb036917a255b4adaf12b2f3da5b",
         "acestream": "acestream://26e31f091414fb036917a255b4adaf12b2f3da5b",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "beIN Sports 1 [BE]",
-    "idCanal": "deportes internacional::bein sports 1 be",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
-        "acestream": "acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
         "titulo": ""
       }
     ]
