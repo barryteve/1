@@ -750,6 +750,48 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Sky Sports Arena [UK]",
+    "idCanal": "deportes internacional::sky sports arena uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+        "acestream": "acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Sky Sport 2 HD [DE]",
+    "idCanal": "deportes internacional::sky sport 2 hd de",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "fc9f1f580da8f641a5991d44b399982a3a069f69",
+        "acestream": "acestream://fc9f1f580da8f641a5991d44b399982a3a069f69",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Sky Sport 1 HD [DE]",
+    "idCanal": "deportes internacional::sky sport 1 hd de",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "7c12288663069a12aff58f3f62e8ea47ab78c65d",
+        "acestream": "acestream://7c12288663069a12aff58f3f62e8ea47ab78c65d",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
     "canal": "DAZN 1 Portugal",
     "idCanal": "futbol internacional::dazn 1 portugal",
     "enlaces": [
@@ -786,6 +828,167 @@
         "calidad": "",
         "id": "897e73c9d578848f596585314ecb9ae067c0e229",
         "acestream": "acestream://897e73c9d578848f596585314ecb9ae067c0e229",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 1",
+    "idCanal": "deportes dazn::dazn 1",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "acestream": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "titulo": "🏆 DAZN 1 · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "",
+        "id": "c0937096c6fed5b4b85bc25d1f1349b1c82295ed",
+        "acestream": "acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed",
+        "titulo": "🏆 DAZN 1 · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "626f30abf7243049bbb9035218784265976d3108",
+        "acestream": "acestream://626f30abf7243049bbb9035218784265976d3108",
+        "titulo": "🏆 DAZN 1 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "bf63a4c8b96f3f75100c6863368bb142d6c67633",
+        "acestream": "acestream://bf63a4c8b96f3f75100c6863368bb142d6c67633",
+        "titulo": "🏆 DAZN 1 · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 2",
+    "idCanal": "deportes dazn::dazn 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "9b02402621c83b8b68f1d83a7bbb1b972b4abe5e",
+        "acestream": "acestream://9b02402621c83b8b68f1d83a7bbb1b972b4abe5e",
+        "titulo": "🏆 DAZN 2 · 720p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "b649d084ca326e77a26ce78d172a003e320bc4d7",
+        "acestream": "acestream://b649d084ca326e77a26ce78d172a003e320bc4d7",
+        "titulo": "🏆 DAZN 2 · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "55616eb11715c5ce83659f28e3aa191f95ff7cef",
+        "acestream": "acestream://55616eb11715c5ce83659f28e3aa191f95ff7cef",
+        "titulo": "🏆 DAZN 2 · 1080p ** · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 3",
+    "idCanal": "deportes dazn::dazn 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "21613b7686a0f8db244638039aa019ccac877005",
+        "acestream": "acestream://21613b7686a0f8db244638039aa019ccac877005",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 4",
+    "idCanal": "deportes dazn::dazn 4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "0d7002051dccb87105798f17d40baf2cc201a1a0",
+        "acestream": "acestream://0d7002051dccb87105798f17d40baf2cc201a1a0",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN2",
+    "idCanal": "deportes internacional::dazn2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "acestream": "acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN3",
+    "idCanal": "deportes internacional::dazn3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+        "acestream": "acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN4",
+    "idCanal": "deportes internacional::dazn4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+        "acestream": "acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Setanta Live 1 [RU]",
+    "idCanal": "deportes internacional::setanta live 1 ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "acestream": "acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Setanta Live 2 [RU]",
+    "idCanal": "deportes internacional::setanta live 2 ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "acestream": "acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c",
         "titulo": ""
       }
     ]
@@ -848,6 +1051,104 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "МАТЧ! Планета [RU]",
+    "idCanal": "deportes internacional::матч планета ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "106c8656fca0ca91a696110467788d202d7111af",
+        "acestream": "acestream://106c8656fca0ca91a696110467788d202d7111af",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Арена HD [RU]",
+    "idCanal": "deportes internacional::матч арена hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "acestream": "acestream://a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Игра HD [RU]",
+    "idCanal": "deportes internacional::матч игра hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "acestream": "acestream://762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Премьер HD [RU]",
+    "idCanal": "deportes internacional::матч премьер hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
+        "acestream": "acestream://4b7c5f21b435d79c823e47572655a9c157a3ba12",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Страна [RU]",
+    "idCanal": "deportes internacional::матч страна ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+        "acestream": "acestream://ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Футбол HD [RU]",
+    "idCanal": "deportes internacional::футбол hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+        "acestream": "acestream://fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Футбольный HD [RU]",
+    "idCanal": "deportes internacional::футбольныи hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "92f8939c7bff6bcb7e6da39379bb3d7a6a76693f",
+        "acestream": "acestream://92f8939c7bff6bcb7e6da39379bb3d7a6a76693f",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
     "canal": "beIN SPORTS HD 1 [TR]",
     "idCanal": "futbol internacional::bein sports hd 1 tr",
     "enlaces": [
@@ -876,64 +1177,15 @@
   },
   {
     "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "Polsat Sport",
-    "idCanal": "futbol internacional::polsat sport",
+    "canal": "beIN Sports 1 [BE]",
+    "idCanal": "deportes internacional::bein sports 1 be",
     "enlaces": [
       {
         "etiqueta": "Enlace 1",
         "calidad": "",
-        "id": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
-        "acestream": "acestream://4ce55db7e578ff52a6e526cf610e477464b8a99f",
+        "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "acestream": "acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
         "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "Polsat Sport Premium 2 PL",
-    "idCanal": "futbol internacional::polsat sport premium 2 pl",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "3147c586346aee00c005d1caa55204d38678c95f",
-        "acestream": "acestream://3147c586346aee00c005d1caa55204d38678c95f",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "Athletic Eleven Sports 2",
-    "idCanal": "futbol internacional::athletic eleven sports 2",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
-        "acestream": "acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "FÚTBOL | INTERNACIONAL",
-    "canal": "Okko",
-    "idCanal": "futbol internacional::okko",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c",
-        "acestream": "acestream://bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c",
-        "titulo": "⚽ Okko · Bayern de Múnich - Paderborn"
-      },
-      {
-        "etiqueta": "Enlace 2",
-        "calidad": "",
-        "id": "aca05dc506242324c1727525d0535ceda24f8dea",
-        "acestream": "acestream://aca05dc506242324c1727525d0535ceda24f8dea",
-        "titulo": "⚽ Okko · Toulouse - PSG"
       }
     ]
   },
@@ -1681,6 +1933,34 @@
   },
   {
     "grupo": "DEPORTES | BALONCESTO",
+    "canal": "M+ Baloncesto 5",
+    "idCanal": "deportes baloncesto::m+ baloncesto 5",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d846180d0f999ca2bb44986d97574a50cebe90e6",
+        "acestream": "acestream://d846180d0f999ca2bb44986d97574a50cebe90e6",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "",
+        "id": "c79d5de9b633a9a8625cb3730743a224bba6fe30",
+        "acestream": "acestream://c79d5de9b633a9a8625cb3730743a224bba6fe30",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 2 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "",
+        "id": "2035b897d5f6b7d9a1ba87f307f1d0cd8673f16b",
+        "acestream": "acestream://2035b897d5f6b7d9a1ba87f307f1d0cd8673f16b",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
     "canal": "NBA ESPN",
     "idCanal": "deportes baloncesto::nba espn",
     "enlaces": [
@@ -1779,55 +2059,6 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "DAZN 1 Alemania",
-    "idCanal": "deportes dazn::dazn 1 alemania",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "897e73c9d578848f596585314ecb9ae067c0e229",
-        "acestream": "acestream://897e73c9d578848f596585314ecb9ae067c0e229",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | DAZN",
-    "canal": "DAZN 1",
-    "idCanal": "deportes dazn::dazn 1",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "acestream": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "titulo": "🏆 DAZN 1 · Enlace 1 ⭐"
-      },
-      {
-        "etiqueta": "Enlace 2",
-        "calidad": "",
-        "id": "c0937096c6fed5b4b85bc25d1f1349b1c82295ed",
-        "acestream": "acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed",
-        "titulo": "🏆 DAZN 1 · Enlace 2"
-      },
-      {
-        "etiqueta": "Enlace 3",
-        "calidad": "1080p",
-        "id": "626f30abf7243049bbb9035218784265976d3108",
-        "acestream": "acestream://626f30abf7243049bbb9035218784265976d3108",
-        "titulo": "🏆 DAZN 1 · 1080p * · Enlace 3"
-      },
-      {
-        "etiqueta": "Enlace 4",
-        "calidad": "1080p",
-        "id": "bf63a4c8b96f3f75100c6863368bb142d6c67633",
-        "acestream": "acestream://bf63a4c8b96f3f75100c6863368bb142d6c67633",
-        "titulo": "🏆 DAZN 1 · 1080p ** · Enlace 4"
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | DAZN",
     "canal": "DAZN 1 Portugal",
     "idCanal": "deportes dazn::dazn 1 portugal",
     "enlaces": [
@@ -1837,34 +2068,6 @@
         "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
         "acestream": "acestream://36cad67fed5a739757a9db844a551aa845a8d51b",
         "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | DAZN",
-    "canal": "DAZN 2",
-    "idCanal": "deportes dazn::dazn 2",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "720p",
-        "id": "9b02402621c83b8b68f1d83a7bbb1b972b4abe5e",
-        "acestream": "acestream://9b02402621c83b8b68f1d83a7bbb1b972b4abe5e",
-        "titulo": "🏆 DAZN 2 · 720p ** · Enlace 1"
-      },
-      {
-        "etiqueta": "Enlace 2",
-        "calidad": "1080p",
-        "id": "b649d084ca326e77a26ce78d172a003e320bc4d7",
-        "acestream": "acestream://b649d084ca326e77a26ce78d172a003e320bc4d7",
-        "titulo": "🏆 DAZN 2 · 1080p * · Enlace 2"
-      },
-      {
-        "etiqueta": "Enlace 3",
-        "calidad": "1080p",
-        "id": "55616eb11715c5ce83659f28e3aa191f95ff7cef",
-        "acestream": "acestream://55616eb11715c5ce83659f28e3aa191f95ff7cef",
-        "titulo": "🏆 DAZN 2 · 1080p ** · Enlace 3"
       }
     ]
   },
@@ -1884,28 +2087,14 @@
   },
   {
     "grupo": "DEPORTES | DAZN",
-    "canal": "DAZN 3",
-    "idCanal": "deportes dazn::dazn 3",
+    "canal": "DAZN 1 Alemania",
+    "idCanal": "deportes dazn::dazn 1 alemania",
     "enlaces": [
       {
         "etiqueta": "Enlace 1",
         "calidad": "",
-        "id": "21613b7686a0f8db244638039aa019ccac877005",
-        "acestream": "acestream://21613b7686a0f8db244638039aa019ccac877005",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | DAZN",
-    "canal": "DAZN 4",
-    "idCanal": "deportes dazn::dazn 4",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "0d7002051dccb87105798f17d40baf2cc201a1a0",
-        "acestream": "acestream://0d7002051dccb87105798f17d40baf2cc201a1a0",
+        "id": "897e73c9d578848f596585314ecb9ae067c0e229",
+        "acestream": "acestream://897e73c9d578848f596585314ecb9ae067c0e229",
         "titulo": ""
       }
     ]
@@ -2077,11 +2266,18 @@
     "idCanal": "deportes internacional::sky darts",
     "enlaces": [
       {
-        "etiqueta": "Enlace 1",
+        "etiqueta": "Enlace 2 · Opción 1",
+        "calidad": "1080p",
+        "id": "fcf6ee42726b8daa1d9de91a399ab841b75e5a72",
+        "acestream": "acestream://fcf6ee42726b8daa1d9de91a399ab841b75e5a72",
+        "titulo": "🎯 Sky Darts · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 2 · Opción 2",
         "calidad": "",
         "id": "52fe6fd8dc7046432aea1e85353a2fb0096d0b6d",
         "acestream": "acestream://52fe6fd8dc7046432aea1e85353a2fb0096d0b6d",
-        "titulo": ""
+        "titulo": "🏆 Sky Darts · Enlace adicional"
       }
     ]
   },
@@ -2095,20 +2291,6 @@
         "calidad": "",
         "id": "26e31f091414fb036917a255b4adaf12b2f3da5b",
         "acestream": "acestream://26e31f091414fb036917a255b4adaf12b2f3da5b",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "beIN Sports 1 [BE]",
-    "idCanal": "deportes internacional::bein sports 1 be",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
-        "acestream": "acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
         "titulo": ""
       }
     ]
@@ -2199,6 +2381,20 @@
   },
   {
     "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "CANAL+ Sport 5 PL",
+    "idCanal": "deportes internacional::canal+ sport 5 pl",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "acestream": "acestream://5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
     "canal": "DAZN 1 POR",
     "idCanal": "deportes internacional::dazn 1 por",
     "enlaces": [
@@ -2221,48 +2417,6 @@
         "calidad": "",
         "id": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
         "acestream": "acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "DAZN2",
-    "idCanal": "deportes internacional::dazn2",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "acestream": "acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "DAZN3",
-    "idCanal": "deportes internacional::dazn3",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "d1d9ec2361a6ac8edc0b2841866383768cc28df9",
-        "acestream": "acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "DAZN4",
-    "idCanal": "deportes internacional::dazn4",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
-        "acestream": "acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
         "titulo": ""
       }
     ]
@@ -2487,34 +2641,6 @@
         "calidad": "",
         "id": "4903ca695edb64bc72ae29eb85a5333ba0139537",
         "acestream": "acestream://4903ca695edb64bc72ae29eb85a5333ba0139537",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "Setanta Live 1 [RU]",
-    "idCanal": "deportes internacional::setanta live 1 ru",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "acestream": "acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "titulo": ""
-      }
-    ]
-  },
-  {
-    "grupo": "DEPORTES | INTERNACIONAL",
-    "canal": "Setanta Live 2 [RU]",
-    "idCanal": "deportes internacional::setanta live 2 ru",
-    "enlaces": [
-      {
-        "etiqueta": "Enlace 1",
-        "calidad": "",
-        "id": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
-        "acestream": "acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c",
         "titulo": ""
       }
     ]
