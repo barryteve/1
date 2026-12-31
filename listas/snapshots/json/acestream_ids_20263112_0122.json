@@ -1,0 +1,3488 @@
+[
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "DAZN LaLiga",
+    "idCanal": "futbol laliga::dazn laliga",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+        "acestream": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "3097d7e7ff0fe414711ee067a841168b6f5671cb",
+        "acestream": "acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "3b3634a62aefad855c4ef988797430e11792e551",
+        "acestream": "acestream://3b3634a62aefad855c4ef988797430e11792e551",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8",
+        "acestream": "acestream://6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "d617b21308586dd2e7519d100908373e016d10d6",
+        "acestream": "acestream://d617b21308586dd2e7519d100908373e016d10d6",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "819b5627494a7830591ed7b995268315edcc7d0a",
+        "acestream": "acestream://819b5627494a7830591ed7b995268315edcc7d0a",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p ** · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "720p",
+        "id": "6e77ccae02c587835822318eb4a7ea18e80d9cd5",
+        "acestream": "acestream://6e77ccae02c587835822318eb4a7ea18e80d9cd5",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p ** · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "7f11f3366b520f71adedddf6ff1ad70362cc6a65",
+        "acestream": "acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p * · Enlace 8"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "1080p",
+        "id": "ff0999e4e6bfed81fc236b2a8283be63a0ba03f6",
+        "acestream": "acestream://ff0999e4e6bfed81fc236b2a8283be63a0ba03f6",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 9"
+      },
+      {
+        "etiqueta": "Enlace 10",
+        "calidad": "1080p",
+        "id": "330f62a0032b8fa6de9c4ff10ec307f3c9a64bba",
+        "acestream": "acestream://330f62a0032b8fa6de9c4ff10ec307f3c9a64bba",
+        "titulo": "⚽ DAZN LaLiga 1 · 1080p · Enlace 10"
+      },
+      {
+        "etiqueta": "Enlace 11",
+        "calidad": "720p",
+        "id": "7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f",
+        "acestream": "acestream://7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p · Enlace 11"
+      },
+      {
+        "etiqueta": "Enlace 12",
+        "calidad": "720p",
+        "id": "474c09e3e2f551d97b6da4f08ba903799cf7e8e2",
+        "acestream": "acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2",
+        "titulo": "⚽ DAZN LaLiga 1 · 720p · Enlace 12"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "M+ LaLiga",
+    "idCanal": "futbol laliga::m+ laliga",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+        "acestream": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "4d5be4a9ac0640abdaae6055e95733c7b21b799b",
+        "acestream": "acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "bd49245aabf870196425d318f2df3a08ab1fee95",
+        "acestream": "acestream://bd49245aabf870196425d318f2df3a08ab1fee95",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "d303159b5547a464ed870d881a37c90fac96d764",
+        "acestream": "acestream://d303159b5547a464ed870d881a37c90fac96d764",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "f660e3a54a5430377416880af26cb820c806a030",
+        "acestream": "acestream://f660e3a54a5430377416880af26cb820c806a030",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "ad0e71b61c642f5586edaac5310f73243b28874e",
+        "acestream": "acestream://ad0e71b61c642f5586edaac5310f73243b28874e",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "076fcd76a8a57177547bc34f949a161f541168c6",
+        "acestream": "acestream://076fcd76a8a57177547bc34f949a161f541168c6",
+        "titulo": "⚽ M+ LaLiga · 1080p · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "a037fc909bdc14f3741e8e357ab255c5eb50db3c",
+        "acestream": "acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 8"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "1080p",
+        "id": "a0b794839c3d095ad594139b0b349169b7ea9e19",
+        "acestream": "acestream://a0b794839c3d095ad594139b0b349169b7ea9e19",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 9 · Estella"
+      },
+      {
+        "etiqueta": "Enlace 10",
+        "calidad": "720p",
+        "id": "9a38eeaf69cbb004ec09583cbea626f326f49f49",
+        "acestream": "acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 10"
+      },
+      {
+        "etiqueta": "Enlace 11",
+        "calidad": "720p",
+        "id": "18b5d3d96b259a772d2ef4817fe6983e111ae6a9",
+        "acestream": "acestream://18b5d3d96b259a772d2ef4817fe6983e111ae6a9",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 11"
+      },
+      {
+        "etiqueta": "Enlace 12",
+        "calidad": "720p",
+        "id": "045fd3d76dfd193437543d8104d04d868d29bb41",
+        "acestream": "acestream://045fd3d76dfd193437543d8104d04d868d29bb41",
+        "titulo": "⚽ M+ LaLiga · 720p ** · Enlace 12"
+      },
+      {
+        "etiqueta": "Enlace 13",
+        "calidad": "1080p",
+        "id": "2c90acc97a9d80dbaa5c13efaff0967a57aa31bd",
+        "acestream": "acestream://2c90acc97a9d80dbaa5c13efaff0967a57aa31bd",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 13"
+      },
+      {
+        "etiqueta": "Enlace 14",
+        "calidad": "1080p",
+        "id": "a6c284e70d65e82171536ba58d8457e2c6fe6ff2",
+        "acestream": "acestream://a6c284e70d65e82171536ba58d8457e2c6fe6ff2",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 14"
+      },
+      {
+        "etiqueta": "Enlace 15",
+        "calidad": "1080p",
+        "id": "aa1e23b2456bcee1eebaae19dc222fe8827375f7",
+        "acestream": "acestream://aa1e23b2456bcee1eebaae19dc222fe8827375f7",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 15"
+      },
+      {
+        "etiqueta": "Enlace 16",
+        "calidad": "1080p",
+        "id": "ed7e13883118caa91c23dd8778f0afe826e9de3e",
+        "acestream": "acestream://ed7e13883118caa91c23dd8778f0afe826e9de3e",
+        "titulo": "⚽ M+ LaLiga · 1080p ** · Enlace 16"
+      },
+      {
+        "etiqueta": "Enlace 17",
+        "calidad": "720p",
+        "id": "882fd5082c2848801d964b76174c8bfdc571e6f5",
+        "acestream": "acestream://882fd5082c2848801d964b76174c8bfdc571e6f5",
+        "titulo": "⚽ M+ LaLiga · 720p · Enlace 17"
+      },
+      {
+        "etiqueta": "Enlace 18",
+        "calidad": "720p",
+        "id": "1e55e58ae8e246fb7ea7129e23d4b1c190c2293b",
+        "acestream": "acestream://1e55e58ae8e246fb7ea7129e23d4b1c190c2293b",
+        "titulo": "⚽ M+ LaLiga · 720p · Enlace 18"
+      },
+      {
+        "etiqueta": "Enlace 19",
+        "calidad": "720p",
+        "id": "e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+        "acestream": "acestream://e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+        "titulo": "⚽ M+ LaLiga · 720p · Enlace 19"
+      },
+      {
+        "etiqueta": "Enlace 20",
+        "calidad": "720p",
+        "id": "a813d64c9d87f01a6760974af9059c2a07ee5958",
+        "acestream": "acestream://a813d64c9d87f01a6760974af9059c2a07ee5958",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 20"
+      },
+      {
+        "etiqueta": "Enlace 21",
+        "calidad": "720p",
+        "id": "534ee35c8ffe884019803794315312bc6dbb6984",
+        "acestream": "acestream://534ee35c8ffe884019803794315312bc6dbb6984",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 21"
+      },
+      {
+        "etiqueta": "Enlace 22",
+        "calidad": "1080p",
+        "id": "8447a80157b7127bac855d6da9ba67e6477b2efd",
+        "acestream": "acestream://8447a80157b7127bac855d6da9ba67e6477b2efd",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 22"
+      },
+      {
+        "etiqueta": "Enlace 23",
+        "calidad": "1080p",
+        "id": "a9c1c281f7968ad258de289ab2e26ef76f16991a",
+        "acestream": "acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 23"
+      },
+      {
+        "etiqueta": "Enlace 24",
+        "calidad": "1080p",
+        "id": "6b6deddb4cefe778f9246610765f089b7b691591",
+        "acestream": "acestream://6b6deddb4cefe778f9246610765f089b7b691591",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 24"
+      },
+      {
+        "etiqueta": "Enlace 25",
+        "calidad": "1080p",
+        "id": "cd101f9de15832fe55317a092fc3d1644e4ff291",
+        "acestream": "acestream://cd101f9de15832fe55317a092fc3d1644e4ff291",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 25"
+      },
+      {
+        "etiqueta": "Enlace 26",
+        "calidad": "720p",
+        "id": "8022aea582b70f26965f9f4f1dc362d97e7abe53",
+        "acestream": "acestream://8022aea582b70f26965f9f4f1dc362d97e7abe53",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 26"
+      },
+      {
+        "etiqueta": "Enlace 27",
+        "calidad": "720p",
+        "id": "2fa11516a9bc385069a1ba4fe508ef5968ad4c0c",
+        "acestream": "acestream://2fa11516a9bc385069a1ba4fe508ef5968ad4c0c",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 27"
+      },
+      {
+        "etiqueta": "Enlace 28",
+        "calidad": "720p",
+        "id": "8f92dfb2ad3623a1da2a15a8ce52358d60fa7a43",
+        "acestream": "acestream://8f92dfb2ad3623a1da2a15a8ce52358d60fa7a43",
+        "titulo": "⚽ M+ LaLiga · 720p ? · Enlace 28"
+      },
+      {
+        "etiqueta": "Enlace 29",
+        "calidad": "1080p",
+        "id": "caf6b1aac4235890e27879f26896ee0ce62a031f",
+        "acestream": "acestream://caf6b1aac4235890e27879f26896ee0ce62a031f",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 29"
+      },
+      {
+        "etiqueta": "Enlace 30",
+        "calidad": "1080p",
+        "id": "8e9b38c4e2ccea42100f8f59e7ca25b58e584310",
+        "acestream": "acestream://8e9b38c4e2ccea42100f8f59e7ca25b58e584310",
+        "titulo": "⚽ M+ LaLiga · 1080p ? · Enlace 30"
+      },
+      {
+        "etiqueta": "Enlace 31",
+        "calidad": "720p",
+        "id": "15852cecf1e0876f66d3c0de79781cf0739071f0",
+        "acestream": "acestream://15852cecf1e0876f66d3c0de79781cf0739071f0",
+        "titulo": "⚽ M+ LaLiga · 720p ** · Enlace 31"
+      },
+      {
+        "etiqueta": "Enlace 32",
+        "calidad": "720p",
+        "id": "2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46",
+        "acestream": "acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 32"
+      },
+      {
+        "etiqueta": "Enlace 33",
+        "calidad": "720p",
+        "id": "b91951d96a8365cb27a6820f40987a381d409497",
+        "acestream": "acestream://b91951d96a8365cb27a6820f40987a381d409497",
+        "titulo": "⚽ M+ LaLiga · 720p * · Enlace 33"
+      },
+      {
+        "etiqueta": "Enlace 34",
+        "calidad": "1080p",
+        "id": "e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
+        "acestream": "acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
+        "titulo": "⚽ M+ LaLiga · 1080p * · Enlace 34"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "Sky Sports LaLiga",
+    "idCanal": "futbol laliga::sky sports laliga",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "645dc3b0e135e5e0a354d81f7f6faaf32561700b",
+        "acestream": "acestream://645dc3b0e135e5e0a354d81f7f6faaf32561700b",
+        "titulo": "⚽ Sky Sports LaLiga · 1080p · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "3f3a445cb430731b4b2ed64f5b8836d9e1efab89",
+        "acestream": "acestream://3f3a445cb430731b4b2ed64f5b8836d9e1efab89",
+        "titulo": "⚽ Sky Sports LaLiga · 720p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "1fa594e33630eb69d67c4351704f74f91e4b5c3a",
+        "acestream": "acestream://1fa594e33630eb69d67c4351704f74f91e4b5c3a",
+        "titulo": "⚽ Sky Sports LaLiga · 1080p * · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "DAZN LaLiga 2",
+    "idCanal": "futbol laliga::dazn laliga 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "ed8ddc50935a8455f87feacd05f77aa3ebc47841",
+        "acestream": "acestream://ed8ddc50935a8455f87feacd05f77aa3ebc47841",
+        "titulo": "⚽ DAZN LaLiga 2 · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "b8c98547f69c38b81533fbe495398709500bd958",
+        "acestream": "acestream://b8c98547f69c38b81533fbe495398709500bd958",
+        "titulo": "⚽ DAZN LaLiga 2 · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "3bfecb2b7552ad6956bf9f2e489d7dbb58f149af",
+        "acestream": "acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af",
+        "titulo": "⚽ DAZN LaLiga 2 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85",
+        "acestream": "acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85",
+        "titulo": "⚽ DAZN LaLiga 2 · 1080p * · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "720p",
+        "id": "4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+        "acestream": "acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2",
+        "titulo": "⚽ DAZN LaLiga 2 · 720p · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "62b8ef3fae89fbd7fe0b83955e491467bbed4066",
+        "acestream": "acestream://62b8ef3fae89fbd7fe0b83955e491467bbed4066",
+        "titulo": "⚽ DAZN LaLiga 2 · 720p * · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "1a3cdaede8067701ef0ced9b09112f72d8e1ba82",
+        "acestream": "acestream://1a3cdaede8067701ef0ced9b09112f72d8e1ba82",
+        "titulo": "⚽ DAZN LaLiga 2 · 1080p * · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "bef4ed0208f8b6da99ca37ed30285a5dfda459c8",
+        "acestream": "acestream://bef4ed0208f8b6da99ca37ed30285a5dfda459c8",
+        "titulo": "⚽ DAZN LaLiga 2 · 1080p ** · Enlace 8"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "M+ LaLiga 2",
+    "idCanal": "futbol laliga::m+ laliga 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "10f8b302cc3b2eb96ee53130286988f07845467a",
+        "acestream": "acestream://10f8b302cc3b2eb96ee53130286988f07845467a",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "b8eb9c9868d487402569bba2d97a8af113d033fe",
+        "acestream": "acestream://b8eb9c9868d487402569bba2d97a8af113d033fe",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "7da44cc7d644f136be3fcc616110d42d82e60513",
+        "acestream": "acestream://7da44cc7d644f136be3fcc616110d42d82e60513",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "0450cfe843d17850f0f007935f622ab5e367dbf8",
+        "acestream": "acestream://0450cfe843d17850f0f007935f622ab5e367dbf8",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "242980457bacfb9ac430557c7d7a21dbf492aa74",
+        "acestream": "acestream://242980457bacfb9ac430557c7d7a21dbf492aa74",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ? · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "1e5d8d31adec1ec4483d549ed0d082a3bab91499",
+        "acestream": "acestream://1e5d8d31adec1ec4483d549ed0d082a3bab91499",
+        "titulo": "⚽ M+ LaLiga 2 · 720p ? · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "2e487067be226a8e299c16882fd95fdc49b963b8",
+        "acestream": "acestream://2e487067be226a8e299c16882fd95fdc49b963b8",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ? · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "42c89fd560083de889fa3569f19a3cbd67abbf55",
+        "acestream": "acestream://42c89fd560083de889fa3569f19a3cbd67abbf55",
+        "titulo": "⚽ M+ LaLiga 2 · 1080p ? · Enlace 8"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "M+ LaLiga 3",
+    "idCanal": "futbol laliga::m+ laliga 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "0f7f38b18839697ff23a3a50b692a37c7b20527a",
+        "acestream": "acestream://0f7f38b18839697ff23a3a50b692a37c7b20527a",
+        "titulo": "⚽ M+ LaLiga 3 · 720p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9",
+        "acestream": "acestream://ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9",
+        "titulo": "⚽ M+ LaLiga 3 · 1080p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "571ce113b9d600a145766443d7417eccab2e1846",
+        "acestream": "acestream://571ce113b9d600a145766443d7417eccab2e1846",
+        "titulo": "⚽ M+ LaLiga 3 · 1080p · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "2480f58444c930657635c2303ca48afc14ee82a1",
+        "acestream": "acestream://2480f58444c930657635c2303ca48afc14ee82a1",
+        "titulo": "⚽ M+ LaLiga 3 · 720p ? · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "469d921f4452a279b76dc4df1d3146dfba900a35",
+        "acestream": "acestream://469d921f4452a279b76dc4df1d3146dfba900a35",
+        "titulo": "⚽ M+ LaLiga 3 · 1080p ? · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "43d5330ee399cbd02d2ec5ea1a89bee2f093158c",
+        "acestream": "acestream://43d5330ee399cbd02d2ec5ea1a89bee2f093158c",
+        "titulo": "⚽ M+ LaLiga 3 · 1080p ** · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "",
+        "id": "2a882697c1122e0b96e7d8751ead9c3633bee2da",
+        "acestream": "acestream://2a882697c1122e0b96e7d8751ead9c3633bee2da",
+        "titulo": "⚽ M+ LaLiga 3 · ** · Enlace 7"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "M+ LaLiga 4",
+    "idCanal": "futbol laliga::m+ laliga 4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "22178d72e0f255dedd7e56f9474fea879289a6f1",
+        "acestream": "acestream://22178d72e0f255dedd7e56f9474fea879289a6f1",
+        "titulo": "⚽ M+ LaLiga 4 · 1080p · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "284158b884b91cc476a34cd49568adbd37741eb8",
+        "acestream": "acestream://284158b884b91cc476a34cd49568adbd37741eb8",
+        "titulo": "⚽ M+ LaLiga 4 · 1080p · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1",
+        "acestream": "acestream://7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1",
+        "titulo": "⚽ M+ LaLiga 4 · 1080p · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "3787f543a05d3cf04053c6998c5c1d98b917fe1a",
+        "acestream": "acestream://3787f543a05d3cf04053c6998c5c1d98b917fe1a",
+        "titulo": "⚽ M+ LaLiga 4 · 720p · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "720p",
+        "id": "03ca98771e5977e4e2336a446755b78bc758fd95",
+        "acestream": "acestream://03ca98771e5977e4e2336a446755b78bc758fd95",
+        "titulo": "⚽ M+ LaLiga 4 · 720p ? · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "bcb1fd32937fd165753d203c01c36b53915f0a42",
+        "acestream": "acestream://bcb1fd32937fd165753d203c01c36b53915f0a42",
+        "titulo": "⚽ M+ LaLiga 4 · 1080p * · Enlace 6"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LALIGA",
+    "canal": "M la liga 1080",
+    "idCanal": "futbol laliga::m la liga 1080",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "cdf251af580d44a71302fb5634b734981a77f8b7",
+        "acestream": "acestream://cdf251af580d44a71302fb5634b734981a77f8b7",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | HYPERMOTION",
+    "canal": "LaLiga TV Hypermotion",
+    "idCanal": "futbol hypermotion::laliga tv hypermotion",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "59c6bad461b90cbb56591b75857e3a4f79a8a16a",
+        "acestream": "acestream://59c6bad461b90cbb56591b75857e3a4f79a8a16a",
+        "titulo": "⚽ LaLiga TV Hypermotion · 720p ** · Enlace 1 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "0ac326b3cc8701f1155ea68c07ebf6090f684e80",
+        "acestream": "acestream://0ac326b3cc8701f1155ea68c07ebf6090f684e80",
+        "titulo": "⚽ LaLiga TV Hypermotion · 720p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "720p",
+        "id": "4573b2f3985b08ab29a7a0c4118173abf56b4961",
+        "acestream": "acestream://4573b2f3985b08ab29a7a0c4118173abf56b4961",
+        "titulo": "⚽ LaLiga TV Hypermotion · 720p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "17a4e20b6c852bac39bb9d6cbffa9177a54717cf",
+        "acestream": "acestream://17a4e20b6c852bac39bb9d6cbffa9177a54717cf",
+        "titulo": "⚽ LaLiga TV Hypermotion · 1080p * · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "f62faacfd787b5eef5aedcb4964d452c21db0ef9",
+        "acestream": "acestream://f62faacfd787b5eef5aedcb4964d452c21db0ef9",
+        "titulo": "⚽ LaLiga TV Hypermotion · 1080p ** · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "",
+        "id": "1285fbe392b67c3fbc2284fcef8094d06c65eee5",
+        "acestream": "acestream://1285fbe392b67c3fbc2284fcef8094d06c65eee5",
+        "titulo": "⚽ LaLiga TV Hypermotion · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "720p",
+        "id": "9562bd4ec2b56a496471f82b3cdf12e12d6edce2",
+        "acestream": "acestream://9562bd4ec2b56a496471f82b3cdf12e12d6edce2",
+        "titulo": "⚽ LaLiga TV Hypermotion · 720p * · Enlace 7 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "143365f98dbe6c62d0be1e48403f2a31a060e725",
+        "acestream": "acestream://143365f98dbe6c62d0be1e48403f2a31a060e725",
+        "titulo": "⚽ LaLiga TV Hypermotion · 1080p * · Enlace 8 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "1080p",
+        "id": "ca3f0edd17216f4c8056d2c07801fec7087ab551",
+        "acestream": "acestream://ca3f0edd17216f4c8056d2c07801fec7087ab551",
+        "titulo": "⚽ LaLiga TV Hypermotion · 1080p ** · Enlace 9 🆕 NEW"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | HYPERMOTION",
+    "canal": "LaLiga TV Hypermotion 2",
+    "idCanal": "futbol hypermotion::laliga tv hypermotion 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "4eebe422997f06d1b4cb4ef61577338a42947d42",
+        "acestream": "acestream://4eebe422997f06d1b4cb4ef61577338a42947d42",
+        "titulo": "⚽ LaLiga TV Hypermotion 2 · 720p * · Enlace 1 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "96baa77925ec0d7b25b3514564c814310a66aa07",
+        "acestream": "acestream://96baa77925ec0d7b25b3514564c814310a66aa07",
+        "titulo": "⚽ LaLiga TV Hypermotion 2 · 1080p * · Enlace 2 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "899a86bbb2e54ac430396ed75fad5aff3da39742",
+        "acestream": "acestream://899a86bbb2e54ac430396ed75fad5aff3da39742",
+        "titulo": "⚽ LaLiga TV Hypermotion 2 · 1080p ** · Enlace 3 🆕 NEW"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | HYPERMOTION",
+    "canal": "LaLiga TV Hypermotion 3",
+    "idCanal": "futbol hypermotion::laliga tv hypermotion 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "e5ff3481936ea15eee24519f801704e9b857eb2e",
+        "acestream": "acestream://e5ff3481936ea15eee24519f801704e9b857eb2e",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b",
+        "acestream": "acestream://d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b",
+        "titulo": "⚽ M+ Liga de Campeones · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "e880ab7163b092526a6c85c578d04a5a66658b9e",
+        "acestream": "acestream://e880ab7163b092526a6c85c578d04a5a66658b9e",
+        "titulo": "⚽ M+ Liga de Campeones · 1080p · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "3a996d7b2b971e9e3ddd42784081de12f8d1c483",
+        "acestream": "acestream://3a996d7b2b971e9e3ddd42784081de12f8d1c483",
+        "titulo": "⚽ M+ Liga de Campeones · 1080p · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "463c956dd6bf90bf91583752e0c633511e45a9e9",
+        "acestream": "acestream://463c956dd6bf90bf91583752e0c633511e45a9e9",
+        "titulo": "⚽ M+ Liga de Campeones · 720p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "68d1621b35cbabb84633b9fb82e81b03056ffe02",
+        "acestream": "acestream://68d1621b35cbabb84633b9fb82e81b03056ffe02",
+        "titulo": "⚽ M+ Liga de Campeones · 1080p ** · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "",
+        "id": "e572a5178ff72eed7d1d751a18b4b3419699f370",
+        "acestream": "acestream://e572a5178ff72eed7d1d751a18b4b3419699f370",
+        "titulo": "⚽ M+ Liga de Campeones · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "",
+        "id": "91af434b0bb521189286f8cbbab1aed39d7536fe",
+        "acestream": "acestream://91af434b0bb521189286f8cbbab1aed39d7536fe",
+        "titulo": "⚽ M+ Liga de Campeones · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "",
+        "id": "152169ce99e1fd27f2249c18384a121079cdef29",
+        "acestream": "acestream://152169ce99e1fd27f2249c18384a121079cdef29",
+        "titulo": "⚽ M+ Liga de Campeones · Enlace 8"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "",
+        "id": "c16b4fab1f724c94cad92081cbb7fc7c6fe8a2cc",
+        "acestream": "acestream://c16b4fab1f724c94cad92081cbb7fc7c6fe8a2cc",
+        "titulo": "⚽ M+ Liga de Campeones · Enlace 9"
+      },
+      {
+        "etiqueta": "Enlace 10",
+        "calidad": "1080p",
+        "id": "778f08cbae9596ed9e8b2ae0af33ee7a6fe24c6a",
+        "acestream": "acestream://778f08cbae9596ed9e8b2ae0af33ee7a6fe24c6a",
+        "titulo": "⚽ M+ Liga de Campeones · FHD · Enlace 10"
+      },
+      {
+        "etiqueta": "Enlace 11",
+        "calidad": "",
+        "id": "3a3858cae88f14bbe00f54ba6c9ebf7b1de1e9b6",
+        "acestream": "acestream://3a3858cae88f14bbe00f54ba6c9ebf7b1de1e9b6",
+        "titulo": "⚽ M+ Liga de Campeones · Enlace 11"
+      },
+      {
+        "etiqueta": "Enlace 12",
+        "calidad": "",
+        "id": "91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920",
+        "acestream": "acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920",
+        "titulo": "⚽ M+ Liga de Campeones · Enlace 12"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 2",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "935afe310d3d04e88eafbb279cc6e2739140107c",
+        "acestream": "acestream://935afe310d3d04e88eafbb279cc6e2739140107c",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
+        "acestream": "acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "658946dcef46b8a61cf8d877ec3849b4bcd2a36b",
+        "acestream": "acestream://658946dcef46b8a61cf8d877ec3849b4bcd2a36b",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "e4dc9305ef1933314ef31c9aa476e7eba38de6e8",
+        "acestream": "acestream://e4dc9305ef1933314ef31c9aa476e7eba38de6e8",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "7984a4450c0e9e1584003ed58c0a2e95da20316a",
+        "acestream": "acestream://7984a4450c0e9e1584003ed58c0a2e95da20316a",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p ** · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "74ab4e4ec7e2da001f473ca40893b7307b8029c5",
+        "acestream": "acestream://74ab4e4ec7e2da001f473ca40893b7307b8029c5",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "6cd53fbbf4e1cbe3e8d794ed3ffd26854af600b2",
+        "acestream": "acestream://6cd53fbbf4e1cbe3e8d794ed3ffd26854af600b2",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "abdf9058786a48623d0de51a3adb414ae10b6e72",
+        "acestream": "acestream://abdf9058786a48623d0de51a3adb414ae10b6e72",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p · Enlace 8"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "1080p",
+        "id": "a6592d8203205ed4156d557cf7e89cd171a0e3cd",
+        "acestream": "acestream://a6592d8203205ed4156d557cf7e89cd171a0e3cd",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p · Enlace 9"
+      },
+      {
+        "etiqueta": "Enlace 10",
+        "calidad": "1080p",
+        "id": "4b445a510e487162cb4e8dd76db4f205b61d5584",
+        "acestream": "acestream://4b445a510e487162cb4e8dd76db4f205b61d5584",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 1080p · Enlace 10"
+      },
+      {
+        "etiqueta": "Enlace 11",
+        "calidad": "720p",
+        "id": "38f7b2044e549df2039ff26cefa6f9a60c854d5e",
+        "acestream": "acestream://38f7b2044e549df2039ff26cefa6f9a60c854d5e",
+        "titulo": "⚽ M+ Liga de Campeones 2 · 720p · Enlace 11"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 3",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "90f7941c6bf7ca4b18084a1dca7bc15b9b179373",
+        "acestream": "acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373",
+        "titulo": "⚽ M+ Liga de Campeones 3 · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "6b4bbb1d4b8b8687330a1954b3692274517748f7",
+        "acestream": "acestream://6b4bbb1d4b8b8687330a1954b3692274517748f7",
+        "titulo": "⚽ M+ Liga de Campeones 3 · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "08c3670fbbee3ee7a06642b72d45e9eb3408da4f",
+        "acestream": "acestream://08c3670fbbee3ee7a06642b72d45e9eb3408da4f",
+        "titulo": "⚽ M+ Liga de Campeones 3 · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "4416843c96b7f7a1bc55c476091a60fff0922bc7",
+        "acestream": "acestream://4416843c96b7f7a1bc55c476091a60fff0922bc7",
+        "titulo": "⚽ M+ Liga de Campeones 3 · 1080p · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "2dc7b50512b2038cdef3198afdad6a825a9b6a32",
+        "acestream": "acestream://2dc7b50512b2038cdef3198afdad6a825a9b6a32",
+        "titulo": "⚽ M+ Liga de Campeones 3 · 1080p · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "d6b1a6748c90eff83989514bf6bf010c3b87d470",
+        "acestream": "acestream://d6b1a6748c90eff83989514bf6bf010c3b87d470",
+        "titulo": "⚽ M+ Liga de Campeones 3 · 1080p · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "a2737f92238d98040d7c6a1866156bf31c5677dd",
+        "acestream": "acestream://a2737f92238d98040d7c6a1866156bf31c5677dd",
+        "titulo": "⚽ M+ Liga de Campeones 3 · 1080p · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "720p",
+        "id": "cfc371890bfb502737a26de5215e50929c52d0f9",
+        "acestream": "acestream://cfc371890bfb502737a26de5215e50929c52d0f9",
+        "titulo": "⚽ M+ Liga de Campeones 3 · 720p · Enlace 8"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 4",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "c6e038aa3938b4f6a58a212a08b324851a361048",
+        "acestream": "acestream://c6e038aa3938b4f6a58a212a08b324851a361048",
+        "titulo": "⚽ M+ Liga de Campeones 4 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "SD",
+        "id": "65a18a6bd83918a9586b673fec12405aaf4e9f7d",
+        "acestream": "acestream://65a18a6bd83918a9586b673fec12405aaf4e9f7d",
+        "titulo": "⚽ M+ Liga de Campeones 4 · SD · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "",
+        "id": "6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
+        "acestream": "acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
+        "titulo": "⚽ M+ Liga de Campeones 4 · Enlace adicional"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 5",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 5",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "860392c455d7cd2b1664ed6c95a8aa22ee869023",
+        "acestream": "acestream://860392c455d7cd2b1664ed6c95a8aa22ee869023",
+        "titulo": "⚽ M+ Liga de Campeones 5 · 1080p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "SD",
+        "id": "67b353ab1c4c2f6396b3ca5c4b45023bd9927561",
+        "acestream": "acestream://67b353ab1c4c2f6396b3ca5c4b45023bd9927561",
+        "titulo": "⚽ M+ Liga de Campeones 5 · SD · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "42464375d3070ef1cbba2e7b2106bf8c80037076",
+        "acestream": "acestream://42464375d3070ef1cbba2e7b2106bf8c80037076",
+        "titulo": "⚽ M+ Liga de Campeones 5 · 1080p · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 6",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 6",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "95d4e79a6e558c14cae4c3fe1dd4c3ad8804fd3d",
+        "acestream": "acestream://95d4e79a6e558c14cae4c3fe1dd4c3ad8804fd3d",
+        "titulo": "⚽ M+ Liga de Campeones 6 · 1080p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "SD",
+        "id": "fdda1f0dd8c33fbdc5a66ab98e291f570cae67cd",
+        "acestream": "acestream://fdda1f0dd8c33fbdc5a66ab98e291f570cae67cd",
+        "titulo": "⚽ M+ Liga de Campeones 6 · SD · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "062d160d570b01bcb2b3fb033a0ae5977bbb9beb",
+        "acestream": "acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb",
+        "titulo": "⚽ M+ Liga de Campeones 6 · 1080p · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 7",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 7",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "93402a76024868654e2c7ba5e7d2b376721767f4",
+        "acestream": "acestream://93402a76024868654e2c7ba5e7d2b376721767f4",
+        "titulo": "⚽ M+ Liga de Campeones 7 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "d3d4b18229abe086af08097a250615458a04e95e",
+        "acestream": "acestream://d3d4b18229abe086af08097a250615458a04e95e",
+        "titulo": "⚽ M+ Liga de Campeones 7 · 1080p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "SD",
+        "id": "b7f47db93dced60f54e8f89e2366ed061b534049",
+        "acestream": "acestream://b7f47db93dced60f54e8f89e2366ed061b534049",
+        "titulo": "⚽ M+ Liga de Campeones 7 · SD · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a",
+        "acestream": "acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a",
+        "titulo": "⚽ M+ Liga de Campeones 7 · 1080p · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 8",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 8",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "f57b01f2507e4ec4fad3cd81aece503d185120a7",
+        "acestream": "acestream://f57b01f2507e4ec4fad3cd81aece503d185120a7",
+        "titulo": "⚽ M+ Liga de Campeones 8 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "SD",
+        "id": "fdd9e3660059051660dbd7857443c2b807f258d0",
+        "acestream": "acestream://fdd9e3660059051660dbd7857443c2b807f258d0",
+        "titulo": "⚽ M+ Liga de Campeones 8 · SD · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "9732997a3f8e243f8a4b2bb780892909b32f9990",
+        "acestream": "acestream://9732997a3f8e243f8a4b2bb780892909b32f9990",
+        "titulo": "⚽ M+ Liga de Campeones 8 · 1080p · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 9",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 9",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "1f528ed789f615ceccb4f878634ea2b767ec7442",
+        "acestream": "acestream://1f528ed789f615ceccb4f878634ea2b767ec7442",
+        "titulo": "⚽ M+ Liga de Campeones 9 · 1080p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "SD",
+        "id": "69c95dc47b35dde559a6ef025c1b91c89646a17f",
+        "acestream": "acestream://69c95dc47b35dde559a6ef025c1b91c89646a17f",
+        "titulo": "⚽ M+ Liga de Campeones 9 · SD · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "7bd9eb646507e01086eb535511f378a75b8bea63",
+        "acestream": "acestream://7bd9eb646507e01086eb535511f378a75b8bea63",
+        "titulo": "⚽ M+ Liga de Campeones 9 · 1080p · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 10",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 10",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "SD",
+        "id": "df67afe5c5f5e82a3ae629d126727b006b65e676",
+        "acestream": "acestream://df67afe5c5f5e82a3ae629d126727b006b65e676",
+        "titulo": "⚽ M+ Liga de Campeones 10 · SD · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "927ddafbf6c37881023b3a9dec3c4a26480d488f",
+        "acestream": "acestream://927ddafbf6c37881023b3a9dec3c4a26480d488f",
+        "titulo": "⚽ M+ Liga de Campeones 10 · 1080p · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 11",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 11",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "57e284a3c13100baeff7a88dc50949585c9f1277",
+        "acestream": "acestream://57e284a3c13100baeff7a88dc50949585c9f1277",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | LIGA DE CAMPEONES",
+    "canal": "M+ Liga de Campeones 12",
+    "idCanal": "futbol liga de campeones::m+ liga de campeones 12",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "33369549c635dabdb78b95c478c21fcc9e4ee854",
+        "acestream": "acestream://33369549c635dabdb78b95c478c21fcc9e4ee854",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "SkySP PL [UK]",
+    "idCanal": "futbol internacional::skysp pl uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+        "acestream": "acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Sky Sports Football [UK]",
+    "idCanal": "futbol internacional::sky sports football uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+        "acestream": "acestream://8dbe2d515e9131fa311353537736f8c94be9b26d",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Sky Sports Main Event [UK]",
+    "idCanal": "futbol internacional::sky sports main event uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "acestream": "acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Sky Sports Arena [UK]",
+    "idCanal": "deportes internacional::sky sports arena uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+        "acestream": "acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Sky Sport 2 HD [DE]",
+    "idCanal": "deportes internacional::sky sport 2 hd de",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "fc9f1f580da8f641a5991d44b399982a3a069f69",
+        "acestream": "acestream://fc9f1f580da8f641a5991d44b399982a3a069f69",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Sky Sport 1 HD [DE]",
+    "idCanal": "deportes internacional::sky sport 1 hd de",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "7c12288663069a12aff58f3f62e8ea47ab78c65d",
+        "acestream": "acestream://7c12288663069a12aff58f3f62e8ea47ab78c65d",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 1 Portugal",
+    "idCanal": "futbol internacional::dazn 1 portugal",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "acestream": "acestream://36cad67fed5a739757a9db844a551aa845a8d51b",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 2 Portugal",
+    "idCanal": "futbol internacional::dazn 2 portugal",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "acestream": "acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 1 Alemania",
+    "idCanal": "futbol internacional::dazn 1 alemania",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "897e73c9d578848f596585314ecb9ae067c0e229",
+        "acestream": "acestream://897e73c9d578848f596585314ecb9ae067c0e229",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 1",
+    "idCanal": "deportes dazn::dazn 1",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "acestream": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "titulo": "🏆 DAZN 1 · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "",
+        "id": "c0937096c6fed5b4b85bc25d1f1349b1c82295ed",
+        "acestream": "acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed",
+        "titulo": "🏆 DAZN 1 · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "626f30abf7243049bbb9035218784265976d3108",
+        "acestream": "acestream://626f30abf7243049bbb9035218784265976d3108",
+        "titulo": "🏆 DAZN 1 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "bf63a4c8b96f3f75100c6863368bb142d6c67633",
+        "acestream": "acestream://bf63a4c8b96f3f75100c6863368bb142d6c67633",
+        "titulo": "🏆 DAZN 1 · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 2",
+    "idCanal": "deportes dazn::dazn 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "9b02402621c83b8b68f1d83a7bbb1b972b4abe5e",
+        "acestream": "acestream://9b02402621c83b8b68f1d83a7bbb1b972b4abe5e",
+        "titulo": "🏆 DAZN 2 · 720p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "b649d084ca326e77a26ce78d172a003e320bc4d7",
+        "acestream": "acestream://b649d084ca326e77a26ce78d172a003e320bc4d7",
+        "titulo": "🏆 DAZN 2 · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "55616eb11715c5ce83659f28e3aa191f95ff7cef",
+        "acestream": "acestream://55616eb11715c5ce83659f28e3aa191f95ff7cef",
+        "titulo": "🏆 DAZN 2 · 1080p ** · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 3",
+    "idCanal": "deportes dazn::dazn 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "21613b7686a0f8db244638039aa019ccac877005",
+        "acestream": "acestream://21613b7686a0f8db244638039aa019ccac877005",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "DAZN 4",
+    "idCanal": "deportes dazn::dazn 4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "0d7002051dccb87105798f17d40baf2cc201a1a0",
+        "acestream": "acestream://0d7002051dccb87105798f17d40baf2cc201a1a0",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Setanta Live 1 [RU]",
+    "idCanal": "deportes internacional::setanta live 1 ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "acestream": "acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Setanta Live 2 [RU]",
+    "idCanal": "deportes internacional::setanta live 2 ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "acestream": "acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Футбол 1 ( original ) [RU]",
+    "idCanal": "futbol internacional::матч футбол 1 original ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "b28db77c5084da7993395d77df96c30bb134f0a9",
+        "acestream": "acestream://b28db77c5084da7993395d77df96c30bb134f0a9",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "MATCH! Football 2",
+    "idCanal": "futbol internacional::match football 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "8442b5c7c99e5af57c2c40c1e28153072968988a",
+        "acestream": "acestream://8442b5c7c99e5af57c2c40c1e28153072968988a",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "MATCH! Football 2 (HD)",
+    "idCanal": "futbol internacional::match football 2 hd",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "acestream": "acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "Матч! Футбол 3 ( original ) [RU]",
+    "idCanal": "futbol internacional::матч футбол 3 original ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "b6baa046075d82da300fc1b16de96067a8b9540e",
+        "acestream": "acestream://b6baa046075d82da300fc1b16de96067a8b9540e",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | INTERNACIONAL",
+    "canal": "МАТЧ! Планета [RU]",
+    "idCanal": "deportes internacional::матч планета ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "106c8656fca0ca91a696110467788d202d7111af",
+        "acestream": "acestream://106c8656fca0ca91a696110467788d202d7111af",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | RFEF",
+    "canal": "RFEF TV",
+    "idCanal": "futbol rfef::rfef tv",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "2ffc32c0b0d343479df339abca92908bc33c0a09",
+        "acestream": "acestream://2ffc32c0b0d343479df339abca92908bc33c0a09",
+        "titulo": "⚽ RFEF TV · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "bf95e600e8f546948eb4f170079533b2a38954ac",
+        "acestream": "acestream://bf95e600e8f546948eb4f170079533b2a38954ac",
+        "titulo": "⚽ RFEF TV · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "11b5d7c2d559b12d65ee03f543e12aa39c8fc3cb",
+        "acestream": "acestream://11b5d7c2d559b12d65ee03f543e12aa39c8fc3cb",
+        "titulo": "⚽ RFEF TV · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "36820e768af871a66048cd702f8f3988683f6242",
+        "acestream": "acestream://36820e768af871a66048cd702f8f3988683f6242",
+        "titulo": "⚽ RFEF TV · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "FÚTBOL | CLUBES",
+    "canal": "Real Madrid TV",
+    "idCanal": "futbol clubes::real madrid tv",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "b6e789be7b85bc63b7508cbe01a78c3722ec7aff",
+        "acestream": "acestream://b6e789be7b85bc63b7508cbe01a78c3722ec7aff",
+        "titulo": "⚽ Real Madrid TV · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "c077065de8837b84c0caec11f67ee7ad7141e3c5",
+        "acestream": "acestream://c077065de8837b84c0caec11f67ee7ad7141e3c5",
+        "titulo": "⚽ Real Madrid TV · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "DAZN Baloncesto",
+    "idCanal": "deportes baloncesto::dazn baloncesto",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "a0d5be039ed15c6212adc34c9258f3139efa22bb",
+        "acestream": "acestream://a0d5be039ed15c6212adc34c9258f3139efa22bb",
+        "titulo": "🏀 DAZN Baloncesto · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "81726596472933c3dfc9b3cd31fef7d0716c8ba4",
+        "acestream": "acestream://81726596472933c3dfc9b3cd31fef7d0716c8ba4",
+        "titulo": "🏀 DAZN Baloncesto · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "e1e543b882178ea985f27285ec87c698d6553027",
+        "acestream": "acestream://e1e543b882178ea985f27285ec87c698d6553027",
+        "titulo": "🏀 DAZN Baloncesto · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "44ec6bd666d3e040b20aa38368767fdf6da66bdb",
+        "acestream": "acestream://44ec6bd666d3e040b20aa38368767fdf6da66bdb",
+        "titulo": "🏀 DAZN Baloncesto · 1080p · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "ceb3f44085baf9920961583ad01fe4a9f9cb3846",
+        "acestream": "acestream://ceb3f44085baf9920961583ad01fe4a9f9cb3846",
+        "titulo": "🏀 DAZN Baloncesto · 1080p · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+        "acestream": "acestream://197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+        "titulo": "🏀 DAZN Baloncesto · 1080p · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "720p",
+        "id": "dd23f050bfa06aa868adbead83abbde73d1bc7b9",
+        "acestream": "acestream://dd23f050bfa06aa868adbead83abbde73d1bc7b9",
+        "titulo": "🏀 DAZN Baloncesto · 720p * · Enlace adicional 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "720p",
+        "id": "8033aae52386138bac76bd7a16b8c1ab67bcd679",
+        "acestream": "acestream://8033aae52386138bac76bd7a16b8c1ab67bcd679",
+        "titulo": "🏀 DAZN Baloncesto · 720p ** · Enlace adicional 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "1080p",
+        "id": "f460b9c1b77222ac21b0e148f2b2c07791ce2d5d",
+        "acestream": "acestream://f460b9c1b77222ac21b0e148f2b2c07791ce2d5d",
+        "titulo": "🏀 DAZN Baloncesto · 1080p ** · Enlace adicional 1 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 10",
+        "calidad": "1080p",
+        "id": "e5b57c3919b1714f01cb6e5f1812d22aa87bae2b",
+        "acestream": "acestream://e5b57c3919b1714f01cb6e5f1812d22aa87bae2b",
+        "titulo": "🏀 DAZN Baloncesto · 1080p ** · Enlace adicional 2 🆕 NEW"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "M+ Baloncesto",
+    "idCanal": "deportes baloncesto::m+ baloncesto",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "fa931cbc87dc9d66fdd30a9644e054b403960056",
+        "acestream": "acestream://fa931cbc87dc9d66fdd30a9644e054b403960056",
+        "titulo": "🏀 M+ Baloncesto · 1080p · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "d9e468180fcd3dcd45141dc09f56ea21eb88912e",
+        "acestream": "acestream://d9e468180fcd3dcd45141dc09f56ea21eb88912e",
+        "titulo": "🏀 M+ Baloncesto · 1080p * · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "DAZN Baloncesto 2",
+    "idCanal": "deportes baloncesto::dazn baloncesto 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "aa9dff1aa53ad31d892559bd594c8d89aaadc8ba",
+        "acestream": "acestream://aa9dff1aa53ad31d892559bd594c8d89aaadc8ba",
+        "titulo": "🏀 DAZN Baloncesto 2 · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "0ddecad49d6b1d9546dd599514e9ccf9deb95bf7",
+        "acestream": "acestream://0ddecad49d6b1d9546dd599514e9ccf9deb95bf7",
+        "titulo": "🏀 DAZN Baloncesto 2 · 720p * · Enlace 2 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "5bcde9c87de5db0614a77281d6ed437de27a9018",
+        "acestream": "acestream://5bcde9c87de5db0614a77281d6ed437de27a9018",
+        "titulo": "🏀 DAZN Baloncesto 2 · 1080p ** · Enlace adicional 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "09ee8afc1d9b468d3b470c682cfcacd58a95e273",
+        "acestream": "acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273",
+        "titulo": "🏀 DAZN Baloncesto 2 · 720p * · Enlace adicional 🆕 NEW"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "DAZN Baloncesto 3",
+    "idCanal": "deportes baloncesto::dazn baloncesto 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "5e3c3a2c9e16e04a4ef26a1aad509e709d73c9c1",
+        "acestream": "acestream://5e3c3a2c9e16e04a4ef26a1aad509e709d73c9c1",
+        "titulo": "🏀 DAZN Baloncesto 3 · Enlace 1 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "9a55697bb16e7b5352e7a82456e4e67a5690965e",
+        "acestream": "acestream://9a55697bb16e7b5352e7a82456e4e67a5690965e",
+        "titulo": "🏀 DAZN Baloncesto 3 · 720p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "e4cc41e787e3f44bb766520a3b4b64e2baa5977c",
+        "acestream": "acestream://e4cc41e787e3f44bb766520a3b4b64e2baa5977c",
+        "titulo": "🏀 DAZN Baloncesto 3 · 1080p ** · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "M+ Baloncesto 2",
+    "idCanal": "deportes baloncesto::m+ baloncesto 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "dce8628942410de57606a6849ab6be46de3f9458",
+        "acestream": "acestream://dce8628942410de57606a6849ab6be46de3f9458",
+        "titulo": "🏀 M+ Baloncesto 2 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "d43d6e5e0a6c9ec24f85bbab92d5c8a2771a1572",
+        "acestream": "acestream://d43d6e5e0a6c9ec24f85bbab92d5c8a2771a1572",
+        "titulo": "🏀 M+ Baloncesto 2 · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "M+ Baloncesto 3",
+    "idCanal": "deportes baloncesto::m+ baloncesto 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "54e1205da682d519fcc8ddeccff1626b8af86a6a",
+        "acestream": "acestream://54e1205da682d519fcc8ddeccff1626b8af86a6a",
+        "titulo": "🏀 M+ Baloncesto 3 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "6d493da11517de648f00646c3040d1c8fce91f4a",
+        "acestream": "acestream://6d493da11517de648f00646c3040d1c8fce91f4a",
+        "titulo": "🏀 M+ Baloncesto 3 · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "M+ Baloncesto 4",
+    "idCanal": "deportes baloncesto::m+ baloncesto 4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "d2b46901e81e835371df1e07c1cc15699b46ed52",
+        "acestream": "acestream://d2b46901e81e835371df1e07c1cc15699b46ed52",
+        "titulo": "🏀 M+ Baloncesto 4 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "a480728284f91ea3dc2a0b710f40b0e42a44dc43",
+        "acestream": "acestream://a480728284f91ea3dc2a0b710f40b0e42a44dc43",
+        "titulo": "🏀 M+ Baloncesto 4 · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "M+ Baloncesto 5",
+    "idCanal": "deportes baloncesto::m+ baloncesto 5",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d846180d0f999ca2bb44986d97574a50cebe90e6",
+        "acestream": "acestream://d846180d0f999ca2bb44986d97574a50cebe90e6",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "",
+        "id": "c79d5de9b633a9a8625cb3730743a224bba6fe30",
+        "acestream": "acestream://c79d5de9b633a9a8625cb3730743a224bba6fe30",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 2 ⭐"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "",
+        "id": "2035b897d5f6b7d9a1ba87f307f1d0cd8673f16b",
+        "acestream": "acestream://2035b897d5f6b7d9a1ba87f307f1d0cd8673f16b",
+        "titulo": "🏀 M+ Baloncesto 5 · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "NBA ESPN",
+    "idCanal": "deportes baloncesto::nba espn",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "c50472a723a9c8412dc51fc6ae2761e113014b00",
+        "acestream": "acestream://c50472a723a9c8412dc51fc6ae2761e113014b00",
+        "titulo": "🏀 NBA ESPN · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "cb5a1f48efe2c30db178955bdc2fddf89d547ab4",
+        "acestream": "acestream://cb5a1f48efe2c30db178955bdc2fddf89d547ab4",
+        "titulo": "🏀 NBA ESPN · 720p * · Enlace adicional 🆕 NEW"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "NBA League Pass",
+    "idCanal": "deportes baloncesto::nba league pass",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "cd7f8f210268b161f399c626cad5b02678f86f7f",
+        "acestream": "acestream://cd7f8f210268b161f399c626cad5b02678f86f7f",
+        "titulo": "🏀 NBA League Pass · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "594d954ecc68f601040630de6671cd648e0964f6",
+        "acestream": "acestream://594d954ecc68f601040630de6671cd648e0964f6",
+        "titulo": "🏀 NBA League Pass · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "53c92aafb0dabf38c55b6f3d816f5f10a1977db3",
+        "acestream": "acestream://53c92aafb0dabf38c55b6f3d816f5f10a1977db3",
+        "titulo": "🏀 NBA League Pass · 1080p ** · Enlace 3 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "181701bdaa643087bf99bf9916ede42df6eaf543",
+        "acestream": "acestream://181701bdaa643087bf99bf9916ede42df6eaf543",
+        "titulo": "🏀 NBA League Pass · 1080p * · Enlace adicional 1 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "9821bfd262dd41a791b9cb5175314fa227dc139e",
+        "acestream": "acestream://9821bfd262dd41a791b9cb5175314fa227dc139e",
+        "titulo": "🏀 NBA League Pass · 1080p * · Enlace adicional 2 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "8a54321894a268fbc5a8622da77f8d2eed7b8c4d",
+        "acestream": "acestream://8a54321894a268fbc5a8622da77f8d2eed7b8c4d",
+        "titulo": "🏀 NBA League Pass · 1080p ** · Enlace adicional 🆕 NEW"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "NBA TV [US]",
+    "idCanal": "deportes baloncesto::nba tv us",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "e72d03fb9694164317260f684470be9ab781ed95",
+        "acestream": "acestream://e72d03fb9694164317260f684470be9ab781ed95",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "Мир Баскетбола [RU]",
+    "idCanal": "deportes baloncesto::мир баскетбола ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "c4acde347445b0a07a9e8695b4254bee2b2df570",
+        "acestream": "acestream://c4acde347445b0a07a9e8695b4254bee2b2df570",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | BALONCESTO",
+    "canal": "M+ Vamos",
+    "idCanal": "deportes movistar::m+ vamos",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "27197daae8ce31d03ad69c1ac189333ec608150b",
+        "acestream": "acestream://27197daae8ce31d03ad69c1ac189333ec608150b",
+        "titulo": "🏆 M+ Vamos · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "b20b467fae6af2983ee5163ebcb469eeca9146ee",
+        "acestream": "acestream://b20b467fae6af2983ee5163ebcb469eeca9146ee",
+        "titulo": "🏆 M+ Vamos · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "9b7fc5f95b281a9a3370f71a8fe5a375c4655abb",
+        "acestream": "acestream://9b7fc5f95b281a9a3370f71a8fe5a375c4655abb",
+        "titulo": "🏆 M+ Vamos · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "",
+        "id": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "acestream": "acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "titulo": "🏆 M+ Vamos · Enlace 4 🆕 NEW"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "",
+        "id": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "acestream": "acestream://86262568aa72b956b06ac67b1c310a32248a0e98",
+        "titulo": "🏆 M+ Vamos · Enlace 5 🆕 NEW"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | DAZN",
+    "canal": "DAZN 1 Portugal",
+    "idCanal": "deportes dazn::dazn 1 portugal",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "acestream": "acestream://36cad67fed5a739757a9db844a551aa845a8d51b",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | DAZN",
+    "canal": "DAZN 2 Portugal",
+    "idCanal": "deportes dazn::dazn 2 portugal",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "acestream": "acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | DAZN",
+    "canal": "DAZN 1 Alemania",
+    "idCanal": "deportes dazn::dazn 1 alemania",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "897e73c9d578848f596585314ecb9ae067c0e229",
+        "acestream": "acestream://897e73c9d578848f596585314ecb9ae067c0e229",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | DAZN",
+    "canal": "DAZN 2 Bar HD [DE]",
+    "idCanal": "deportes dazn::dazn 2 bar hd de",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "acestream": "acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | DAZN",
+    "canal": "DAZN2",
+    "idCanal": "deportes dazn::dazn2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "acestream": "acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | DAZN",
+    "canal": "DAZN3",
+    "idCanal": "deportes dazn::dazn3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+        "acestream": "acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | EUROSPORT",
+    "canal": "Eurosport 1",
+    "idCanal": "deportes eurosport::eurosport 1",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "8d1dc57716dc46438dd8d682238082634278bcbf",
+        "acestream": "acestream://8d1dc57716dc46438dd8d682238082634278bcbf",
+        "titulo": "🏆 Eurosport 1 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "ec6fde2395a9f3a20fa5a5259da880050a445f2a",
+        "acestream": "acestream://ec6fde2395a9f3a20fa5a5259da880050a445f2a",
+        "titulo": "🏆 Eurosport 1 · 1080p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "720p",
+        "id": "0c875e3b7827dc275a4fe529b5f339677c857d72",
+        "acestream": "acestream://0c875e3b7827dc275a4fe529b5f339677c857d72",
+        "titulo": "🏆 Eurosport 1 · 720p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "38e42762b12e5103896a7bc8d50da6b5fa47184e",
+        "acestream": "acestream://38e42762b12e5103896a7bc8d50da6b5fa47184e",
+        "titulo": "🏆 Eurosport 1 · 1080p * · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "3ff822ee375ac632d7b91fe31b0fe66fed020c2e",
+        "acestream": "acestream://3ff822ee375ac632d7b91fe31b0fe66fed020c2e",
+        "titulo": "🏆 Eurosport 1 · 1080p ** · Enlace 5"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | EUROSPORT",
+    "canal": "Eurosport 2",
+    "idCanal": "deportes eurosport::eurosport 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "196a1dd0363a0883d9d1b1c0f703f2cfe0df99b7",
+        "acestream": "acestream://196a1dd0363a0883d9d1b1c0f703f2cfe0df99b7",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | GOLF",
+    "canal": "M. Golf",
+    "idCanal": "deportes golf::m golf",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "872608e734992db636eb79426802cd08f4029afb",
+        "acestream": "acestream://872608e734992db636eb79426802cd08f4029afb",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | GOLF",
+    "canal": "M+ Golf",
+    "idCanal": "deportes golf::m+ golf",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "d3396a08ea9f2ccc70ecc33e1ee2977b08c7f419",
+        "acestream": "acestream://d3396a08ea9f2ccc70ecc33e1ee2977b08c7f419",
+        "titulo": "⛳ M+ Golf · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "dd41423912d132c67cd7281cbf6b45cee13de385",
+        "acestream": "acestream://dd41423912d132c67cd7281cbf6b45cee13de385",
+        "titulo": "⛳ M+ Golf · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "710613f440cdf0c4f6521fef7120f06436cc41ea",
+        "acestream": "acestream://710613f440cdf0c4f6521fef7120f06436cc41ea",
+        "titulo": "⛳ M+ Golf · 1080p ** · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | GOLF",
+    "canal": "M+ Golf 2",
+    "idCanal": "deportes golf::m+ golf 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "ed56c29a9e2d373d6adb0d71456d8bd72506c143",
+        "acestream": "acestream://ed56c29a9e2d373d6adb0d71456d8bd72506c143",
+        "titulo": "⛳ M+ Golf 2 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "00962019be1f34c24f29c9d1a7ec5c8241d2c4bd",
+        "acestream": "acestream://00962019be1f34c24f29c9d1a7ec5c8241d2c4bd",
+        "titulo": "⛳ M+ Golf 2 · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Sky Darts",
+    "idCanal": "deportes internacional::sky darts",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 2 · Opción 1",
+        "calidad": "1080p",
+        "id": "fcf6ee42726b8daa1d9de91a399ab841b75e5a72",
+        "acestream": "acestream://fcf6ee42726b8daa1d9de91a399ab841b75e5a72",
+        "titulo": "🎯 Sky Darts · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 2 · Opción 2",
+        "calidad": "",
+        "id": "52fe6fd8dc7046432aea1e85353a2fb0096d0b6d",
+        "acestream": "acestream://52fe6fd8dc7046432aea1e85353a2fb0096d0b6d",
+        "titulo": "🏆 Sky Darts · Enlace adicional"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "AMAZON PRIME VIDEO 6 HD [BE]",
+    "idCanal": "deportes internacional::amazon prime video 6 hd be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "26e31f091414fb036917a255b4adaf12b2f3da5b",
+        "acestream": "acestream://26e31f091414fb036917a255b4adaf12b2f3da5b",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "beIN Sports 1 [BE]",
+    "idCanal": "deportes internacional::bein sports 1 be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "acestream": "acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "beIN Sports 2 [BE]",
+    "idCanal": "deportes internacional::bein sports 2 be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "edb507e38394d614c9ff55805c9d354ae13210bc",
+        "acestream": "acestream://edb507e38394d614c9ff55805c9d354ae13210bc",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "beIN Sports 3 [BE]",
+    "idCanal": "deportes internacional::bein sports 3 be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
+        "acestream": "acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "beIN Sports TR",
+    "idCanal": "deportes internacional::bein sports tr",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "9bf4dabef22c116aa3e23536aabae6ad8f46a16a",
+        "acestream": "acestream://9bf4dabef22c116aa3e23536aabae6ad8f46a16a",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "BT Sport / ESPN [UK]",
+    "idCanal": "deportes internacional::bt sport espn uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "acestream": "acestream://fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "BT Sport 1 [UK]",
+    "idCanal": "deportes internacional::bt sport 1 uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "acestream": "acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "BT Sport 3 [UK]",
+    "idCanal": "deportes internacional::bt sport 3 uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "5f966c123759de46dff29c379266b7a403452033",
+        "acestream": "acestream://5f966c123759de46dff29c379266b7a403452033",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "CANAL+ Sport 5 PL",
+    "idCanal": "deportes internacional::canal+ sport 5 pl",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "acestream": "acestream://5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "DAZN 1 POR",
+    "idCanal": "deportes internacional::dazn 1 por",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "acestream": "acestream://36cad67fed5a739757a9db844a551aa845a8d51b",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "DAZN 2 Portugal",
+    "idCanal": "deportes internacional::dazn 2 portugal",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "acestream": "acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "DAZN2",
+    "idCanal": "deportes internacional::dazn2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "acestream": "acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "DAZN3",
+    "idCanal": "deportes internacional::dazn3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+        "acestream": "acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "DAZN4",
+    "idCanal": "deportes internacional::dazn4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+        "acestream": "acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Eleven Sports 3 [BE]",
+    "idCanal": "deportes internacional::eleven sports 3 be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
+        "acestream": "acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Eleven Sports 4 [BE]",
+    "idCanal": "deportes internacional::eleven sports 4 be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "0f32c0131a2d9444996410801f4e18b04384db98",
+        "acestream": "acestream://0f32c0131a2d9444996410801f4e18b04384db98",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Eleven Sports 5 [BE]",
+    "idCanal": "deportes internacional::eleven sports 5 be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a",
+        "acestream": "acestream://4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "Eleven Sports 6 [BE]",
+    "idCanal": "deportes internacional::eleven sports 6 be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "50b6d2b5fd59fefb9f4fd2176994d418f2b94a80",
+        "acestream": "acestream://50b6d2b5fd59fefb9f4fd2176994d418f2b94a80",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | INTERNACIONAL",
+    "canal": "ESPN [BE]",
+    "idCanal": "deportes internacional::espn be",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+        "acestream": "acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M. Deportes",
+    "idCanal": "deportes movistar::m deportes",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "acb510858f34c3c6fd5f79395b031abd6885c2b3",
+        "acestream": "acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M. Deportes 2",
+    "idCanal": "deportes movistar::m deportes 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "3afe1af18f8ff78e9946856911b00c67477052b5",
+        "acestream": "acestream://3afe1af18f8ff78e9946856911b00c67477052b5",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M. Deportes 3",
+    "idCanal": "deportes movistar::m deportes 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "39fefdecfc953dcf6e7c589739bf486c2e605ed0",
+        "acestream": "acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M. Deportes 4",
+    "idCanal": "deportes movistar::m deportes 4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "8b5f9d967384afab226dd759e6e9dfaee9993869",
+        "acestream": "acestream://8b5f9d967384afab226dd759e6e9dfaee9993869",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M. Deportes 5",
+    "idCanal": "deportes movistar::m deportes 5",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "3230cdca852a10325222e3c546e499e31d547a90",
+        "acestream": "acestream://3230cdca852a10325222e3c546e499e31d547a90",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M. Deportes 6",
+    "idCanal": "deportes movistar::m deportes 6",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "8f982a0d6e3196c12d0034142b65008321150f7c",
+        "acestream": "acestream://8f982a0d6e3196c12d0034142b65008321150f7c",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Deportes",
+    "idCanal": "deportes movistar::m+ deportes",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "41446170bcb67823481f395a55ac89eab981660a",
+        "acestream": "acestream://41446170bcb67823481f395a55ac89eab981660a",
+        "titulo": "🏆 M+ Deportes · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "3ba3863c20e3b14a379ed7812cbc52c606bfbe9b",
+        "acestream": "acestream://3ba3863c20e3b14a379ed7812cbc52c606bfbe9b",
+        "titulo": "🏆 M+ Deportes · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "64e015e8aed9abcad5c7dd960b6a1d07e6deb039",
+        "acestream": "acestream://64e015e8aed9abcad5c7dd960b6a1d07e6deb039",
+        "titulo": "🏆 M+ Deportes · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "e1cbf42f80ce35e6ec7c69d8c5307245aebfd1d0",
+        "acestream": "acestream://e1cbf42f80ce35e6ec7c69d8c5307245aebfd1d0",
+        "titulo": "🏆 M+ Deportes · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Deportes 2",
+    "idCanal": "deportes movistar::m+ deportes 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "f62f06bb905564bf718467658947e24c2b21735f",
+        "acestream": "acestream://f62f06bb905564bf718467658947e24c2b21735f",
+        "titulo": "🏆 M+ Deportes 2 · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "b9914c456b60655f6997e1e0b85cffb19975d888",
+        "acestream": "acestream://b9914c456b60655f6997e1e0b85cffb19975d888",
+        "titulo": "🏆 M+ Deportes 2 · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "a38ca9c4f4b488112daef66104df45a05a9fb9ad",
+        "acestream": "acestream://a38ca9c4f4b488112daef66104df45a05a9fb9ad",
+        "titulo": "🏆 M+ Deportes 2 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "6b556144b907286ddc6dc071ecf7362b0fab5f78",
+        "acestream": "acestream://6b556144b907286ddc6dc071ecf7362b0fab5f78",
+        "titulo": "🏆 M+ Deportes 2 · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Deportes 3",
+    "idCanal": "deportes movistar::m+ deportes 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "6ee61c2b5b3e068b06ced9ce1dde5062af7d4d7e",
+        "acestream": "acestream://6ee61c2b5b3e068b06ced9ce1dde5062af7d4d7e",
+        "titulo": "🏆 M+ Deportes 3 · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "a754a937e8aefd1babcb2768a4eba769df998a48",
+        "acestream": "acestream://a754a937e8aefd1babcb2768a4eba769df998a48",
+        "titulo": "🏆 M+ Deportes 3 · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "84668cf0948056328d6be06ac27c6d4491cbed26",
+        "acestream": "acestream://84668cf0948056328d6be06ac27c6d4491cbed26",
+        "titulo": "🏆 M+ Deportes 3 · 1080p ** · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Deportes 4",
+    "idCanal": "deportes movistar::m+ deportes 4",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "addf06cedd47feeb1833de3593311479ec14a457",
+        "acestream": "acestream://addf06cedd47feeb1833de3593311479ec14a457",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Deportes 5",
+    "idCanal": "deportes movistar::m+ deportes 5",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "34af0440966d3e581718dbe26ff87e868bcacfe6",
+        "acestream": "acestream://34af0440966d3e581718dbe26ff87e868bcacfe6",
+        "titulo": "🏆 M+ Deportes 5 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "770c89e46a912758cfcc80ecd5a97c4dd0dfe734",
+        "acestream": "acestream://770c89e46a912758cfcc80ecd5a97c4dd0dfe734",
+        "titulo": "🏆 M+ Deportes 5 · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Deportes 6",
+    "idCanal": "deportes movistar::m+ deportes 6",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "9b82a0bff26742b2d207dba0d200be5de5e3b43f",
+        "acestream": "acestream://9b82a0bff26742b2d207dba0d200be5de5e3b43f",
+        "titulo": "🏆 M+ Deportes 6 · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "f341a18718f395533bff27bf70063c6edfe0f28c",
+        "acestream": "acestream://f341a18718f395533bff27bf70063c6edfe0f28c",
+        "titulo": "🏆 M+ Deportes 6 · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Deportes 7",
+    "idCanal": "deportes movistar::m+ deportes 7",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "cba0a0e912830656b12ca19d5a988d00d05ae493",
+        "acestream": "acestream://cba0a0e912830656b12ca19d5a988d00d05ae493",
+        "titulo": "🏆 M+ Deportes 7 · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "a9ad43cc44c582584feb87dea04179517a3d8460",
+        "acestream": "acestream://a9ad43cc44c582584feb87dea04179517a3d8460",
+        "titulo": "🏆 M+ Deportes 7 · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "718323ef5595bf0e6c4f71f4354fcdcaeb018c82",
+        "acestream": "acestream://718323ef5595bf0e6c4f71f4354fcdcaeb018c82",
+        "titulo": "🏆 M+ Deportes 7 · 1080p ** · Enlace 3"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Deportes 8",
+    "idCanal": "deportes movistar::m+ deportes 8",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "31845c2f3fa5b9a5101b2d482b5adafc1b71367b",
+        "acestream": "acestream://31845c2f3fa5b9a5101b2d482b5adafc1b71367b",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Vamos 2",
+    "idCanal": "deportes movistar::m+ vamos 2",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "75898c06f71b867b147654912bb0db8a19d6086e",
+        "acestream": "acestream://75898c06f71b867b147654912bb0db8a19d6086e",
+        "titulo": "🏆 M+ Vamos 2 · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "c04f1daf665ca4b6a8d1f6d552b2bffff1c839d3",
+        "acestream": "acestream://c04f1daf665ca4b6a8d1f6d552b2bffff1c839d3",
+        "titulo": "🏆 M+ Vamos 2 · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "bec179fcda0f5016821bcc97f34f407d86f128e6",
+        "acestream": "acestream://bec179fcda0f5016821bcc97f34f407d86f128e6",
+        "titulo": "🏆 M+ Vamos 2 · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "22ed339fb4f878ab562a434d847dd7849736794f",
+        "acestream": "acestream://22ed339fb4f878ab562a434d847dd7849736794f",
+        "titulo": "🏆 M+ Vamos 2 · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | MOVISTAR",
+    "canal": "M+ Vamos 3",
+    "idCanal": "deportes movistar::m+ vamos 3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "042acc23562903fa562caa5c632ca9af9b462862",
+        "acestream": "acestream://042acc23562903fa562caa5c632ca9af9b462862",
+        "titulo": "🏆 M+ Vamos 3 · 720p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "fe4f07ac796b8c2dfcf462f73ce2c76b011e552a",
+        "acestream": "acestream://fe4f07ac796b8c2dfcf462f73ce2c76b011e552a",
+        "titulo": "🏆 M+ Vamos 3 · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "0e3f0f3e36f1164487381fa64a1cff505dc83a77",
+        "acestream": "acestream://0e3f0f3e36f1164487381fa64a1cff505dc83a77",
+        "titulo": "🏆 M+ Vamos 3 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "e3c1fddec5819fac8a134acba95bd59ac2c1726c",
+        "acestream": "acestream://e3c1fddec5819fac8a134acba95bd59ac2c1726c",
+        "titulo": "🏆 M+ Vamos 3 · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | TELEDEPORTE",
+    "canal": "Teledeporte",
+    "idCanal": "deportes teledeporte::teledeporte",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "d889729516a30bb2ac9e0355a1fbda0d10281e9a",
+        "acestream": "acestream://d889729516a30bb2ac9e0355a1fbda0d10281e9a",
+        "titulo": "🏆 Teledeporte · 720p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "1d9e4ec1c78ae31da88a5f8582eb95d29d329d8d",
+        "acestream": "acestream://1d9e4ec1c78ae31da88a5f8582eb95d29d329d8d",
+        "titulo": "🏆 Teledeporte · 1080p * · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | TENIS",
+    "canal": "Sky Sport Tennis",
+    "idCanal": "deportes tenis::sky sport tennis",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "c7e20411cecda0cafad50aef6d91822ebc8b9f10",
+        "acestream": "acestream://c7e20411cecda0cafad50aef6d91822ebc8b9f10",
+        "titulo": "🎾 Sky Sport Tennis · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "a0adfe52f8a9275067d559debe17523c655975e5",
+        "acestream": "acestream://a0adfe52f8a9275067d559debe17523c655975e5",
+        "titulo": "🎾 Sky Sport Tennis · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | TENIS",
+    "canal": "SuperTennis",
+    "idCanal": "deportes tenis::supertennis",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "b58dbf92765976b308695f62dea94b00b40730ee",
+        "acestream": "acestream://b58dbf92765976b308695f62dea94b00b40730ee",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | TENIS",
+    "canal": "Tennis Channel",
+    "idCanal": "deportes tenis::tennis channel",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1 · Opción 1",
+        "calidad": "720p",
+        "id": "039fae21c9e7e5214d3d898cba80863e37e623ac",
+        "acestream": "acestream://039fae21c9e7e5214d3d898cba80863e37e623ac",
+        "titulo": "🎾 Tennis Channel HD · Enlace adicional ⭐"
+      },
+      {
+        "etiqueta": "Enlace 1 · Opción 2",
+        "calidad": "1080p",
+        "id": "f96f1d150f2005c5040c2c08a31d8d2483c96ebc",
+        "acestream": "acestream://f96f1d150f2005c5040c2c08a31d8d2483c96ebc",
+        "titulo": "🎾 Tennis Channel · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "1e6f2808b5604164736b8cf597744e8ddd4c4faf",
+        "acestream": "acestream://1e6f2808b5604164736b8cf597744e8ddd4c4faf",
+        "titulo": "🎾 Tennis Channel · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | TOROS",
+    "canal": "Onetoro TV",
+    "idCanal": "deportes toros::onetoro tv",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "4077be033f5adcd1786ea37aeae7ad77b4697f7f",
+        "acestream": "acestream://4077be033f5adcd1786ea37aeae7ad77b4697f7f",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | UFC",
+    "canal": "Paramount+ UFC",
+    "idCanal": "deportes ufc::paramount+ ufc",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "62a1dc7f52ad0e6fd520be0cc27ede436ecbc41c",
+        "acestream": "acestream://62a1dc7f52ad0e6fd520be0cc27ede436ecbc41c",
+        "titulo": "🥊 Paramount+ UFC · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "",
+        "id": "5b845a7b10177aaca45f36eac5ef9c46b7b35537",
+        "acestream": "acestream://5b845a7b10177aaca45f36eac5ef9c46b7b35537",
+        "titulo": "🥊 Paramount+ UFC · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "",
+        "id": "b2d795e711ec6960bbc3c1f7e82c893db9fee09a",
+        "acestream": "acestream://b2d795e711ec6960bbc3c1f7e82c893db9fee09a",
+        "titulo": "🥊 Paramount+ UFC · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "",
+        "id": "b6b1e18fd680e0525bbbb46a4eeab2da41d7a967",
+        "acestream": "acestream://b6b1e18fd680e0525bbbb46a4eeab2da41d7a967",
+        "titulo": "🥊 Paramount+ UFC · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "",
+        "id": "fd4804b73a229bf8a7ddf045307e9353ddb98dac",
+        "acestream": "acestream://fd4804b73a229bf8a7ddf045307e9353ddb98dac",
+        "titulo": "🥊 Paramount+ UFC · Enlace 5"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | UFC",
+    "canal": "UFC HD [RU]",
+    "idCanal": "deportes ufc::ufc hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "d2374e2375a4275738e0dbed2f47d0114ad1cb64",
+        "acestream": "acestream://d2374e2375a4275738e0dbed2f47d0114ad1cb64",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "MOTOR | FÓRMULA 1",
+    "canal": "DAZN F1",
+    "idCanal": "motor formula 1::dazn f1",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "9769aadd250b0701c0bcda94a407f9a2bcc9e207",
+        "acestream": "acestream://9769aadd250b0701c0bcda94a407f9a2bcc9e207",
+        "titulo": "🏁 DAZN F1 · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "6f02acfff801293b7b64b377533dc8676294c479",
+        "acestream": "acestream://6f02acfff801293b7b64b377533dc8676294c479",
+        "titulo": "🏁 DAZN F1 · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "720p",
+        "id": "9dac80fe4cfbc87edd35cab65f91abd9fb971739",
+        "acestream": "acestream://9dac80fe4cfbc87edd35cab65f91abd9fb971739",
+        "titulo": "🏁 DAZN F1 · 720p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "79587e4c7a6ae12905a6fc8b61147fc59aa38480",
+        "acestream": "acestream://79587e4c7a6ae12905a6fc8b61147fc59aa38480",
+        "titulo": "🏁 DAZN F1 · 1080p * · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "9944d8bef913ec380e11bec0ea7d565f449604c6",
+        "acestream": "acestream://9944d8bef913ec380e11bec0ea7d565f449604c6",
+        "titulo": "🏁 DAZN F1 · 1080p * · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "70ebe42b14d792f74acf931da7d4eb649bb2df0e",
+        "acestream": "acestream://70ebe42b14d792f74acf931da7d4eb649bb2df0e",
+        "titulo": "🏁 DAZN F1 · 1080p ** · Enlace 6"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "1080p",
+        "id": "8ddb70f5fe3c221d71803481368d4f0a2bbf3667",
+        "acestream": "acestream://8ddb70f5fe3c221d71803481368d4f0a2bbf3667",
+        "titulo": "🏁 DAZN F1 · 1080p ** · Enlace 7"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "9b1fa0be70ab0bcc78182631d2bff80ade31e940",
+        "acestream": "acestream://9b1fa0be70ab0bcc78182631d2bff80ade31e940",
+        "titulo": "🏁 DAZN F1 · 1080p ** · Enlace 8"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "720p",
+        "id": "d65257bb934b73647374224fd62d836815804be2",
+        "acestream": "acestream://d65257bb934b73647374224fd62d836815804be2",
+        "titulo": "🏁 DAZN F1 HD · Enlace adicional"
+      }
+    ]
+  },
+  {
+    "grupo": "MOTOR | FÓRMULA 1",
+    "canal": "Sky Sport F1 [DE]",
+    "idCanal": "motor formula 1::sky sport f1 de",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "b04372b9543d763bd2dbd2a1842d9723fd080076",
+        "acestream": "acestream://b04372b9543d763bd2dbd2a1842d9723fd080076",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "MOTOR | MOTOGP",
+    "canal": "DAZN MotoGP",
+    "idCanal": "motor motogp::dazn motogp",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "962c7fe92b214b0962459bec921a5cdcc28bcfe3",
+        "acestream": "acestream://962c7fe92b214b0962459bec921a5cdcc28bcfe3",
+        "titulo": "🏁 DAZN MotoGP · 720p ** · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "4c5edd25e0b77512172aa1b06c55773ff0d8ceb1",
+        "acestream": "acestream://4c5edd25e0b77512172aa1b06c55773ff0d8ceb1",
+        "titulo": "🏁 DAZN MotoGP · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "9ad6aa4ed4683e7ea58bf1de241516e1fcd886ef",
+        "acestream": "acestream://9ad6aa4ed4683e7ea58bf1de241516e1fcd886ef",
+        "titulo": "🏁 DAZN MotoGP · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "36e61c0f5bf9c83ef3bfe9777e3d2f7d9e8e62df",
+        "acestream": "acestream://36e61c0f5bf9c83ef3bfe9777e3d2f7d9e8e62df",
+        "titulo": "🏁 DAZN MotoGP · 1080p ** · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "3104d58909f284e949844fb6a39e0baf1a6fc3e4",
+        "acestream": "acestream://3104d58909f284e949844fb6a39e0baf1a6fc3e4",
+        "titulo": "🏁 DAZN MotoGP · 1080p ** · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "720p",
+        "id": "6734c9557818d7556e73054828f6e34cb24f9706",
+        "acestream": "acestream://6734c9557818d7556e73054828f6e34cb24f9706",
+        "titulo": "DAZN MotoGP · 720p *"
+      },
+      {
+        "etiqueta": "Enlace 7",
+        "calidad": "720p",
+        "id": "c2531732c5eba5d799dbce2a0e390436b3b40b69",
+        "acestream": "acestream://c2531732c5eba5d799dbce2a0e390436b3b40b69",
+        "titulo": "DAZN MotoGP · 720p **"
+      },
+      {
+        "etiqueta": "Enlace 8",
+        "calidad": "1080p",
+        "id": "a07a333a7cd28c9771b0c7c97f1f491c1bb7fa55",
+        "acestream": "acestream://a07a333a7cd28c9771b0c7c97f1f491c1bb7fa55",
+        "titulo": "DAZN MotoGP · 1080p *"
+      },
+      {
+        "etiqueta": "Enlace 9",
+        "calidad": "1080p",
+        "id": "b2574f1ce717712d46fb573bc4ab898dfaa3ea74",
+        "acestream": "acestream://b2574f1ce717712d46fb573bc4ab898dfaa3ea74",
+        "titulo": "DAZN MotoGP · 1080p **"
+      },
+      {
+        "etiqueta": "Enlace 10",
+        "calidad": "1080p",
+        "id": "1fb9b05f30cfa674264a3426167b0b65810571ae",
+        "acestream": "acestream://1fb9b05f30cfa674264a3426167b0b65810571ae",
+        "titulo": "DAZN MotoGP · 1080p **"
+      }
+    ]
+  },
+  {
+    "grupo": "MOTOR | MOTOGP",
+    "canal": "Sky Sport MotoGP",
+    "idCanal": "motor motogp::sky sport motogp",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "c349a1a8953a4f64c61a6614aec63e11dc7eff96",
+        "acestream": "acestream://c349a1a8953a4f64c61a6614aec63e11dc7eff96",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "MOTOR | RALLYS",
+    "canal": "RALLY TV",
+    "idCanal": "motor rallys::rally tv",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "d5d0f01e4b673ea57252c9698c869a96c1b31c25",
+        "acestream": "acestream://d5d0f01e4b673ea57252c9698c869a96c1b31c25",
+        "titulo": "🏁 RALLY TV · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "",
+        "id": "0438f9fdd9582debfa6cb285b94d93ce694ca1dc",
+        "acestream": "acestream://0438f9fdd9582debfa6cb285b94d93ce694ca1dc",
+        "titulo": "🏁 RALLY TV · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "TELEVISIÓN | TDT",
+    "canal": "Cuatro",
+    "idCanal": "television tdt::cuatro",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "53f5cae6541b7c548b7ed408dee2f5a7e0d0b976",
+        "acestream": "acestream://53f5cae6541b7c548b7ed408dee2f5a7e0d0b976",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "TELEVISIÓN | TDT",
+    "canal": "La 1 TVE",
+    "idCanal": "television tdt::la 1 tve",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "607f7b787f71fcf95a28797f3894c749b34b6446",
+        "acestream": "acestream://607f7b787f71fcf95a28797f3894c749b34b6446",
+        "titulo": "📺 La 1 TVE · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "63f58d5591124574898aee8c78758195714f6490",
+        "acestream": "acestream://63f58d5591124574898aee8c78758195714f6490",
+        "titulo": "📺 La 1 TVE · 1080p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "7d48c95f887b612c403b402ee12d271c8e4daf61",
+        "acestream": "acestream://7d48c95f887b612c403b402ee12d271c8e4daf61",
+        "titulo": "📺 La 1 TVE · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "4K",
+        "id": "d12801b4106313b1ca79bd9b4182a12f949fc7b9",
+        "acestream": "acestream://d12801b4106313b1ca79bd9b4182a12f949fc7b9",
+        "titulo": "📺 La 1 TVE · 4K * · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "4K",
+        "id": "547b6e97a0886beac574f44c0ddde2fe86a9d447",
+        "acestream": "acestream://547b6e97a0886beac574f44c0ddde2fe86a9d447",
+        "titulo": "📺 La 1 TVE · 4K ** · Enlace 5"
+      }
+    ]
+  },
+  {
+    "grupo": "TELEVISIÓN | TDT",
+    "canal": "La 2 TVE",
+    "idCanal": "television tdt::la 2 tve",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "d0d58c42b15fbcb1241aa2806531c8a092430cb1",
+        "acestream": "acestream://d0d58c42b15fbcb1241aa2806531c8a092430cb1",
+        "titulo": "📺 La 2 TVE · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "36a3ec381718b97e03aeb5512ee51c646ad5f7ce",
+        "acestream": "acestream://36a3ec381718b97e03aeb5512ee51c646ad5f7ce",
+        "titulo": "📺 La 2 TVE · 1080p ** · Enlace 2"
+      }
+    ]
+  },
+  {
+    "grupo": "TELEVISIÓN | TDT",
+    "canal": "Telecinco",
+    "idCanal": "television tdt::telecinco",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "42d47a6acf224edeef29f89409ecc5e4cc1f52b1",
+        "acestream": "acestream://42d47a6acf224edeef29f89409ecc5e4cc1f52b1",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "TELEVISIÓN | AUTONÓMICAS",
+    "canal": "A Punt",
+    "idCanal": "television autonomicas::a punt",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "1080p",
+        "id": "5f09f7cae7b7d3fb9b7e492dbab3edfe1e70067c",
+        "acestream": "acestream://5f09f7cae7b7d3fb9b7e492dbab3edfe1e70067c",
+        "titulo": "📺 A Punt · 1080p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "ad7a52a05039e95e73a334e9d4518832ff84f448",
+        "acestream": "acestream://ad7a52a05039e95e73a334e9d4518832ff84f448",
+        "titulo": "📺 A Punt · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "fb0f6e32e15857a821240abbed6da0379bed40dc",
+        "acestream": "acestream://fb0f6e32e15857a821240abbed6da0379bed40dc",
+        "titulo": "📺 A Punt · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "1e0e3067189ce19b341b9e809df2e059a5c6a85e",
+        "acestream": "acestream://1e0e3067189ce19b341b9e809df2e059a5c6a85e",
+        "titulo": "📺 A Punt · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "TELEVISIÓN | AUTONÓMICAS",
+    "canal": "Esport3",
+    "idCanal": "television autonomicas::esport3",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "57d0406964dc5e0b69cc457ae5b8957fe69c2a53",
+        "acestream": "acestream://57d0406964dc5e0b69cc457ae5b8957fe69c2a53",
+        "titulo": "📺 Esport3 · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "720p",
+        "id": "8392984997d6ce361bca121ca1631cdd04040ae7",
+        "acestream": "acestream://8392984997d6ce361bca121ca1631cdd04040ae7",
+        "titulo": "📺 Esport3 · 720p ** · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "eb0a08dfb47f01b0d8a8f13ab11a1c062d9eebfb",
+        "acestream": "acestream://eb0a08dfb47f01b0d8a8f13ab11a1c062d9eebfb",
+        "titulo": "📺 Esport3 · 1080p * · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "1080p",
+        "id": "20a6f764b55a1cbe34f62d732561b4a09ff50829",
+        "acestream": "acestream://20a6f764b55a1cbe34f62d732561b4a09ff50829",
+        "titulo": "📺 Esport3 · 1080p ** · Enlace 4"
+      }
+    ]
+  },
+  {
+    "grupo": "MOVISTAR | GENERAL",
+    "canal": "M+ 0",
+    "idCanal": "movistar general::m+ 0",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "f10b032953cfa1da70dc5d6edf23a83ba5904ba8",
+        "acestream": "acestream://f10b032953cfa1da70dc5d6edf23a83ba5904ba8",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "MOVISTAR | GENERAL",
+    "canal": "Movistar Plus+",
+    "idCanal": "movistar general::movistar plus+",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "720p",
+        "id": "d2b5299ed45cbaf35482bb0869b2c2f75fbed64a",
+        "acestream": "acestream://d2b5299ed45cbaf35482bb0869b2c2f75fbed64a",
+        "titulo": "📺 Movistar Plus+ · 720p * · Enlace 1"
+      },
+      {
+        "etiqueta": "Enlace 2",
+        "calidad": "1080p",
+        "id": "96cc6b02a0ce66ed3a01d9904e7ee8db0f2da5d7",
+        "acestream": "acestream://96cc6b02a0ce66ed3a01d9904e7ee8db0f2da5d7",
+        "titulo": "📺 Movistar Plus+ · 1080p * · Enlace 2"
+      },
+      {
+        "etiqueta": "Enlace 3",
+        "calidad": "1080p",
+        "id": "68b53041272592f4fbf00bf38cd91e54a4e16abf",
+        "acestream": "acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf",
+        "titulo": "📺 Movistar Plus+ · 1080p ** · Enlace 3"
+      },
+      {
+        "etiqueta": "Enlace 4",
+        "calidad": "720p",
+        "id": "e014ef98625b8ff64d8b9e1b6d306a36b9280627",
+        "acestream": "acestream://e014ef98625b8ff64d8b9e1b6d306a36b9280627",
+        "titulo": "📺 Movistar Plus+ · 720p ? · Enlace 4"
+      },
+      {
+        "etiqueta": "Enlace 5",
+        "calidad": "1080p",
+        "id": "6dd276db7f56f52974f267d6c6843183bedc142f",
+        "acestream": "acestream://6dd276db7f56f52974f267d6c6843183bedc142f",
+        "titulo": "📺 Movistar Plus+ · 1080p ? · Enlace 5"
+      },
+      {
+        "etiqueta": "Enlace 6",
+        "calidad": "1080p",
+        "id": "c1ed5554ab4df934bd1205fe11d239465355f001",
+        "acestream": "acestream://c1ed5554ab4df934bd1205fe11d239465355f001",
+        "titulo": "📺 Movistar Plus+ · 1080p ? · Enlace 6"
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | COMBATE",
+    "canal": "FightBox HD [RU]",
+    "idCanal": "deportes combate::fightbox hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "49b734a5a3365674480089264be00ae28fabb640",
+        "acestream": "acestream://49b734a5a3365674480089264be00ae28fabb640",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | COMBATE",
+    "canal": "M-1 Global [RU]",
+    "idCanal": "deportes combate::m 1 global ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "a7e4499c869037073c97deb47a50d1e7090b1c04",
+        "acestream": "acestream://a7e4499c869037073c97deb47a50d1e7090b1c04",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | COMBATE",
+    "canal": "Бокс ТВ [RU]",
+    "idCanal": "deportes combate::бокс тв ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "1acaf203502983cd2993c6835bf0cbde8d016c3d",
+        "acestream": "acestream://1acaf203502983cd2993c6835bf0cbde8d016c3d",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | COMBATE",
+    "canal": "Матч! Боец [RU]",
+    "idCanal": "deportes combate::матч боец ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
+        "acestream": "acestream://822654b2c0db24d1de149cb21fdd44a3b968fbfa",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | HOCKEY",
+    "canal": "КХЛ HD [RU]",
+    "idCanal": "deportes hockey::кхл hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "acestream": "acestream://dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | HOCKEY",
+    "canal": "КХЛ ТВ [RU]",
+    "idCanal": "deportes hockey::кхл тв ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "acestream": "acestream://aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | HOCKEY",
+    "canal": "Хоккейный HD [RU]",
+    "idCanal": "deportes hockey::хоккеиныи hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "99f0646986e9266836dd79047dedecb04e243857",
+        "acestream": "acestream://99f0646986e9266836dd79047dedecb04e243857",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | HÍPICA",
+    "canal": "Конный мир HD [RU]",
+    "idCanal": "deportes hipica::конныи мир hd ru",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "96951e5de62a3e7095a1ed8a191817c8935e7017",
+        "acestream": "acestream://96951e5de62a3e7095a1ed8a191817c8935e7017",
+        "titulo": ""
+      }
+    ]
+  },
+  {
+    "grupo": "DEPORTES | CRICKET",
+    "canal": "Sky Sports Cricket [UK]",
+    "idCanal": "deportes cricket::sky sports cricket uk",
+    "enlaces": [
+      {
+        "etiqueta": "Enlace 1",
+        "calidad": "",
+        "id": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
+        "acestream": "acestream://6d95e4b0893e155cc674b84e0763150c445d3ddd",
+        "titulo": ""
+      }
+    ]
+  }
+]
