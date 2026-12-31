@@ -291,6 +291,24 @@ acestream://927ddafbf6c37881023b3a9dec3c4a26480d488f
 acestream://57e284a3c13100baeff7a88dc50949585c9f1277
 #EXTINF:-1 tvg-id="futbol liga de campeones::m+ liga de campeones 12" tvg-name="M+ Liga de Campeones 12" group-title="FÚTBOL | LIGA DE CAMPEONES",M+ Liga de Campeones 12 Enl1 e854
 acestream://33369549c635dabdb78b95c478c21fcc9e4ee854
+#EXTINF:-1 tvg-id="futbol rfef::rfef tv" tvg-name="RFEF TV" group-title="FÚTBOL | RFEF",RFEF TV Enl1 1080p 0a09
+acestream://2ffc32c0b0d343479df339abca92908bc33c0a09
+#EXTINF:-1 tvg-id="futbol rfef::rfef tv" tvg-name="RFEF TV" group-title="FÚTBOL | RFEF",RFEF TV Enl2 1080p 54ac
+acestream://bf95e600e8f546948eb4f170079533b2a38954ac
+#EXTINF:-1 tvg-id="futbol rfef::rfef tv" tvg-name="RFEF TV" group-title="FÚTBOL | RFEF",RFEF TV Enl3 1080p c3cb
+acestream://11b5d7c2d559b12d65ee03f543e12aa39c8fc3cb
+#EXTINF:-1 tvg-id="futbol rfef::rfef tv" tvg-name="RFEF TV" group-title="FÚTBOL | RFEF",RFEF TV Enl4 1080p 6242
+acestream://36820e768af871a66048cd702f8f3988683f6242
+#EXTINF:-1 tvg-id="deportes internacional::bein sports 1 be" tvg-name="beIN Sports 1 [BE]" group-title="FÚTBOL | INTERNACIONAL",beIN Sports 1 [BE] Enl1 3fe0
+acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
+#EXTINF:-1 tvg-id="deportes internacional::bein sports 2 be" tvg-name="beIN Sports 2 [BE]" group-title="FÚTBOL | INTERNACIONAL",beIN Sports 2 [BE] Enl1 10bc
+acestream://edb507e38394d614c9ff55805c9d354ae13210bc
+#EXTINF:-1 tvg-id="deportes internacional::bein sports 3 be" tvg-name="beIN Sports 3 [BE]" group-title="FÚTBOL | INTERNACIONAL",beIN Sports 3 [BE] Enl1 2cf8
+acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8
+#EXTINF:-1 tvg-id="futbol internacional::bein sports 3 tr" tvg-name="beIN Sports 3 TR" group-title="FÚTBOL | INTERNACIONAL",beIN Sports 3 TR Enl1 c1e1
+acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
+#EXTINF:-1 tvg-id="futbol internacional::bein sports hd 1 tr" tvg-name="beIN SPORTS HD 1 [TR]" group-title="FÚTBOL | INTERNACIONAL",beIN SPORTS HD 1 [TR] Enl1 3a52
+acestream://118416583faa3fb4f03800173429b6b844b43a52
 #EXTINF:-1 tvg-id="deportes dazn::dazn 1" tvg-name="DAZN 1" group-title="FÚTBOL | INTERNACIONAL",DAZN 1 Enl1 b151
 acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 #EXTINF:-1 tvg-id="deportes dazn::dazn 1" tvg-name="DAZN 1" group-title="FÚTBOL | INTERNACIONAL",DAZN 1 Enl2 95ed
@@ -319,6 +337,8 @@ acestream://0d7002051dccb87105798f17d40baf2cc201a1a0
 acestream://8442b5c7c99e5af57c2c40c1e28153072968988a
 #EXTINF:-1 tvg-id="futbol internacional::match football 2 hd" tvg-name="MATCH! Football 2 (HD)" group-title="FÚTBOL | INTERNACIONAL",MATCH! Football 2 (HD) Enl1 3f04
 acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-id="futbol internacional::polsat sport" tvg-name="Polsat Sport" group-title="FÚTBOL | INTERNACIONAL",Polsat Sport Enl1 a99f
+acestream://4ce55db7e578ff52a6e526cf610e477464b8a99f
 #EXTINF:-1 tvg-id="deportes internacional::setanta live 1 ru" tvg-name="Setanta Live 1 [RU]" group-title="FÚTBOL | INTERNACIONAL",Setanta Live 1 [RU] Enl1 e707
 acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
 #EXTINF:-1 tvg-id="deportes internacional::setanta live 2 ru" tvg-name="Setanta Live 2 [RU]" group-title="FÚTBOL | INTERNACIONAL",Setanta Live 2 [RU] Enl1 880c
@@ -335,20 +355,24 @@ acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
 acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
 #EXTINF:-1 tvg-id="futbol internacional::skysp pl uk" tvg-name="SkySP PL [UK]" group-title="FÚTBOL | INTERNACIONAL",SkySP PL [UK] Enl1 638e
 acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-id="deportes internacional::матч арена hd ru" tvg-name="Матч! Арена HD [RU]" group-title="FÚTBOL | INTERNACIONAL",Матч! Арена HD [RU] Enl1 cab5
+acestream://a1d67cb505881b2b5bc58ce2af367e5e6d26cab5
+#EXTINF:-1 tvg-id="deportes internacional::матч игра hd ru" tvg-name="Матч! Игра HD [RU]" group-title="FÚTBOL | INTERNACIONAL",Матч! Игра HD [RU] Enl1 673c
+acestream://762e1d11f7d07029f316c6f61b8ef73289c6673c
 #EXTINF:-1 tvg-id="deportes internacional::матч планета ru" tvg-name="МАТЧ! Планета [RU]" group-title="FÚTBOL | INTERNACIONAL",МАТЧ! Планета [RU] Enl1 11af
 acestream://106c8656fca0ca91a696110467788d202d7111af
+#EXTINF:-1 tvg-id="deportes internacional::матч премьер hd ru" tvg-name="Матч! Премьер HD [RU]" group-title="FÚTBOL | INTERNACIONAL",Матч! Премьер HD [RU] Enl1 ba12
+acestream://4b7c5f21b435d79c823e47572655a9c157a3ba12
+#EXTINF:-1 tvg-id="deportes internacional::матч страна ru" tvg-name="Матч! Страна [RU]" group-title="FÚTBOL | INTERNACIONAL",Матч! Страна [RU] Enl1 82d1
+acestream://ef9c77bd94783448b8edb552109f5f15b2bd82d1
 #EXTINF:-1 tvg-id="futbol internacional::матч футбол 1 original ru" tvg-name="Матч! Футбол 1 ( original ) [RU]" group-title="FÚTBOL | INTERNACIONAL",Матч! Футбол 1 ( original ) [RU] Enl1 f0a9
 acestream://b28db77c5084da7993395d77df96c30bb134f0a9
 #EXTINF:-1 tvg-id="futbol internacional::матч футбол 3 original ru" tvg-name="Матч! Футбол 3 ( original ) [RU]" group-title="FÚTBOL | INTERNACIONAL",Матч! Футбол 3 ( original ) [RU] Enl1 540e
 acestream://b6baa046075d82da300fc1b16de96067a8b9540e
-#EXTINF:-1 tvg-id="futbol rfef::rfef tv" tvg-name="RFEF TV" group-title="FÚTBOL | RFEF",RFEF TV Enl1 1080p 0a09
-acestream://2ffc32c0b0d343479df339abca92908bc33c0a09
-#EXTINF:-1 tvg-id="futbol rfef::rfef tv" tvg-name="RFEF TV" group-title="FÚTBOL | RFEF",RFEF TV Enl2 1080p 54ac
-acestream://bf95e600e8f546948eb4f170079533b2a38954ac
-#EXTINF:-1 tvg-id="futbol rfef::rfef tv" tvg-name="RFEF TV" group-title="FÚTBOL | RFEF",RFEF TV Enl3 1080p c3cb
-acestream://11b5d7c2d559b12d65ee03f543e12aa39c8fc3cb
-#EXTINF:-1 tvg-id="futbol rfef::rfef tv" tvg-name="RFEF TV" group-title="FÚTBOL | RFEF",RFEF TV Enl4 1080p 6242
-acestream://36820e768af871a66048cd702f8f3988683f6242
+#EXTINF:-1 tvg-id="deportes internacional::футбол hd ru" tvg-name="Футбол HD [RU]" group-title="FÚTBOL | INTERNACIONAL",Футбол HD [RU] Enl1 56dd
+acestream://fce354f24fe26ca527e2c38b14eb7b0c81f756dd
+#EXTINF:-1 tvg-id="deportes internacional::футбольныи hd ru" tvg-name="Футбольный HD [RU]" group-title="FÚTBOL | INTERNACIONAL",Футбольный HD [RU] Enl1 693f
+acestream://92f8939c7bff6bcb7e6da39379bb3d7a6a76693f
 #EXTINF:-1 tvg-id="futbol clubes::real madrid tv" tvg-name="Real Madrid TV" group-title="FÚTBOL | CLUBES",Real Madrid TV Enl1 1080p 7aff
 acestream://b6e789be7b85bc63b7508cbe01a78c3722ec7aff
 #EXTINF:-1 tvg-id="futbol clubes::real madrid tv" tvg-name="Real Madrid TV" group-title="FÚTBOL | CLUBES",Real Madrid TV Enl2 1080p e3c5
@@ -477,12 +501,6 @@ acestream://00962019be1f34c24f29c9d1a7ec5c8241d2c4bd
 acestream://872608e734992db636eb79426802cd08f4029afb
 #EXTINF:-1 tvg-id="deportes internacional::amazon prime video 6 hd be" tvg-name="AMAZON PRIME VIDEO 6 HD [BE]" group-title="DEPORTES | INTERNACIONAL",AMAZON PRIME VIDEO 6 HD [BE] Enl1 da5b
 acestream://26e31f091414fb036917a255b4adaf12b2f3da5b
-#EXTINF:-1 tvg-id="deportes internacional::bein sports 1 be" tvg-name="beIN Sports 1 [BE]" group-title="DEPORTES | INTERNACIONAL",beIN Sports 1 [BE] Enl1 3fe0
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 tvg-id="deportes internacional::bein sports 2 be" tvg-name="beIN Sports 2 [BE]" group-title="DEPORTES | INTERNACIONAL",beIN Sports 2 [BE] Enl1 10bc
-acestream://edb507e38394d614c9ff55805c9d354ae13210bc
-#EXTINF:-1 tvg-id="deportes internacional::bein sports 3 be" tvg-name="beIN Sports 3 [BE]" group-title="DEPORTES | INTERNACIONAL",beIN Sports 3 [BE] Enl1 2cf8
-acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8
 #EXTINF:-1 tvg-id="deportes internacional::bein sports tr" tvg-name="beIN Sports TR" group-title="DEPORTES | INTERNACIONAL",beIN Sports TR Enl1 a16a
 acestream://9bf4dabef22c116aa3e23536aabae6ad8f46a16a
 #EXTINF:-1 tvg-id="deportes internacional::bt sport 1 uk" tvg-name="BT Sport 1 [UK]" group-title="DEPORTES | INTERNACIONAL",BT Sport 1 [UK] Enl1 3c5b
@@ -511,8 +529,30 @@ acestream://0f32c0131a2d9444996410801f4e18b04384db98
 acestream://4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a
 #EXTINF:-1 tvg-id="deportes internacional::eleven sports 6 be" tvg-name="Eleven Sports 6 [BE]" group-title="DEPORTES | INTERNACIONAL",Eleven Sports 6 [BE] Enl1 4a80
 acestream://50b6d2b5fd59fefb9f4fd2176994d418f2b94a80
+#EXTINF:-1 tvg-id="deportes internacional::espn2 us" tvg-name="ESPN2 [US]" group-title="DEPORTES | INTERNACIONAL",ESPN2 [US] Enl1 8394
+acestream://664eb5fe460b96941aed633959a845b185cd8394
+#EXTINF:-1 tvg-id="deportes internacional::espn 2 be" tvg-name="ESPN 2 [BE]" group-title="DEPORTES | INTERNACIONAL",ESPN 2 [BE] Enl1 7e63
+acestream://3e0ba6867173f345d482d80c771f1a5dc3b37e63
+#EXTINF:-1 tvg-id="deportes internacional::espn 4 be" tvg-name="ESPN 4 [BE]" group-title="DEPORTES | INTERNACIONAL",ESPN 4 [BE] Enl1 687a
+acestream://5f9b19c57195cc28ab81e0ec8cad03b55118687a
 #EXTINF:-1 tvg-id="deportes internacional::espn be" tvg-name="ESPN [BE]" group-title="DEPORTES | INTERNACIONAL",ESPN [BE] Enl1 edab
 acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
+#EXTINF:-1 tvg-id="deportes internacional::espn hd us" tvg-name="ESPN HD [US]" group-title="DEPORTES | INTERNACIONAL",ESPN HD [US] Enl1 f442
+acestream://4b4907de51ec11087d4bed5876f2a0c68264f442
+#EXTINF:-1 tvg-id="deportes internacional::eurosport 1 hd ru" tvg-name="Eurosport 1 HD [RU]" group-title="DEPORTES | INTERNACIONAL",Eurosport 1 HD [RU] Enl1 0a62
+acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62
+#EXTINF:-1 tvg-id="deportes internacional::eurosport 2 hd ru" tvg-name="Eurosport 2 HD [RU]" group-title="DEPORTES | INTERNACIONAL",Eurosport 2 HD [RU] Enl1 b8e0
+acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
+#EXTINF:-1 tvg-id="deportes internacional::fast funbox hd ru" tvg-name="Fast&Funbox HD [RU]" group-title="DEPORTES | INTERNACIONAL",Fast&Funbox HD [RU] Enl1 3d18
+acestream://c811cde690d467a2e45d3c263c4f0960a3933d18
+#EXTINF:-1 tvg-id="deportes internacional::fox sports 1 us" tvg-name="FOX Sports 1 [US]" group-title="DEPORTES | INTERNACIONAL",FOX Sports 1 [US] Enl1 0898
+acestream://c9c062941fbecb16ce29437f346ea7177d720898
+#EXTINF:-1 tvg-id="deportes internacional::fox sports 2 us" tvg-name="FOX Sports 2 [US]" group-title="DEPORTES | INTERNACIONAL",FOX Sports 2 [US] Enl1 03b7
+acestream://cba8d369eac629b577750edb90370cd1c5fb03b7
+#EXTINF:-1 tvg-id="deportes internacional::premier sports 1 uk" tvg-name="Premier Sports 1 [UK]" group-title="DEPORTES | INTERNACIONAL",Premier Sports 1 [UK] Enl1 3565
+acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
+#EXTINF:-1 tvg-id="deportes internacional::premier sports 2 uk" tvg-name="Premier Sports 2 UK" group-title="DEPORTES | INTERNACIONAL",Premier Sports 2 UK Enl1 9537
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
 #EXTINF:-1 tvg-id="deportes internacional::sky darts" tvg-name="Sky Darts" group-title="DEPORTES | INTERNACIONAL",Sky Darts Enlace 2 · Opción 1 1080p 5a72
 acestream://fcf6ee42726b8daa1d9de91a399ab841b75e5a72
 #EXTINF:-1 tvg-id="deportes internacional::sky darts" tvg-name="Sky Darts" group-title="DEPORTES | INTERNACIONAL",Sky Darts Enlace 2 · Opción 2 0b6d
